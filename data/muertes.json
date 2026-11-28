@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28T19:59:44.967Z",
+  "actualizado": "2026-11-28T20:01:39.685Z",
   "personas": [
     {
       "id": "prensa:aguinaldo secco",
@@ -31,13 +31,19 @@
           "medio": "Info del Estero",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZUFQZjRWbHpSWWRmRE5XLVFQQS1MRVRRR2F1WG9UYnVwZG5uOGF6bWJ1NTEwT2ZQaFNJOFhUMURXTzZPSk1ELU84cmg2WGxqOUNJQV8yWEpuTEFtRGV4Ynd0R1pUQ1lqV0FmZ0hhVGtVYk1TN2JNSFlVUTJwZEhlNzFLZ2FuSjJBWkxhWkwtakVXYzBXazgzWURsUFFrVEZJMS00aTBCQzB0am1YMy1KdUFqUlhDZWpodjhrQU90bWR6Zw?oc=5",
           "fecha": "2026-11-28T16:02:53.000Z"
+        },
+        {
+          "titulo": "Murió Aguinaldo Secco, exdelantero de Santos y se volvio viral en redes argentinas",
+          "medio": "www.noticiero9.com.ar",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWFJLTWR0RnM3YUxGYkZfT2N3TWFMMU43b29EYjVNbkNCMlY3V1BhblBtUTM2N21lLTR2SlRINEpDNXVoV0k1Q00yRzkzVXh5ZDlwYVVBTzc4b18zZnR6aXBIclFKbnRNZ1ZiazRnc1pJblh2QmU1ZFFuYkNnM2NjZERKNFZScFhfQU56czZlMEJLSTRCSGF2eHlGaXpqTGtqQVhtMV9UNGZ4QXBwVkNsTjdjR2NRaUxq?oc=5",
+          "fecha": "2026-11-28T19:59:56.000Z"
         }
       ]
     },
     {
       "id": "prensa:javier lozano",
       "nombre": "Javier Lozano",
-      "descripcion": "cronista",
+      "descripcion": "cronista de TN y eltrece",
       "nacimiento": null,
       "argentino": true,
       "pais": {
@@ -106,7 +112,7 @@
     {
       "id": "prensa:jorge born",
       "nombre": "Jorge Born",
-      "descripcion": "empresario",
+      "descripcion": "empresario que sobrevivió al secuestro de Montoneros",
       "nacimiento": null,
       "argentino": true,
       "pais": {
