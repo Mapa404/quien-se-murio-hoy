@@ -52,7 +52,9 @@ function ficha(p) {
   v.append(dato('✝', 'Murió el ', fechaNum(p.muerte)));
   const e = n.querySelector('.edad');
   p.edad != null ? (e.textContent = `${p.edad} años`) : e.remove();
-  n.querySelector('.aviso').hidden = p.confirmado;
+  const aviso = n.querySelector('.aviso');
+  aviso.hidden = p.confirmado;
+  if (p.fuenteDatos === 'prensa') aviso.textContent = 'Según la prensa';
 
   const ul = n.querySelector('.fuentes');
   for (const f of p.fuentes.slice(0, 3)) {
@@ -62,7 +64,8 @@ function ficha(p) {
     li.append(a);
     ul.append(li);
   }
-  n.querySelector('.wiki').href = p.wikipedia;
+  const wiki = n.querySelector('.wiki');
+  p.wikipedia ? (wiki.href = p.wikipedia) : wiki.remove();
   n.querySelector('.compartir').addEventListener('click', async (e) => {
     const texto = `${p.nombre} (${vida})${p.descripcion ? ` — ${p.descripcion}` : ''}`;
     const url = location.origin + location.pathname;

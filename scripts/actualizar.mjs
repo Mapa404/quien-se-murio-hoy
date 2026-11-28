@@ -98,8 +98,66 @@ export function extraerNombres(titulo) {
   }
   return candidatos
     .map((c) => c.replace(/[.’'-]+$/, '').trim())
-    .filter((c) => c.split(/\s+/).length >= 2 && !NO_NOMBRES.has(norm(c)));
+    .filter((c) => c.split(/\s+/).length >= 2 && !NO_NOMBRES.has(norm(c)))
+    // titulares en mayúsculas ("MURIÓ A LOS 66 AÑOS JAVIER LOZANO") arman nombres falsos
+    .filter((c) => !c.split(/\s+/).some((t) => /^[A-ZÁÉÍÓÚÑÜ]{3,}$/.test(t)));
 }
+
+// ---------- profesión, descripción y edad desde el titular ----------
+// Grupos de profesiones equivalentes (sirven para comparar con la descripción de Wikidata)
+const GRUPOS = [
+  ['periodista', 'cronista', 'conductor', 'conductora', 'locutor', 'locutora', 'presentador', 'presentadora', 'comunicador', 'comunicadora', 'columnista'],
+  ['actor', 'actriz', 'artista', 'humorista', 'comediante', 'capocomico'],
+  ['cantante', 'musico', 'compositor', 'compositora', 'guitarrista', 'baterista', 'bajista', 'pianista', 'cantautor', 'cantautora', 'rockero'],
+  ['futbolista', 'exfutbolista', 'jugador', 'jugadora', 'exjugador', 'exjugadora', 'arquero', 'entrenador', 'tecnico', 'deportista', 'boxeador', 'tenista', 'piloto', 'basquetbolista', 'rugbier', 'atleta', 'idolo'],
+  ['politico', 'politica', 'diputado', 'diputada', 'exdiputado', 'senador', 'senadora', 'exsenador', 'intendente', 'exintendente', 'gobernador', 'exgobernador', 'ministro', 'ministra', 'exministro', 'dirigente', 'sindicalista', 'legislador', 'legisladora', 'concejal'],
+  ['escritor', 'escritora', 'poeta', 'novelista', 'ensayista', 'dramaturgo', 'dramaturga', 'historietista', 'dibujante', 'guionista'],
+  ['director', 'directora', 'cineasta', 'productor', 'productora'],
+  ['pintor', 'pintora', 'escultor', 'escultora', 'fotografo', 'fotografa', 'bailarin', 'bailarina', 'coreografo', 'modelo', 'disenador', 'disenadora'],
+  ['cientifico', 'cientifica', 'investigador', 'investigadora', 'medico', 'medica', 'historiador', 'historiadora', 'economista', 'filosofo', 'filosofa', 'sociologo', 'sociologa'],
+  ['empresario', 'empresaria'],
+  ['abogado', 'abogada', 'juez', 'jueza', 'fiscal'],
+  ['sacerdote', 'obispo', 'cura', 'religioso', 'religiosa', 'monja'],
+  ['chef', 'cocinero', 'cocinera'],
+];
+const PROFESIONES = GRUPOS.flat();
+const esProfesion = (palabra) => PROFESIONES.includes(norm(palabra));
+const ADJETIVOS = /^(el|la|un|una|historico|historica|reconocido|reconocida|recordado|recordada|gran|legendario|legendaria|querido|querida|emblematico|emblematica|famoso|famosa|popular|celebre|mitico|mitica|destacado|destacada|ex)$/;
+
+export function extraerDatos(titulo, nombre) {
+  const i = titulo.indexOf(nombre);
+  if (i < 0) return {};
+  const edadM = titulo.match(/a los (\d{1,3}) a[ñn]os/i);
+  const edad = edadM ? Number(edadM[1]) : null;
+
+  // a) "Nombre, histórico cronista de TN y eltrece, a los 66 años"
+  const despues = titulo.slice(i + nombre.length);
+  const a = despues.match(/^\s*,\s*([^,:;|]+)/);
+  if (a) {
+    let frase = a[1].replace(/\s+a los \d{1,3} a[ñn]os.*$/i, '').replace(/\s+(murió|falleció|muere|fallece)\b.*$/i, '').trim();
+    const palabras = frase.split(/\s+/);
+    const j = palabras.findIndex((w) => !ADJETIVOS.test(norm(w)));
+    if (j >= 0 && j <= 2 && esProfesion(palabras[j])) {
+      const desc = palabras.slice(palabras[0] && /^(el|la|un|una)$/i.test(palabras[0]) ? 1 : 0).join(' ');
+      return { profesion: norm(palabras[j]), descripcion: desc, edad };
+    }
+  }
+  // b) "Murió el actor Nombre" / "murió el exjugador Nombre"
+  const antes = titulo.slice(0, i).trim().split(/\s+/);
+  const ult = antes[antes.length - 1];
+  if (ult && esProfesion(ult)) return { profesion: norm(ult), descripcion: ult.toLowerCase(), edad };
+  return { edad };
+}
+
+// ¿La descripción de Wikidata es de la misma profesión que dice el titular? (detecta homónimos)
+export function mismaProfesion(descripcionWiki, profesion) {
+  if (!profesion) return true;
+  const d = norm(descripcionWiki || '');
+  const grupo = GRUPOS.filter((g) => g.includes(profesion)).flat();
+  return grupo.some((w) => d.includes(w));
+}
+
+const EXTRANJERO = /(estadounidense|norteamerican|brasile|uruguay|chilen|espa[ñn]ol|mexican|italian|franc[eé]s|ingl[eé]s|brit[aá]nic|alem[aá]n|colombian|peruan|venezolan|paraguay|bolivian|cuban|australian|japon[eé]s|chin[oa]|rus[oa]|portugu[eé]s|irland[eé]s|canadiense)/i;
 
 // ---------- Wikipedia / Wikidata ----------
 async function getJSON(url) {
@@ -141,11 +199,16 @@ async function paisDePersona(qid) {
 
 export async function buscarPersona(nombre) {
   const q = new URLSearchParams({
-    action: 'query', format: 'json', generator: 'search', gsrsearch: nombre, gsrlimit: '3',
+    action: 'query', format: 'json', generator: 'search', gsrsearch: nombre, gsrlimit: '5',
     prop: 'pageprops|info', ppprop: 'wikibase_item', inprop: 'url', origin: '*',
   });
   const s = await getJSON(`https://es.wikipedia.org/w/api.php?${q}`);
-  const paginas = Object.values(s.query?.pages || {}).sort((a, b) => a.index - b.index);
+  // Primero el artículo con ese título exacto (si existe y no es una desambiguación), después la búsqueda
+  const exacto = await getJSON(`https://es.wikipedia.org/w/api.php?${new URLSearchParams({
+    action: 'query', format: 'json', titles: nombre, redirects: '1', prop: 'pageprops|info', inprop: 'url', origin: '*',
+  })}`).catch(() => ({}));
+  const pagExacta = Object.values(exacto.query?.pages || {}).filter((p) => p.pageid && p.pageprops?.wikibase_item && !('disambiguation' in (p.pageprops || {})));
+  const paginas = [...pagExacta, ...Object.values(s.query?.pages || {}).sort((a, b) => a.index - b.index)];
   const tokens = norm(nombre).split(' ').filter((t) => t.length > 2);
 
   for (const p of paginas) {
@@ -215,47 +278,82 @@ async function main() {
   }
   console.log(`Candidatos: ${[...candidatos.values()].map((c) => c.nombre).join(', ') || '—'}`);
 
-  // 3. confirmar en Wikipedia
-  for (const { nombre, notas } of candidatos.values()) {
-    let persona;
-    try { persona = await buscarPersona(nombre); } catch (e) { console.warn(`  ? ${nombre}: ${e.message}`); continue; }
-    if (!persona) { console.log(`  · ${nombre}: sin artículo en Wikipedia, se descarta`); continue; }
-
+  // 3. confirmar en Wikipedia; si no hay artículo (o es un homónimo), usar lo que dice la prensa
+  for (const [clave, { nombre, notas }] of candidatos) {
     const primera = notas.reduce((a, b) => (a.fecha < b.fecha ? a : b));
     const muerteNoticia = fechaAR(primera.fecha);
-    // Si Wikidata ya tiene fecha de muerte, tiene que ser reciente (descarta aniversarios y homónimos)
-    if (persona.muerteWikidata) {
+    const medios = new Set(notas.map((n) => n.medio));
+    // Datos del titular: profesión, descripción ("cronista de TN y eltrece") y edad
+    const datos = notas.map((n) => extraerDatos(n.titulo, nombre));
+    const conProf = datos.filter((d) => d.profesion).sort((a, b) => a.descripcion.length - b.descripcion.length);
+    const titular = { profesion: conProf[0]?.profesion, descripcion: conProf[0]?.descripcion, edad: datos.find((d) => d.edad)?.edad ?? null };
+
+    let persona = null;
+    try { persona = await buscarPersona(nombre); } catch (e) { console.warn(`  ? ${nombre}: ${e.message}`); continue; }
+    if (persona && persona.muerteWikidata) {
       const dif = (new Date(muerteNoticia) - new Date(persona.muerteWikidata.padEnd(10, '-01'))) / 864e5;
-      if (dif > 10 || dif < -2) { console.log(`  · ${nombre}: murió en ${persona.muerteWikidata}, no es reciente`); continue; }
+      if (dif > 10 || dif < -2) { console.log(`  · ${nombre}: en Wikipedia hay un homónimo que murió en ${persona.muerteWikidata}`); persona = null; }
+    } else if (persona && !mismaProfesion(persona.descripcion, titular.profesion)) {
+      console.log(`  · ${nombre}: Wikipedia dice "${persona.descripcion}" y el titular "${titular.descripcion}", posible homónimo`); persona = null;
     }
-    // Si el titular dice "argentino/a" y Wikidata dice otra nacionalidad, es un homónimo
-    if (!persona.argentino && notas.every((n) => /argentin/i.test(n.titulo))) {
-      console.log(`  · ${nombre}: el titular dice argentino y Wikidata no, posible homónimo`); continue;
+    if (persona && !persona.argentino && notas.every((n) => /argentin/i.test(n.titulo))) {
+      console.log(`  · ${nombre}: el titular dice argentino y Wikidata no, posible homónimo`); persona = null;
     }
-    const muerte = persona.muerteWikidata?.length === 10 ? persona.muerteWikidata : muerteNoticia;
-    const previo = porId.get(persona.id);
+
+    const previo = porId.get(persona ? persona.id : `prensa:${clave}`);
     const fuentes = [...(previo?.fuentes || [])];
     for (const n of notas) {
       if (!fuentes.some((f) => f.url === n.url) && fuentes.length < 8)
         fuentes.push({ titulo: n.titulo, medio: n.medio, url: n.url, fecha: n.fecha.toISOString() });
     }
-    const { muerteWikidata, ...resto } = persona;
-    porId.set(persona.id, {
-      ...resto,
-      muerte,
-      edad: edad(persona.nacimiento, muerte),
-      confirmado: Boolean(muerteWikidata),
-      // Sin confirmar en Wikidata se publica solo si lo informan al menos 2 medios distintos
-      publicable: Boolean(muerteWikidata) || new Set(fuentes.map((f) => f.medio)).size >= 2,
+    const cantMedios = new Set(fuentes.map((f) => f.medio)).size;
+
+    if (persona) {
+      const { muerteWikidata, ...resto } = persona;
+      const muerte = muerteWikidata?.length === 10 ? muerteWikidata : muerteNoticia;
+      porId.delete(`prensa:${clave}`); // si antes estaba cargado solo con datos de la prensa, se reemplaza
+      porId.set(persona.id, {
+        ...resto,
+        muerte,
+        edad: edad(persona.nacimiento, muerte) ?? titular.edad,
+        confirmado: Boolean(muerteWikidata),
+        fuenteDatos: 'wikipedia',
+        // Sin confirmar en Wikidata se publica solo si lo informan al menos 2 medios distintos
+        publicable: Boolean(muerteWikidata) || cantMedios >= 2,
+        detectado: previo?.detectado || ahora.toISOString(),
+        fuentes,
+      });
+      console.log(`  ✓ ${persona.nombre} (${persona.argentino ? 'AR' : 'mundo'}, Wikipedia)`);
+      continue;
+    }
+
+    // Sin Wikipedia: solo si el titular dice quién era (profesión) y lo informan 2 medios o más.
+    // Así entran figuras como periodistas de TV sin artículo, y quedan afuera víctimas de hechos policiales.
+    if (!titular.profesion) { console.log(`  · ${nombre}: sin Wikipedia y el titular no dice a qué se dedicaba, se descarta`); continue; }
+    const extranjero = notas.some((n) => EXTRANJERO.test(n.titulo));
+    porId.set(`prensa:${clave}`, {
+      id: `prensa:${clave}`,
+      nombre,
+      descripcion: titular.descripcion,
+      nacimiento: null,
+      argentino: !extranjero,
+      pais: extranjero ? null : { nombre: 'Argentina', codigo: 'ar' },
+      foto: null,
+      wikipedia: null,
+      muerte: previo?.muerte || muerteNoticia,
+      edad: titular.edad,
+      confirmado: false,
+      fuenteDatos: 'prensa',
+      publicable: cantMedios >= 2,
       detectado: previo?.detectado || ahora.toISOString(),
       fuentes,
     });
-    console.log(`  ✓ ${persona.nombre} (${persona.argentino ? 'AR' : 'mundo'})`);
+    console.log(`  ✓ ${nombre} (según la prensa, ${cantMedios} medio/s${cantMedios >= 2 ? '' : ', en espera'})`);
   }
 
   // 4. completar el país de las fichas guardadas antes de que existiera ese dato
   for (const p of porId.values()) {
-    if (p.pais === undefined) {
+    if (p.pais === undefined && !String(p.id).startsWith('prensa:')) {
       try { p.pais = await paisDePersona(p.id); } catch { /* se reintenta en la próxima corrida */ }
     }
   }
