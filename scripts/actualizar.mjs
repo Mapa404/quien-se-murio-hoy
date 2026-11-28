@@ -281,8 +281,11 @@ async function main() {
 
   // 3. confirmar en Wikipedia; si no hay artículo (o es un homónimo), usar lo que dice la prensa
   for (const [clave, { nombre, notas }] of candidatos) {
-    const primera = notas.reduce((a, b) => (a.fecha < b.fecha ? a : b));
-    const muerteNoticia = fechaAR(primera.fecha);
+    // Fecha de muerte según la prensa: el día en que más notas lo publicaron
+    // (una nota suelta de otro día, mal fechada o de otro tema, no la mueve)
+    const conteo = {};
+    for (const n of notas) { const d = fechaAR(n.fecha); conteo[d] = (conteo[d] || 0) + 1; }
+    const muerteNoticia = Object.entries(conteo).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0][0];
     const medios = new Set(notas.map((n) => n.medio));
     // Datos del titular: profesión, descripción ("cronista de TN y eltrece") y edad
     const datos = notas.map((n) => extraerDatos(n.titulo, nombre));
@@ -347,7 +350,7 @@ async function main() {
       pais: argentino ? { nombre: 'Argentina', codigo: 'ar' } : null,
       foto: null,
       wikipedia: null,
-      muerte: previo?.muerte || muerteNoticia,
+      muerte: muerteNoticia,
       edad: titular.edad,
       confirmado: false,
       fuenteDatos: 'prensa',
