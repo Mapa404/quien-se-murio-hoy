@@ -117,6 +117,26 @@ const valorFecha = (claims, p) => {
 };
 const idsDe = (claims, p) => (claims?.[p] || []).map((x) => x.mainsnak?.datavalue?.value?.id).filter(Boolean);
 
+// País de origen: ciudadanía (P27) en Wikidata; si tiene varias y una es Argentina, se prioriza esa
+async function paisDe(claims) {
+  const ids = idsDe(claims, 'P27');
+  const qid = ids.includes('Q414') ? 'Q414' : ids[0];
+  if (!qid) return null;
+  const w = await getJSON(`https://www.wikidata.org/w/api.php?${new URLSearchParams({
+    action: 'wbgetentities', ids: qid, props: 'claims|labels', languages: 'es|en', format: 'json', origin: '*',
+  })}`);
+  const e = w.entities?.[qid];
+  const codigo = e?.claims?.P297?.[0]?.mainsnak?.datavalue?.value?.toLowerCase() || null;
+  return { nombre: e?.labels?.es?.value || e?.labels?.en?.value || '', codigo };
+}
+
+async function paisDePersona(qid) {
+  const w = await getJSON(`https://www.wikidata.org/w/api.php?${new URLSearchParams({
+    action: 'wbgetentities', ids: qid, props: 'claims', format: 'json', origin: '*',
+  })}`);
+  return paisDe(w.entities?.[qid]?.claims);
+}
+
 export async function buscarPersona(nombre) {
   const q = new URLSearchParams({
     action: 'query', format: 'json', generator: 'search', gsrsearch: nombre, gsrlimit: '3',
@@ -146,6 +166,7 @@ export async function buscarPersona(nombre) {
       nacimiento: valorFecha(e.claims, 'P569'),
       muerteWikidata: valorFecha(e.claims, 'P570'),
       argentino: idsDe(e.claims, 'P27').includes('Q414'),
+      pais: await paisDe(e.claims).catch(() => null),
       foto: foto ? `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(foto)}?width=480` : null,
       fotoCredito: foto ? `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(foto.replace(/ /g, '_'))}` : null,
       wikipedia: p.fullurl,
@@ -230,7 +251,14 @@ async function main() {
     console.log(`  ✓ ${persona.nombre} (${persona.argentino ? 'AR' : 'mundo'})`);
   }
 
-  // 4. guardar (últimos N días, más recientes primero)
+  // 4. completar el país de las fichas guardadas antes de que existiera ese dato
+  for (const p of porId.values()) {
+    if (p.pais === undefined) {
+      try { p.pais = await paisDePersona(p.id); } catch { /* se reintenta en la próxima corrida */ }
+    }
+  }
+
+  // 5. guardar (últimos N días, más recientes primero)
   const limite = fechaAR(new Date(ahora - DIAS_A_GUARDAR * 864e5));
   datos.personas = [...porId.values()]
     .filter((p) => p.muerte >= limite)

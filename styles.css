@@ -87,6 +87,18 @@ section:first-child .seccion { margin-top: 0; }
 .foto .iniciales { font: 600 2.25rem/1 var(--serif); color: var(--tinta-suave); }
 
 .cuerpo { display: flex; flex-direction: column; align-items: center; width: 100%; }
+.pais {
+  display: inline-flex; align-items: center; gap: .5rem; margin: 1.5rem 0 0;
+  font-size: .6875rem; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; color: var(--tinta-suave);
+}
+/* Bandera en gris para respetar el blanco y negro; toma color al pasar sobre la ficha */
+.pais img {
+  width: 18px; height: 12px; object-fit: cover; border-radius: 2px;
+  filter: grayscale(1); opacity: .75; box-shadow: 0 0 0 1px rgb(28 27 25 / .12);
+  transition: filter .3s, opacity .3s;
+}
+.ficha:hover .pais img, .ficha:focus-within .pais img { filter: none; opacity: 1; }
+.pais + .nombre { margin-top: .5rem; }
 .nombre { margin: 1.5rem 0 0; font: 600 1.5rem/1.2 var(--serif); text-wrap: balance; }
 .descripcion { margin: .375rem 0 0; color: var(--tinta-suave); font-size: .9375rem; text-wrap: balance; }
 .descripcion:first-letter { text-transform: uppercase; }

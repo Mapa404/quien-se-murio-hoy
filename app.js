@@ -28,6 +28,15 @@ function ficha(p) {
   } else {
     img.replaceWith(Object.assign(document.createElement('span'), { className: 'iniciales', textContent: iniciales(p.nombre), ariaHidden: 'true' }));
   }
+  const pais = n.querySelector('.pais');
+  if (p.pais?.nombre) {
+    pais.querySelector('span').textContent = p.pais.nombre;
+    const bandera = pais.querySelector('img');
+    if (p.pais.codigo) {
+      bandera.src = `https://flagcdn.com/w40/${p.pais.codigo}.png`;
+      bandera.onerror = () => bandera.remove();
+    } else bandera.remove();
+  } else pais.remove();
   n.querySelector('.nombre').textContent = p.nombre;
   const d = n.querySelector('.descripcion');
   p.descripcion ? (d.textContent = p.descripcion) : d.remove();
