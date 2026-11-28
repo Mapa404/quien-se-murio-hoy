@@ -15,6 +15,7 @@ function fechaLegible(iso) {
   if (iso.length === 7) return new Intl.DateTimeFormat('es-AR', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(aFecha(`${iso}-01`));
   return fmtCorto.format(aFecha(iso)).replace('.', '');
 }
+const fechaNum = (iso) => (iso && iso.length === 10 ? iso.split('-').reverse().join('/') : fechaLegible(iso));
 const iniciales = (n) => n.split(/\s+/).filter(Boolean).slice(0, 2).map((p) => p[0]).join('').toUpperCase();
 
 function ficha(p) {
@@ -31,7 +32,17 @@ function ficha(p) {
   const d = n.querySelector('.descripcion');
   p.descripcion ? (d.textContent = p.descripcion) : d.remove();
   const vida = [p.nacimiento ? fechaLegible(p.nacimiento) : '¿?', fechaLegible(p.muerte)].join(' – ');
-  n.querySelector('.vida').textContent = p.edad != null ? `${vida} · ${p.edad} años` : vida;
+  const dato = (simbolo, etiqueta, texto) => {
+    const s = document.createElement('span');
+    s.append(Object.assign(document.createElement('span'), { className: 'simbolo', textContent: simbolo, ariaHidden: 'true' }),
+      Object.assign(document.createElement('span'), { className: 'sr', textContent: etiqueta }), texto);
+    return s;
+  };
+  const v = n.querySelector('.vida');
+  if (p.nacimiento) v.append(dato('★', 'Nació el ', fechaNum(p.nacimiento)));
+  v.append(dato('✝', 'Murió el ', fechaNum(p.muerte)));
+  const e = n.querySelector('.edad');
+  p.edad != null ? (e.textContent = `${p.edad} años`) : e.remove();
   n.querySelector('.aviso').hidden = p.confirmado;
 
   const ul = n.querySelector('.fuentes');
