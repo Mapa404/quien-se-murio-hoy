@@ -75,12 +75,10 @@ function render() {
 
   const cAntes = $('#anteriores');
   cAntes.replaceChildren();
-  const porDia = Map.groupBy ? Map.groupBy(antes, (p) => p.muerte) : antes.reduce((m, p) => m.set(p.muerte, [...(m.get(p.muerte) || []), p]), new Map());
-  for (const [dia, gente] of porDia) {
-    const h = Object.assign(document.createElement('h3'), { className: 'dia', textContent: fmtLargo.format(aFecha(dia)) });
+  if (antes.length) {
     const g = Object.assign(document.createElement('div'), { className: 'grilla' });
-    g.append(...gente.map(ficha));
-    cAntes.append(h, g);
+    g.append(...antes.map(ficha));
+    cAntes.append(g);
   }
   if (!antes.length) cAntes.append(Object.assign(document.createElement('p'), { className: 'estado', textContent: 'Sin registros de días anteriores.' }));
 

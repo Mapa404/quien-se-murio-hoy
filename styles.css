@@ -129,3 +129,8 @@ section:first-child .seccion { margin-top: 0; }
   @keyframes aparecer { from { opacity: 0; transform: translateY(4px); } }
 }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+/* En la grilla, las notas y acciones quedan alineadas abajo en cada fila */
+.cuerpo { flex: 1; }
+.edad, .vida:last-of-type { margin-bottom: 1.25rem; }
+.aviso { margin-bottom: 1.25rem; }
+.cuerpo > .fuentes { margin-top: auto; }
