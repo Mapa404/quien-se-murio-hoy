@@ -157,7 +157,8 @@ export function mismaProfesion(descripcionWiki, profesion) {
   return grupo.some((w) => d.includes(w));
 }
 
-const EXTRANJERO = /(estadounidense|norteamerican|brasile|uruguay|chilen|espa[ñn]ol|mexican|italian|franc[eé]s|ingl[eé]s|brit[aá]nic|alem[aá]n|colombian|peruan|venezolan|paraguay|bolivian|cuban|australian|japon[eé]s|chin[oa]|rus[oa]|portugu[eé]s|irland[eé]s|canadiense)/i;
+const SENALES_AR = /(?<!\p{L})(TN|eltrece|El Trece|Telefe|América TV|C5N|LN\+|A24|Canal 9|TV Pública|Radio Mitre|Continental|Radio Nacional|Clarín|La Nación|Página\/12|Boca Juniors|Boca|River Plate|River|Racing|Independiente|San Lorenzo|Huracán|Vélez|Estudiantes de La Plata|Newell's|Rosario Central|Talleres|Belgrano|Lanús|Banfield|Argentinos Juniors|Gimnasia|Selección Argentina|AFA|Conicet|UBA|CGT|Montoneros|Malvinas|Teatro Colón|Congreso de la Nación|Casa Rosada)(?!\p{L})/u;
+const EXTRANJERO = /(Santos|Pel[eé]|Liga de Quito|estadounidense|brasile|norteamerican|brasile|uruguay|chilen|espa[ñn]ol|mexican|italian|franc[eé]s|ingl[eé]s|brit[aá]nic|alem[aá]n|colombian|peruan|venezolan|paraguay|bolivian|cuban|australian|japon[eé]s|chin[oa]|rus[oa]|portugu[eé]s|irland[eé]s|canadiense)/i;
 
 // ---------- Wikipedia / Wikidata ----------
 async function getJSON(url) {
@@ -332,14 +333,18 @@ async function main() {
     // Sin Wikipedia: solo si el titular dice quién era (profesión) y lo informan 2 medios o más.
     // Así entran figuras como periodistas de TV sin artículo, y quedan afuera víctimas de hechos policiales.
     if (!titular.profesion) { console.log(`  · ${nombre}: sin Wikipedia y el titular no dice a qué se dedicaba, se descarta`); continue; }
-    const extranjero = notas.some((n) => EXTRANJERO.test(n.titulo));
+    // Argentino solo con señales claras: el gentilicio ("argentino/a", no "en Argentina")
+    // o un medio, club o institución del país en el titular. Si no, queda sin país.
+    const textos = notas.map((n) => n.titulo).join(' | ');
+    const extranjero = EXTRANJERO.test(textos);
+    const argentino = !extranjero && (/(?<!\p{L})argentin[oa]s?(?!\p{L})/u.test(textos) || SENALES_AR.test(textos));
     porId.set(`prensa:${clave}`, {
       id: `prensa:${clave}`,
       nombre,
       descripcion: titular.descripcion,
       nacimiento: null,
-      argentino: !extranjero,
-      pais: extranjero ? null : { nombre: 'Argentina', codigo: 'ar' },
+      argentino,
+      pais: argentino ? { nombre: 'Argentina', codigo: 'ar' } : null,
       foto: null,
       wikipedia: null,
       muerte: previo?.muerte || muerteNoticia,
