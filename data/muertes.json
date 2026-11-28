@@ -1,6 +1,204 @@
 {
-  "actualizado": "2026-11-28T19:52:03.629Z",
+  "actualizado": "2026-11-28T19:59:44.967Z",
   "personas": [
+    {
+      "id": "prensa:aguinaldo secco",
+      "nombre": "Aguinaldo Secco",
+      "descripcion": "futbolista que reemplazó a Pelé y se volvió viral en Argentina",
+      "nacimiento": null,
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "codigo": "ar"
+      },
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-11-28",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2026-11-28T19:59:44.967Z",
+      "fuentes": [
+        {
+          "titulo": "Murió \"Aguinaldo Secco\", el futbolista que reemplazó a Pelé y se volvió viral por su nombre",
+          "medio": "Primera Edición",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT204MnBTREdXbVFLQ3ZXdUlBQkpWNHhIRUQ0YW9UOFAtU0ItRkFoWGFINDlKeDlkVUlmNnlBcU1GV1hFc3NRaFdqZkxBeXZJMGVvMUd3NGQwVTgxOEZJdWd0MjRTZjJCXzUwaTJadzcyNUpqNXczNVJxYzhhR1QyQ2RzQzZWZGM3SWVwT29peld2a0FabjBwUkVpYzdIMTN5R2R1dy1NdjMxUQ?oc=5",
+          "fecha": "2026-11-28T16:45:02.000Z"
+        },
+        {
+          "titulo": "Murió Aguinaldo Secco, el futbolista que reemplazó a Pelé y se volvió viral en Argentina",
+          "medio": "Info del Estero",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZUFQZjRWbHpSWWRmRE5XLVFQQS1MRVRRR2F1WG9UYnVwZG5uOGF6bWJ1NTEwT2ZQaFNJOFhUMURXTzZPSk1ELU84cmg2WGxqOUNJQV8yWEpuTEFtRGV4Ynd0R1pUQ1lqV0FmZ0hhVGtVYk1TN2JNSFlVUTJwZEhlNzFLZ2FuSjJBWkxhWkwtakVXYzBXazgzWURsUFFrVEZJMS00aTBCQzB0am1YMy1KdUFqUlhDZWpodjhrQU90bWR6Zw?oc=5",
+          "fecha": "2026-11-28T16:02:53.000Z"
+        }
+      ]
+    },
+    {
+      "id": "prensa:javier lozano",
+      "nombre": "Javier Lozano",
+      "descripcion": "cronista",
+      "nacimiento": null,
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "codigo": "ar"
+      },
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-11-27",
+      "edad": 66,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2026-11-28T19:59:44.967Z",
+      "fuentes": [
+        {
+          "titulo": "De qué murió Javier Lozano, periodista de TN y eltrece, a los 66 años",
+          "medio": "La Nación",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTGdfcTYzRXFrWXkxNUNCSmh6MlZrc09fYWJCLXJoTjg2eE5CMy0tRVQ1eWJkS2FFa0dzamV1QmpmTzVLcjlGRXZHekdtYW1nMGJvMVRodHFURlJad2FFVTFWN2Rua014ZXpTVWo0cHI2UlBKU0YxMjVicTQ5dXhFZDg3eTJrZi1YTVRGaEprS01MNHdLOEtfeXRNQ3JmMWcxM1RuQWozdEQ5UjRrdWRjN3QtTTBmU3BqdnlCY2tn?oc=5",
+          "fecha": "2026-11-28T17:37:00.000Z"
+        },
+        {
+          "titulo": "Murió Javier Lozano, histórico cronista de TN y eltrece",
+          "medio": "TN",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUV9kY2ZtbTBKMDJvZHQ0Q0dtNERCT2ZnWjF1dGZwY0tZRnI2U2FSRmtNOGtxYmdqbGRTemNneW9GQXAtbW9qNkVPekV3NS1TczVsOXVIalpTNURZbW5iQjFtMTBJYmtxSTVTdXZwSHJOOF90Z0Rpc3lNZnpvWmVyTWFOZ3hkQWlvZWVSaXM1aGYzNUdaLThVdGpIcDdqd9IBsgFBVV95cUxPNklNV0ota0xodjRBa2p2RE9SeG5jblJmQlNHRUE4WkhSVHNxWW9Bb2xXZ05RazdYc3I4eXpDdHRUYjdrTVRLM1h6Y0RmOV9VQWE4RktSS1BEWjZldTl6MWNnR01HQWFwdUtzdUM0LVdsQ1laanZSTFhaQ1ozVTlJZU9vWnZxMGp4aDVUUWxnaUpIR3A1eUFvdTNEbzAwOHVZdWVTQml5aGZ5d2VuZUMxUzh3?oc=5",
+          "fecha": "2026-11-28T14:21:47.000Z"
+        },
+        {
+          "titulo": "Murió Javier Lozano, un histórico periodista de TN que era hincha de Estudiantes",
+          "medio": "0221",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbTkzWmpzbHhjYlhmeThEdEVad2xTOGRsbF9GODIwWk9VdUFRMlMxME1JdTlvRTFDUkZDY3pjY3FpVFZEMGY1R2NhQk9BR2J3RmVKOHd3enN0b2JKRWtsNUl4MGxVVV9oWkhlQkNVdjV1ejFXc2pPem5BNUN0ZW9YMUVDMHNfWVpzeEg4clhZZmVxSjR4ckV6U1MzMUZ6ZjBGdnVoV013UmJhNEFZeTV5cG1leUl2bzY40gG-AUFVX3lxTE9RbmFuVWpEU3pwSmNBU2tlQ3dndWJaT1JpdjVNRkhtOWVPOTNPUTFHUWtnWDJ4akhqZ0F0czVlUmd0T1BZSmt0SEtYSHp2ajd0bzBJWlhZeDUtM1RiVmdMUGdQT1lrc0pLeTlXYjNIeF80dy1ObFZsYnBjTWNiWk10anh6MkdDWG1MaHNqNWdGOVRfMEtIREtPak1mdnhZRWdTT29PYU5FYWF2ZGJKYWdONzhOZ18wMDdqWFhjX0E?oc=5",
+          "fecha": "2026-11-28T16:26:00.000Z"
+        },
+        {
+          "titulo": "Murió Javier Lozano, histórico periodista de TN y eltrece: tenía 66 años y atravesaba una dura enfermedad",
+          "medio": "Ciudad Magazine",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWE5qal9nU2M1RUpOYUhzYS1WRnhRbXRkSzB0aE9hb3d1WXJZSWFDS1dzbGlBdmhKRlRCRVVXNUpOaWdXN3dZWGFicHVPUHVONkRYcnhUVG9qdXFfY1A2UHZyM2FOODVLQUd6ODJfRzhaT2lJY3VNTlRrRXVCbmJ2akt6WEhndTBPTm5aUHBmLTZIOG16aU85M1gzTlJhVm5HVkxjQ0gyY3Z5dUs3NmhER21kbjdnT1hHcXJlUmMtdGtfLUdlVU1DRU1mYm5KQ2ZuSVpUU2UzVXdGUWNSN0puQmVITko0dlJnaWfSAf4BQVVfeXFMTUhrZUFFek55WU9RNVNZSkRfY1N1ZXpBYXFMRmRrd0w3c2Y5TFFCbThueExFeUVFWEY4aU1rSjNwaG45bUhCeTdhYXZ2U3JWV2VNMk1WanBSR2hhR3cwbjJnLURqaDZ4STRuS2ZCWnpMMUszbk5yMDRkUmVBalF5WFhaZEotSW9XdXZRbnJCbDk2dHgyaXVsaTZWeDE3dHYyU1lMN3RKT1Fmb1pjdjdHbG0tTlpZM2FMZTNrNjh0dFM2TjM4VDRNblJ3dEREY1d6aUxabklfbFRHUXpHRGhGVWUwV0ttM3B4Zzk0M3BUWTZPaTJGaW51TE1PWW52enc?oc=5",
+          "fecha": "2026-11-28T15:21:58.000Z"
+        },
+        {
+          "titulo": "Murió a los 66 años Javier Lozano, histórico periodista de TN y El Trece",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRzlFU0Q1NWlVNjN4OUdVbjhiMk43RXoyVUpoeWRxZVBleWRybUdJLVh1bkdGaVRpX1I3NXQ0eERDLTQ4ak5UNnpNdllreHVKT0c4M2k3LVhfYkstTVlrZ0JxUlc2YkQ4WUMycksxTWpoV3lJN20wcXpYelpOZ3BSMDJXMFN4Ym5vLXdJMGV3eHlDeFF3VkVReWoxNmU4LXlrS0JWbktNUnNzcGpJSFhGNUl0NmRQbmPSAdIBQVVfeXFMUGtvcWxUU1NJY25HZ2Q3bEoxM2hfeFFIUlFKTGtDWURFLU1FYkhIM29fZDQ4bThCNjNCR2ZaUHhlQjJzWVlMQlhZWVgzMURnSzhqRW12LWlIbDZuV0lodkJacDZjRTUtd1N5czZsM01RWFBVNThpX2otbUU0RkVCa29ZZFpDYTJXOU9yNzIzLTlkZElrbzBKOVhwQy1VcEc5WHJVV0pWSmo3NEJZX25CckpQbUZWYlNUVWZOVDhjeGNpQ3IydnlsTldMdW5XUkN6N3ZB?oc=5",
+          "fecha": "2026-11-28T14:56:00.000Z"
+        },
+        {
+          "titulo": "Falleció Javier Lozano, reconocido periodista de TN",
+          "medio": "BHInfo",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPclhCdHpPY3l1NDN3OW9RRE0wbGFwMll0MVJoRlQzUTVwZzd6U3JRbnRxWEpyM1JSWG9oUlU1RGFYVnc5Z210VDVXV0tZb1U0NlhJRllIaElWbE5rSFFXTVl0dFFFVjRVZTFQTjlob2ZpZWRHYTl5Rmc3VzFrRXRmVWdLY2lxNjRGTHpaWHVLOXRmeHRDUm5ybjJpTEVlZlEy?oc=5",
+          "fecha": "2026-11-28T14:33:28.000Z"
+        },
+        {
+          "titulo": "Murió Javier Lozano, histórico periodista de la televisión argentina, a los 66 años",
+          "medio": "Filo News",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeFF5RmZyY3Vna25hRWJ5ZWh3alBaaGJaOE9UTmZ4TlpmWDk0R1J5YTB1RXJod25KT2EyY1Fyb1ZsbmVQSVZpTVMwRWd6RWdzaGJ0U1A1M1dxREliU2wzUGI2amwxOF9JclMtdkV3TE5VYk03WHJwUVNMalNCYVpwaG5pSWUtX1BGYXE4c1B2c19mQkRTRmZwUzhIaklDRk1QNUlVWlk1cnAtR0VQRF91bUxZSjZCWmxFaEhSbTBVdw?oc=5",
+          "fecha": "2026-11-28T16:36:20.000Z"
+        },
+        {
+          "titulo": "Murió Javier Lozano, histórico cronista de TN y eltrece",
+          "medio": "eldoce",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV0lKWFVkQzRzUjhLeC15cmVFUGpBdGhXbTA3b2dmMndkN1NQQkFWZDQ0dWxnZUM2TnB2WE1peHFzaHNQRGx3MVdLUUtZOHZLSnloMkxyZXBubnhwejM0Vmh5WHpwNHJkSHBKRDlydzdOWFhMaFU2bXlWSmFOVGFiNzhQQ0lTejR3ZnJJb1psY2VURWNtVVRfMjJFd9IBrwFBVV95cUxOc3ZFTFJ4cDE5VHRSdGlfOUNOUy1YVk1HSFVuZ2I1WjYtTnZQUExCcm5JZ09TTGE4U2lwYXBWcThnT3lMbXZ4Q1BlOXJjS2pqSUVyLTlndU56SEZtYVR6RHFsbkh4ZW02bkVTTHFmcGpyZ2tleW9USlFnMUdQRjdGRzc3MGFZckNTLXZDTUUzZ2Ntd0JQLUNPR09RbGZSdlkwbUFOamctaGxwU19yZVRj?oc=5",
+          "fecha": "2026-11-28T15:29:11.000Z"
+        }
+      ]
+    },
+    {
+      "id": "prensa:jorge born",
+      "nombre": "Jorge Born",
+      "descripcion": "empresario",
+      "nacimiento": null,
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "codigo": "ar"
+      },
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-11-27",
+      "edad": 92,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2026-11-28T19:59:44.967Z",
+      "fuentes": [
+        {
+          "titulo": "Murió a los 92 años Jorge Born, el empresario que sobrevivió al secuestro de Montoneros",
+          "medio": "EL FUERTE DIARIO",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMmIzR0YwS2Rrb21LSVhMclJKX2xVRVQ2NzZBdU1iTEM4Q2JvTTNtTGkxYkVqTUhuQnl2MGMtbkFjLWVjVnZkLW52VnpTSklpZnZTOU42em1nT29KdHJNa1V1NnlkbC1JREFQMl9zbmktYkNIZWh6QXpiYkN6WTJVYklZcHhNenltVmw5RnRnMXJtd2pzdU5GMXJhenNvLUdKZl85bklZdkM3ZXF2dWRMbHNJQXQwWGw4?oc=5",
+          "fecha": "2026-11-28T05:28:31.000Z"
+        },
+        {
+          "titulo": "Murió a los 92 años Jorge Born, célebre empresario y víctima de un secuestro de Montoneros",
+          "medio": "Los Andes",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQenJrbWo1Wm1NemM3MzFkV3VXVTlPaFMxUzJXS3hZYVVJOHdlNWR2eElMTzB1enVFYm9ZWjNEcUxhY21ld3pPc0ZIMEJxbTVuWGI1NEdjN0IwOHh5cDNuZGU1RzNJNjdQRzF0RUlpbmlPTGRtc3lDV01KUkxoX2daWXEtdEp6WTZPYUNROTdPa3B3WWVpMmYwOGd2bWZZQTAzVHFHNFhla1JmZlJBSjdyLXctTlZxbjh1THFWZFRGRXlpMVJiMmc?oc=5",
+          "fecha": "2026-11-27T22:24:00.000Z"
+        },
+        {
+          "titulo": "Murió a los 92 años el empresario Jorge Born",
+          "medio": "La Arena",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb012N3NaQVdFbE5ZWkpENUdzR1BVWWRITVFVTGp5UE95Znh1a24tODNxMVRsV09FSjRXb2NyUVBKMlhMUjVHU3JZd0N4bWhCa2VJVzgyUVNQdExxOGJzN0xLSmd6dGNXbTlTQ0Y2eE9laFNqdWxFMmtGaDE4TDhveVNWbU4tSkQzU0ptcF9wQ1FNNXc0TUtTUA?oc=5",
+          "fecha": "2026-11-27T18:11:47.000Z"
+        },
+        {
+          "titulo": "Murió a los 92 años Jorge Born, el empresario que sobrevivió al secuestro de Montoneros y tuvo un rol clave en el gobierno de Menem",
+          "medio": "TN",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPUXRaMnFsc29tQUJPbFVSR3h3Z1pSSXpnMWwtbFhkaW5SeTBxTVlXS2FiQkdsVWtwbGRacGNKQl9iZWtlU3ZMcTV0a3NXSjNVTVI3T05jZHZzTlB0TEs2QTR1MG16ZGlXaVN3R2N6Wk42ZHRXWjR4U213X05DdUNrc0gxckd4TGJmQi1DUVo1MGF6MFhObzBuU3R5RWhxVDJ3RVJFX0xpajlEMnplNm9PV2x3SlZfWnhwcjRwMFhObW10Vi1OWUNQdlN0MUxJVVdiWHRZSmJ2LWRFeXhPTk1nR0k0X1ZSR3dRdlFxcFhTWWxyZFnSAYcCQVVfeXFMTkQyLW0taXRoR1JtVW45dGNYOGlfazFZdk1LVm8xRVg4VXNoVVA4NXY1YW9HdDZKSkFIb0E1ODM3VHhMMDV0X1MyajVMYS11czBrZjBUR00ySXFYQVlScVAxdm9lMzQ1cnhwYmJ3ajhoNG1GUGNNUmd1dUFZSmJlN1J4NXVNU3laVXNHNXJVd2xkRlFFSzlIQjByemhhOUFrekgxNFZsQ28yUm5VeWVIVVdnbERtaVoxV0NGM1FSV3lmb05qZi1XUmhNamFUUzZlZmJENThYcUZjM2VsSHJ0TEZQR2FjLWhDMHV1MHQxUl9OUnhxV3N3Sl9aVTBYZ1ZBXzBxN3hrd1E?oc=5",
+          "fecha": "2026-11-27T16:54:26.000Z"
+        },
+        {
+          "titulo": "Murió a los 92 años Jorge Born, el empresario secuestrado por Montoneros en uno de los casos de rescate más costosos de la historia",
+          "medio": "La Gaceta",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUXhYVzVsSElHb3FMMU5PbDNYbEpYY0t3MDN2emM5dVV2SjBCMG9nY1JQblh1UktPX2VPNXlBOFlyZjJIWlhoTUtYeVk3N1RlUUlvekJkNDc2eFNVWldJeVVzemROT3ZhS0VoTXQ2bnZKNDMzQ2J0ejhpVVFXUEhyOExTNml4bThqLS1Ucm4zSXpEallmNVczVG1tZW13Z0ljdkNrS080QlQ0dUNTNWFXM1VsSDJ4aHFuYm5vX2lxSnUzMlp1T1VPMjJQUXk2cUowMWNWcDNUbFc4Rzh0bUtGRlJnQzFkY2110gHuAUFVX3lxTE03UXBLQUNZMUE0c0xObDlCenV2bi1ZRTVZTzNfZmVuSUtGekx0QlE1Ylp3VGJiTVE4YTZ6VWZmN29BZG1scVZtX1l2YVBFRUQwYXNia0Q2QWhMX2lEN1NETC1fdndEMmtpcDh2WHVBX011Vl9KdlhQYl8zVWVZbmdrMjM0cm9uOUtGLWZDOXo1ZHc4T2JwYXY5Ml9wNVV4X1ZuSVJuYklGWmM5QzJlNEhScF9DZDJVUDVaX3RSMW1YSlJVUGVxeFhZb0ZlRkg5WjVVRm5sVmx1QWFGUnZpUFVyZGpiMnR2YWJ2MVU5M0E?oc=5",
+          "fecha": "2026-11-27T18:29:44.000Z"
+        },
+        {
+          "titulo": "Murió a los 92 años el empresario Jorge Born, histórico heredero de Bunge y Born",
+          "medio": "El Esquiu",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWGFqcjh0NW9maVdHWnhlcnNFOXE5YXd1WGpJczVrbjRnODQ2TUpiX2c3ZldoNzhBRG5mN2RHcFBON3NqZ01Ta2R0bllEWDRKdGlOV1BQZU9RWEY3UFdFeFpoQ28zRmJNcjVPNElXY1RkdUtGWnJMc3IySWlIMUp4eUozRmZ1R1dmN0ZDS2xiNHJIV1JwLVkyQlg3T016aFo2ZmU4aGpQOExubnFaczhmbGFrYTBtU3NUZ3hhX2dnb25Mc2F3ZzdKQUQ2eHFaX1J5aXc?oc=5",
+          "fecha": "2026-11-27T18:40:00.000Z"
+        },
+        {
+          "titulo": "Murió a los 92 años Jorge Born, el empresario que marcó una época entre secuestro y poder",
+          "medio": "Del Sur Diario",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaWdsVlgyeGJYOFFfaTdNV0ZXcVc2X3lXczZSQjFIdlV3Rm02U21ZTW9KUVhuQzdxRDNwRWJ2WEN5bC1zbkRTbnk0Y2swcTlkU3FvMzBCZ244Q0RFWnlmaDJ1RlRuOVZKZkxTWGhsMWw4SDQ4Y2JHMVhqQ2dyR3hDdVNqc1NjVm5zV2FuSmQ4NThjeHR2SU9VUkxTR0lMRVNmXy1JY1lLS0hJeVBHVDhTbmh5RUZjRktqVXRTRW94b1g2UQ?oc=5",
+          "fecha": "2026-11-27T19:37:13.000Z"
+        },
+        {
+          "titulo": "Murió a los 92 años Jorge Born, el empresario que sobrevivió al secuestro de Montoneros",
+          "medio": "Ecos Diarios Necochea",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcDVEX2xPdFNPUUZwbTZZaE15NW13QUU5cFhlb010WXQwcE1XelhHMTRfX1dqZHcxYndfdXIyVlFvVHJjVFA5bHdFdFlOc05tR3dxZENJd2lVUk1FTVBuR1ltM2hMR1phRFFWUU5ERUdVN1FuS09Ka19vdHRGUWxjYm9EZFFYSEZKZEE0SkdGMXhfUmg0Q3Zjb2h1Z0RyRDBxOXBUNnhJU3htaU0z?oc=5",
+          "fecha": "2026-11-27T18:32:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "prensa:hugo mantilla silva",
+      "nombre": "Hugo Mantilla Silva",
+      "descripcion": "histórico exjugador y dirigente de Liga de Quito",
+      "nacimiento": null,
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "codigo": "ar"
+      },
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-11-27",
+      "edad": 90,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-11-28T19:59:44.967Z",
+      "fuentes": [
+        {
+          "titulo": "Hugo Mantilla Silva, histórico exjugador y dirigente de Liga de Quito, falleció a los 90 años",
+          "medio": "Ecuavisa",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONUlGd3FkdVNHU3JWUWo3UUFzUWhJU0ExeUFLSkRVOEZuU1k3RzJtZ1h0QzZBdXBFaE51MGlxQWxPNDNMM3ZleWpWVGQtQjRyQ1BqN25YUDBaZnFIaFVOUU1mZVRvb2gxN1JTRmtDRDYxWVJGMGhpc1JPbEQ5LUc0QnAtczhZSjdDNmR1UU1wc2VXWEtxbnJwOVg4UnJWMjJ4cjMybW1jQmxLQlFqQzlrYjh0M1dlVFlTZUhWZTItY1pzZVhD0gHKAUFVX3lxTE14Qm1PX2tOSm40VmRjOW1XSTU3QjY4RlNpSWRwTFJDQmM4OHh6RTc1b0JWcEhSdVVvdzc4RkN4RmxZck1sRlc4MWlsbjRESmxqSE1xSDZ5X0tvWTZmclhuM1lXbEM5ZDhEYzJHNkcxVnFNVXRIU0o3dWREbjByMnAxb3RFeVA1SjRQd3BYLXd5bmxIaTdTeExkckU0elZOMzdOQ1A3SmFOU1k2SHdEenA2aWpoRHI0X3c4X3hxOEVLZzFhdDEzT3RrR3c?oc=5",
+          "fecha": "2026-11-27T15:18:01.000Z"
+        }
+      ]
+    },
     {
       "id": "Q21642629",
       "nombre": "Bronson Reed",
@@ -17,6 +215,7 @@
       "muerte": "2026-11-27",
       "edad": 38,
       "confirmado": true,
+      "fuenteDatos": "wikipedia",
       "publicable": true,
       "detectado": "2026-11-28T16:35:41.476Z",
       "fuentes": [
@@ -53,6 +252,36 @@
       ]
     },
     {
+      "id": "prensa:itemberg nunes",
+      "nombre": "Itemberg Nunes",
+      "descripcion": "atleta",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-11-26",
+      "edad": 31,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2026-11-28T19:59:44.967Z",
+      "fuentes": [
+        {
+          "titulo": "Conmoción en el fisicoculturismo brasileño: Falleció a los 31 años atleta Itemberg Nunes do Nascimento",
+          "medio": "La iguana TV",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONDBQZzg5S0o2MU4td213T3lnd0hST2JjRzBCUGNHTnRfM1REUFJpTUxhZmFheUxGMEpFWFlFd1BLeTByQ0dEOUxtUGNUNjhPREpzblpxTGJIeDE4d2lOTi1oOXpYWDNRcHRfWktROVI2bHFEVUVWLV81clQ1OHBxMlZ3?oc=5",
+          "fecha": "2026-11-27T17:21:35.000Z"
+        },
+        {
+          "titulo": "Murió a los 31 años el reconocido fisicoculturista brasileño Itemberg Nunes",
+          "medio": "Agencia NOVA",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc3pzVzJrb3dKckxEYktWdEJPVEVveFNHMHQzRmRfR2tjbjl3R3NZSzM4aU1NNVlFcm5QX19KSkxyallMNjkySXY1NktIX25OSk1MWGtzc3VNZDhzMS11aVpKWmVvaHMycUNhSllocE15aXpkdmlLc3lTc0dUWkZ2TQ?oc=5",
+          "fecha": "2026-11-26T20:06:51.000Z"
+        }
+      ]
+    },
+    {
       "id": "Q1287886",
       "nombre": "Strobe Talbott",
       "descripcion": "periodista estadounidense",
@@ -68,6 +297,7 @@
       "muerte": "2026-11-26",
       "edad": 80,
       "confirmado": true,
+      "fuenteDatos": "wikipedia",
       "publicable": true,
       "detectado": "2026-11-28T16:35:41.476Z",
       "fuentes": [
@@ -95,6 +325,7 @@
       "muerte": "2026-11-25",
       "edad": 37,
       "confirmado": true,
+      "fuenteDatos": "wikipedia",
       "publicable": true,
       "detectado": "2026-11-28T16:35:41.476Z",
       "fuentes": [
@@ -146,6 +377,7 @@
       "muerte": "2026-11-23",
       "edad": 65,
       "confirmado": true,
+      "fuenteDatos": "wikipedia",
       "publicable": true,
       "detectado": "2026-11-28T16:35:41.476Z",
       "fuentes": [
