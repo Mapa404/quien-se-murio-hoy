@@ -49,7 +49,7 @@ function ficha(p) {
   };
   const v = n.querySelector('.vida');
   if (p.nacimiento) v.append(dato('★', 'Nació el ', fechaNum(p.nacimiento)));
-  v.append(dato('✝', 'Murió el ', fechaNum(p.muerte)));
+  v.append(dato('†', 'Murió el ', fechaNum(p.muerte)));
   const e = n.querySelector('.edad');
   p.edad != null ? (e.textContent = `${p.edad} años`) : e.remove();
   const aviso = n.querySelector('.aviso');

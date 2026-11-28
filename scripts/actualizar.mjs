@@ -285,7 +285,9 @@ async function main() {
     const medios = new Set(notas.map((n) => n.medio));
     // Datos del titular: profesión, descripción ("cronista de TN y eltrece") y edad
     const datos = notas.map((n) => extraerDatos(n.titulo, nombre));
-    const conProf = datos.filter((d) => d.profesion).sort((a, b) => a.descripcion.length - b.descripcion.length);
+    // Se prefiere la descripción más informativa: con más de una palabra ("periodista de TN y eltrece") y, entre esas, la más corta
+    const conProf = datos.filter((d) => d.profesion).sort((a, b) =>
+      (b.descripcion.includes(' ') - a.descripcion.includes(' ')) || a.descripcion.length - b.descripcion.length);
     const titular = { profesion: conProf[0]?.profesion, descripcion: conProf[0]?.descripcion, edad: datos.find((d) => d.edad)?.edad ?? null };
 
     let persona = null;

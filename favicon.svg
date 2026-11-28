@@ -1,1 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#1c1b19"/><path d="M24 14 L40 14 L36 50 L32 44 L28 50 Z" fill="#f4f1ea"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <style>
+    .cinta { fill: none; stroke: #1c1b19; stroke-width: 9; }
+    .brillo { fill: none; stroke: #4a4844; stroke-width: 9; }
+    @media (prefers-color-scheme: dark) { .cinta { stroke: #e9e5dc; } .brillo { stroke: #bdb8ad; } }
+  </style>
+  <!-- Cinta de luto: el tramo que baja a la derecha queda debajo, el que baja a la izquierda arriba -->
+  <path class="brillo" d="M26 30 L46 60"/>
+  <path class="cinta" d="M46 60 L26 30 C19.5 20 21 5 32 5 C43 5 44.5 20 38 30 L18 60"/>
+</svg>
