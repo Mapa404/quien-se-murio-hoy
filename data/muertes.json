@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28T20:05:06.304Z",
+  "actualizado": "2026-11-28T23:41:32.407Z",
   "personas": [
     {
       "id": "prensa:javier lozano",
@@ -73,7 +73,7 @@
     {
       "id": "prensa:aguinaldo secco",
       "nombre": "Aguinaldo Secco",
-      "descripcion": "futbolista que reemplazó a Pelé y se volvió viral en Argentina",
+      "descripcion": "futbolista que reemplazó a Pelé",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
@@ -103,6 +103,30 @@
           "medio": "Info del Estero",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZUFQZjRWbHpSWWRmRE5XLVFQQS1MRVRRR2F1WG9UYnVwZG5uOGF6bWJ1NTEwT2ZQaFNJOFhUMURXTzZPSk1ELU84cmg2WGxqOUNJQV8yWEpuTEFtRGV4Ynd0R1pUQ1lqV0FmZ0hhVGtVYk1TN2JNSFlVUTJwZEhlNzFLZ2FuSjJBWkxhWkwtakVXYzBXazgzWURsUFFrVEZJMS00aTBCQzB0am1YMy1KdUFqUlhDZWpodjhrQU90bWR6Zw?oc=5",
           "fecha": "2026-11-28T16:02:53.000Z"
+        },
+        {
+          "titulo": "Murió Aguinaldo Secco, un exjugador que jugó con Pelé y se volvió viral en Argentina",
+          "medio": "Diario TAG",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOGlrUVAxXzRrMGVLX1JuN19kZ2M1bjBnNG8xMXJiZnAyem9fTTRMT0FfVjJYd0ctdlo2RXFGN1FsMmVLT0xQQXY4QnlKQWNNRVl0d1owVTFLN1hIamN6MGM2MEdLdzdLRGRIVld2OXZoc0pxTWl1QUdfaW0teGJNYzRrajJzWWd6blRYVDR2aUM4WVFtUm10YXlTMDBFUE50MWV2MUJNOVAtRlQzc0lVUFowak4taUE?oc=5",
+          "fecha": "2026-11-28T21:41:20.000Z"
+        },
+        {
+          "titulo": "Murió Aguinaldo Secco, el futbolista que reemplazó a Pelé",
+          "medio": "Radio Sudamericana",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSzdiZGF6N2VFM1RWWHU0QWJlR0hFYTRaNVM3Z0JTX0dOWnlyd1p3a005STNlRnJTUk0zaE93X1JVdS1MdE5hbW10c0hvd2hUNll1MWxaemJMYjR4VklRLWFaZE9kVEQ5QUxYUEJzVWVuQWVRZlYwU09JMlVieGhTOUl5cVQzcFV6a1VqX3pnMVJjVWwyd09LQmtBUjVnZmV0LTdjNzE3Sm9jRFRLM0Q5NEVXRjMxd9IBtgFBVV95cUxPSzdiZGF6N2VFM1RWWHU0QWJlR0hFYTRaNVM3Z0JTX0dOWnlyd1p3a005STNlRnJTUk0zaE93X1JVdS1MdE5hbW10c0hvd2hUNll1MWxaemJMYjR4VklRLWFaZE9kVEQ5QUxYUEJzVWVuQWVRZlYwU09JMlVieGhTOUl5cVQzcFV6a1VqX3pnMVJjVWwyd09LQmtBUjVnZmV0LTdjNzE3Sm9jRFRLM0Q5NEVXRjMxdw?oc=5",
+          "fecha": "2026-11-28T20:01:16.000Z"
+        },
+        {
+          "titulo": "Murió Aguinaldo Secco, ex delantero del Santos FC que sustituyó a Pelé en 1959",
+          "medio": "TN24.com.ar",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRklOOTBiOXZldEt0SmNnT2hNV1V4Z3ZWUW9DQ2p5b1IxMU4zMjVtcjktTXVxbUlYX2c5dVBxMVBDaVEtUWJsX1F0U0hMdmt2akJvMjF6RG42ekFHRUFxMGFiZUlydXQ3V0lPZWZibmJMZjJLb0pVRV9EOC14ci1YbEhKeXVpV3RvY1NJbk9fQTFBNkFyb2NDWGN6WkpwZDNaa01WQ2NqN1Qtdw?oc=5",
+          "fecha": "2026-11-28T21:24:53.000Z"
+        },
+        {
+          "titulo": "Murió Aguinaldo Secco, el jugador que hizo historia junto a Pelé y se volvió viral en Argentina",
+          "medio": "La 100",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNajdvVFdwRzZXcFpTcWp1RkpQRThocWtVdW1ScFgwMW1LQXVOYVhxWW56UlpLMmVSTTRFZWxLeG9WMWFBX3dTcElkbzdXeU9HYms4WTNKa0hQVzFUc3dQT3Z5X1cwbFVPb1RPcWR4MmI3OUI5QXItLUlJZ0dKWGtRSWl6UG52b21zREs5RFdVOW8yb19WVnlJNEVxQzZLMkxwWmxmX2ZhYi1uZXB2UkxRUDZFRnUtcGprd2RzRGZBaDJ3Q1RPdUZyd0ZnSXpZUQ?oc=5",
+          "fecha": "2026-11-28T22:48:03.000Z"
         }
       ]
     },
@@ -200,6 +224,36 @@
       ]
     },
     {
+      "id": "prensa:itemberg nunes",
+      "nombre": "Itemberg Nunes",
+      "descripcion": "atleta",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-11-27",
+      "edad": 31,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2026-11-28T20:05:06.304Z",
+      "fuentes": [
+        {
+          "titulo": "Conmoción en el fisicoculturismo brasileño: Falleció a los 31 años atleta Itemberg Nunes do Nascimento",
+          "medio": "La iguana TV",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONDBQZzg5S0o2MU4td213T3lnd0hST2JjRzBCUGNHTnRfM1REUFJpTUxhZmFheUxGMEpFWFlFd1BLeTByQ0dEOUxtUGNUNjhPREpzblpxTGJIeDE4d2lOTi1oOXpYWDNRcHRfWktROVI2bHFEVUVWLV81clQ1OHBxMlZ3?oc=5",
+          "fecha": "2026-11-27T17:21:35.000Z"
+        },
+        {
+          "titulo": "Murió a los 31 años el reconocido fisicoculturista brasileño Itemberg Nunes",
+          "medio": "Agencia NOVA",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcmFQclR1b3FSMnJpckZ2a3NlaVFxWVhEelQ2WkJncEFSa0tGTE5VS1BzWUd6OXJYN3lGaHRFU0FLR1FuMzVrb1VjSm51RWI4X0Q1MHlUUzFJSkhGYWxHMFBIQWd5OUJJNWtieUJ6SW4zMUlsMkM4LXBtbGNhX2V2SnFXRlU1cTRsY2xxbDd1eWd0ajhiNjkyeTNlSFUwaHVNcGhfXzlNNkxBd3l3WWd3M1pnQ2JZNGtydU5xYk4yQjNTTVpaSTQzaXJSOUlqWUl2VUdWX0dXekFmdFU?oc=5",
+          "fecha": "2026-11-26T20:06:51.000Z"
+        }
+      ]
+    },
+    {
       "id": "Q21642629",
       "nombre": "Bronson Reed",
       "descripcion": "luchador profesional australiano",
@@ -248,36 +302,6 @@
           "medio": "Publimetro México",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPODZRY3BWVTVCczhpLWF0NDdzWncxU3JwNkVna3dKQUZLMjQ4MVFsNmhJUmF6MVQzbzFhZDZuVHNtYXlMWUJWU1ZQdFA0bkUyLXVOeHRVZ3Vla1lVVDRYcUZmbGk0cVhjNUhjdFgydFJJSDFqU0J0bnVLN3hPc1NyQ1VCZ0ZRR3hzUHVmMTZra0JVcWV2dDRMWDRWaGREMTRtR1haazhQZEZaTzJ0eWM5Ym5jekZ6Mi1VdlBEMzdJMGR2UC1uVVhMSzNRQjQ1bTNxWWc?oc=5",
           "fecha": "2026-11-28T00:48:02.000Z"
-        }
-      ]
-    },
-    {
-      "id": "prensa:itemberg nunes",
-      "nombre": "Itemberg Nunes",
-      "descripcion": "atleta",
-      "nacimiento": null,
-      "argentino": false,
-      "pais": null,
-      "foto": null,
-      "wikipedia": null,
-      "muerte": "2026-11-26",
-      "edad": 31,
-      "confirmado": false,
-      "fuenteDatos": "prensa",
-      "publicable": true,
-      "detectado": "2026-11-28T20:05:06.304Z",
-      "fuentes": [
-        {
-          "titulo": "Conmoción en el fisicoculturismo brasileño: Falleció a los 31 años atleta Itemberg Nunes do Nascimento",
-          "medio": "La iguana TV",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONDBQZzg5S0o2MU4td213T3lnd0hST2JjRzBCUGNHTnRfM1REUFJpTUxhZmFheUxGMEpFWFlFd1BLeTByQ0dEOUxtUGNUNjhPREpzblpxTGJIeDE4d2lOTi1oOXpYWDNRcHRfWktROVI2bHFEVUVWLV81clQ1OHBxMlZ3?oc=5",
-          "fecha": "2026-11-27T17:21:35.000Z"
-        },
-        {
-          "titulo": "Murió a los 31 años el reconocido fisicoculturista brasileño Itemberg Nunes",
-          "medio": "Agencia NOVA",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcmFQclR1b3FSMnJpckZ2a3NlaVFxWVhEelQ2WkJncEFSa0tGTE5VS1BzWUd6OXJYN3lGaHRFU0FLR1FuMzVrb1VjSm51RWI4X0Q1MHlUUzFJSkhGYWxHMFBIQWd5OUJJNWtieUJ6SW4zMUlsMkM4LXBtbGNhX2V2SnFXRlU1cTRsY2xxbDd1eWd0ajhiNjkyeTNlSFUwaHVNcGhfXzlNNkxBd3l3WWd3M1pnQ2JZNGtydU5xYk4yQjNTTVpaSTQzaXJSOUlqWUl2VUdWX0dXekFmdFU?oc=5",
-          "fecha": "2026-11-26T20:06:51.000Z"
         }
       ]
     },
