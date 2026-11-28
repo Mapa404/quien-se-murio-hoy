@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://quien-se-murio-hoy.vercel.app/sitemap.xml

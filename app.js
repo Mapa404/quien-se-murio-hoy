@@ -1,0 +1,99 @@
+const TZ = 'America/Argentina/Buenos_Aires';
+const hoyISO = new Intl.DateTimeFormat('en-CA', { timeZone: TZ }).format(new Date());
+const fmtLargo = new Intl.DateTimeFormat('es-AR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const fmtCorto = new Intl.DateTimeFormat('es-AR', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+
+const $ = (s) => document.querySelector(s);
+const tpl = $('#tpl-ficha');
+let personas = [];
+let filtro = (() => { try { return localStorage.getItem('filtro'); } catch { return null; } })() || 'ar';
+
+const aFecha = (iso) => new Date(`${iso}T12:00:00Z`);
+function fechaLegible(iso) {
+  if (!iso) return '';
+  if (iso.length === 4) return iso;
+  if (iso.length === 7) return new Intl.DateTimeFormat('es-AR', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(aFecha(`${iso}-01`));
+  return fmtCorto.format(aFecha(iso)).replace('.', '');
+}
+const iniciales = (n) => n.split(/\s+/).filter(Boolean).slice(0, 2).map((p) => p[0]).join('').toUpperCase();
+
+function ficha(p) {
+  const n = tpl.content.firstElementChild.cloneNode(true);
+  const img = n.querySelector('img');
+  if (p.foto) {
+    img.src = p.foto;
+    img.alt = `Retrato de ${p.nombre}`;
+    img.onerror = () => img.replaceWith(Object.assign(document.createElement('span'), { className: 'iniciales', textContent: iniciales(p.nombre) }));
+  } else {
+    img.replaceWith(Object.assign(document.createElement('span'), { className: 'iniciales', textContent: iniciales(p.nombre), ariaHidden: 'true' }));
+  }
+  n.querySelector('.nombre').textContent = p.nombre;
+  const d = n.querySelector('.descripcion');
+  p.descripcion ? (d.textContent = p.descripcion) : d.remove();
+  const vida = [p.nacimiento ? fechaLegible(p.nacimiento) : '¿?', fechaLegible(p.muerte)].join(' – ');
+  n.querySelector('.vida').textContent = p.edad != null ? `${vida} · ${p.edad} años` : vida;
+  n.querySelector('.aviso').hidden = p.confirmado;
+
+  const ul = n.querySelector('.fuentes');
+  for (const f of p.fuentes.slice(0, 3)) {
+    const li = document.createElement('li');
+    const a = Object.assign(document.createElement('a'), { href: f.url, target: '_blank', rel: 'noopener' });
+    a.append(Object.assign(document.createElement('b'), { textContent: f.medio }), ` · ${f.titulo}`);
+    li.append(a);
+    ul.append(li);
+  }
+  n.querySelector('.wiki').href = p.wikipedia;
+  n.querySelector('.compartir').addEventListener('click', async (e) => {
+    const texto = `${p.nombre} (${vida})${p.descripcion ? ` — ${p.descripcion}` : ''}`;
+    const url = location.origin + location.pathname;
+    try {
+      if (navigator.share) await navigator.share({ title: '¿Quién se murió hoy?', text: texto, url });
+      else { await navigator.clipboard.writeText(`${texto}\n${url}`); e.target.textContent = 'Copiado'; setTimeout(() => (e.target.textContent = 'Compartir'), 2000); }
+    } catch {}
+  });
+  return n;
+}
+
+function render() {
+  const lista = personas.filter((p) => filtro === 'todos' || p.argentino);
+  const hoy = lista.filter((p) => p.muerte === hoyISO);
+  const antes = lista.filter((p) => p.muerte < hoyISO);
+
+  const cHoy = $('#hoy');
+  cHoy.replaceChildren(...(hoy.length ? hoy.map(ficha) : [Object.assign(document.createElement('p'), { className: 'estado', textContent: 'Por ahora no hay fallecimientos registrados hoy.' })]));
+
+  const cAntes = $('#anteriores');
+  cAntes.replaceChildren();
+  const porDia = Map.groupBy ? Map.groupBy(antes, (p) => p.muerte) : antes.reduce((m, p) => m.set(p.muerte, [...(m.get(p.muerte) || []), p]), new Map());
+  for (const [dia, gente] of porDia) {
+    const h = Object.assign(document.createElement('h3'), { className: 'dia', textContent: fmtLargo.format(aFecha(dia)) });
+    const g = Object.assign(document.createElement('div'), { className: 'grilla' });
+    g.append(...gente.map(ficha));
+    cAntes.append(h, g);
+  }
+  if (!antes.length) cAntes.append(Object.assign(document.createElement('p'), { className: 'estado', textContent: 'Sin registros de días anteriores.' }));
+
+  document.querySelectorAll('.filtro button').forEach((b) => b.setAttribute('aria-checked', String(b.dataset.filtro === filtro)));
+}
+
+document.querySelector('.filtro').addEventListener('click', (e) => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  filtro = b.dataset.filtro;
+  try { localStorage.setItem('filtro', filtro); } catch {}
+  render();
+});
+
+$('#fecha-hoy').textContent = fmtLargo.format(aFecha(hoyISO));
+
+fetch(`data/muertes.json?v=${Date.now()}`)
+  .then((r) => r.json())
+  .then((d) => {
+    personas = d.personas || [];
+    if (d.actualizado) {
+      const t = new Intl.DateTimeFormat('es-AR', { dateStyle: 'long', timeStyle: 'short', timeZone: TZ }).format(new Date(d.actualizado));
+      $('#actualizado').textContent = `Última actualización: ${t} (hora argentina).`;
+    }
+    render();
+  })
+  .catch(() => { $('#hoy').innerHTML = '<p class="estado">No se pudieron cargar los datos. Probá recargar la página.</p>'; });

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>¿Quién se murió hoy? · Fallecimientos de figuras públicas en Argentina</title>
+  <meta name="description" content="Las figuras públicas argentinas que fallecieron hoy, con foto, fecha de nacimiento y las notas de los diarios que lo informaron. Se actualiza cada dos horas.">
+  <meta name="theme-color" content="#f4f1ea">
+  <link rel="canonical" href="https://quien-se-murio-hoy.vercel.app/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="¿Quién se murió hoy?">
+  <meta property="og:title" content="¿Quién se murió hoy?">
+  <meta property="og:description" content="Figuras públicas argentinas que fallecieron hoy, según los diarios del país. Actualizado cada dos horas.">
+  <meta property="og:url" content="https://quien-se-murio-hoy.vercel.app/">
+  <meta property="og:image" content="https://quien-se-murio-hoy.vercel.app/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="¿Quién se murió hoy?">
+  <meta name="twitter:description" content="Figuras públicas argentinas que fallecieron hoy, según los diarios del país.">
+  <meta name="twitter:image" content="https://quien-se-murio-hoy.vercel.app/og.png">
+
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebSite","name":"¿Quién se murió hoy?","url":"https://quien-se-murio-hoy.vercel.app/","inLanguage":"es-AR","description":"Fallecimientos de figuras públicas en Argentina, actualizados cada dos horas a partir de los diarios del país."}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="contenedor">
+      <p class="fecha" id="fecha-hoy">Hoy</p>
+      <h1>¿Quién se murió hoy?</h1>
+      <p class="bajada">Figuras públicas que fallecieron, según los diarios argentinos. Se actualiza cada dos horas.</p>
+
+      <div class="filtro" role="radiogroup" aria-label="Qué personas mostrar">
+        <button type="button" role="radio" aria-checked="true" data-filtro="ar">Argentina</button>
+        <button type="button" role="radio" aria-checked="false" data-filtro="todos">Todo el mundo</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido" class="contenedor">
+    <section aria-labelledby="t-hoy">
+      <h2 id="t-hoy" class="seccion">Hoy</h2>
+      <div id="hoy" class="grilla" aria-live="polite">
+        <p class="estado">Cargando…</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="t-antes">
+      <h2 id="t-antes" class="seccion">Días anteriores</h2>
+      <div id="anteriores"></div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p id="actualizado"></p>
+      <details>
+        <summary>¿Cómo se arma esta lista?</summary>
+        <p>Un proceso automático lee cada dos horas los titulares de Infobae, Clarín, La Nación, Página/12, Perfil, Ámbito, TN y Google News. Cuando un titular informa un fallecimiento, se busca a la persona en Wikipedia: solo se publica si tiene artículo propio, para mostrar únicamente figuras públicas. De ahí salen la fecha de nacimiento y la foto (con licencia libre de Wikimedia Commons).</p>
+        <p>Las fichas marcadas como <em>sin confirmar</em> todavía no tienen la fecha de muerte cargada en Wikipedia; la fecha que se muestra es la de la primera nota. Si ves un error, avisanos.</p>
+      </details>
+      <p class="credito">Un proyecto de <a href="https://mapabianchi.online">Mapa Bianchi</a>.</p>
+    </div>
+  </footer>
+
+  <template id="tpl-ficha">
+    <article class="ficha">
+      <div class="foto"><img alt="" loading="lazy" decoding="async" width="160" height="200"></div>
+      <div class="cuerpo">
+        <h3 class="nombre"></h3>
+        <p class="descripcion"></p>
+        <p class="vida"></p>
+        <p class="aviso" hidden>Sin confirmar en Wikipedia</p>
+        <ul class="fuentes"></ul>
+        <div class="acciones">
+          <a class="wiki" target="_blank" rel="noopener">Wikipedia</a>
+          <button type="button" class="compartir">Compartir</button>
+        </div>
+      </div>
+    </article>
+  </template>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
