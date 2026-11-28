@@ -1,12 +1,43 @@
 {
-  "actualizado": "2026-11-28T16:37:45.575Z",
+  "actualizado": "2026-11-28T19:50:24.903Z",
   "personas": [
+    {
+      "id": "Q6109517",
+      "nombre": "León XIV",
+      "descripcion": "267.º papa de la Iglesia católica",
+      "nacimiento": "1955-09-14",
+      "argentino": false,
+      "pais": {
+        "nombre": "Estados Unidos",
+        "codigo": "us"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Leo%20XIV%20(13%20October%202025).jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Leo_XIV_(13_October_2025).jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Le%C3%B3n_XIV",
+      "muerte": "2026-11-28",
+      "edad": 71,
+      "confirmado": false,
+      "publicable": false,
+      "detectado": "2026-11-28T19:50:24.903Z",
+      "fuentes": [
+        {
+          "titulo": "Tragedia en Perú: cayó un helicóptero y murió el copiloto que había trasladado al papa León XIV en el \"Papacóptero\"",
+          "medio": "Revista Para Ti",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObzh3bnBMdzN0czE0TTFUdUpZZnlrcEdjbVlOS1UzYnBKU3NMcTVuQk9mdk1yUFAtVW9RcXRhVXZ5dkc4X2hfRnNCUE8zcjJOTGttYVE1MFZ6MWFuek5mMXRLaE5SVlBUV1luQ3FYV3lCamNZZHJEZm8xZjR6OEkwSVh4djg4RlpJbWtxOG1peG12QzhJUHg2YjVlMlp1Y1lNeE5DblNXMkpWbzh4TE5mcGdBNHJwMXVmY2F2VmE1Q3EyUGJXZTgxNkpkcW1CMU5UVzY3cUJrMHdrRVp3?oc=5",
+          "fecha": "2026-11-28T18:34:58.000Z"
+        }
+      ]
+    },
     {
       "id": "Q21642629",
       "nombre": "Bronson Reed",
       "descripcion": "luchador profesional australiano",
       "nacimiento": "1988-08-25",
       "argentino": false,
+      "pais": {
+        "nombre": "Australia",
+        "codigo": "au"
+      },
       "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Bronson%20Reed%202022.jpg?width=480",
       "fotoCredito": "https://commons.wikimedia.org/wiki/File:Bronson_Reed_2022.jpg",
       "wikipedia": "https://es.wikipedia.org/wiki/Bronson_Reed",
@@ -39,6 +70,12 @@
           "medio": "La Nación",
           "url": "https://www.lanacion.com.ar/estados-unidos/murio-bronson-reed-estrella-de-la-lucha-libre-profesional-a-los-38-anos-nid28112026/",
           "fecha": "2026-11-28T16:10:15.000Z"
+        },
+        {
+          "titulo": "WWE confirma la muerte de Bronson Reed: el luchador australiano falleció a los 38 años",
+          "medio": "Publimetro México",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPODZRY3BWVTVCczhpLWF0NDdzWncxU3JwNkVna3dKQUZLMjQ4MVFsNmhJUmF6MVQzbzFhZDZuVHNtYXlMWUJWU1ZQdFA0bkUyLXVOeHRVZ3Vla1lVVDRYcUZmbGk0cVhjNUhjdFgydFJJSDFqU0J0bnVLN3hPc1NyQ1VCZ0ZRR3hzUHVmMTZra0JVcWV2dDRMWDRWaGREMTRtR1haazhQZEZaTzJ0eWM5Ym5jekZ6Mi1VdlBEMzdJMGR2UC1uVVhMSzNRQjQ1bTNxWWc?oc=5",
+          "fecha": "2026-11-28T00:48:02.000Z"
         }
       ]
     },
@@ -48,6 +85,10 @@
       "descripcion": "periodista estadounidense",
       "nacimiento": "1946-04-25",
       "argentino": false,
+      "pais": {
+        "nombre": "Estados Unidos",
+        "codigo": "us"
+      },
       "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/StrobeTalbott.jpg?width=480",
       "fotoCredito": "https://commons.wikimedia.org/wiki/File:StrobeTalbott.jpg",
       "wikipedia": "https://es.wikipedia.org/wiki/Strobe_Talbott",
@@ -71,6 +112,10 @@
       "descripcion": "futbolista islandés",
       "nacimiento": "1989-10-18",
       "argentino": false,
+      "pais": {
+        "nombre": "Islandia",
+        "codigo": "is"
+      },
       "foto": null,
       "fotoCredito": null,
       "wikipedia": "https://es.wikipedia.org/wiki/Ingvar_J%C3%B3nsson",
@@ -118,6 +163,10 @@
       "descripcion": "guitarrista, compositor y productor discográfico inglés (1961–2026)",
       "nacimiento": "1961-02-16",
       "argentino": false,
+      "pais": {
+        "nombre": "Reino Unido",
+        "codigo": "gb"
+      },
       "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Andy%20Taylor%20-%20Duran%20Duran%201983.jpg?width=480",
       "fotoCredito": "https://commons.wikimedia.org/wiki/File:Andy_Taylor_-_Duran_Duran_1983.jpg",
       "wikipedia": "https://es.wikipedia.org/wiki/Andy_Taylor",
