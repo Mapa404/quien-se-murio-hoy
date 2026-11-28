@@ -81,6 +81,8 @@ export function extraerNombres(titulo) {
   for (const n of despues.matchAll(NOMBRE_RE)) {
     const previo = despues.slice(0, n.index);
     if (PARENTESCO.test(previo)) break; // "murió el padre de X" → no es X
+    // "murió el copiloto que trasladó al papa X" → X no es quien murió
+    if (/(?<!\p{L})(que|quien|cuyo|cuya|al|del|de|con|junto|tras|por|para|sobre|ante)(?!\p{L})/iu.test(previo)) break;
     if (/[,:;|]/.test(previo) && previo.replace(/\s/g, '').length > 25) break;
     candidatos.push(n[0]);
     break;
