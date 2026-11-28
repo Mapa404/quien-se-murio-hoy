@@ -39,51 +39,8 @@
           "url": "https://www.lanacion.com.ar/estados-unidos/murio-bronson-reed-estrella-de-la-lucha-libre-profesional-a-los-38-anos-nid28112026/",
           "fecha": "2026-11-28T16:10:15.000Z"
         }
-      ]
-    },
-    {
-      "id": "Q940361",
-      "nombre": "Fernando Godoy",
-      "descripcion": "actor chileno",
-      "nacimiento": "1983-06-30",
-      "argentino": false,
-      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Fernando%20Godoy%20como%20Nacho%20Larra%C3%ADn%20(cropped).jpg?width=480",
-      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Fernando_Godoy_como_Nacho_Larra%C3%ADn_(cropped).jpg",
-      "wikipedia": "https://es.wikipedia.org/wiki/Fernando_Godoy",
-      "muerte": "2026-11-27",
-      "edad": 43,
-      "confirmado": false,
-      "detectado": "2026-11-28T16:35:41.476Z",
-      "fuentes": [
-        {
-          "titulo": "Fernando Godoy despidió a su amiga actriz que falleció a los 45 años: \"¡Buen viaje!\"",
-          "medio": "Canal 13",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcUlOdWtVZ2phSmxJdjdyZ3hOOUFDbGgzZmtXakJnSjVVTTZfb2lHVUlqYjl3ZzVxbW4ydVlBa2Q0SS1vYWFhbi12dndnWkhDZjA4U2k2eFJaUlhhWGIxWXhuMG14X05ERTFkSDQ3SFMwTzE2ME5zQXdpckZnenNlTVYyajM2aG93N1hMR3lRUEFNczE4Y3RkMzNLRWVDX2hVNGxGZlM1Y011aGlrb0laaw?oc=5",
-          "fecha": "2026-11-27T13:16:33.000Z"
-        }
-      ]
-    },
-    {
-      "id": "Q519985",
-      "nombre": "Deborah Pratt",
-      "descripcion": "American actress, writer and television producer",
-      "nacimiento": "1951-12-16",
-      "argentino": false,
-      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Deborah%20Pratt%20by%20Gage%20Skidmore.jpg?width=480",
-      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Deborah_Pratt_by_Gage_Skidmore.jpg",
-      "wikipedia": "https://es.wikipedia.org/wiki/Deborah_Pratt",
-      "muerte": "2026-11-27",
-      "edad": 74,
-      "confirmado": false,
-      "detectado": "2026-11-28T16:35:41.476Z",
-      "fuentes": [
-        {
-          "titulo": "Déborah Pratt, la actriz argentina que alcanzó la fama en el cine para adultos y murió a los 30 años",
-          "medio": "Agencia NOVA",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HQ19wak9kX0VaeUtaVElPQ0lWTUp1SFoyU0tuenZFR3hobU9iX2pzck1YbkZPWHYwR2lkamw2VWo0NjFQQjNlYXpoRi1xNkN6STJUQjdsNXBwUHJRSDZCUDRaM0gxanM2eEx3X2dXVlRId3ZQVS13RTdNZVQwekE?oc=5",
-          "fecha": "2026-11-27T16:58:00.000Z"
-        }
-      ]
+      ],
+      "publicable": true
     },
     {
       "id": "Q1287886",
@@ -105,7 +62,8 @@
           "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQLVczRDFOWUhEd0FZWlEwXy15c2s5LUhDdFNTUUI0Vy1qS1NwX0h1XzkzTmVjeDl4ajZaRGtkWjdUUGIzRjhORVotODdNSzcxbjllT1pqclp1ZFJQVFJwbFN6WU9jaVU3TWFyaUI5SGRRMXFQNHNWeUNuaGp1RENOQy1acDdWc0ZNN1JzVlRWUDlBTDk2cmJGZTdpWnpBNHZnSm1LRVZvRF9TOFRTV0VoZEtHMGgzUmhRdWdqcjR3M0U0MXdMYzVCbTA2ZkJSclJFa0tjdUhjb9IB8gFBVV95cUxNTkJJdzJJRThDQzZRbHFfSmdWUk5JZ29sN0w2dEIzakVDanZoWjRRTzRlZGhqX2ZLZjJKcHN0YTd3Ry1xTGdrZElBb1NtV1lRTkJDYVpJNnNweWt5UnJNWUk3WEtFVHpBVDg5cjBsYi1wbHdfNFZYUHlWdnBPT2lNMkIzUnhKVVR4Z1NqZkQwODNfYm1KTmNoU1JpRXFOOERBLUxhSFdxRTRJRjYyaVIwUkc0bUNxcnFYajBsSVlKeHNxRzNsRXRWYXpXNUtHSWEyNjNhZUVQalFGWXNOcXRUQ3pZczhfMFU5eDRUTmxrcVc3UQ?oc=5",
           "fecha": "2026-11-26T20:04:00.000Z"
         }
-      ]
+      ],
+      "publicable": true
     },
     {
       "id": "Q17562446",
@@ -151,7 +109,8 @@
           "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSHBiTnplbjJMODdzY3pPbFN0Y2ZTbURoNmpqN3NxQWF4dG1meUR0S1JFaFYtSzNXaW9zSHNUUUptYzBaY3VBLXVuejJZd1dLUmM1bXBJaDQ1RnpWSkhHRnE1UTRFZmZXcG9ubmxjNGhFRjV3LThwYjdqcThPYjY4TnNkNEpPc0FNbDYtRkhEYlBqOE41LV9CVTJUMVVjVm1NZ1JFWENVVVRBMWRCZUdTUDRnNVFjd2xFVmFPcWtfQmxYS29IcHVCV0RZaWhVSzFFVjN1WmItUVF3RVZxS2fSAd4BQVVfeXFMTUhwYk56ZW4yTDg3c2N6T2xTdGNmU21EaDZqajdzcUFheHRtZnlEdEtSRWhWLUszV2lvc0hzVFFKbWMwWmN1QS11bnoyWXdXS1JjNW1wSWg0NUZ6VkpIR0ZxNVE0RWZmV3Bvbm5sYzRoRUY1dy04cGI3anE4T2I2OE5zZDRKT3NBTWw2LUZIRGJQajhONS1fQlUyVDFVY1ZtTWdSRVhDVVVUQTFkQmVHU1A0ZzVRY3dsRVZhT3FrX0JsWEtvSHB1QldEWWloVUsxRVYzdVpiLVFRd0VWcUtn?oc=5",
           "fecha": "2026-11-27T13:09:24.000Z"
         }
-      ]
+      ],
+      "publicable": true
     },
     {
       "id": "Q527834",
@@ -179,7 +138,8 @@
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11NkgxcUVDd2h0U0hIb2NVRk84SnRWR0cxVGVyTV9yYU1MaVE2c0VObjJQdW9WeWJWQzYtWTA0bUM3ZFh3Y2pmZl9wT3p0N2VwWEZQMWpBUFppblFJME9sUGgtSXhlQ2xBWlE?oc=5",
           "fecha": "2026-11-26T17:11:53.000Z"
         }
-      ]
+      ],
+      "publicable": true
     }
   ]
 }

@@ -55,7 +55,7 @@ function ficha(p) {
 }
 
 function render() {
-  const lista = personas.filter((p) => filtro === 'todos' || p.argentino);
+  const lista = personas.filter((p) => p.publicable !== false && (filtro === 'todos' || p.argentino));
   const hoy = lista.filter((p) => p.muerte === hoyISO);
   const antes = lista.filter((p) => p.muerte < hoyISO);
 

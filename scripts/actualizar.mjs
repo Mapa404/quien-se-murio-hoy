@@ -88,7 +88,11 @@ export function extraerNombres(titulo) {
   // 2) nombre antes del disparador, al inicio ("Juan Pérez murió a los 80 años")
   if (!candidatos.length) {
     const n = antes.match(new RegExp(`^\\s*(?:[¡¿"“']\\s*)?(${NOMBRE_RE.source})`));
-    if (n && !PARENTESCO.test(antes)) candidatos.push(n[1]);
+    // Solo "Nombre murió…" o "Nombre, el actor, murió…": nada de verbos en el medio
+    // (descarta "X despidió a su amiga que falleció")
+    const resto = n ? antes.slice(n[0].length).trim() : '';
+    const restoOk = resto === '' || /^,[^,]{0,60},$/.test(resto) && !/\b(que|quien|cuyo|cuya)\b/i.test(resto);
+    if (n && restoOk && !PARENTESCO.test(antes)) candidatos.push(n[1]);
   }
   return candidatos
     .map((c) => c.replace(/[.’'-]+$/, '').trim())
@@ -201,6 +205,10 @@ async function main() {
       const dif = (new Date(muerteNoticia) - new Date(persona.muerteWikidata.padEnd(10, '-01'))) / 864e5;
       if (dif > 10 || dif < -2) { console.log(`  · ${nombre}: murió en ${persona.muerteWikidata}, no es reciente`); continue; }
     }
+    // Si el titular dice "argentino/a" y Wikidata dice otra nacionalidad, es un homónimo
+    if (!persona.argentino && notas.every((n) => /argentin/i.test(n.titulo))) {
+      console.log(`  · ${nombre}: el titular dice argentino y Wikidata no, posible homónimo`); continue;
+    }
     const muerte = persona.muerteWikidata?.length === 10 ? persona.muerteWikidata : muerteNoticia;
     const previo = porId.get(persona.id);
     const fuentes = [...(previo?.fuentes || [])];
@@ -214,6 +222,8 @@ async function main() {
       muerte,
       edad: edad(persona.nacimiento, muerte),
       confirmado: Boolean(muerteWikidata),
+      // Sin confirmar en Wikidata se publica solo si lo informan al menos 2 medios distintos
+      publicable: Boolean(muerteWikidata) || new Set(fuentes.map((f) => f.medio)).size >= 2,
       detectado: previo?.detectado || ahora.toISOString(),
       fuentes,
     });
