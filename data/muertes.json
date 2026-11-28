@@ -1,1 +1,185 @@
-{ "actualizado": null, "personas": [] }
+{
+  "actualizado": "2026-11-28T16:35:41.476Z",
+  "personas": [
+    {
+      "id": "Q21642629",
+      "nombre": "Bronson Reed",
+      "descripcion": "luchador profesional australiano",
+      "nacimiento": "1988-08-25",
+      "argentino": false,
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Bronson%20Reed%202022.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Bronson_Reed_2022.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Bronson_Reed",
+      "muerte": "2026-11-27",
+      "edad": 38,
+      "confirmado": true,
+      "detectado": "2026-11-28T16:35:41.476Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Bronson Reed, estrella de la lucha libre profesional, a los 38 años",
+          "medio": "La Nación",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTDVCdVh1MFk2Y1FXbTBaRGlXUm1qdTZkUDN6R0RWZE1VbU9xd1ZaNUh4U0N5cVNlWWdZdDFSVVZIZHBwU0pWLVVMR2k5X0hPRTdoRmRnWExlLVVoVFFtTW1mSkZHT05TemtvUzE4Y0o0TU5sOGtfSUl5T2JrNEEtR1dTYk1TLU5OTXlvblRDaVMwNE1pSVgyc1FKaWpDU2twTVJoM0xLdU12TWMybEFhWVJpNzFFd1VUWTA3SEZ1dW8zcTdQLVE?oc=5",
+          "fecha": "2026-11-28T16:10:00.000Z"
+        },
+        {
+          "titulo": "Murió el luchador Bronson Reed a los 38 años: WWE confirmó su muerte por \"complicaciones médicas\"",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZ3JON2kzTFdnNVN2NGcwcWxLNFN5VDFqdGJUS0ZkbEtpSFBKcjVzS0NFQjFva08zbXNELThnbXBlSFhUblM3U2w5cEwzMFpWakJYbFpfV0J3eG11bHJPYnN4dHFBNDhCbE5oWWl6Mk9DcWNobFlrWEllT1Jpb0JsRjhzZzFaR1d5T1hKSG82S1lNY2Z4SDlOUkVrTDR5a2VqVzFDQ1dMRk1Rem02bnZRYk9BYndjdW03SmFNLS1nTk9SMWR4ZmRKYkctN1pPVGg1VVNvenM5N0thOC14bFHSAfgBQVVfeXFMUHloZXBIcXlvak0zNHAxd0xkUjRQY3lrb0c5TElOYWRuWk1IWDM4d1hCa092blJaelpkdDlHeWJOTXY5cWQ1ZWFWX1YxMkl6ZEp3NWFoM3N2UGZZT3ZJb1RGMS1lZzAySUs0TUZxRWNGM3hEOHMtRGU2cnV1cTN2bjZPbF80czBMTlBKa0FNekZjbVc0bzVaNVdLclZwMjFCdFdRRHdJdW1ialZZUkNGenE5QVJiVnMyM20yY25mem5uMGs5bGZ2WWNUQ2pMTTlwV0NLV3p1XzducHVqWUhOb016VWRqVG1WVGE3QzVUaDM0dWVtQUw0Nm0?oc=5",
+          "fecha": "2026-11-28T10:31:00.000Z"
+        },
+        {
+          "titulo": "WWE confirma la muerte de Bronson Reed: el luchador falleció a los 38 años",
+          "medio": "Publimetro México",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPb09RYXBocjJFYktwc3RJS1JNUW15UHQwZlY2S2dBdjZlV2swWWhldXI2dndKU0ZDNWtHZGJmcjA4ZDJ0MUEtbGF1RzdqWjdibFJubmxSVTJEUjAtWE1GbWZITzQ4YVZuMmIyMXdOb0NfcGZaaW1Lb19kbE1IR0JySjdWcldocXA0MkJtTjN3aGRqNlVqdnBocmN5SVNTVlZxT3NTa2IycGViYnZQWHhoZU05M1VFUXdNalJkUDdGcUI1Zw?oc=5",
+          "fecha": "2026-11-28T00:48:02.000Z"
+        },
+        {
+          "titulo": "Murió Bronson Reed, estrella de la lucha libre profesional, a los 38 años",
+          "medio": "La Nación",
+          "url": "https://www.lanacion.com.ar/estados-unidos/murio-bronson-reed-estrella-de-la-lucha-libre-profesional-a-los-38-anos-nid28112026/",
+          "fecha": "2026-11-28T16:10:15.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Q940361",
+      "nombre": "Fernando Godoy",
+      "descripcion": "actor chileno",
+      "nacimiento": "1983-06-30",
+      "argentino": false,
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Fernando%20Godoy%20como%20Nacho%20Larra%C3%ADn%20(cropped).jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Fernando_Godoy_como_Nacho_Larra%C3%ADn_(cropped).jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Fernando_Godoy",
+      "muerte": "2026-11-27",
+      "edad": 43,
+      "confirmado": false,
+      "detectado": "2026-11-28T16:35:41.476Z",
+      "fuentes": [
+        {
+          "titulo": "Fernando Godoy despidió a su amiga actriz que falleció a los 45 años: \"¡Buen viaje!\"",
+          "medio": "Canal 13",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcUlOdWtVZ2phSmxJdjdyZ3hOOUFDbGgzZmtXakJnSjVVTTZfb2lHVUlqYjl3ZzVxbW4ydVlBa2Q0SS1vYWFhbi12dndnWkhDZjA4U2k2eFJaUlhhWGIxWXhuMG14X05ERTFkSDQ3SFMwTzE2ME5zQXdpckZnenNlTVYyajM2aG93N1hMR3lRUEFNczE4Y3RkMzNLRWVDX2hVNGxGZlM1Y011aGlrb0laaw?oc=5",
+          "fecha": "2026-11-27T13:16:33.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Q519985",
+      "nombre": "Deborah Pratt",
+      "descripcion": "American actress, writer and television producer",
+      "nacimiento": "1951-12-16",
+      "argentino": false,
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Deborah%20Pratt%20by%20Gage%20Skidmore.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Deborah_Pratt_by_Gage_Skidmore.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Deborah_Pratt",
+      "muerte": "2026-11-27",
+      "edad": 74,
+      "confirmado": false,
+      "detectado": "2026-11-28T16:35:41.476Z",
+      "fuentes": [
+        {
+          "titulo": "Déborah Pratt, la actriz argentina que alcanzó la fama en el cine para adultos y murió a los 30 años",
+          "medio": "Agencia NOVA",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HQ19wak9kX0VaeUtaVElPQ0lWTUp1SFoyU0tuenZFR3hobU9iX2pzck1YbkZPWHYwR2lkamw2VWo0NjFQQjNlYXpoRi1xNkN6STJUQjdsNXBwUHJRSDZCUDRaM0gxanM2eEx3X2dXVlRId3ZQVS13RTdNZVQwekE?oc=5",
+          "fecha": "2026-11-27T16:58:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Q1287886",
+      "nombre": "Strobe Talbott",
+      "descripcion": "periodista estadounidense",
+      "nacimiento": "1946-04-25",
+      "argentino": false,
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/StrobeTalbott.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:StrobeTalbott.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Strobe_Talbott",
+      "muerte": "2026-11-26",
+      "edad": 80,
+      "confirmado": true,
+      "detectado": "2026-11-28T16:35:41.476Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Strobe Talbott, el periodista que se volvió asesor clave de Bill Clinton sobre Rusia",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQLVczRDFOWUhEd0FZWlEwXy15c2s5LUhDdFNTUUI0Vy1qS1NwX0h1XzkzTmVjeDl4ajZaRGtkWjdUUGIzRjhORVotODdNSzcxbjllT1pqclp1ZFJQVFJwbFN6WU9jaVU3TWFyaUI5SGRRMXFQNHNWeUNuaGp1RENOQy1acDdWc0ZNN1JzVlRWUDlBTDk2cmJGZTdpWnpBNHZnSm1LRVZvRF9TOFRTV0VoZEtHMGgzUmhRdWdqcjR3M0U0MXdMYzVCbTA2ZkJSclJFa0tjdUhjb9IB8gFBVV95cUxNTkJJdzJJRThDQzZRbHFfSmdWUk5JZ29sN0w2dEIzakVDanZoWjRRTzRlZGhqX2ZLZjJKcHN0YTd3Ry1xTGdrZElBb1NtV1lRTkJDYVpJNnNweWt5UnJNWUk3WEtFVHpBVDg5cjBsYi1wbHdfNFZYUHlWdnBPT2lNMkIzUnhKVVR4Z1NqZkQwODNfYm1KTmNoU1JpRXFOOERBLUxhSFdxRTRJRjYyaVIwUkc0bUNxcnFYajBsSVlKeHNxRzNsRXRWYXpXNUtHSWEyNjNhZUVQalFGWXNOcXRUQ3pZczhfMFU5eDRUTmxrcVc3UQ?oc=5",
+          "fecha": "2026-11-26T20:04:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Q17562446",
+      "nombre": "Ingvar Jónsson",
+      "descripcion": "futbolista islandés",
+      "nacimiento": "1989-10-18",
+      "argentino": false,
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Ingvar_J%C3%B3nsson",
+      "muerte": "2026-11-25",
+      "edad": 37,
+      "confirmado": true,
+      "detectado": "2026-11-28T16:35:41.476Z",
+      "fuentes": [
+        {
+          "titulo": "Murió a los 37 años Ingvar Jonsson, arquero de Islandia que luchaba contra el cáncer",
+          "medio": "Diario Popular",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObW1hdTlTemFXUm5LMkJiamRoTDl2VHZUR3ZiejFFelF6bTZpMUltcE5nMHhMczB0TG1fdHZwZkVTU0lfVFVGdVRMczFSa1pNNGo5REt3OEhCaF9DR0NDejB2Z2NHMGQ1YzZielNCVFBtalAzUE9vU1RVUTFPWUYxMkh3MTRpc0cxZWZ2d2RxSG1BYXlKZjBBSThoLTV6VEF6dEY0c0pwUEQzVnV2UHphdWd6Mm1faFlhMVRjcjF2cndXSWRW?oc=5",
+          "fecha": "2026-11-27T11:33:00.000Z"
+        },
+        {
+          "titulo": "Murió a los 37 años Ingvar Jónsson, el arquero de Islandia que había recibido un emotivo homenaje antes de enfrentar a Argentina",
+          "medio": "Sol Play 91.5",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNR0pJbm93NU1yQUhKemJ0T1NwQTVwLWdBWlp6TC01Z1J3eElmZnJSLVZLVXNZUWVyQTBpNlpIS3poRzIxeDFQd0t4OFBUQ1p1bzdpR1I2dGlzTkRCLThUMW1YMGNVOGJsMEN6U0N2dXFGdnhRLTQyc3dRZjE0SlZXRmxSa2NMTTlUaXgyWkZXUzJZZWhyZGJ4RDNNRVQ4OHdoX2Z2bkp3UWdKMGxnMjEtRExpOWhpUjBWMXpnVGtQZDFXWDhtWlNCWGxWLWpBVk1ZNXF6WUswUVZrNVRES1FWR2FrSlFndlczSVE?oc=5",
+          "fecha": "2026-11-27T11:06:15.000Z"
+        },
+        {
+          "titulo": "Dolor en el fútbol islandés: falleció a los 37 años Ingvar Jonsson, homenajeado en la previa ante la Selección Argentina",
+          "medio": "Radio Gol",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPMHBYNHJnVktwTXBJM0ZtT1hEUlFINmQxVzZOelFRVWRRV3ZzOTQ0dHNzMWRKdUFTYlRiQU5xNjhwR3ZyUWJVZDRLQW1VX2t3N0dXaEp3bG82cHdTZ0VKVnJ1dTNQR3Fub0pDc21SMm9ETVZuYjA0dFM4ZlEzdS1reW9PclJsX3NUclJUSWJJVkxiWFFXSU1PXzdGMXFtM25tYTFtcktTZUVLU2JCWk5XeFl3cXRfSEtIWTAxbUFhTUFZZFdHcGFXYjBiTks0WUg2LVVvLTdIQzVEWmNoenpmWWkzdldqVnZWWDUyZXRYbEUxMG_SAfsBQVVfeXFMTThuZmRBZHF2YnRlR29wYmx3dmVSaUlFeks2M3JrRVdjeDFUTm5pRGRFMWR4cEwwb3kxRzktTlQ0UUdtcVVhRG5xNU1WT1Fvc2xNZzAxRXJVTzluV001Qlo5TDNQN3ZJTXRROUt2NGpRZ0FGbEIzTEkzSVpCaDRKMmJ3MHZONlNjMXhyV0gxWEZWaGJYMHpCOExuWFR2SHpVV1BJRnhUb0dRWjFMdUVndGMxcHl0S2dnWnhhRUhSNV85OGE1YUdJY0ZJemdXSTVsZm1lQnJpZk1Ra29ickhubTl2b0VKa3pxWF9ScE1HWlB1M0xrSWE2ZFZYbG8?oc=5",
+          "fecha": "2026-11-27T01:06:31.000Z"
+        },
+        {
+          "titulo": "Falleció a los 37 años Ingvar Jónsson, exarquero de la selección de Islandia que luchaba contra el cáncer",
+          "medio": "EL PAÍS Uruguay",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQLVBQNEFhTmhqU0VpM1NkcFBHdU51VXBhc0xUS2I0RER1NXI2YS1saDRfX19WZTFiYXg1aFk1dmhhcGtyc3Q0cGhXejJfRkhDQlA2NVRqMEJESzRhQXFBR2RQTEJxWlgzLWNnZVdHTEdaOXJrWHBadngtcW41eVN1ZjkwSDNYT1NwZHdoUkRfTzB1SFFfeTFLVDdwRG1wOGlsYVUtNGlGVGxPdElvdW9RdTZsOUtoQi1QeHpFbW1oMlo3Q1NSMy13c0h3ODVCa0llb241Z1hOQnVjU096dmc?oc=5",
+          "fecha": "2026-11-27T13:22:42.000Z"
+        },
+        {
+          "titulo": "Murió a los 37 años Ingvar Jónsson, recordado exarquero de Islandia",
+          "medio": "Futbolred",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSHBiTnplbjJMODdzY3pPbFN0Y2ZTbURoNmpqN3NxQWF4dG1meUR0S1JFaFYtSzNXaW9zSHNUUUptYzBaY3VBLXVuejJZd1dLUmM1bXBJaDQ1RnpWSkhHRnE1UTRFZmZXcG9ubmxjNGhFRjV3LThwYjdqcThPYjY4TnNkNEpPc0FNbDYtRkhEYlBqOE41LV9CVTJUMVVjVm1NZ1JFWENVVVRBMWRCZUdTUDRnNVFjd2xFVmFPcWtfQmxYS29IcHVCV0RZaWhVSzFFVjN1WmItUVF3RVZxS2fSAd4BQVVfeXFMTUhwYk56ZW4yTDg3c2N6T2xTdGNmU21EaDZqajdzcUFheHRtZnlEdEtSRWhWLUszV2lvc0hzVFFKbWMwWmN1QS11bnoyWXdXS1JjNW1wSWg0NUZ6VkpIR0ZxNVE0RWZmV3Bvbm5sYzRoRUY1dy04cGI3anE4T2I2OE5zZDRKT3NBTWw2LUZIRGJQajhONS1fQlUyVDFVY1ZtTWdSRVhDVVVUQTFkQmVHU1A0ZzVRY3dsRVZhT3FrX0JsWEtvSHB1QldEWWloVUsxRVYzdVpiLVFRd0VWcUtn?oc=5",
+          "fecha": "2026-11-27T13:09:24.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Q527834",
+      "nombre": "Andy Taylor",
+      "descripcion": "guitarrista, compositor y productor discográfico inglés (1961–2026)",
+      "nacimiento": "1961-02-16",
+      "argentino": false,
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Andy%20Taylor%20-%20Duran%20Duran%201983.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Andy_Taylor_-_Duran_Duran_1983.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Andy_Taylor",
+      "muerte": "2026-11-23",
+      "edad": 65,
+      "confirmado": true,
+      "detectado": "2026-11-28T16:35:41.476Z",
+      "fuentes": [
+        {
+          "titulo": "Andy Taylor, guitarrista de Durán Durán, murió a los 65 años",
+          "medio": "Noticias Radiorama",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZmp5V0l4TjUwS3VqT3I3OTRBYWthM1ZHZ2d0MnRvUUxaVjlOLXRVSEV2SHdvcjYtTGFka0VYZzJQRXFnaUxnSlQtS0ZETkZTekdUcjc0dXhsSjVHZEF2czNYOFd2bVZ1cUNCQ24wVmJIeFV2TmE0ZkFkRTFTSG9TV1IwNC1tMWZJazhiSVZ0Y1NCdVRpbUhXaTNhejR3Y0NENjZOSmZwanIzSDl2Tmk0c28wcG81UQ?oc=5",
+          "fecha": "2026-11-26T22:58:24.000Z"
+        },
+        {
+          "titulo": "Andy Taylor, guitarrista de Duran Duran, murió a los 65 años",
+          "medio": "Revista Única",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11NkgxcUVDd2h0U0hIb2NVRk84SnRWR0cxVGVyTV9yYU1MaVE2c0VObjJQdW9WeWJWQzYtWTA0bUM3ZFh3Y2pmZl9wT3p0N2VwWEZQMWpBUFppblFJME9sUGgtSXhlQ2xBWlE?oc=5",
+          "fecha": "2026-11-26T17:11:53.000Z"
+        }
+      ]
+    }
+  ]
+}
