@@ -107,14 +107,76 @@ document.querySelector('.filtro').addEventListener('click', (e) => {
 
 $('#fecha-hoy').textContent = fmtLargo.format(aFecha(hoyISO));
 
-fetch(`data/muertes.json?v=${Date.now()}`)
-  .then((r) => r.json())
-  .then((d) => {
-    personas = d.personas || [];
+// ---------- Avisos del navegador (con la pestaña abierta) ----------
+// La página vuelve a leer los datos cada 5 minutos; si aparece alguien nuevo, avisa.
+const CADA = 5 * 60 * 1000;
+const leer = (k, def) => { try { return JSON.parse(localStorage.getItem(k)) ?? def; } catch { return def; } };
+const guardar = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
+const btnAvisos = $('#avisos');
+const notaAvisos = $('#avisos-nota');
+const soportaAvisos = 'Notification' in window;
+let avisosActivos = soportaAvisos && Notification.permission === 'granted' && leer('avisos', false);
+let registro = null;
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').then((r) => (registro = r)).catch(() => {});
+
+function pintarAvisos() {
+  if (!soportaAvisos) return;
+  btnAvisos.hidden = false;
+  const bloqueado = Notification.permission === 'denied';
+  btnAvisos.setAttribute('aria-pressed', String(avisosActivos));
+  btnAvisos.querySelector('span').textContent = avisosActivos ? 'Avisos activados' : 'Avisarme';
+  btnAvisos.disabled = bloqueado;
+  notaAvisos.hidden = !(bloqueado || avisosActivos);
+  notaAvisos.textContent = bloqueado
+    ? 'Los avisos están bloqueados en tu navegador.'
+    : 'Te avisamos mientras tengas esta pestaña abierta.';
+}
+
+btnAvisos.addEventListener('click', async () => {
+  if (avisosActivos) { avisosActivos = false; guardar('avisos', false); return pintarAvisos(); }
+  const permiso = await Notification.requestPermission();
+  avisosActivos = permiso === 'granted';
+  guardar('avisos', avisosActivos);
+  pintarAvisos();
+});
+
+function avisar(p) {
+  const titulo = `Murió ${p.nombre}`;
+  const opciones = {
+    body: [p.descripcion, p.edad != null ? `${p.edad} años` : ''].filter(Boolean).join(' · '),
+    icon: 'apple-touch-icon.png',
+    tag: p.id,
+    data: { url: location.href },
+  };
+  // En Android las notificaciones tienen que salir del service worker
+  if (registro?.showNotification) registro.showNotification(titulo, opciones);
+  else try { new Notification(titulo, opciones); } catch {}
+}
+
+function revisarNuevos() {
+  const visibles = personas.filter((p) => p.publicable !== false && (filtro === 'todos' || p.argentino));
+  const conocidos = new Set(leer('conocidos', []));
+  const primeraVez = conocidos.size === 0;
+  const nuevos = visibles.filter((p) => !conocidos.has(p.id));
+  // La primera visita no avisa por lo que ya estaba publicado
+  if (avisosActivos && !primeraVez) nuevos.slice(0, 3).forEach(avisar);
+  guardar('conocidos', [...new Set([...conocidos, ...personas.map((p) => p.id)])].slice(-300));
+}
+
+function cargar() {
+  return fetch(`data/muertes.json?v=${Date.now()}`)
+    .then((r) => r.json())
+    .then((d) => {
+      personas = d.personas || [];
     if (d.actualizado) {
       const t = new Intl.DateTimeFormat('es-AR', { dateStyle: 'long', timeStyle: 'short', timeZone: TZ }).format(new Date(d.actualizado));
       $('#actualizado').textContent = `Última actualización: ${t} (hora argentina).`;
     }
-    render();
-  })
-  .catch(() => { $('#hoy').innerHTML = '<p class="estado">No se pudieron cargar los datos. Probá recargar la página.</p>'; });
+      render();
+      revisarNuevos();
+    });
+}
+
+pintarAvisos();
+cargar().catch(() => { $('#hoy').innerHTML = '<p class="estado">No se pudieron cargar los datos. Probá recargar la página.</p>'; });
+setInterval(() => cargar().catch(() => {}), CADA);

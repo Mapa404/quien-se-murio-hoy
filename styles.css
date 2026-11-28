@@ -45,6 +45,18 @@ h1 {
 }
 .bajada { margin: 1.5rem 0 2rem; max-width: 46ch; color: var(--tinta-suave); font-size: 1.0625rem; }
 
+.acciones-cabecera { margin-top: 1rem; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; }
+.avisos {
+  display: inline-flex; align-items: center; gap: .5rem; min-height: 40px; padding: 0 1rem;
+  font: 500 .875rem/1 var(--sans); color: var(--tinta); background: none;
+  border: 1px solid var(--linea); border-radius: 999px; cursor: pointer;
+}
+.avisos:hover { border-color: var(--tinta); }
+.avisos[aria-pressed="true"] { border-color: var(--tinta); }
+.avisos[aria-pressed="true"] path { fill: currentColor; fill-opacity: .15; }
+.avisos:disabled { color: var(--tinta-suave); cursor: not-allowed; }
+.avisos[hidden], .avisos-nota[hidden] { display: none; }
+.avisos-nota { margin: 0; font-size: .8125rem; color: var(--tinta-suave); }
 .filtro { display: inline-flex; border: 1px solid var(--linea); border-radius: 999px; padding: 3px; background: var(--tarjeta); }
 .filtro button {
   font: 500 .875rem/1 var(--sans); color: var(--tinta-suave);
