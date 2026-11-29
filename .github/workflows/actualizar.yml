@@ -2,7 +2,7 @@ name: Actualizar fallecimientos
 
 on:
   schedule:
-    - cron: "17 */2 * * *"   # cada 2 horas
+    - cron: "7,37 * * * *"   # cada media hora (minutos 7 y 37: GitHub demora más las tareas en punto)
   workflow_dispatch:
   push:
     branches: [main]

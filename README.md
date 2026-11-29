@@ -4,7 +4,7 @@ Web que muestra las figuras públicas argentinas que fallecieron en el día, con
 
 ## Cómo funciona
 
-1. **GitHub Actions** corre `scripts/actualizar.mjs` cada 2 horas.
+1. **GitHub Actions** corre `scripts/actualizar.mjs` cada media hora.
 2. El script lee los RSS de Infobae, Clarín, La Nación, Página/12, Perfil, Ámbito, TN y búsquedas de Google News.
 3. Detecta titulares de fallecimientos ("Murió…", "Falleció…", "Adiós a…") y extrae el nombre. Descarta aniversarios, familiares ("murió el padre de…") y hechos policiales.
 4. Busca a la persona en Wikipedia/Wikidata. **Solo se publica si tiene artículo**: así la lista queda limitada a figuras públicas. De ahí salen nacimiento, descripción, nacionalidad y foto con licencia libre (Wikimedia Commons).
@@ -22,4 +22,4 @@ También se puede disparar desde **Actions → Actualizar fallecimientos → Run
 
 ## Deploy
 
-Sitio estático: Vercel o GitHub Pages, sin configuración. Cada commit de datos redeploya.
+Sitio estático: Vercel o GitHub Pages, sin configuración. La web lee los datos directo del repo, así que los commits que solo cambian `data/` no republican en Vercel (ver `ignoreCommand` en `vercel.json`).

@@ -110,6 +110,7 @@ $('#fecha-hoy').textContent = fmtLargo.format(aFecha(hoyISO));
 // ---------- Avisos del navegador (con la pestaña abierta) ----------
 // La página vuelve a leer los datos cada 5 minutos; si aparece alguien nuevo, avisa.
 const CADA = 5 * 60 * 1000;
+const DATOS_GITHUB = 'https://raw.githubusercontent.com/Mapa404/quien-se-murio-hoy/main/data/muertes.json';
 const leer = (k, def) => { try { return JSON.parse(localStorage.getItem(k)) ?? def; } catch { return def; } };
 const guardar = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
 const btnAvisos = $('#avisos');
@@ -164,8 +165,11 @@ function revisarNuevos() {
 }
 
 function cargar() {
-  return fetch(`data/muertes.json?v=${Date.now()}`)
-    .then((r) => r.json())
+  // Los datos se leen directo del repo de GitHub (se actualizan cada media hora sin tener que
+  // republicar la web); si GitHub no responde, se usa la copia publicada en Vercel.
+  return fetch(`${DATOS_GITHUB}?v=${Date.now()}`)
+    .then((r) => (r.ok ? r.json() : Promise.reject()))
+    .catch(() => fetch(`data/muertes.json?v=${Date.now()}`).then((r) => r.json()))
     .then((d) => {
       personas = d.personas || [];
     if (d.actualizado) {
