@@ -1,6 +1,34 @@
 {
-  "actualizado": "2026-11-29T22:50:50.022Z",
+  "actualizado": "2026-11-29T23:19:06.147Z",
   "personas": [
+    {
+      "id": "Q2393482",
+      "nombre": "Betulio González",
+      "descripcion": "boxeador venezolano",
+      "nacimiento": "1949-10-24",
+      "argentino": false,
+      "pais": {
+        "nombre": "Venezuela",
+        "codigo": "ve"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Betulio_Gonz%C3%A1lez",
+      "muerte": "2026-11-29",
+      "edad": 77,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-11-29T23:19:06.147Z",
+      "fuentes": [
+        {
+          "titulo": "Duelo en el deporte: Falleció a los 77 años Betulio González, la leyenda del boxeo venezolano y tricampeón mundial",
+          "medio": "Aporrea",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yTVdJUEhZQk9oSjZiUnIyamVFWk9vVUd5enlIbGt3eUN6NHd1TjZISXUxZ1cyVGREbVNvWjN1NzEtRFh4VjdvS0Z6Vy1uaDNDeTFzQVFkU3hlY00?oc=5",
+          "fecha": "2026-11-29T22:52:30.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:renza silverii",
       "nombre": "Renza Silverii",
