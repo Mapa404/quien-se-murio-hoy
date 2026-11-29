@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29T23:19:06.147Z",
+  "actualizado": "2026-11-29T23:47:27.773Z",
   "personas": [
     {
       "id": "Q2393482",
@@ -16,9 +16,9 @@
       "wikipedia": "https://es.wikipedia.org/wiki/Betulio_Gonz%C3%A1lez",
       "muerte": "2026-11-29",
       "edad": 77,
-      "confirmado": false,
+      "confirmado": true,
       "fuenteDatos": "wikipedia",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-11-29T23:19:06.147Z",
       "fuentes": [
         {
