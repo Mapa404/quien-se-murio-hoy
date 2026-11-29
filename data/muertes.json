@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29T10:14:10.660Z",
+  "actualizado": "2026-11-29T15:16:42.940Z",
   "personas": [
     {
       "id": "Q453330",
@@ -74,7 +74,7 @@
     {
       "id": "prensa:javier lozano",
       "nombre": "Javier Lozano",
-      "descripcion": "cronista de TN y eltrece",
+      "descripcion": "periodista de TN",
       "nacimiento": null,
       "argentino": true,
       "pais": {
@@ -378,6 +378,18 @@
           "medio": "Publimetro México",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPODZRY3BWVTVCczhpLWF0NDdzWncxU3JwNkVna3dKQUZLMjQ4MVFsNmhJUmF6MVQzbzFhZDZuVHNtYXlMWUJWU1ZQdFA0bkUyLXVOeHRVZ3Vla1lVVDRYcUZmbGk0cVhjNUhjdFgydFJJSDFqU0J0bnVLN3hPc1NyQ1VCZ0ZRR3hzUHVmMTZra0JVcWV2dDRMWDRWaGREMTRtR1haazhQZEZaTzJ0eWM5Ym5jekZ6Mi1VdlBEMzdJMGR2UC1uVVhMSzNRQjQ1bTNxWWc?oc=5",
           "fecha": "2026-11-28T00:48:02.000Z"
+        },
+        {
+          "titulo": "Murió Bronson Reed, luchador de la WWE, a los 38 años",
+          "medio": "Minutouno",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbUdnLXBQdXdVcHQ2QlBtY1UzaGZfaEpvTzk4Y2lNR2ZjY04tZTdEZ2EybDg3NlN3TUV2MWc5RkZtS3M0ZV9iaHlGOV9JZDJpc3BEaFpmeEt1aWZGRXVEOFdPRVFzRkY1Z3Vxa054SGpkNzF6b0NuNzdXMUJkWmhTYjdNTHQ4NGJ3aUpJTmd5Ty1tSTQ10gGUAUFVX3lxTE9tR2ctcFB1d1VwdDZCUG1jVTNoZl9oSm9POThjaU1HZmNjTi1lN0RnYTJsODc2U3dNRXYxZzlGRm1LczRlX2JoeUY5X0lkMmlzcERoWmZ4S3VpZkZFdUQ4V09FUXNGRjVndXFrTnhIamQ3MXpvQ243N1cxQmRaaFNiN01MdDg0YndpSklOZ3lPLW1JNDU?oc=5",
+          "fecha": "2026-11-29T12:46:00.000Z"
+        },
+        {
+          "titulo": "¿Qué le pasó? Salen a la luz los primeros detalles sobre lo que causó la muerte de Bronson Reed, luchador de la WWE",
+          "medio": "Radio Fórmula",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNWXlqRkhPSkZ5MlUtZ1JJXzkza0ZFTzhpQy1fQzd6V0YxUVJwMi11c1dxbF9BSXBNdFdyLVpqYl9jTExKbmtvR19SbWd3d0lzSldidGE2UDNoOURieEZMdnR1d2h3dUlpTHJBSVFwUnJnVUpFWlJIQVFDd1B5NkhuZjZqb0RmeDNYbUhaWnByWDAwNlMxeUdMdi04M2hxUDRFcW9XemJFQ3B1UXhDbGsyQ2xTdzhwMnBsNktYVGluQURKX0hGUEZ2MFFZOWJ1WTA2aVlnb2ZkVnRhSmZmUXJYMF9od25pN0xraWxUOWFCNkRkcUNnUV9mZUE0MGNINV80OGfSAYcCQVVfeXFMT0F2NGZvUlJsRFpwMEUzQjg1aGttZW1HSTFMdS1oZFV4TFYtbVkyY293OW1OT2xjRmJZNE5qUTUwREFyd3FLa3hLWUJxcnhnV3duN1FIbkJNTnFCVXRrdGMwS3BHT0ZrWi00TFBKNFA5UEcyLUJjSGdlN0FZS3l1azN5ZV9BamVIajFReE1vSE0xcExNUHdja0FjNGs0Tkk2YnBodjRreHdrZm5sN0hoQ2tzbE91ZER4RTZfSG9NekpnZm1ydGEtdDJNTVRJc0NlOHQ4ZU90eWZwQnhZN1NwX19JRmdSSFNTWmhCa191eGVHNUJkcTZvRWdpMkdKLXYzMEN2RUtGejg?oc=5",
+          "fecha": "2026-11-28T20:05:41.000Z"
         }
       ]
     },
