@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-11-29T15:45:07.855Z",
+  "actualizado": "2026-11-29T16:13:35.695Z",
   "personas": [
     {
       "id": "prensa:juan amador",
       "nombre": "Juan Amador",
-      "descripcion": "chef",
+      "descripcion": "chef que hizo historia con tres estrellas Michelin en Austria",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
@@ -14,7 +14,7 @@
       "edad": 57,
       "confirmado": false,
       "fuenteDatos": "prensa",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-11-29T15:45:07.855Z",
       "fuentes": [
         {
@@ -22,6 +22,12 @@
           "medio": "El Chorrillero",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObkJ5WjZvQ2RuOTJTdzdmX0VKTWVCRUgzQXBVbmlremVRRXR0WkxHV1FUQjVLZk9kY3hJdnZKeGtQV053Ym5fSHp1LUJwa3Fwb1k5NzhWR0xoSjlOT0tRMlEzeHNVMXQwa2pvcUlub0FNZmFOclVzWWUwM1BFM3hsaXFQWFRMbGdZaERhY2VHc0VqbUFzZHV3WNIBmAFBVV95cUxObkJ5WjZvQ2RuOTJTdzdmX0VKTWVCRUgzQXBVbmlremVRRXR0WkxHV1FUQjVLZk9kY3hJdnZKeGtQV053Ym5fSHp1LUJwa3Fwb1k5NzhWR0xoSjlOT0tRMlEzeHNVMXQwa2pvcUlub0FNZmFOclVzWWUwM1BFM3hsaXFQWFRMbGdZaERhY2VHc0VqbUFzZHV3WA?oc=5",
           "fecha": "2026-11-29T15:38:46.000Z"
+        },
+        {
+          "titulo": "Dolor en el mundo de la gastronomía: murió a los 57 años Juan Amador, el chef que hizo historia con tres estrellas Michelin en Austria",
+          "medio": "TN",
+          "url": "https://tn.com.ar/internacional/2026/11/29/murio-a-los-57-anos-juan-amador-el-chef-hispano-aleman-que-hizo-historia-con-tres-estrellas-michelin-en-austria/",
+          "fecha": "2026-11-29T16:08:56.000Z"
         }
       ]
     },
