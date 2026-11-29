@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-11-29T19:03:52.811Z",
+  "actualizado": "2026-11-29T19:32:21.602Z",
   "personas": [
+    {
+      "id": "prensa:renza silverii",
+      "nombre": "Renza Silverii",
+      "descripcion": "reconocida artista plástica y referente cultural de Santa Cruz",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-11-29",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-11-29T19:32:21.602Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Renza Silverii, reconocida artista plástica y referente cultural de Santa Cruz",
+          "medio": "La Opinión Austral",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYXZxalZuWWs4aFlJUkRvRVF4UF9xYlZuTlgxR1JSWE80MDJKeF9XSUM0TElVVm9COFBtREFZSUREampjRmJjeEs4NFZ4ODFKLVAzOGo5MnZGb2FmRk5RbHNzYUFISDZnZXdmMngzQjJWNzNRMnM3WTd3TTZDZlRUVmdJWmNnZUlxT09weXpQTVpZcm8tVFZIc0dOLXdZOHJrZEUzdUxlenB4ZklMMWRfeUU2Mzl3X1ZKVTVpcnFTMDJOQlYyVFgwX2lId0lFS25LQ0g2ZzZCb2dVdw?oc=5",
+          "fecha": "2026-11-29T18:59:51.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:juan amador",
       "nombre": "Juan Amador",
@@ -46,6 +70,12 @@
           "medio": "La 100",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUTB3OVltUHhGNU9aREFCQk13ZktzOUpBcHBaVWtVV2ZwdGQtdjF5bDNIWnlwY2E0UVZWN2VORmJYVzJOdW43bE8wWE5Bak54V19CVmJZVEFYbEdFallFTkN5bXRleV84RnZqLWhsSDUyOEJhVXMzOTlJSjFnWGtONUtfNWhEMmxrVVNBU3E5eVRscHV0ekFYMzBLZDk?oc=5",
           "fecha": "2026-11-29T16:48:56.000Z"
+        },
+        {
+          "titulo": "Murió Juan Amador a los 57 años: hizo historia con tres estrellas Michelin",
+          "medio": "Diario Río Negro",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRDNwY2xpd0JzZnV1SWlJcFVMYjdISGJ1WGwwR3E0bngwdjQ0YWIwUE1YdDNPM1RBblcyRUVDeTVEZ25FcHd4VmtCTksxVmkzSlRMTkUxdksxdnZ1Uk5tcFA1Q051bnpLNEJVZ3BBQ2pHSkNDVUlrQVhjLUVTdE5QM0VrZ3BtdGdpZUZVTWdXQWhBX0FaUFdPVTVWc1ZGWW1EQllDVFpITjk0X1Zxbkx4QVFTWjRhUU0?oc=5",
+          "fecha": "2026-11-29T19:12:11.000Z"
         }
       ]
     },
