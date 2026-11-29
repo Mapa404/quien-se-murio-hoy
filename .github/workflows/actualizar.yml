@@ -1,8 +1,11 @@
 name: Actualizar fallecimientos
 
+# GitHub no respeta bien los horarios programados (a veces pasan horas sin correr).
+# Por eso cada corrida, al terminar, espera ~28 minutos y lanza la siguiente.
+# El horario programado queda como respaldo por si la cadena se corta.
 on:
   schedule:
-    - cron: "7,37 * * * *"   # cada media hora (minutos 7 y 37: GitHub demora más las tareas en punto)
+    - cron: "7,37 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -10,7 +13,9 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
+# Una sola corrida a la vez; si llegan varias, queda solo la última en espera (nunca se duplica la cadena)
 concurrency:
   group: actualizar
   cancel-in-progress: false
@@ -18,6 +23,7 @@ concurrency:
 jobs:
   actualizar:
     runs-on: ubuntu-latest
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -29,4 +35,14 @@ jobs:
           git config user.name "quien-se-murio-hoy[bot]"
           git config user.email "actions@users.noreply.github.com"
           git add data/muertes.json
-          git diff --cached --quiet || (git commit -m "Actualizar datos $(TZ=America/Argentina/Buenos_Aires date '+%Y-%m-%d %H:%M')" && git push)
+          if ! git diff --cached --quiet; then
+            git commit -m "Actualizar datos $(TZ=America/Argentina/Buenos_Aires date '+%Y-%m-%d %H:%M')"
+            git pull --rebase origin main && git push
+          fi
+      - name: Programar la próxima corrida (en ~30 minutos)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sleep 1680
+          gh workflow run actualizar.yml --ref main
