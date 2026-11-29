@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-11-29T15:16:42.940Z",
+  "actualizado": "2026-11-29T15:45:07.855Z",
   "personas": [
+    {
+      "id": "prensa:juan amador",
+      "nombre": "Juan Amador",
+      "descripcion": "chef",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-11-29",
+      "edad": 57,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-11-29T15:45:07.855Z",
+      "fuentes": [
+        {
+          "titulo": "A los 57 años murió el chef Juan Amador",
+          "medio": "El Chorrillero",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObkJ5WjZvQ2RuOTJTdzdmX0VKTWVCRUgzQXBVbmlremVRRXR0WkxHV1FUQjVLZk9kY3hJdnZKeGtQV053Ym5fSHp1LUJwa3Fwb1k5NzhWR0xoSjlOT0tRMlEzeHNVMXQwa2pvcUlub0FNZmFOclVzWWUwM1BFM3hsaXFQWFRMbGdZaERhY2VHc0VqbUFzZHV3WNIBmAFBVV95cUxObkJ5WjZvQ2RuOTJTdzdmX0VKTWVCRUgzQXBVbmlremVRRXR0WkxHV1FUQjVLZk9kY3hJdnZKeGtQV053Ym5fSHp1LUJwa3Fwb1k5NzhWR0xoSjlOT0tRMlEzeHNVMXQwa2pvcUlub0FNZmFOclVzWWUwM1BFM3hsaXFQWFRMbGdZaERhY2VHc0VqbUFzZHV3WA?oc=5",
+          "fecha": "2026-11-29T15:38:46.000Z"
+        }
+      ]
+    },
     {
       "id": "Q453330",
       "nombre": "Mike Love",
