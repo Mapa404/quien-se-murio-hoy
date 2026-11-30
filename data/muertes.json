@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T16:20:58.820Z",
+  "actualizado": "2026-11-30T16:49:20.462Z",
   "personas": [
     {
       "id": "prensa:raul barreda",
@@ -176,72 +176,6 @@
       ]
     },
     {
-      "id": "prensa:juan amador",
-      "nombre": "Juan Amador",
-      "descripcion": "chef que hizo historia con las tres estrellas Michelin",
-      "nacimiento": null,
-      "argentino": false,
-      "pais": null,
-      "foto": null,
-      "wikipedia": null,
-      "muerte": "2026-11-30",
-      "edad": 57,
-      "confirmado": false,
-      "fuenteDatos": "prensa",
-      "publicable": true,
-      "detectado": "2026-11-29T15:45:07.855Z",
-      "fuentes": [
-        {
-          "titulo": "A los 57 años murió el chef Juan Amador",
-          "medio": "El Chorrillero",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObkJ5WjZvQ2RuOTJTdzdmX0VKTWVCRUgzQXBVbmlremVRRXR0WkxHV1FUQjVLZk9kY3hJdnZKeGtQV053Ym5fSHp1LUJwa3Fwb1k5NzhWR0xoSjlOT0tRMlEzeHNVMXQwa2pvcUlub0FNZmFOclVzWWUwM1BFM3hsaXFQWFRMbGdZaERhY2VHc0VqbUFzZHV3WNIBmAFBVV95cUxObkJ5WjZvQ2RuOTJTdzdmX0VKTWVCRUgzQXBVbmlremVRRXR0WkxHV1FUQjVLZk9kY3hJdnZKeGtQV053Ym5fSHp1LUJwa3Fwb1k5NzhWR0xoSjlOT0tRMlEzeHNVMXQwa2pvcUlub0FNZmFOclVzWWUwM1BFM3hsaXFQWFRMbGdZaERhY2VHc0VqbUFzZHV3WA?oc=5",
-          "fecha": "2026-11-29T15:38:46.000Z"
-        },
-        {
-          "titulo": "Dolor en el mundo de la gastronomía: murió a los 57 años Juan Amador, el chef que hizo historia con tres estrellas Michelin en Austria",
-          "medio": "TN",
-          "url": "https://tn.com.ar/internacional/2026/11/29/murio-a-los-57-anos-juan-amador-el-chef-hispano-aleman-que-hizo-historia-con-tres-estrellas-michelin-en-austria/",
-          "fecha": "2026-11-29T16:08:56.000Z"
-        },
-        {
-          "titulo": "Dolor en el mundo de la gastronomía: murió a los 57 años Juan Amador, el chef que hizo historia con tres estrellas Michelin en Austria",
-          "medio": "TN",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZ181b3d6elRPYTA4ZVN2V2FwU0FYSWZBRFVCMDBJMmQ1aHJId3UwLTgtREFEeVBsRU5QYjFzekE5UlBTWms2clItenRnejRpeDgzbUZRTmNQQ1hhR3pzbEhKMG9ZaDRmWjkyWnlycUYtUFBsNE5iSnk2clljVWRVVFFwcklsZU43NDl4d2djNUZRM2JoMk9HMlRIbmdxOUp1V1c1WTFwVzhhbXE4Mm0xWWNGNXlhdkF5X0dsdERxcy1TUkJYY3ZxQjFBUUFUZmRWdEtXRmxFbXU5WndGRXozTnhTWmF6VE1aXzNz0gH_AUFVX3lxTE8xMTFfU2dwQTY3bl9xdjNTSlJSYXBoQm16X2NJbFhKUVRjMnVmQUU2N1JGVmRUeEZtblBIdG1IX0E5bUE1aUxUWW5JWWtRVTFfYURRdUtvc0FJM09Obm1pY2w0VUxwUzZ3TVFHOElpNm90V2RBd1N5TllLNHhMS2QxRVp6MVdUYnY3UWJkX0RZSGkwX2wzSldXejl0QW95THNURlozQmxEWFowYjlWTlc5UEcyb05iWWhXR0NQYXRnbkt6TGEyTEdNN3ZkNTFwMTNrQUNDbzlBcVNkRnhVZW9nR3N1bW1acXY1QjVjVERVc0VkVlU1TkRRUEpLM29Ybw?oc=5",
-          "fecha": "2026-11-29T16:08:56.000Z"
-        },
-        {
-          "titulo": "Murió Juan Amador, el chef que hizo historia con tres estrellas Michelin en Austria: tenía 57 años",
-          "medio": "Radio Mitre",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQM1lfSFFBejlXNU04MjFPUHdnMl9VSF9RSWpMeGxzcjBxdV9KNWsyUGZ2VndPQThTUEtmZ0lsdlJ1UllEYS1EZjFqMnR2Yk9HeXZiUWJONTBoOG1sM2Yxb3UwNVRnM0UyTTZwN3VrME5DZmFrdkZDWUs0Znp4bGFZZExPdkhiOU5xU045dE90TU00anFPWWxMRnJvanI1RG1idVVDOXVteDR1M3dPZGR3U3FqeXBUMWhITUJjOHItOElwcHZjd3NxQUp5dDh5dFVmRWl2cGRXSQ?oc=5",
-          "fecha": "2026-11-29T16:44:27.000Z"
-        },
-        {
-          "titulo": "Murió el reconocido chef Juan Amador a los 57 años",
-          "medio": "La 100",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUTB3OVltUHhGNU9aREFCQk13ZktzOUpBcHBaVWtVV2ZwdGQtdjF5bDNIWnlwY2E0UVZWN2VORmJYVzJOdW43bE8wWE5Bak54V19CVmJZVEFYbEdFallFTkN5bXRleV84RnZqLWhsSDUyOEJhVXMzOTlJSjFnWGtONUtfNWhEMmxrVVNBU3E5eVRscHV0ekFYMzBLZDk?oc=5",
-          "fecha": "2026-11-29T16:48:56.000Z"
-        },
-        {
-          "titulo": "Murió Juan Amador a los 57 años: hizo historia con tres estrellas Michelin",
-          "medio": "Diario Río Negro",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRDNwY2xpd0JzZnV1SWlJcFVMYjdISGJ1WGwwR3E0bngwdjQ0YWIwUE1YdDNPM1RBblcyRUVDeTVEZ25FcHd4VmtCTksxVmkzSlRMTkUxdksxdnZ1Uk5tcFA1Q051bnpLNEJVZ3BBQ2pHSkNDVUlrQVhjLUVTdE5QM0VrZ3BtdGdpZUZVTWdXQWhBX0FaUFdPVTVWc1ZGWW1EQllDVFpITjk0X1Zxbkx4QVFTWjRhUU0?oc=5",
-          "fecha": "2026-11-29T19:12:11.000Z"
-        },
-        {
-          "titulo": "Murió Juan Amador, el chef con tres estrellas Michelin que transformó la alta cocina global: sus hitos y recetas",
-          "medio": "Infobae",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQd2EwejBWZnpvZmc1MEhOdHNnNDRJRU5BdnJmMktlQjhVOUdlc1JoNll2TVN2QzNpeEJtUGs2ZXNLclJ5R2UtY2dVaC1sWU1wbXhtUW9iTFRwTHdzdTk5NFY2bkRyOVUydkJTcklEUUM3UDhUQ3FzVGIxNnRxWUMxem9GbG9KWGJ5RGlYcG54M0RvRFp2S0hEbDZvdUVDMUlPaTI3M2pqZEZUUm1HblFwYVZ3Z2hoSWFDZXRNcXB3RzZucFFFc0dmcGJsMmxIQXZtTVBzaTdOdzNRM1hfcUJyYUJfaG81RVBoa3NUSkp30gGIAkFVX3lxTE9DeGhrcHBxRl9rQ1RJcjFuV0oxNDdhdGRVZzFsc21HNWxfaWpCd1lmdzRkWHNNbWliMm9PTGoyaE5SbzJ4SnVXTWlPUndTcFB4MHlmbVBvYnQ4Uk9Ld0Z5TnVfT19TV2RTSnhmYXRSZ3JGVVdEVUxxODZxOGhiS1RKaGxTWGRZN2pnWGE2VmxEVmtkVUQxOHdpYWlCcVZrVnI5dC1lNnEzNy1vSXNJSm4yVEd5RHBISW5EV0dKeXo3cnJnd0xrUHlDVlA2WWdxSkpxSnNrNUhtV2hhV25yTV9oMHQxVlJhMFlCYktYNU4tdkpSZnViVGV4MTdrbWhFMVYwdmw1OVkzVw?oc=5",
-          "fecha": "2026-11-29T20:36:00.000Z"
-        },
-        {
-          "titulo": "Murió Juan Amador, el chef con tres estrellas Michelin que transformó la alta cocina global: sus hitos y recetas",
-          "medio": "Infobae",
-          "url": "https://www.infobae.com/tendencias/2026/11/29/murio-juan-amador-el-chef-con-tres-estrellas-michelin-que-transformo-la-alta-cocina-global-sus-hitos-y-recetas/",
-          "fecha": "2026-11-29T20:41:00.000Z"
-        }
-      ]
-    },
-    {
       "id": "prensa:abelardo cerna perez",
       "nombre": "Abelardo Cerna Pérez",
       "descripcion": "empresario",
@@ -326,6 +260,72 @@
       ]
     },
     {
+      "id": "prensa:juan amador",
+      "nombre": "Juan Amador",
+      "descripcion": "chef que hizo historia con las tres estrellas Michelin",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-11-29",
+      "edad": 57,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2026-11-29T15:45:07.855Z",
+      "fuentes": [
+        {
+          "titulo": "A los 57 años murió el chef Juan Amador",
+          "medio": "El Chorrillero",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObkJ5WjZvQ2RuOTJTdzdmX0VKTWVCRUgzQXBVbmlremVRRXR0WkxHV1FUQjVLZk9kY3hJdnZKeGtQV053Ym5fSHp1LUJwa3Fwb1k5NzhWR0xoSjlOT0tRMlEzeHNVMXQwa2pvcUlub0FNZmFOclVzWWUwM1BFM3hsaXFQWFRMbGdZaERhY2VHc0VqbUFzZHV3WNIBmAFBVV95cUxObkJ5WjZvQ2RuOTJTdzdmX0VKTWVCRUgzQXBVbmlremVRRXR0WkxHV1FUQjVLZk9kY3hJdnZKeGtQV053Ym5fSHp1LUJwa3Fwb1k5NzhWR0xoSjlOT0tRMlEzeHNVMXQwa2pvcUlub0FNZmFOclVzWWUwM1BFM3hsaXFQWFRMbGdZaERhY2VHc0VqbUFzZHV3WA?oc=5",
+          "fecha": "2026-11-29T15:38:46.000Z"
+        },
+        {
+          "titulo": "Dolor en el mundo de la gastronomía: murió a los 57 años Juan Amador, el chef que hizo historia con tres estrellas Michelin en Austria",
+          "medio": "TN",
+          "url": "https://tn.com.ar/internacional/2026/11/29/murio-a-los-57-anos-juan-amador-el-chef-hispano-aleman-que-hizo-historia-con-tres-estrellas-michelin-en-austria/",
+          "fecha": "2026-11-29T16:08:56.000Z"
+        },
+        {
+          "titulo": "Dolor en el mundo de la gastronomía: murió a los 57 años Juan Amador, el chef que hizo historia con tres estrellas Michelin en Austria",
+          "medio": "TN",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZ181b3d6elRPYTA4ZVN2V2FwU0FYSWZBRFVCMDBJMmQ1aHJId3UwLTgtREFEeVBsRU5QYjFzekE5UlBTWms2clItenRnejRpeDgzbUZRTmNQQ1hhR3pzbEhKMG9ZaDRmWjkyWnlycUYtUFBsNE5iSnk2clljVWRVVFFwcklsZU43NDl4d2djNUZRM2JoMk9HMlRIbmdxOUp1V1c1WTFwVzhhbXE4Mm0xWWNGNXlhdkF5X0dsdERxcy1TUkJYY3ZxQjFBUUFUZmRWdEtXRmxFbXU5WndGRXozTnhTWmF6VE1aXzNz0gH_AUFVX3lxTE8xMTFfU2dwQTY3bl9xdjNTSlJSYXBoQm16X2NJbFhKUVRjMnVmQUU2N1JGVmRUeEZtblBIdG1IX0E5bUE1aUxUWW5JWWtRVTFfYURRdUtvc0FJM09Obm1pY2w0VUxwUzZ3TVFHOElpNm90V2RBd1N5TllLNHhMS2QxRVp6MVdUYnY3UWJkX0RZSGkwX2wzSldXejl0QW95THNURlozQmxEWFowYjlWTlc5UEcyb05iWWhXR0NQYXRnbkt6TGEyTEdNN3ZkNTFwMTNrQUNDbzlBcVNkRnhVZW9nR3N1bW1acXY1QjVjVERVc0VkVlU1TkRRUEpLM29Ybw?oc=5",
+          "fecha": "2026-11-29T16:08:56.000Z"
+        },
+        {
+          "titulo": "Murió Juan Amador, el chef que hizo historia con tres estrellas Michelin en Austria: tenía 57 años",
+          "medio": "Radio Mitre",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQM1lfSFFBejlXNU04MjFPUHdnMl9VSF9RSWpMeGxzcjBxdV9KNWsyUGZ2VndPQThTUEtmZ0lsdlJ1UllEYS1EZjFqMnR2Yk9HeXZiUWJONTBoOG1sM2Yxb3UwNVRnM0UyTTZwN3VrME5DZmFrdkZDWUs0Znp4bGFZZExPdkhiOU5xU045dE90TU00anFPWWxMRnJvanI1RG1idVVDOXVteDR1M3dPZGR3U3FqeXBUMWhITUJjOHItOElwcHZjd3NxQUp5dDh5dFVmRWl2cGRXSQ?oc=5",
+          "fecha": "2026-11-29T16:44:27.000Z"
+        },
+        {
+          "titulo": "Murió el reconocido chef Juan Amador a los 57 años",
+          "medio": "La 100",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUTB3OVltUHhGNU9aREFCQk13ZktzOUpBcHBaVWtVV2ZwdGQtdjF5bDNIWnlwY2E0UVZWN2VORmJYVzJOdW43bE8wWE5Bak54V19CVmJZVEFYbEdFallFTkN5bXRleV84RnZqLWhsSDUyOEJhVXMzOTlJSjFnWGtONUtfNWhEMmxrVVNBU3E5eVRscHV0ekFYMzBLZDk?oc=5",
+          "fecha": "2026-11-29T16:48:56.000Z"
+        },
+        {
+          "titulo": "Murió Juan Amador a los 57 años: hizo historia con tres estrellas Michelin",
+          "medio": "Diario Río Negro",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRDNwY2xpd0JzZnV1SWlJcFVMYjdISGJ1WGwwR3E0bngwdjQ0YWIwUE1YdDNPM1RBblcyRUVDeTVEZ25FcHd4VmtCTksxVmkzSlRMTkUxdksxdnZ1Uk5tcFA1Q051bnpLNEJVZ3BBQ2pHSkNDVUlrQVhjLUVTdE5QM0VrZ3BtdGdpZUZVTWdXQWhBX0FaUFdPVTVWc1ZGWW1EQllDVFpITjk0X1Zxbkx4QVFTWjRhUU0?oc=5",
+          "fecha": "2026-11-29T19:12:11.000Z"
+        },
+        {
+          "titulo": "Murió Juan Amador, el chef con tres estrellas Michelin que transformó la alta cocina global: sus hitos y recetas",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQd2EwejBWZnpvZmc1MEhOdHNnNDRJRU5BdnJmMktlQjhVOUdlc1JoNll2TVN2QzNpeEJtUGs2ZXNLclJ5R2UtY2dVaC1sWU1wbXhtUW9iTFRwTHdzdTk5NFY2bkRyOVUydkJTcklEUUM3UDhUQ3FzVGIxNnRxWUMxem9GbG9KWGJ5RGlYcG54M0RvRFp2S0hEbDZvdUVDMUlPaTI3M2pqZEZUUm1HblFwYVZ3Z2hoSWFDZXRNcXB3RzZucFFFc0dmcGJsMmxIQXZtTVBzaTdOdzNRM1hfcUJyYUJfaG81RVBoa3NUSkp30gGIAkFVX3lxTE9DeGhrcHBxRl9rQ1RJcjFuV0oxNDdhdGRVZzFsc21HNWxfaWpCd1lmdzRkWHNNbWliMm9PTGoyaE5SbzJ4SnVXTWlPUndTcFB4MHlmbVBvYnQ4Uk9Ld0Z5TnVfT19TV2RTSnhmYXRSZ3JGVVdEVUxxODZxOGhiS1RKaGxTWGRZN2pnWGE2VmxEVmtkVUQxOHdpYWlCcVZrVnI5dC1lNnEzNy1vSXNJSm4yVEd5RHBISW5EV0dKeXo3cnJnd0xrUHlDVlA2WWdxSkpxSnNrNUhtV2hhV25yTV9oMHQxVlJhMFlCYktYNU4tdkpSZnViVGV4MTdrbWhFMVYwdmw1OVkzVw?oc=5",
+          "fecha": "2026-11-29T20:36:00.000Z"
+        },
+        {
+          "titulo": "Murió Juan Amador, el chef con tres estrellas Michelin que transformó la alta cocina global: sus hitos y recetas",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/tendencias/2026/11/29/murio-juan-amador-el-chef-con-tres-estrellas-michelin-que-transformo-la-alta-cocina-global-sus-hitos-y-recetas/",
+          "fecha": "2026-11-29T20:41:00.000Z"
+        }
+      ]
+    },
+    {
       "id": "Q453330",
       "nombre": "Mike Love",
       "descripcion": "cantante, músico, escritor y activista estadounidense",
@@ -400,7 +400,7 @@
     {
       "id": "prensa:javier lozano",
       "nombre": "Javier Lozano",
-      "descripcion": "cronista de TN y eltrece",
+      "descripcion": "histórico periodista de TN y eltrece",
       "nacimiento": null,
       "argentino": true,
       "pais": {
