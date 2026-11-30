@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T14:27:17.630Z",
+  "actualizado": "2026-11-30T14:55:49.284Z",
   "personas": [
     {
       "id": "Q5950510",
@@ -106,6 +106,12 @@
           "medio": "La Voz del Interior",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOS0o3M3JEeGxzZWVqLWxkT3pYT2FpeWlQcjNHT2RMQUNnaG5uNUVyZ01DMnFsbjhuWDYzV0wwcjJNYkJkT2t6dm1md09RU2swTGRVVnRMb3RUeW5IWlpEX0c2OTlIZlY2S0lPalZsUnZxOWt6aUVVcURlX3kyS3lSZzVZMTg0LTI4MlViVG8zQlo2dGtrUnUybHV5WUYxVlYxSGVwdEZsTkpCbWgxWlYzZlBsWnhKVUE1dTd2RF9NTldVY2p5TEgyRjFoRQ?oc=5",
           "fecha": "2026-11-30T14:04:20.000Z"
+        },
+        {
+          "titulo": "Murió Héctor Paglia, exministro provincial y referente de la economía cordobesa",
+          "medio": "Canal C",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLWNRQzlsNDBKR2tScks0SDJreGp5WFdwY0h1RFh0cnV5Y3hzYUFpSFozd0NDTi1vbmhQRXRUTkJ5SlRnNE9WUkEwQ25sVEFzY3BnejlTZnFtUnR3QzN2OWZTRFRydmlNaTdvbkxGcHdvQ0phRnZ3NVRYODlNOU5xM0g5RDVxcktuaC1lMV9fVTRYUThYY3RKVUVwRDFBRmpHNWx3?oc=5",
+          "fecha": "2026-11-30T14:47:29.000Z"
         }
       ]
     },
@@ -470,7 +476,7 @@
     {
       "id": "prensa:jorge born",
       "nombre": "Jorge Born",
-      "descripcion": "empresario que estuvo secuestrado más de cinco meses",
+      "descripcion": "empresario que sobrevivió al secuestro de Montoneros",
       "nacimiento": null,
       "argentino": true,
       "pais": {
