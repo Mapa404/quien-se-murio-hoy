@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-11-30T01:12:20.741Z",
+  "actualizado": "2026-11-30T01:40:39.368Z",
   "personas": [
+    {
+      "id": "prensa:abelardo cerna perez",
+      "nombre": "Abelardo Cerna Pérez",
+      "descripcion": "empresario",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-11-29",
+      "edad": 98,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-11-30T01:40:39.368Z",
+      "fuentes": [
+        {
+          "titulo": "Sullana: Falleció a los 98 años el destacado químico farmacéutico y empresario Abelardo Cerna Pérez",
+          "medio": "Diario El Regional de Piura",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNQUQyRkR0OHV6dkFLWW50RlJta0MtUmJoeGdrc2xyVklLWlVJU2pGTHpsSzcteTJ6RHpMWU5aZUR1RmJVaDZDUFJOZWh5bUlpdjdLWUhWdFp6cG9tY2ZVX2RRb2dINGxHVjNROENlSlVlWEp1S2lTOEZlbWFrR29jYWhWU19KTkhySjl0cEs0OGN4YmNkY3Z4UmZTUXBtcXBxS0NocmFvcVE4X2NvczFVNldBT2VKaEx1TDI5R1VmRFhhRnN1N2FFQm41aTQ2dlhwaTI5Um1EUmtrbzZtNDVEbHZUdkJkWEg3ZWNpMjdBbl9UX3BfTjR5bA?oc=5",
+          "fecha": "2026-11-30T01:27:58.000Z"
+        }
+      ]
+    },
     {
       "id": "Q2393482",
       "nombre": "Betulio González",
