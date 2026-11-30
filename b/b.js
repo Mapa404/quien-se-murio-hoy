@@ -213,7 +213,7 @@ function revisarNuevos() {
 function cargar() {
   return fetch(`${DATOS_GITHUB}?v=${Date.now()}`)
     .then((r) => (r.ok ? r.json() : Promise.reject()))
-    .catch(() => fetch(`../data/muertes.json?v=${Date.now()}`).then((r) => r.json()))
+    .catch(() => fetch(`/data/muertes.json?v=${Date.now()}`).then((r) => r.json()))
     .then((d) => {
       personas = d.personas || [];
       if (d.actualizado) {
