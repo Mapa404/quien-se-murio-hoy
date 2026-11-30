@@ -105,6 +105,7 @@ function principal(p, sinNovedadesHoy = false) {
       crear('p', { className: 'mono mono--chico etiqueta', textContent: t('hoy') }),
       crear('h3', { className: 'principal__nombre', textContent: t('sinNovedades') }),
       crear('p', { className: 'mono mono--chico principal__bajada', textContent: t('vacioHoy') }),
+      crear('p', { className: 'mono mono--chico', textContent: t('verAnteriores') }),
     );
     return;
   }
@@ -160,10 +161,9 @@ function render() {
   const hoy = visibles.filter((p) => p.muerte === hoyISO());
   const antes = visibles.filter((p) => p.muerte < hoyISO());
 
-  // Si hoy no hay nadie, la tapa no queda vacía: va el último registrado, avisando que hoy no hubo novedades
-  const tapa = hoy[0] || antes[0];
-  principal(tapa, !hoy.length);
-  const resto = hoy.length ? antes : antes.slice(1);
+  // La tapa es solo para los fallecimientos de hoy; si no hay, queda el aviso "Sin novedades"
+  principal(hoy[0]);
+  const resto = antes;
   const mas = $('#mas-hoy');
   mas.replaceChildren(...hoy.slice(1).map(nota));
   mas.hidden = hoy.length < 2;
