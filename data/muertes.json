@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T20:08:23.871Z",
+  "actualizado": "2026-11-30T20:36:47.176Z",
   "personas": [
     {
       "id": "prensa:eliseo fabian cordoba",
@@ -70,6 +70,12 @@
           "medio": "La Nación",
           "url": "https://www.lanacion.com.ar/espectaculos/musica/murio-paul-mcguinness-historico-manager-de-u2-nid30112026/",
           "fecha": "2026-11-30T19:38:32.000Z"
+        },
+        {
+          "titulo": "Paul McGuinness, el histórico mánager de U2, murió a los 75 años",
+          "medio": "Telebajocero",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVHpNT2pIWTVZc296WjNLanhHVUV6dDRERThlSUNVV3VWT3o0Y0tjU1dWbUZOV1RGeUkyaC1lbGZkSWpyanlHMmI2a24zcGswNzRPNzhMcWdnUEFtVG41MHJJSnpBV1BFMmhPb0tHcnliRW1JUDZWRjhncVVkcVdpUFFjamd6UEN6X3FjbmEyMjN0UVQxSEtJS2FLRUFXQ2vSAZ8BQVVfeXFMT1R6TU9qSFk1WXNvelozS2p4R1VFenQ0REU4ZUlDVVd1Vk96NGNLY1NXVm1GTldURnlJMmgtZWxmZElqcmp5RzJiNmtuM3BrMDc0Tzc4THFnZ1BBbVRuNTBySUp6QVdQRTJoT29LR3J5YkVtSVA2VkY4Z3FVZHFXaVBRY2pnelBDel9xY25hMjIzdFFUMUhLSUthS0VBV0Nr?oc=5",
+          "fecha": "2026-11-30T19:55:47.000Z"
         }
       ]
     },
@@ -226,7 +232,7 @@
     {
       "id": "prensa:hector paglia",
       "nombre": "Héctor Paglia",
-      "descripcion": "exministro provincial y referente de la economía cordobesa",
+      "descripcion": "reconocido economista y expresidente del Banco de Córdoba",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
