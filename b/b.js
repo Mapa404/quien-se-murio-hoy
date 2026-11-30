@@ -61,7 +61,7 @@ function aviso(p) {
 function compartir(p, boton) {
   boton.addEventListener('click', async () => {
     const texto = `${p.nombre} (${vidaTexto(p)})${p.descripcion ? ` — ${p.descripcion}` : ''}`;
-    const url = new URL('..', location.href).href;
+    const url = new URL('/', location.href).href;
     try {
       if (navigator.share) await navigator.share({ title: '¿Quién se murió hoy?', text: texto, url });
       else { await navigator.clipboard.writeText(`${texto}\n${url}`); boton.textContent = 'Copiado'; setTimeout(() => (boton.textContent = 'Compartir'), 2000); }
@@ -179,7 +179,7 @@ const notaAvisos = $('#avisos-nota');
 const soportaAvisos = 'Notification' in window;
 let avisosActivos = soportaAvisos && Notification.permission === 'granted' && leer('avisos', false);
 let registro = null;
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('../sw.js', { scope: '../' }).then((r) => (registro = r)).catch(() => {});
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js', { scope: '/' }).then((r) => (registro = r)).catch(() => {});
 
 function pintarAvisos() {
   if (!soportaAvisos) return;
@@ -197,7 +197,7 @@ btnAvisos.addEventListener('click', async () => {
   guardar('avisos', avisosActivos); pintarAvisos();
 });
 function avisar(p) {
-  const opciones = { body: [p.descripcion, p.edad != null ? `${p.edad} años` : ''].filter(Boolean).join(' · '), icon: '../apple-touch-icon.png', tag: p.id, data: { url: location.href } };
+  const opciones = { body: [p.descripcion, p.edad != null ? `${p.edad} años` : ''].filter(Boolean).join(' · '), icon: '/apple-touch-icon.png', tag: p.id, data: { url: location.href } };
   if (registro?.showNotification) registro.showNotification(`Murió ${p.nombre}`, opciones);
   else try { new Notification(`Murió ${p.nombre}`, opciones); } catch {}
 }
