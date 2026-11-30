@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T20:36:47.176Z",
+  "actualizado": "2026-11-30T21:05:09.664Z",
   "personas": [
     {
       "id": "prensa:eliseo fabian cordoba",
@@ -76,6 +76,18 @@
           "medio": "Telebajocero",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVHpNT2pIWTVZc296WjNLanhHVUV6dDRERThlSUNVV3VWT3o0Y0tjU1dWbUZOV1RGeUkyaC1lbGZkSWpyanlHMmI2a24zcGswNzRPNzhMcWdnUEFtVG41MHJJSnpBV1BFMmhPb0tHcnliRW1JUDZWRjhncVVkcVdpUFFjamd6UEN6X3FjbmEyMjN0UVQxSEtJS2FLRUFXQ2vSAZ8BQVVfeXFMT1R6TU9qSFk1WXNvelozS2p4R1VFenQ0REU4ZUlDVVd1Vk96NGNLY1NXVm1GTldURnlJMmgtZWxmZElqcmp5RzJiNmtuM3BrMDc0Tzc4THFnZ1BBbVRuNTBySUp6QVdQRTJoT29LR3J5YkVtSVA2VkY4Z3FVZHFXaVBRY2pnelBDel9xY25hMjIzdFFUMUhLSUthS0VBV0Nr?oc=5",
           "fecha": "2026-11-30T19:55:47.000Z"
+        },
+        {
+          "titulo": "Murió Paul McGuinness, histórico mánager de U2",
+          "medio": "Yahoo en Español Vida y Estilo",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaEpSb3ozekg3bUhQc2pqdGg3Zjk2alVxQmpHRUpuUVNycm5lQlhuZDJUMThJbldOeTlmbzloV0JSak50dmdVQ2QwS2IycUFxN2tjc2xOMlFXakdmcmlYOF9OLU94MVl2Mmc0VTZ3aUM0YWF6aHNSOURLckkxVGktWkRuSllWWU9iOUVRODA5MEVsOVN5WWllSzdVcmZ0WHZoOG1hQ1dBdlY?oc=5",
+          "fecha": "2026-11-30T19:19:17.000Z"
+        },
+        {
+          "titulo": "Murió Paul McGuinness, el manager que ayudó a construir el éxito de U2: así lo despidió la banda",
+          "medio": "TN",
+          "url": "https://tn.com.ar/musica/noticias/2026/11/30/murio-paul-mcguinness-el-manager-que-ayudo-a-construir-el-exito-de-u2-asi-lo-despidio-la-banda/",
+          "fecha": "2026-11-30T21:01:52.000Z"
         }
       ]
     },
@@ -232,7 +244,7 @@
     {
       "id": "prensa:hector paglia",
       "nombre": "Héctor Paglia",
-      "descripcion": "reconocido economista y expresidente del Banco de Córdoba",
+      "descripcion": "exministro provincial y referente de la economía cordobesa",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
