@@ -57,7 +57,8 @@ function ficha(p) {
   if (p.fuenteDatos === 'prensa') aviso.textContent = 'Según la prensa';
 
   const ul = n.querySelector('.fuentes');
-  for (const f of p.fuentes.slice(0, 3)) {
+  const unicas = p.fuentes.filter((f, i, xs) => xs.findIndex((g) => g.medio === f.medio && g.titulo === f.titulo) === i);
+  for (const f of unicas.slice(0, 3)) {
     const li = document.createElement('li');
     const a = Object.assign(document.createElement('a'), { href: f.url, target: '_blank', rel: 'noopener' });
     a.append(Object.assign(document.createElement('b'), { textContent: f.medio }), ` · ${f.titulo}`);

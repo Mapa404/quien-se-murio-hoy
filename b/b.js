@@ -1,0 +1,224 @@
+// Versión B (estilo diario). Usa los mismos datos que la versión A.
+const TZ = 'America/Argentina/Buenos_Aires';
+const DATOS_GITHUB = 'https://raw.githubusercontent.com/Mapa404/quien-se-murio-hoy/main/data/muertes.json';
+const CADA = 5 * 60 * 1000;
+
+const $ = (s) => document.querySelector(s);
+const crear = (tag, props = {}) => Object.assign(document.createElement(tag), props);
+const leer = (k, def) => { try { return JSON.parse(localStorage.getItem(k)) ?? def; } catch { return def; } };
+const guardar = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
+
+const hoyISO = () => new Intl.DateTimeFormat('en-CA', { timeZone: TZ }).format(new Date());
+const aFecha = (iso) => new Date(`${iso}T12:00:00Z`);
+const fmtLargo = new Intl.DateTimeFormat('es-AR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const fmtDia = new Intl.DateTimeFormat('es-AR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const fechaNum = (iso) => {
+  if (!iso) return '';
+  if (iso.length === 10) return iso.split('-').reverse().join('/');
+  return iso.length === 7 ? iso.split('-').reverse().join('/') : iso;
+};
+const iniciales = (n) => n.split(/\s+/).filter(Boolean).slice(0, 2).map((p) => p[0]).join('').toUpperCase();
+const listaY = (xs) => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} y ${xs.at(-1)}`);
+const capitalizar = (s) => (s ? s[0].toUpperCase() + s.slice(1) : '');
+
+let personas = [];
+let filtro = leer('filtro', 'ar');
+
+// ---------- piezas ----------
+function foto(p, clase) {
+  const fig = crear('figure', { className: clase });
+  if (p.foto) {
+    const img = crear('img', { src: p.foto, alt: `Retrato de ${p.nombre}`, loading: 'lazy', decoding: 'async' });
+    img.onerror = () => img.replaceWith(crear('span', { className: 'iniciales', textContent: iniciales(p.nombre) }));
+    fig.append(img);
+  } else {
+    fig.append(crear('span', { className: 'iniciales', textContent: iniciales(p.nombre), ariaHidden: 'true' }));
+  }
+  return fig;
+}
+
+function vidaTexto(p) {
+  return [p.nacimiento ? `★ ${fechaNum(p.nacimiento)}` : '', `† ${fechaNum(p.muerte)}`].filter(Boolean).join('   ');
+}
+
+function fuentes(p, max = 3) {
+  const ul = crear('ul', { className: 'mono mono--chico nota__fuentes' });
+  // Sin notas repetidas (el mismo medio con el mismo título)
+  const unicas = p.fuentes.filter((f, i, xs) => xs.findIndex((g) => g.medio === f.medio && g.titulo === f.titulo) === i);
+  for (const f of unicas.slice(0, max)) {
+    const a = crear('a', { href: f.url, target: '_blank', rel: 'noopener' });
+    a.append(crear('b', { textContent: f.medio }), ` · ${f.titulo}`);
+    const li = crear('li'); li.append(a); ul.append(li);
+  }
+  return ul;
+}
+
+function aviso(p) {
+  if (p.confirmado) return null;
+  return crear('p', { className: 'mono mono--chico nota__aviso', textContent: p.fuenteDatos === 'prensa' ? 'Según la prensa' : 'Sin confirmar en Wikipedia' });
+}
+
+function compartir(p, boton) {
+  boton.addEventListener('click', async () => {
+    const texto = `${p.nombre} (${vidaTexto(p)})${p.descripcion ? ` — ${p.descripcion}` : ''}`;
+    const url = new URL('..', location.href).href;
+    try {
+      if (navigator.share) await navigator.share({ title: '¿Quién se murió hoy?', text: texto, url });
+      else { await navigator.clipboard.writeText(`${texto}\n${url}`); boton.textContent = 'Copiado'; setTimeout(() => (boton.textContent = 'Compartir'), 2000); }
+    } catch {}
+  });
+}
+
+function nota(p) {
+  const n = $('#tpl-nota').content.firstElementChild.cloneNode(true);
+  const pais = n.querySelector('.nota__pais');
+  p.pais?.nombre ? (pais.textContent = p.pais.nombre) : pais.remove();
+  n.querySelector('.nota__nombre').textContent = p.nombre;
+  const bajada = n.querySelector('.nota__bajada');
+  p.descripcion ? (bajada.textContent = p.descripcion) : bajada.remove();
+  // En estilo diario, sin foto no se dibuja un recuadro vacío
+  p.foto ? n.querySelector('.nota__foto').replaceWith(foto(p, 'nota__foto')) : n.querySelector('.nota__foto').remove();
+  n.querySelector('.nota__vida').textContent = vidaTexto(p) + (p.edad != null ? ` · ${p.edad} años` : '');
+  const av = aviso(p);
+  av ? n.querySelector('.nota__aviso').replaceWith(av) : n.querySelector('.nota__aviso').remove();
+  n.querySelector('.nota__fuentes').replaceWith(fuentes(p));
+  const wiki = n.querySelector('.wiki');
+  p.wikipedia ? (wiki.href = p.wikipedia) : wiki.remove();
+  compartir(p, n.querySelector('.compartir'));
+  return n;
+}
+
+function principal(p) {
+  const art = $('#principal');
+  art.replaceChildren();
+  if (!p) {
+    art.className = 'principal vacio';
+    art.append(
+      crear('p', { className: 'mono mono--chico etiqueta', textContent: 'Hoy' }),
+      crear('h3', { className: 'principal__nombre', textContent: 'Sin novedades' }),
+      crear('p', { className: 'mono mono--chico principal__bajada', textContent: 'Por ahora no hay fallecimientos registrados hoy' }),
+    );
+    return;
+  }
+  art.className = 'principal';
+  const etiqueta = [p.muerte === hoyISO() ? 'Hoy' : '', p.pais?.nombre || ''].filter(Boolean).join(' · ');
+  art.append(
+    crear('p', { className: 'mono mono--chico etiqueta', textContent: etiqueta }),
+    crear('h3', { className: 'principal__nombre', textContent: p.nombre }),
+  );
+  if (p.descripcion) art.append(crear('p', { className: 'mono mono--chico principal__bajada', textContent: p.descripcion }));
+
+  const cuerpo = crear('div', { className: 'principal__cuerpo' + (p.foto ? '' : ' sin-foto') });
+  if (p.foto) cuerpo.append(foto(p, 'principal__foto'));
+  const texto = crear('div', { className: 'principal__texto' });
+  const medios = [...new Set(p.fuentes.map((f) => f.medio))];
+  texto.append(
+    crear('p', { className: 'mono principal__vida', textContent: vidaTexto(p) }),
+    crear('p', { className: 'mono', textContent: `Murió el ${fmtDia.format(aFecha(p.muerte))}${p.edad != null ? `, a los ${p.edad} años` : ''}. ${capitalizar(p.descripcion || '')}${p.descripcion ? '.' : ''}` }),
+    crear('p', { className: 'mono', textContent: `Lo informaron ${listaY(medios.slice(0, 4))}${medios.length > 4 ? ', entre otros' : ''}.` }),
+  );
+  const av = aviso(p); if (av) texto.append(av);
+  texto.append(fuentes(p, 4));
+  const acciones = crear('p', { className: 'mono mono--chico nota__acciones' });
+  if (p.wikipedia) acciones.append(crear('a', { className: 'wiki', href: p.wikipedia, target: '_blank', rel: 'noopener', textContent: 'Wikipedia →' }));
+  const btn = crear('button', { type: 'button', className: 'compartir', textContent: 'Compartir' });
+  compartir(p, btn); acciones.append(btn);
+  texto.append(acciones);
+  cuerpo.append(texto);
+  art.append(cuerpo);
+}
+
+function recuadro(visibles) {
+  const hace7 = new Intl.DateTimeFormat('en-CA', { timeZone: TZ }).format(new Date(Date.now() - 6 * 864e5));
+  const semana = personas.filter((p) => p.publicable !== false && p.muerte >= hace7);
+  const semanaFiltro = visibles.filter((p) => p.muerte >= hace7);
+  $('#cifra-semana').textContent = String(semanaFiltro.length);
+  const filas = [
+    ['Hoy', visibles.filter((p) => p.muerte === hoyISO()).length],
+    ['Argentina', semana.filter((p) => p.argentino).length],
+    ['Mundo', semana.length],
+  ];
+  $('#datos-semana').replaceChildren(...filas.map(([k, v]) => {
+    const d = crear('div'); d.append(crear('dt', { textContent: k }), crear('dd', { textContent: String(v) })); return d;
+  }));
+}
+
+function render() {
+  const visibles = personas.filter((p) => p.publicable !== false && (filtro === 'todos' || p.argentino));
+  const hoy = visibles.filter((p) => p.muerte === hoyISO());
+  const antes = visibles.filter((p) => p.muerte < hoyISO());
+
+  principal(hoy[0]);
+  const mas = $('#mas-hoy');
+  mas.replaceChildren(...hoy.slice(1).map(nota));
+  mas.hidden = hoy.length < 2;
+
+  const g = $('#anteriores');
+  g.replaceChildren(...(antes.length ? antes.map(nota) : [crear('p', { className: 'mono mono--chico', textContent: 'Sin registros de días anteriores.' })]));
+
+  recuadro(visibles);
+  $('#edicion').textContent = filtro === 'todos' ? 'Mundo' : 'Argentina';
+  document.querySelectorAll('[data-filtro]').forEach((b) => b.setAttribute('aria-checked', String(b.dataset.filtro === filtro)));
+}
+
+document.querySelector('.barra__filtro').addEventListener('click', (e) => {
+  const b = e.target.closest('[data-filtro]');
+  if (!b) return;
+  filtro = b.dataset.filtro; guardar('filtro', filtro); render();
+});
+
+// ---------- avisos (igual que la versión A) ----------
+const btnAvisos = $('#avisos');
+const notaAvisos = $('#avisos-nota');
+const soportaAvisos = 'Notification' in window;
+let avisosActivos = soportaAvisos && Notification.permission === 'granted' && leer('avisos', false);
+let registro = null;
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('../sw.js', { scope: '../' }).then((r) => (registro = r)).catch(() => {});
+
+function pintarAvisos() {
+  if (!soportaAvisos) return;
+  btnAvisos.hidden = false;
+  const bloqueado = Notification.permission === 'denied';
+  btnAvisos.setAttribute('aria-pressed', String(avisosActivos));
+  btnAvisos.textContent = avisosActivos ? 'Avisos activados' : 'Avisarme';
+  btnAvisos.disabled = bloqueado;
+  notaAvisos.hidden = !(bloqueado || avisosActivos);
+  notaAvisos.textContent = bloqueado ? 'Los avisos están bloqueados en tu navegador.' : 'Te avisamos mientras tengas esta pestaña abierta.';
+}
+btnAvisos.addEventListener('click', async () => {
+  if (avisosActivos) { avisosActivos = false; guardar('avisos', false); return pintarAvisos(); }
+  avisosActivos = (await Notification.requestPermission()) === 'granted';
+  guardar('avisos', avisosActivos); pintarAvisos();
+});
+function avisar(p) {
+  const opciones = { body: [p.descripcion, p.edad != null ? `${p.edad} años` : ''].filter(Boolean).join(' · '), icon: '../apple-touch-icon.png', tag: p.id, data: { url: location.href } };
+  if (registro?.showNotification) registro.showNotification(`Murió ${p.nombre}`, opciones);
+  else try { new Notification(`Murió ${p.nombre}`, opciones); } catch {}
+}
+function revisarNuevos() {
+  const visibles = personas.filter((p) => p.publicable !== false && (filtro === 'todos' || p.argentino));
+  const conocidos = new Set(leer('conocidos', []));
+  const nuevos = visibles.filter((p) => !conocidos.has(p.id));
+  if (avisosActivos && conocidos.size) nuevos.slice(0, 3).forEach(avisar);
+  guardar('conocidos', [...new Set([...conocidos, ...personas.map((p) => p.id)])].slice(-300));
+}
+
+// ---------- datos ----------
+function cargar() {
+  return fetch(`${DATOS_GITHUB}?v=${Date.now()}`)
+    .then((r) => (r.ok ? r.json() : Promise.reject()))
+    .catch(() => fetch(`../data/muertes.json?v=${Date.now()}`).then((r) => r.json()))
+    .then((d) => {
+      personas = d.personas || [];
+      if (d.actualizado) {
+        $('#hora-actualizado').textContent = new Intl.DateTimeFormat('es-AR', { hour: '2-digit', minute: '2-digit', hourCycle: 'h23', timeZone: TZ }).format(new Date(d.actualizado)) + ' h';
+      }
+      render();
+      revisarNuevos();
+    });
+}
+
+$('#fecha-hoy').textContent = fmtLargo.format(aFecha(hoyISO()));
+pintarAvisos();
+cargar().catch(() => { $('#principal').textContent = 'No se pudieron cargar los datos. Probá recargar la página.'; });
+setInterval(() => cargar().catch(() => {}), CADA);
