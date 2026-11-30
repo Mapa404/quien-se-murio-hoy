@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-11-30T14:55:49.284Z",
+  "actualizado": "2026-11-30T15:24:16.279Z",
   "personas": [
+    {
+      "id": "prensa:luis moyano",
+      "nombre": "Luis Moyano",
+      "descripcion": "reconocido abogado penalista de San Francisco",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-11-30",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-11-30T15:24:16.279Z",
+      "fuentes": [
+        {
+          "titulo": "Falleció Luis Moyano, reconocido abogado penalista de San Francisco",
+          "medio": "La Voz de San Justo",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd2RpTGJEOTRtWUVHRWtrdGdZQkpqc1NNaF9jYUM3cURTZFp3ZVpoT0ZkTGhEeVNiWGo3WXI1S2xHQnp2YmZZNEhfbXVUSlVuZmxYaGl6U3NuZzJ0YXdOTjFERnVDQWJVdTNfYVdCdFZleWJoWVhkbmpWQ3RpeDB5N1FYUHkycGQ0dU9BR3Jtai15NGktRldIdTZ6Z2IyNHJISWZj?oc=5",
+          "fecha": "2026-11-30T15:03:06.000Z"
+        }
+      ]
+    },
     {
       "id": "Q5950510",
       "nombre": "Juan José Sandoval Zapata",
