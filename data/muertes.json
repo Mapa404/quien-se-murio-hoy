@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T10:40:05.218Z",
+  "actualizado": "2026-11-30T11:08:24.216Z",
   "personas": [
     {
       "id": "prensa:abelardo cerna perez",
@@ -222,7 +222,7 @@
     {
       "id": "prensa:javier lozano",
       "nombre": "Javier Lozano",
-      "descripcion": "cronista de TN y eltrece",
+      "descripcion": "periodista de TN",
       "nacimiento": null,
       "argentino": true,
       "pais": {
