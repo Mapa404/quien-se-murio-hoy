@@ -103,8 +103,7 @@ function principal(p, sinNovedadesHoy = false) {
     art.className = 'principal vacio';
     art.append(
       crear('p', { className: 'mono mono--chico etiqueta', textContent: t('hoy') }),
-      crear('h3', { className: 'principal__nombre', textContent: t('sinNovedades') }),
-      crear('p', { className: 'mono mono--chico principal__bajada', textContent: t('vacioHoy') }),
+      crear('h3', { className: 'principal__nombre', textContent: t('vacioHoy') }),
       crear('p', { className: 'mono mono--chico', textContent: t('verAnteriores') }),
     );
     return;

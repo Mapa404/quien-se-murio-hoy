@@ -80,7 +80,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .principal__vida { font-weight: 700; font-size: .95rem !important; }
 .principal .nota__fuentes { margin-top: .75rem; }
 .vacio { padding-top: 2rem; padding-bottom: 2rem; }
-.vacio .principal__nombre { font-size: clamp(2rem, 5vw, 3.4rem); }
+.vacio .principal__nombre { font-size: clamp(1.8rem, 4vw, 3rem); line-height: 1.05; margin-bottom: 1rem; }
 
 /* Fotos en blanco y negro, con contraste alto como grabado de diario */
 .nota__foto, .principal__foto { margin: 0; aspect-ratio: 4 / 5; overflow: hidden; border: 1.5px solid var(--tinta); background: #dcd8cd; display: grid; place-items: center; }
