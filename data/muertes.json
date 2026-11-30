@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T13:01:55.488Z",
+  "actualizado": "2026-11-30T13:30:21.000Z",
   "personas": [
     {
       "id": "Q17632888",
@@ -26,6 +26,12 @@
           "medio": "Infobae",
           "url": "https://www.infobae.com/peru/2026/11/30/murio-walter-rodriguez-voz-de-amigos-traigan-cerveza-de-los-ronisch-y-asi-lo-despiden-los-artistas-peruanos/",
           "fecha": "2026-11-30T12:57:57.000Z"
+        },
+        {
+          "titulo": "Murió Walter Rodríguez, voz de ‘Amigos traigan cerveza’ de Los Ronisch y así lo despiden los artistas peruanos",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVkp5QThFV3dDNG5kcHlsUGUwMDg1RWprUm91VUxNd29pZmo5UGhuUjdNRm4tcEItOFI5Q2VMTzEyY3owQlZyTFRfSkUxSVo2QjFmV3NyRFRWX2JpWXVZNEZaVkFYWFA0NkY0a3lCc3ZWVkVkT1lfenEtMkVkUGJLajZZalZQTTRwQThOVE9HZVBaSHhNYU1hVzRkb3lMV2tybEhvajZPOVAwMWlET2FzVHhDX0ZSR0N0bUpyTUlLMlhub0d5OFNndzNFU3FpVmJqTG5vcGdLU01uaWhabENqMnBB0gH8AUFVX3lxTFBaYWdFemgxWmhldVk0ZUdOaDNhVnhTTW9KSHROMVg0bGxwWDZxc2NzSlNxSWRTcGJoVVBwQWxGNjlWNzdxcUw2b2x2QVZPbzRYVGN6SHo0ZGlNUzYwYnFPcmNYOE1nNjNPZHVneEhXWENaQ2did3EzTF9wb1UtQUxQQlBkckp2MjVDTkpLcUhjNVVhMzNqSHRJcWFtSG9zVWZfajJaZWpnM3IxcDNiblljVldFT1B6cWlWcjVKdjA0alNmQXdMNFR6VGJ0WHNSdkgwOHVaTmRvci1xZ3dfYnJMU0p0M3gwVUZ3aEsxdUh6XzlJNDE0YVRUX0FwTQ?oc=5",
+          "fecha": "2026-11-30T12:57:00.000Z"
         }
       ]
     },
@@ -42,7 +48,7 @@
       "edad": null,
       "confirmado": false,
       "fuenteDatos": "prensa",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-11-30T12:05:08.302Z",
       "fuentes": [
         {
@@ -50,6 +56,18 @@
           "medio": "Cadena 3 Argentina",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTmduOXZKb0tMT1dLMW5rcXV0eTBFRGhaYnRrOHpiYjY5V3p3Sl94SzJ2VUtBSzh3YklOeDA5d29zT29PS3NRZ1c2bnNiR0dSXzlxODJ1UERud296ai1FQkhTR3cxTm9xREhSOGpGTHRMSmRNa3BtaVJTaUlRZEdfdkxEVVVGTnpGMFJValkwUTFFYjFLcUhFQWk5UTdKd09aQmdIQlJmNVQ2bFBkVnBlbXRDUGRWMjJ2cXY5MkF1ZnFDMW13VFRrMkJTZ9IB0AFBVV95cUxQd3ZRTnNucG9nWFNLNXhnWmNtRC01SS12NVdMNjdSWEtlQzF3dlk0Uy02UF8wNWVuUDJ1RldJUTV6aElucDFvemM3bVp6cFVJSmdGbWh1QUJ6QlpZRkFaOU9HQmp1U2Z2cDNXQkNvbEZRQjJ5Y2RJUzVGSHdOMkdaWmdGZ2EwbFdpdEU4SWZCakxFMGxSV1pVMmcxQVB3Sm9JY3hfakZ3ejJLWFptRUNYV3BTTmFKSUJsN1habFppUFVTZTJhXzk0WWU2b19IME5T?oc=5",
           "fecha": "2026-11-30T11:54:50.000Z"
+        },
+        {
+          "titulo": "Murió Héctor Paglia, ex presidente del Banco de Córdoba y referente del ámbito económico provincial",
+          "medio": "Perfil",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMlptWi1QVDRwa084eHpEWlFWVjZmd3RTRk5KRTB2MC1TcThKVndRS3ZTeWo2NDBHZldOTkNHTFdPUGpaR3kyUXRkSkQtZnNCZkNjQVY5SUVMYURYX2I0QmdhZ1hrZ3NCZmxjRkNMVDJPaUNFbDFCNmE3dEFZTjFfZTQ5aDVxbWJneGQ0ZVBMODVoUDQ1N1I2dnJzeks4WGk0ZTMxMFU5YW16UUJ0SFJXRnFpY2w1a2o0T21hb3NWSkRjSWU0SUg1ZFQtTlN4bFoxR0dxR3dPTTJJZw?oc=5",
+          "fecha": "2026-11-30T13:19:47.000Z"
+        },
+        {
+          "titulo": "Murió Héctor Paglia, ex presidente del Banco de Córdoba y referente del ámbito económico provincial",
+          "medio": "Perfil",
+          "url": "https://www.perfil.com/cordoba/murio-hector-paglia-ex-presidente-del-banco-de-cordoba-y-referente-del-ambito-economico-provincial-aGwS75a2Z5Bl",
+          "fecha": "2026-11-30T13:08:38.000Z"
         }
       ]
     },
@@ -138,7 +156,7 @@
     {
       "id": "prensa:juan amador",
       "nombre": "Juan Amador",
-      "descripcion": "chef que hizo historia con tres estrellas Michelin en Austria",
+      "descripcion": "chef que hizo historia con las tres estrellas Michelin",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
