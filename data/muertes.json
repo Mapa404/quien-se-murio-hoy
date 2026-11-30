@@ -1,6 +1,66 @@
 {
-  "actualizado": "2026-11-30T18:43:09.842Z",
+  "actualizado": "2026-11-30T19:11:39.656Z",
   "personas": [
+    {
+      "id": "Q1317221",
+      "nombre": "Paul McGuinness",
+      "descripcion": "Irish businessman, music publisher and manager of U2",
+      "descripcionEn": "Irish businessman, music publisher and manager of U2",
+      "nacimiento": "1951-06-17",
+      "argentino": false,
+      "pais": {
+        "nombre": "Irlanda",
+        "nombreEn": "Ireland",
+        "codigo": "ie"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20McGuinness%20crop.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Paul_McGuinness_crop.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Paul_McGuinness",
+      "muerte": "2026-11-30",
+      "edad": 75,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-11-30T19:11:39.656Z",
+      "fuentes": [
+        {
+          "titulo": "Murió a los 75 años Paul McGuinness, el histórico mánager de U2 durante más de tres décadas",
+          "medio": "Clarín",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNmNtRGtwelk0SldEZms2ODlvdUpJMXlWMGU5Y1JsQ3dqSTBYaTdLVHZOTXJEejg0Qnk1SDFEbjVEZEhod3MwTmdWYWpqZmZXenZVNVZBUFV3QXhzbWk4Y3JaZjI1Z3BqX3ZFcDBhSk1UZkt5X1BDejJDQzlIRGxDOFl3Y3ZmTHowak4zQzJVeGVTV05zRHZHMWFxRjdlaWRIc2VidlR6VEk5RzI2b05PcdIBtgFBVV95cUxOS2c1VlNwWDhEWHdLWFpfMjlicHd0NHZxOC1sdVRyU1FVU3hZa3UyakVNV2FGR3RNa1VSZlFTd3VGQUhLbDVCVnpadWZKTDUwVVFwWWsxRGhBa3o3THBjeUhoVGpPaHNwZWFXU25fRUNMLUoxR19zZTN5SXRiZGRzVEExbUZ4Ym12NFNCRHY5cWp2cXIyeEE2Y1pWX3RMTGdTOWFicEZCS2UwQ2dfd3NSN0lTS3ZsQQ?oc=5",
+          "fecha": "2026-11-30T18:55:04.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Q70873507",
+      "nombre": "Liliana Mabel Manzi",
+      "descripcion": "investigadora argentina",
+      "descripcionEn": "",
+      "nacimiento": "1965-11-04",
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Liliana_Mabel_Manzi",
+      "muerte": "2026-11-30",
+      "edad": 61,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-11-30T19:11:39.656Z",
+      "fuentes": [
+        {
+          "titulo": "Falleció Liliana Mabel 'Lili' Fernández",
+          "medio": "Presente Noticias",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON056MG10eWNmZXAwbzctcXJvdW1RWkJQZlFRUF9pbTVXOUdxT3hJVVBYMmRyajJEcVpwUU5jWEhRdEJGNEQzMy03TUhKUEo1OHo5Tm85dzVIOGZsb3NSN2tRT01yUmd6X1dfMW9ncHBDUlhkQ0xiNkhZWkVzWjlWZUgtOGN5SGs1SnJZbkpDYW1mTzNURE9XWmUtcTHSAaIBQVVfeXFMTThXMjZ6QU5jei12M1hwU081VUZwN2Mtb1RldlR0dzQ4b0I4ZTJZeGphbWFxdVUxYWpqWUdZZ2YxOTdrZEY1VVpjTy1xTmY2b21FM2dnTzg3T1dGblI5TGlFNVhWS0E1elhZWG43M3dTWlBkMmFCXzIycFZ1bUV0eGtFZFl1X3F2OWFxc2lnUTdiNVBMN1ZUOTk1YklZS19vcXNn?oc=5",
+          "fecha": "2026-11-30T13:50:22.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:raul barreda",
       "nombre": "Raúl Barreda",
