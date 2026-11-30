@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-11-30T11:36:49.378Z",
+  "actualizado": "2026-11-30T12:05:08.302Z",
   "personas": [
+    {
+      "id": "prensa:hector paglia",
+      "nombre": "Héctor Paglia",
+      "descripcion": "reconocido economista y expresidente del Banco de Córdoba",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-11-30",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-11-30T12:05:08.302Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Héctor Paglia, reconocido economista y expresidente del Banco de Córdoba",
+          "medio": "Cadena 3 Argentina",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTmduOXZKb0tMT1dLMW5rcXV0eTBFRGhaYnRrOHpiYjY5V3p3Sl94SzJ2VUtBSzh3YklOeDA5d29zT29PS3NRZ1c2bnNiR0dSXzlxODJ1UERud296ai1FQkhTR3cxTm9xREhSOGpGTHRMSmRNa3BtaVJTaUlRZEdfdkxEVVVGTnpGMFJValkwUTFFYjFLcUhFQWk5UTdKd09aQmdIQlJmNVQ2bFBkVnBlbXRDUGRWMjJ2cXY5MkF1ZnFDMW13VFRrMkJTZ9IB0AFBVV95cUxQd3ZRTnNucG9nWFNLNXhnWmNtRC01SS12NVdMNjdSWEtlQzF3dlk0Uy02UF8wNWVuUDJ1RldJUTV6aElucDFvemM3bVp6cFVJSmdGbWh1QUJ6QlpZRkFaOU9HQmp1U2Z2cDNXQkNvbEZRQjJ5Y2RJUzVGSHdOMkdaWmdGZ2EwbFdpdEU4SWZCakxFMGxSV1pVMmcxQVB3Sm9JY3hfakZ3ejJLWFptRUNYV3BTTmFKSUJsN1habFppUFVTZTJhXzk0WWU2b19IME5T?oc=5",
+          "fecha": "2026-11-30T11:54:50.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:abelardo cerna perez",
       "nombre": "Abelardo Cerna Pérez",
@@ -357,7 +381,7 @@
     {
       "id": "prensa:jorge born",
       "nombre": "Jorge Born",
-      "descripcion": "empresario que estuvo secuestrado más de cinco meses",
+      "descripcion": "empresario que sobrevivió al secuestro de Montoneros",
       "nacimiento": null,
       "argentino": true,
       "pais": {
