@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-11-30T19:11:39.656Z",
+  "actualizado": "2026-11-30T19:40:00.939Z",
   "personas": [
+    {
+      "id": "prensa:eliseo fabian cordoba",
+      "nombre": "Eliseo Fabián Córdoba",
+      "descripcion": "destacado futbolista del ámbito local",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-11-30",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-11-30T19:40:00.939Z",
+      "fuentes": [
+        {
+          "titulo": "Falleció Eliseo Fabián Córdoba, destacado futbolista del ámbito local",
+          "medio": "El Ancasti",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeTBwdnJKamVpVUlGZV9TWUl2d05xRXJFTG5OcFlSRE1ackJ6WXdjeWhzZ3NiYW1tdnpOeHFOTjhzeEFQS0xfOF9rMktZdUZaem5UMDdOS2dDekVROFpVNzNZekphUXRzTlFEOE9kSjdDNXlJS0d6NUhjWloyMEFvdEt0a2xoUFI3S1Jxak1aUzJ5V2xKUG9zUFJIR3lRVG0xdnBQdGswOU1EanlEdG9LcDlBcFfSAboBQVVfeXFMTThjLTEwdk9qaEhYU2ZRYWQ3bjR3NTBZc0xmTi10ZkZ6a0RLWTJvai1TX2JVR1FlNW83dnBWTDc2M2w5T3dlbXhZYXFrSjZmUjZWQXB6QlBTc0NVMGJRckxPdl80MDV5bmRsQTRoV3dWQVpOb2Z2dmVMOWR3YzRBNkh1YVB5Vk5MUzJGdGJYczN3WGRHLTFsaU5NdHk3TUdsUDhZd0N0NUFvLUI4bW1SN0U5ZEFGZkhpeVlR?oc=5",
+          "fecha": "2026-11-30T17:44:26.000Z"
+        }
+      ]
+    },
     {
       "id": "Q1317221",
       "nombre": "Paul McGuinness",
@@ -18,9 +42,9 @@
       "wikipedia": "https://es.wikipedia.org/wiki/Paul_McGuinness",
       "muerte": "2026-11-30",
       "edad": 75,
-      "confirmado": false,
+      "confirmado": true,
       "fuenteDatos": "wikipedia",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-11-30T19:11:39.656Z",
       "fuentes": [
         {
@@ -28,6 +52,24 @@
           "medio": "Clarín",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNmNtRGtwelk0SldEZms2ODlvdUpJMXlWMGU5Y1JsQ3dqSTBYaTdLVHZOTXJEejg0Qnk1SDFEbjVEZEhod3MwTmdWYWpqZmZXenZVNVZBUFV3QXhzbWk4Y3JaZjI1Z3BqX3ZFcDBhSk1UZkt5X1BDejJDQzlIRGxDOFl3Y3ZmTHowak4zQzJVeGVTV05zRHZHMWFxRjdlaWRIc2VidlR6VEk5RzI2b05PcdIBtgFBVV95cUxOS2c1VlNwWDhEWHdLWFpfMjlicHd0NHZxOC1sdVRyU1FVU3hZa3UyakVNV2FGR3RNa1VSZlFTd3VGQUhLbDVCVnpadWZKTDUwVVFwWWsxRGhBa3o3THBjeUhoVGpPaHNwZWFXU25fRUNMLUoxR19zZTN5SXRiZGRzVEExbUZ4Ym12NFNCRHY5cWp2cXIyeEE2Y1pWX3RMTGdTOWFicEZCS2UwQ2dfd3NSN0lTS3ZsQQ?oc=5",
           "fecha": "2026-11-30T18:55:04.000Z"
+        },
+        {
+          "titulo": "Murió Paul McGuinness, histórico mánager de U2",
+          "medio": "La Nación",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS3dGUjI3YTdEcmNlb0NTQ1QzSnRvNG8xY3dVOGRoQXNRZk53bUJTR1JjNXVUSzhnU19UckZCLXVxODQ0aHdnWmlfeWVFc1BOUEtweEJGNEpZcW9faWtiNmZjMjE1OGVQM1FHVHFqWVJGZURBaVEtRlpnUFJubDZuZkY0ZGxMaGl1d21BOVo5NUlpbk44ZWVmSktyN3VwLTIxeFNYeUFZRDJMZw?oc=5",
+          "fecha": "2026-11-30T19:19:00.000Z"
+        },
+        {
+          "titulo": "Murió a los 75 años Paul McGuinness, el histórico mánager de U2 durante más de tres décadas",
+          "medio": "Clarín",
+          "url": "https://www.clarin.com/espectaculos/murio-75-anos-paul-mcguiness-historico-manager-u2-decadas_0_8cJdV3Ar3I.html",
+          "fecha": "2026-11-30T18:55:04.000Z"
+        },
+        {
+          "titulo": "Murió Paul McGuinness, histórico mánager de U2",
+          "medio": "La Nación",
+          "url": "https://www.lanacion.com.ar/espectaculos/musica/murio-paul-mcguinness-historico-manager-de-u2-nid30112026/",
+          "fecha": "2026-11-30T19:38:32.000Z"
         }
       ]
     },
@@ -184,7 +226,7 @@
     {
       "id": "prensa:hector paglia",
       "nombre": "Héctor Paglia",
-      "descripcion": "reconocido economista y expresidente del Banco de Córdoba",
+      "descripcion": "exministro provincial y referente de la economía cordobesa",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
