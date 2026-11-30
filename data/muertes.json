@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T16:49:20.462Z",
+  "actualizado": "2026-11-30T17:17:42.520Z",
   "personas": [
     {
       "id": "prensa:raul barreda",
@@ -172,6 +172,12 @@
           "medio": "El Objetivo - Medio de comunicación digital",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTmVOamtFZTFXMzRwZ3A2ZHpLR2xhNk8wczJsR0ptUjljUWJDS1o5NTV5aFlSZXFTd1FMV1lmR0FtMHpMdF9LZktnT19EcE1zRV9jcVptNGhtWG1YeDYyWG9ucDExZ3VDMlZadVUwY0l5ckJsUnUxWjdsWHpWSmR4N2hjMzI3WVZUTk9teXYteGgwZG93dHJaVW9DZHlJTUlGY2R4TXI4M2pnWWN6NUR5dml6d1dLZG1LV1RN?oc=5",
           "fecha": "2026-11-30T15:10:00.000Z"
+        },
+        {
+          "titulo": "Murió Héctor Paglia, ex presidente del Banco de Córdoba y referente del ámbito económico provincial",
+          "medio": "puntoapunto.com.ar",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcWthZlc5VHVFcFBfRm8tRmZ0ODBkN0N6R0ozalhsU3pOSk9CcXA1QWR4QlA4Rnlkdm50cGV4N2d2LWdHaGlWRUlxUFZFVk5JanNmcW9uUE8zV3ZwRHhLTlJKQTBWMGhlVElvVl9fVEJjY1UwVEx4OEFLZnFXNUZ2emRkN0xobkJsWEFST2dnVzF6WEx3Wjk5ZmlNeEt2WlFyTzdoWTdzSFFHVG44cUVNc091eUh2MXJCeVFDQWg5R1FCMEMx?oc=5",
+          "fecha": "2026-11-30T15:00:47.000Z"
         }
       ]
     },
@@ -262,7 +268,7 @@
     {
       "id": "prensa:juan amador",
       "nombre": "Juan Amador",
-      "descripcion": "chef que hizo historia con las tres estrellas Michelin",
+      "descripcion": "chef que hizo historia con tres estrellas Michelin en Austria",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
@@ -400,7 +406,7 @@
     {
       "id": "prensa:javier lozano",
       "nombre": "Javier Lozano",
-      "descripcion": "histórico periodista de TN y eltrece",
+      "descripcion": "histórico periodista de TN y El Trece",
       "nacimiento": null,
       "argentino": true,
       "pais": {
