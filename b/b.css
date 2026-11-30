@@ -76,7 +76,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .principal__texto p { margin: 0 0 .75rem; font-size: .8rem; line-height: 1.65; }
 .principal__vida { font-weight: 700; font-size: .95rem !important; }
 .principal .nota__fuentes { margin-top: .75rem; }
-.vacio { padding: 1rem 0; }
+.vacio { padding-top: 2rem; padding-bottom: 2rem; }
 .vacio .principal__nombre { font-size: clamp(2rem, 5vw, 3.4rem); }
 
 /* Fotos en blanco y negro, con contraste alto como grabado de diario */

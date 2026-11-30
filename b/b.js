@@ -88,7 +88,7 @@ function nota(p) {
   return n;
 }
 
-function principal(p) {
+function principal(p, sinNovedadesHoy = false) {
   const art = $('#principal');
   art.replaceChildren();
   if (!p) {
@@ -101,7 +101,10 @@ function principal(p) {
     return;
   }
   art.className = 'principal';
-  const etiqueta = [p.muerte === hoyISO() ? 'Hoy' : '', p.pais?.nombre || ''].filter(Boolean).join(' · ');
+  const etiqueta = [
+    sinNovedadesHoy ? `Hoy, sin novedades · Último registrado: ${fmtDia.format(aFecha(p.muerte))}` : 'Hoy',
+    p.pais?.nombre || '',
+  ].filter(Boolean).join(' · ');
   art.append(
     crear('p', { className: 'mono mono--chico etiqueta', textContent: etiqueta }),
     crear('h3', { className: 'principal__nombre', textContent: p.nombre }),
@@ -148,13 +151,16 @@ function render() {
   const hoy = visibles.filter((p) => p.muerte === hoyISO());
   const antes = visibles.filter((p) => p.muerte < hoyISO());
 
-  principal(hoy[0]);
+  // Si hoy no hay nadie, la tapa no queda vacía: va el último registrado, avisando que hoy no hubo novedades
+  const tapa = hoy[0] || antes[0];
+  principal(tapa, !hoy.length);
+  const resto = hoy.length ? antes : antes.slice(1);
   const mas = $('#mas-hoy');
   mas.replaceChildren(...hoy.slice(1).map(nota));
   mas.hidden = hoy.length < 2;
 
   const g = $('#anteriores');
-  g.replaceChildren(...(antes.length ? antes.map(nota) : [crear('p', { className: 'mono mono--chico', textContent: 'Sin registros de días anteriores.' })]));
+  g.replaceChildren(...(resto.length ? resto.map(nota) : [crear('p', { className: 'mono mono--chico', textContent: 'Sin registros de días anteriores.' })]));
 
   recuadro(visibles);
   $('#edicion').textContent = filtro === 'todos' ? 'Mundo' : 'Argentina';
