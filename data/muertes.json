@@ -1,14 +1,46 @@
 {
-  "actualizado": "2026-11-30T13:58:50.526Z",
+  "actualizado": "2026-11-30T14:27:17.630Z",
   "personas": [
+    {
+      "id": "Q5950510",
+      "nombre": "Juan José Sandoval Zapata",
+      "descripcion": "periodista y escritor peruano",
+      "descripcionEn": "Peruvian journalist and writer",
+      "nacimiento": "1976",
+      "argentino": false,
+      "pais": {
+        "nombre": "Perú",
+        "nombreEn": "Peru",
+        "codigo": "pe"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Juan_Jos%C3%A9_Sandoval_Zapata",
+      "muerte": "2026-11-30",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-11-30T14:27:17.630Z",
+      "fuentes": [
+        {
+          "titulo": "Foto exclusiva de Alerta Urbana: éste era el control de control donde falleció Juan José Sandoval",
+          "medio": "Alerta Urbana",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQl85WWJGM3JoTWF5OTF1VkdOX2dKbjF4dWJ1QXBhbnhZdk1wZW4zSU8tWXRVNGRWbTdrMmdCZThoVjFuYTFpOXFKTmNTUE9qSlZGSXVNbTg4N3ZybGNfX3JhQzQyN0x5VTF3MU9vNVRWa2diS1dSSE5SX19QT25sVGlsc1UxbVJnZm9BU21ybzI3Q08tWG9abDJTUExid253dm13ZUNLaFN4Y0RSQzY2UEZBTG1jcnp2a0RhSkJiRW52Qk5lenpjR1Y4VlRDME9R?oc=5",
+          "fecha": "2026-11-30T13:22:53.000Z"
+        }
+      ]
+    },
     {
       "id": "Q17632888",
       "nombre": "Walter Rodríguez",
       "descripcion": "futbolista paraguayo",
+      "descripcionEn": "Paraguayan association football player",
       "nacimiento": "1995-10-07",
       "argentino": false,
       "pais": {
         "nombre": "Paraguay",
+        "nombreEn": "Paraguay",
         "codigo": "py"
       },
       "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Il%20Capitano.png?width=480",
@@ -68,6 +100,12 @@
           "medio": "Perfil",
           "url": "https://www.perfil.com/cordoba/murio-hector-paglia-ex-presidente-del-banco-de-cordoba-y-referente-del-ambito-economico-provincial-aGwS75a2Z5Bl",
           "fecha": "2026-11-30T13:08:38.000Z"
+        },
+        {
+          "titulo": "Murió Héctor Paglia, economista, exministro provincial y expresidente del Banco de Córdoba",
+          "medio": "La Voz del Interior",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOS0o3M3JEeGxzZWVqLWxkT3pYT2FpeWlQcjNHT2RMQUNnaG5uNUVyZ01DMnFsbjhuWDYzV0wwcjJNYkJkT2t6dm1md09RU2swTGRVVnRMb3RUeW5IWlpEX0c2OTlIZlY2S0lPalZsUnZxOWt6aUVVcURlX3kyS3lSZzVZMTg0LTI4MlViVG8zQlo2dGtrUnUybHV5WUYxVlYxSGVwdEZsTkpCbWgxWlYzZlBsWnhKVUE1dTd2RF9NTldVY2p5TEgyRjFoRQ?oc=5",
+          "fecha": "2026-11-30T14:04:20.000Z"
         }
       ]
     },
@@ -99,10 +137,12 @@
       "id": "Q2393482",
       "nombre": "Betulio González",
       "descripcion": "boxeador venezolano",
+      "descripcionEn": "Venezuelan boxer",
       "nacimiento": "1949-10-24",
       "argentino": false,
       "pais": {
         "nombre": "Venezuela",
+        "nombreEn": "Venezuela",
         "codigo": "ve"
       },
       "foto": null,
@@ -223,10 +263,12 @@
       "id": "Q453330",
       "nombre": "Mike Love",
       "descripcion": "cantante, músico, escritor y activista estadounidense",
+      "descripcionEn": "American singer and lyricist (1941–2026)",
       "nacimiento": "1941-03-15",
       "argentino": false,
       "pais": {
         "nombre": "Estados Unidos",
+        "nombreEn": "United States",
         "codigo": "us"
       },
       "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Mike%20Love%202022%20(cropped).jpg?width=480",
@@ -297,6 +339,7 @@
       "argentino": true,
       "pais": {
         "nombre": "Argentina",
+        "nombreEn": "Argentina",
         "codigo": "ar"
       },
       "foto": null,
@@ -432,6 +475,7 @@
       "argentino": true,
       "pais": {
         "nombre": "Argentina",
+        "nombreEn": "Argentina",
         "codigo": "ar"
       },
       "foto": null,
@@ -551,10 +595,12 @@
       "id": "Q21642629",
       "nombre": "Bronson Reed",
       "descripcion": "luchador profesional australiano",
+      "descripcionEn": "Australian professional wrestler (1988-2026)",
       "nacimiento": "1988-08-25",
       "argentino": false,
       "pais": {
         "nombre": "Australia",
+        "nombreEn": "Australia",
         "codigo": "au"
       },
       "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Bronson%20Reed%202022.jpg?width=480",
@@ -619,6 +665,7 @@
       "argentino": false,
       "pais": {
         "nombre": "Estados Unidos",
+        "nombreEn": "United States",
         "codigo": "us"
       },
       "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/StrobeTalbott.jpg?width=480",
@@ -637,7 +684,8 @@
           "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQLVczRDFOWUhEd0FZWlEwXy15c2s5LUhDdFNTUUI0Vy1qS1NwX0h1XzkzTmVjeDl4ajZaRGtkWjdUUGIzRjhORVotODdNSzcxbjllT1pqclp1ZFJQVFJwbFN6WU9jaVU3TWFyaUI5SGRRMXFQNHNWeUNuaGp1RENOQy1acDdWc0ZNN1JzVlRWUDlBTDk2cmJGZTdpWnpBNHZnSm1LRVZvRF9TOFRTV0VoZEtHMGgzUmhRdWdqcjR3M0U0MXdMYzVCbTA2ZkJSclJFa0tjdUhjb9IB8gFBVV95cUxNTkJJdzJJRThDQzZRbHFfSmdWUk5JZ29sN0w2dEIzakVDanZoWjRRTzRlZGhqX2ZLZjJKcHN0YTd3Ry1xTGdrZElBb1NtV1lRTkJDYVpJNnNweWt5UnJNWUk3WEtFVHpBVDg5cjBsYi1wbHdfNFZYUHlWdnBPT2lNMkIzUnhKVVR4Z1NqZkQwODNfYm1KTmNoU1JpRXFOOERBLUxhSFdxRTRJRjYyaVIwUkc0bUNxcnFYajBsSVlKeHNxRzNsRXRWYXpXNUtHSWEyNjNhZUVQalFGWXNOcXRUQ3pZczhfMFU5eDRUTmxrcVc3UQ?oc=5",
           "fecha": "2026-11-26T20:04:00.000Z"
         }
-      ]
+      ],
+      "descripcionEn": "American foreign policy analyst"
     },
     {
       "id": "Q17562446",
@@ -647,6 +695,7 @@
       "argentino": false,
       "pais": {
         "nombre": "Islandia",
+        "nombreEn": "Iceland",
         "codigo": "is"
       },
       "foto": null,
@@ -689,7 +738,8 @@
           "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSHBiTnplbjJMODdzY3pPbFN0Y2ZTbURoNmpqN3NxQWF4dG1meUR0S1JFaFYtSzNXaW9zSHNUUUptYzBaY3VBLXVuejJZd1dLUmM1bXBJaDQ1RnpWSkhHRnE1UTRFZmZXcG9ubmxjNGhFRjV3LThwYjdqcThPYjY4TnNkNEpPc0FNbDYtRkhEYlBqOE41LV9CVTJUMVVjVm1NZ1JFWENVVVRBMWRCZUdTUDRnNVFjd2xFVmFPcWtfQmxYS29IcHVCV0RZaWhVSzFFVjN1WmItUVF3RVZxS2fSAd4BQVVfeXFMTUhwYk56ZW4yTDg3c2N6T2xTdGNmU21EaDZqajdzcUFheHRtZnlEdEtSRWhWLUszV2lvc0hzVFFKbWMwWmN1QS11bnoyWXdXS1JjNW1wSWg0NUZ6VkpIR0ZxNVE0RWZmV3Bvbm5sYzRoRUY1dy04cGI3anE4T2I2OE5zZDRKT3NBTWw2LUZIRGJQajhONS1fQlUyVDFVY1ZtTWdSRVhDVVVUQTFkQmVHU1A0ZzVRY3dsRVZhT3FrX0JsWEtvSHB1QldEWWloVUsxRVYzdVpiLVFRd0VWcUtn?oc=5",
           "fecha": "2026-11-27T13:09:24.000Z"
         }
-      ]
+      ],
+      "descripcionEn": "Icelandic footballer (1989-2026)"
     },
     {
       "id": "Q527834",
@@ -699,6 +749,7 @@
       "argentino": false,
       "pais": {
         "nombre": "Reino Unido",
+        "nombreEn": "United Kingdom",
         "codigo": "gb"
       },
       "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Andy%20Taylor%20-%20Duran%20Duran%201983.jpg?width=480",
@@ -723,7 +774,8 @@
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11NkgxcUVDd2h0U0hIb2NVRk84SnRWR0cxVGVyTV9yYU1MaVE2c0VObjJQdW9WeWJWQzYtWTA0bUM3ZFh3Y2pmZl9wT3p0N2VwWEZQMWpBUFppblFJME9sUGgtSXhlQ2xBWlE?oc=5",
           "fecha": "2026-11-26T17:11:53.000Z"
         }
-      ]
+      ],
+      "descripcionEn": "English guitarist, songwriter and record producer (1961–2026)"
     }
   ]
 }
