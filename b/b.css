@@ -109,13 +109,12 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .nota__acciones .compartir { text-decoration: underline; text-underline-offset: 3px; }
 .grilla > .mono { padding: 1.25rem 1.75rem; grid-column: 1 / -1; }
 
-/* Pie */
-.pie { display: grid; grid-template-columns: repeat(3, 1fr); text-transform: uppercase; letter-spacing: .06em; }
-.pie p { margin: 0; padding: .75rem 1rem; text-align: center; }
-.pie p + p { border-left: var(--filete); }
-.metodo { border-top: var(--filete); padding: .75rem 1rem; }
+/* Método y pie: dos filas iguales con filete arriba */
+.metodo, .pie { border-top: var(--filete); padding: .85rem 1rem; }
 .metodo summary { cursor: pointer; text-transform: uppercase; letter-spacing: .08em; font-weight: 700; }
 .metodo p { max-width: 75ch; }
+.pie { text-transform: uppercase; letter-spacing: .08em; font-weight: 700; }
+.pie p { margin: 0; }
 
 /* Tablet */
 @media (max-width: 900px) {
@@ -140,6 +139,4 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   .mas-hoy, .grilla { grid-template-columns: 1fr; }
   .grilla .nota, .mas-hoy .nota { border-right: 0 !important; }
   .cintillo { padding: 1rem 1.25rem; }
-  .pie { grid-template-columns: 1fr; }
-  .pie p + p { border-left: 0; border-top: var(--filete); }
 }
