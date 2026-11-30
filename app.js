@@ -1,7 +1,10 @@
 const TZ = 'America/Argentina/Buenos_Aires';
 const hoyISO = new Intl.DateTimeFormat('en-CA', { timeZone: TZ }).format(new Date());
-const fmtLargo = new Intl.DateTimeFormat('es-AR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
-const fmtCorto = new Intl.DateTimeFormat('es-AR', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+// Textos y formatos según el idioma elegido (ver i18n.js)
+const t = (k, v) => I18N.t(k, v);
+const fmtLargo = () => new Intl.DateTimeFormat(I18N.locale, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const fmtCorto = () => new Intl.DateTimeFormat(I18N.locale, { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+let datosActualizado = null;
 
 const $ = (s) => document.querySelector(s);
 const tpl = $('#tpl-ficha');
@@ -12,10 +15,15 @@ const aFecha = (iso) => new Date(`${iso}T12:00:00Z`);
 function fechaLegible(iso) {
   if (!iso) return '';
   if (iso.length === 4) return iso;
-  if (iso.length === 7) return new Intl.DateTimeFormat('es-AR', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(aFecha(`${iso}-01`));
-  return fmtCorto.format(aFecha(iso)).replace('.', '');
+  if (iso.length === 7) return new Intl.DateTimeFormat(I18N.locale, { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(aFecha(`${iso}-01`));
+  return fmtCorto().format(aFecha(iso)).replace('.', '');
 }
-const fechaNum = (iso) => (iso && iso.length === 10 ? iso.split('-').reverse().join('/') : fechaLegible(iso));
+// dd/mm/aaaa en español, mm/dd/yyyy en inglés
+const fechaNum = (iso) => {
+  if (!iso || iso.length !== 10) return fechaLegible(iso);
+  const [y, m, d] = iso.split('-');
+  return I18N.idioma === 'en' ? `${m}/${d}/${y}` : `${d}/${m}/${y}`;
+};
 const iniciales = (n) => n.split(/\s+/).filter(Boolean).slice(0, 2).map((p) => p[0]).join('').toUpperCase();
 
 function ficha(p) {
@@ -23,14 +31,14 @@ function ficha(p) {
   const img = n.querySelector('img');
   if (p.foto) {
     img.src = p.foto;
-    img.alt = `Retrato de ${p.nombre}`;
+    img.alt = t('retrato', { n: p.nombre });
     img.onerror = () => img.replaceWith(Object.assign(document.createElement('span'), { className: 'iniciales', textContent: iniciales(p.nombre) }));
   } else {
     img.replaceWith(Object.assign(document.createElement('span'), { className: 'iniciales', textContent: iniciales(p.nombre), ariaHidden: 'true' }));
   }
   const pais = n.querySelector('.pais');
   if (p.pais?.nombre) {
-    pais.querySelector('span').textContent = p.pais.nombre;
+    pais.querySelector('span').textContent = I18N.pais(p);
     const bandera = pais.querySelector('img');
     if (p.pais.codigo) {
       bandera.src = `https://flagcdn.com/w40/${p.pais.codigo}.png`;
@@ -39,7 +47,7 @@ function ficha(p) {
   } else pais.remove();
   n.querySelector('.nombre').textContent = p.nombre;
   const d = n.querySelector('.descripcion');
-  p.descripcion ? (d.textContent = p.descripcion) : d.remove();
+  I18N.descripcion(p) ? (d.textContent = I18N.descripcion(p)) : d.remove();
   const vida = [p.nacimiento ? fechaLegible(p.nacimiento) : '¿?', fechaLegible(p.muerte)].join(' – ');
   const dato = (simbolo, etiqueta, texto) => {
     const s = document.createElement('span');
@@ -48,13 +56,13 @@ function ficha(p) {
     return s;
   };
   const v = n.querySelector('.vida');
-  if (p.nacimiento) v.append(dato('★', 'Nació el ', fechaNum(p.nacimiento)));
-  v.append(dato('†', 'Murió el ', fechaNum(p.muerte)));
+  if (p.nacimiento) v.append(dato('★', t('nacio'), fechaNum(p.nacimiento)));
+  v.append(dato('†', t('murio'), fechaNum(p.muerte)));
   const e = n.querySelector('.edad');
-  p.edad != null ? (e.textContent = `${p.edad} años`) : e.remove();
+  p.edad != null ? (e.textContent = t('anios', { n: p.edad })) : e.remove();
   const aviso = n.querySelector('.aviso');
   aviso.hidden = p.confirmado;
-  if (p.fuenteDatos === 'prensa') aviso.textContent = 'Según la prensa';
+  aviso.textContent = p.fuenteDatos === 'prensa' ? t('segunPrensa') : t('sinConfirmar');
 
   const ul = n.querySelector('.fuentes');
   const unicas = p.fuentes.filter((f, i, xs) => xs.findIndex((g) => g.medio === f.medio && g.titulo === f.titulo) === i);
@@ -67,12 +75,15 @@ function ficha(p) {
   }
   const wiki = n.querySelector('.wiki');
   p.wikipedia ? (wiki.href = p.wikipedia) : wiki.remove();
+  // El contenido de los <template> no lo traduce i18n.js: se pone acá
+  n.querySelector('.compartir').textContent = t('compartir');
   n.querySelector('.compartir').addEventListener('click', async (e) => {
-    const texto = `${p.nombre} (${vida})${p.descripcion ? ` — ${p.descripcion}` : ''}`;
+    const desc = I18N.descripcion(p);
+    const texto = `${p.nombre} (${vida})${desc ? ` — ${desc}` : ''}`;
     const url = location.origin + location.pathname;
     try {
-      if (navigator.share) await navigator.share({ title: '¿Quién se murió hoy?', text: texto, url });
-      else { await navigator.clipboard.writeText(`${texto}\n${url}`); e.target.textContent = 'Copiado'; setTimeout(() => (e.target.textContent = 'Compartir'), 2000); }
+      if (navigator.share) await navigator.share({ title: t('titulo'), text: texto, url });
+      else { await navigator.clipboard.writeText(`${texto}\n${url}`); e.target.textContent = t('copiado'); setTimeout(() => (e.target.textContent = t('compartir')), 2000); }
     } catch {}
   });
   return n;
@@ -84,7 +95,7 @@ function render() {
   const antes = lista.filter((p) => p.muerte < hoyISO);
 
   const cHoy = $('#hoy');
-  cHoy.replaceChildren(...(hoy.length ? hoy.map(ficha) : [Object.assign(document.createElement('p'), { className: 'estado', textContent: 'Por ahora no hay fallecimientos registrados hoy.' })]));
+  cHoy.replaceChildren(...(hoy.length ? hoy.map(ficha) : [Object.assign(document.createElement('p'), { className: 'estado', textContent: t('vacioHoy') })]));
 
   const cAntes = $('#anteriores');
   cAntes.replaceChildren();
@@ -93,7 +104,7 @@ function render() {
     g.append(...antes.map(ficha));
     cAntes.append(g);
   }
-  if (!antes.length) cAntes.append(Object.assign(document.createElement('p'), { className: 'estado', textContent: 'Sin registros de días anteriores.' }));
+  if (!antes.length) cAntes.append(Object.assign(document.createElement('p'), { className: 'estado', textContent: t('vacioAntes') }));
 
   document.querySelectorAll('.filtro button').forEach((b) => b.setAttribute('aria-checked', String(b.dataset.filtro === filtro)));
 }
@@ -106,7 +117,16 @@ document.querySelector('.filtro').addEventListener('click', (e) => {
   render();
 });
 
-$('#fecha-hoy').textContent = fmtLargo.format(aFecha(hoyISO));
+function pintarTextos() {
+  $('#fecha-hoy').textContent = fmtLargo().format(aFecha(hoyISO));
+  if (datosActualizado) {
+    const hora = new Intl.DateTimeFormat(I18N.locale, { dateStyle: 'long', timeStyle: 'short', timeZone: TZ }).format(new Date(datosActualizado));
+    $('#actualizado').textContent = t('actualizado', { t: hora });
+  }
+}
+pintarTextos();
+// Al cambiar de idioma se vuelve a dibujar todo lo que arma el JS
+document.addEventListener('idioma', () => { pintarTextos(); pintarAvisos(); if (personas.length) render(); });
 
 // ---------- Avisos del navegador (con la pestaña abierta) ----------
 // La página vuelve a leer los datos cada 5 minutos; si aparece alguien nuevo, avisa.
@@ -126,12 +146,10 @@ function pintarAvisos() {
   btnAvisos.hidden = false;
   const bloqueado = Notification.permission === 'denied';
   btnAvisos.setAttribute('aria-pressed', String(avisosActivos));
-  btnAvisos.querySelector('span').textContent = avisosActivos ? 'Avisos activados' : 'Avisarme';
+  btnAvisos.querySelector('span').textContent = avisosActivos ? t('avisosActivados') : t('avisarme');
   btnAvisos.disabled = bloqueado;
   notaAvisos.hidden = !(bloqueado || avisosActivos);
-  notaAvisos.textContent = bloqueado
-    ? 'Los avisos están bloqueados en tu navegador.'
-    : 'Te avisamos mientras tengas esta pestaña abierta.';
+  notaAvisos.textContent = bloqueado ? t('avisosNotaBloqueados') : t('avisosNotaActivos');
 }
 
 btnAvisos.addEventListener('click', async () => {
@@ -143,9 +161,9 @@ btnAvisos.addEventListener('click', async () => {
 });
 
 function avisar(p) {
-  const titulo = `Murió ${p.nombre}`;
+  const titulo = t('notifTitulo', { n: p.nombre });
   const opciones = {
-    body: [p.descripcion, p.edad != null ? `${p.edad} años` : ''].filter(Boolean).join(' · '),
+    body: [I18N.descripcion(p), p.edad != null ? t('anios', { n: p.edad }) : ''].filter(Boolean).join(' · '),
     icon: 'apple-touch-icon.png',
     tag: p.id,
     data: { url: location.href },
@@ -173,15 +191,13 @@ function cargar() {
     .catch(() => fetch(`data/muertes.json?v=${Date.now()}`).then((r) => r.json()))
     .then((d) => {
       personas = d.personas || [];
-    if (d.actualizado) {
-      const t = new Intl.DateTimeFormat('es-AR', { dateStyle: 'long', timeStyle: 'short', timeZone: TZ }).format(new Date(d.actualizado));
-      $('#actualizado').textContent = `Última actualización: ${t} (hora argentina).`;
-    }
+      datosActualizado = d.actualizado;
+      pintarTextos();
       render();
       revisarNuevos();
     });
 }
 
 pintarAvisos();
-cargar().catch(() => { $('#hoy').innerHTML = '<p class="estado">No se pudieron cargar los datos. Probá recargar la página.</p>'; });
+cargar().catch(() => { $('#hoy').replaceChildren(Object.assign(document.createElement('p'), { className: 'estado', textContent: t('errorCarga') })); });
 setInterval(() => cargar().catch(() => {}), CADA);

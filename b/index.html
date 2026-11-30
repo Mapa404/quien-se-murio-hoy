@@ -6,6 +6,7 @@
   <title>¿Quién se murió hoy? · Edición diario (versión B)</title>
   <meta name="description" content="Las figuras públicas que fallecieron hoy, según los diarios argentinos. Se actualiza cada media hora.">
   <meta name="robots" content="noindex">
+  <meta name="i18n-titulo" content="tituloPaginaB">
   <link rel="canonical" href="https://quien-se-murio-hoy.vercel.app/">
   <meta name="theme-color" content="#efece4">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -23,7 +24,7 @@
   <link rel="stylesheet" href="/b/b.css">
 </head>
 <body>
-  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <a class="saltar" href="#contenido" data-i18n="saltar">Saltar al contenido</a>
 
   <div class="hoja">
     <!-- Cabecera tipo diario -->
@@ -33,35 +34,38 @@
       </div>
       <div class="masthead__centro">
         <p class="mono mono--chico" id="fecha-hoy">Hoy</p>
-        <h1 class="titular-diario">¿Quién se murió hoy?</h1>
-        <p class="mono mono--fuerte">Obituarios · según los diarios argentinos</p>
+        <h1 class="titular-diario" data-i18n="titulo">¿Quién se murió hoy?</h1>
+        <p class="mono mono--fuerte" data-i18n="obituarios">Obituarios · según los diarios argentinos</p>
       </div>
       <div class="masthead__lado mono mono--chico">
-        <p>Edición<br><b id="edicion">Argentina</b></p>
-        <p>Actualizado<br><b id="hora-actualizado">—</b></p>
+        <p><span data-i18n="edicion">Edición</span><br><b id="edicion">Argentina</b></p>
+        <p><span data-i18n="actualizadoCorto">Actualizado</span><br><b id="hora-actualizado">—</b></p>
+        <p class="idioma" role="group" aria-label="Idioma" data-i18n-aria="idioma">
+          <button type="button" data-idioma="es" aria-pressed="true" lang="es">ES</button><span aria-hidden="true">/</span><button type="button" data-idioma="en" aria-pressed="false" lang="en">EN</button>
+        </p>
       </div>
     </header>
 
-    <nav class="barra" aria-label="Secciones y filtros">
-      <a class="barra__item" href="#hoy-titulo">Hoy</a>
-      <a class="barra__item" href="#antes-titulo">Días anteriores</a>
-      <div class="barra__item barra__filtro" role="radiogroup" aria-label="Qué personas mostrar">
-        <button type="button" role="radio" aria-checked="true" data-filtro="ar">Argentina</button>
+    <nav class="barra" aria-label="Secciones y filtros" data-i18n-aria="seccionesAria">
+      <a class="barra__item" href="#hoy-titulo" data-i18n="hoy">Hoy</a>
+      <a class="barra__item" href="#antes-titulo" data-i18n="diasAnteriores">Días anteriores</a>
+      <div class="barra__item barra__filtro" role="radiogroup" aria-label="Qué personas mostrar" data-i18n-aria="filtroAria">
+        <button type="button" role="radio" aria-checked="true" data-filtro="ar" data-i18n="argentina">Argentina</button>
         <span aria-hidden="true">/</span>
-        <button type="button" role="radio" aria-checked="false" data-filtro="todos">Mundo</button>
+        <button type="button" role="radio" aria-checked="false" data-filtro="todos" data-i18n="mundo">Mundo</button>
       </div>
       <button type="button" class="barra__item barra__avisos" id="avisos" hidden aria-pressed="false">Avisarme</button>
     </nav>
 
     <main id="contenido">
-      <h2 class="sr" id="hoy-titulo">Hoy</h2>
+      <h2 class="sr" id="hoy-titulo" data-i18n="hoy">Hoy</h2>
       <!-- Nota principal + recuadro lateral -->
       <section class="portada" aria-labelledby="hoy-titulo">
         <article class="principal" id="principal"></article>
         <aside class="recuadro">
           <div class="recuadro__borde">
-            <h3 class="titulo-seccion">Esta semana</h3>
-            <p class="mono mono--chico">Fallecimientos registrados</p>
+            <h3 class="titulo-seccion" data-i18n="estaSemana">Esta semana</h3>
+            <p class="mono mono--chico" data-i18n="fallecimientosRegistrados">Fallecimientos registrados</p>
             <p class="cifra" id="cifra-semana">—</p>
             <dl class="mono mono--chico datos" id="datos-semana"></dl>
             <p class="mono mono--chico nota-avisos" id="avisos-nota" hidden></p>
@@ -69,23 +73,24 @@
         </aside>
       </section>
 
-      <section class="mas-hoy" id="mas-hoy" aria-label="Otros fallecimientos de hoy" hidden></section>
+      <section class="mas-hoy" id="mas-hoy" aria-label="Otros fallecimientos de hoy" data-i18n-aria="otrosHoy" hidden></section>
 
       <section aria-labelledby="antes-titulo">
         <div class="cintillo">
-          <h2 class="titulo-seccion" id="antes-titulo">Días anteriores</h2>
-          <p class="mono mono--chico">Los últimos días, del más reciente al más antiguo</p>
+          <h2 class="titulo-seccion" id="antes-titulo" data-i18n="diasAnteriores">Días anteriores</h2>
+          <p class="mono mono--chico" data-i18n="losUltimosDias">Los últimos días, del más reciente al más antiguo</p>
         </div>
         <div class="grilla" id="anteriores"></div>
       </section>
     </main>
 
     <details class="metodo mono mono--chico">
-      <summary>¿Cómo se arma esta lista?</summary>
-      <p>Un proceso automático lee cada media hora los titulares de Infobae, Clarín, La Nación, Perfil, Ámbito, TN y Google News. Cuando un titular informa un fallecimiento, se busca a la persona en Wikipedia, de donde salen la fecha de nacimiento, el país y la foto (con licencia libre de Wikimedia Commons). Si no tiene artículo, se publica solo cuando al menos dos medios informan la muerte y dicen a qué se dedicaba.</p>
+      <summary data-i18n="comoSeArma">¿Cómo se arma esta lista?</summary>
+      <p data-i18n="metodo"></p>
+      <p data-i18n-html="metodo2"></p>
     </details>
     <footer class="pie mono mono--chico">
-      <p>Un proyecto de <a href="https://mapabianchi.online">Mapa Bianchi</a> + Sama + Rebeca 🦮</p>
+      <p data-i18n-html="credito">Un proyecto de <a href="https://mapabianchi.online">Mapa Bianchi</a> + Sama + Rebeca 🦮</p>
       <p><a href="https://www.youtube.com/watch?v=OWcwAoEO7Rs" target="_blank" rel="noopener">Extra, extra: todo apesta</a></p>
     </footer>
   </div>
@@ -101,11 +106,12 @@
       <ul class="mono mono--chico nota__fuentes"></ul>
       <p class="mono mono--chico nota__acciones">
         <a class="wiki" target="_blank" rel="noopener">Wikipedia →</a>
-        <button type="button" class="compartir">Compartir</button>
+        <button type="button" class="compartir" data-i18n="compartir">Compartir</button>
       </p>
     </article>
   </template>
 
+  <script src="/i18n.js" defer></script>
   <script src="/b/b.js" defer></script>
 </body>
 </html>

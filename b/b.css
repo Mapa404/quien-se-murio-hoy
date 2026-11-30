@@ -39,6 +39,9 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 }
 .masthead__lado { border-left: var(--filete); display: flex; flex-direction: column; justify-content: center; gap: .6rem; text-transform: uppercase; text-align: center; }
 .masthead__lado p { margin: 0; }
+.idioma { display: flex; justify-content: center; align-items: center; gap: .35rem; }
+.idioma button { font: 700 .72rem/1 var(--mono); letter-spacing: .1em; color: var(--gris); padding: .35rem .2rem; min-height: 28px; }
+.idioma button[aria-pressed="true"] { color: var(--tinta); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
 
 /* Barra de secciones */
 .barra { display: grid; grid-template-columns: repeat(4, 1fr); border-bottom: var(--filete); }

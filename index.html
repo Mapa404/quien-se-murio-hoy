@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Quién se murió hoy? · Fallecimientos de figuras públicas en Argentina</title>
   <meta name="description" content="Las figuras públicas argentinas que fallecieron hoy, con foto, fecha de nacimiento y las notas de los diarios que lo informaron. Se actualiza cada media hora.">
+  <meta name="i18n-titulo" content="tituloPagina">
   <meta name="theme-color" content="#f4f1ea">
   <link rel="canonical" href="https://quien-se-murio-hoy.vercel.app/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -34,17 +35,23 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <a class="saltar" href="#contenido" data-i18n="saltar">Saltar al contenido</a>
 
   <header class="cabecera">
     <div class="contenedor">
-      <p class="fecha" id="fecha-hoy">Hoy</p>
-      <h1>¿Quién se murió hoy?</h1>
-      <p class="bajada">Figuras públicas que fallecieron, según los diarios argentinos. Se actualiza cada media hora.</p>
+      <div class="arriba">
+        <p class="fecha" id="fecha-hoy">Hoy</p>
+        <div class="idioma" role="group" aria-label="Idioma" data-i18n-aria="idioma">
+          <button type="button" data-idioma="es" aria-pressed="true" lang="es">ES</button>
+          <button type="button" data-idioma="en" aria-pressed="false" lang="en">EN</button>
+        </div>
+      </div>
+      <h1 data-i18n="titulo">¿Quién se murió hoy?</h1>
+      <p class="bajada" data-i18n="bajada">Figuras públicas que fallecieron, según los diarios argentinos. Se actualiza cada media hora.</p>
 
-      <div class="filtro" role="radiogroup" aria-label="Qué personas mostrar">
-        <button type="button" role="radio" aria-checked="true" data-filtro="ar">Argentina</button>
-        <button type="button" role="radio" aria-checked="false" data-filtro="todos">Todo el mundo</button>
+      <div class="filtro" role="radiogroup" aria-label="Qué personas mostrar" data-i18n-aria="filtroAria">
+        <button type="button" role="radio" aria-checked="true" data-filtro="ar" data-i18n="argentina">Argentina</button>
+        <button type="button" role="radio" aria-checked="false" data-filtro="todos" data-i18n="todoElMundo">Todo el mundo</button>
       </div>
 
       <div class="acciones-cabecera">
@@ -59,14 +66,14 @@
 
   <main id="contenido" class="contenedor">
     <section aria-labelledby="t-hoy">
-      <h2 id="t-hoy" class="seccion">Hoy</h2>
+      <h2 id="t-hoy" class="seccion" data-i18n="hoy">Hoy</h2>
       <div id="hoy" class="grilla" aria-live="polite">
         <p class="estado">Cargando…</p>
       </div>
     </section>
 
     <section aria-labelledby="t-antes">
-      <h2 id="t-antes" class="seccion">Días anteriores</h2>
+      <h2 id="t-antes" class="seccion" data-i18n="diasAnteriores">Días anteriores</h2>
       <div id="anteriores"></div>
     </section>
   </main>
@@ -75,11 +82,11 @@
     <div class="contenedor">
       <p id="actualizado"></p>
       <details>
-        <summary>¿Cómo se arma esta lista?</summary>
-        <p>Un proceso automático lee cada media hora los titulares de Infobae, Clarín, La Nación, Página/12, Perfil, Ámbito, TN y Google News. Cuando un titular informa un fallecimiento, se busca a la persona en Wikipedia, de donde salen la fecha de nacimiento, el país y la foto (con licencia libre de Wikimedia Commons). Si no tiene artículo, se publica solo cuando al menos dos medios informan la muerte y dicen a qué se dedicaba, para mostrar únicamente figuras públicas.</p>
-        <p>Las fichas marcadas como <em>sin confirmar</em> todavía no tienen la fecha de muerte cargada en Wikipedia, y las marcadas <em>según la prensa</em> no tienen artículo; en ambos casos la fecha es la de la primera nota. Si ves un error, avisanos.</p>
+        <summary data-i18n="comoSeArma">¿Cómo se arma esta lista?</summary>
+        <p data-i18n="metodo"></p>
+        <p data-i18n-html="metodo2"></p>
       </details>
-      <p class="credito">Un proyecto de <a href="https://mapabianchi.online">Mapa Bianchi</a> + Sama + Rebeca 🦮</p>
+      <p class="credito" data-i18n-html="credito">Un proyecto de <a href="https://mapabianchi.online">Mapa Bianchi</a> + Sama + Rebeca 🦮</p>
     </div>
   </footer>
 
@@ -92,16 +99,17 @@
         <p class="descripcion"></p>
         <p class="vida"></p>
         <p class="edad"></p>
-        <p class="aviso" hidden>Sin confirmar en Wikipedia</p>
+        <p class="aviso" hidden data-i18n="sinConfirmar">Sin confirmar en Wikipedia</p>
         <ul class="fuentes"></ul>
         <div class="acciones">
           <a class="wiki" target="_blank" rel="noopener">Wikipedia</a>
-          <button type="button" class="compartir">Compartir</button>
+          <button type="button" class="compartir" data-i18n="compartir">Compartir</button>
         </div>
       </div>
     </article>
   </template>
 
+  <script src="i18n.js" defer></script>
   <script src="app.js" defer></script>
 </body>
 </html>

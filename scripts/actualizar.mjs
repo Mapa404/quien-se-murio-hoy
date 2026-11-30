@@ -188,14 +188,16 @@ async function paisDe(claims) {
   })}`);
   const e = w.entities?.[qid];
   const codigo = e?.claims?.P297?.[0]?.mainsnak?.datavalue?.value?.toLowerCase() || null;
-  return { nombre: e?.labels?.es?.value || e?.labels?.en?.value || '', codigo };
+  return { nombre: e?.labels?.es?.value || e?.labels?.en?.value || '', nombreEn: e?.labels?.en?.value || e?.labels?.es?.value || '', codigo };
 }
 
-async function paisDePersona(qid) {
+// Completa país y descripción en inglés de fichas guardadas antes de que existieran esos datos
+async function completarDatos(qid) {
   const w = await getJSON(`https://www.wikidata.org/w/api.php?${new URLSearchParams({
-    action: 'wbgetentities', ids: qid, props: 'claims', format: 'json', origin: '*',
+    action: 'wbgetentities', ids: qid, props: 'claims|descriptions', languages: 'es|en', format: 'json', origin: '*',
   })}`);
-  return paisDe(w.entities?.[qid]?.claims);
+  const e = w.entities?.[qid];
+  return { pais: await paisDe(e?.claims), descripcionEn: e?.descriptions?.en?.value || '' };
 }
 
 export async function buscarPersona(nombre) {
@@ -229,6 +231,7 @@ export async function buscarPersona(nombre) {
       id: qid,
       nombre: e.labels?.es?.value || e.labels?.en?.value || p.title,
       descripcion: e.descriptions?.es?.value || e.descriptions?.en?.value || '',
+      descripcionEn: e.descriptions?.en?.value || '',
       nacimiento: valorFecha(e.claims, 'P569'),
       muerteWikidata: valorFecha(e.claims, 'P570'),
       argentino: idsDe(e.claims, 'P27').includes('Q414'),
@@ -347,7 +350,7 @@ async function main() {
       descripcion: titular.descripcion,
       nacimiento: null,
       argentino,
-      pais: argentino ? { nombre: 'Argentina', codigo: 'ar' } : null,
+      pais: argentino ? { nombre: 'Argentina', nombreEn: 'Argentina', codigo: 'ar' } : null,
       foto: null,
       wikipedia: null,
       muerte: muerteNoticia,
@@ -361,10 +364,14 @@ async function main() {
     console.log(`  ✓ ${nombre} (según la prensa, ${cantMedios} medio/s${cantMedios >= 2 ? '' : ', en espera'})`);
   }
 
-  // 4. completar el país de las fichas guardadas antes de que existiera ese dato
+  // 4. completar país y textos en inglés de las fichas guardadas antes de que existieran esos datos
   for (const p of porId.values()) {
-    if (p.pais === undefined && !String(p.id).startsWith('prensa:')) {
-      try { p.pais = await paisDePersona(p.id); } catch { /* se reintenta en la próxima corrida */ }
+    if (String(p.id).startsWith('prensa:')) {
+      if (p.pais && !p.pais.nombreEn) p.pais.nombreEn = 'Argentina';
+      continue;
+    }
+    if (p.pais === undefined || p.descripcionEn === undefined || (p.pais && p.pais.nombreEn === undefined)) {
+      try { Object.assign(p, await completarDatos(p.id)); } catch { /* se reintenta en la próxima corrida */ }
     }
   }
 
