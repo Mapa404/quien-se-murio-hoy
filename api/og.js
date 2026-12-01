@@ -3,6 +3,8 @@
 // /api/og?id=<id>&lang=es|en
 import { ImageResponse } from '@vercel/og';
 import { readFileSync } from 'node:fs';
+import jpeg from 'jpeg-js';
+import { PNG } from 'pngjs';
 import { buscarPersona, fechaNum, descripcion, pais } from './comun.js';
 
 const fuente = (f) => readFileSync(new URL(`./fuentes/${f}`, import.meta.url));
@@ -25,6 +27,36 @@ const cinta = (tam) => ({
   },
 });
 
+// Foto en blanco y negro (como en la web): se descarga, se pasa a grises y se vuelve a codificar como JPEG
+async function fotoEnGrises(url) {
+  try {
+    const r = await fetch(url, { headers: { 'User-Agent': 'QuienSeMurioHoy/1.0 (https://quien-se-murio-hoy.vercel.app)' } });
+    if (!r.ok) return url;
+    const buf = Buffer.from(await r.arrayBuffer());
+    const esPng = buf[0] === 0x89 && buf[1] === 0x50;
+    const img = esPng ? PNG.sync.read(buf) : jpeg.decode(buf, { useTArray: true, maxMemoryUsageInMB: 256 });
+    const d = img.data;
+    for (let i = 0; i < d.length; i += 4) {
+      // Luminancia con un poco más de contraste, como el filtro de la web
+      const y = 0.299 * d[i] + 0.587 * d[i + 1] + 0.114 * d[i + 2];
+      const c = Math.max(0, Math.min(255, (y - 128) * 1.2 + 128));
+      // Sobre fondo papel si la imagen tenía transparencia
+      const a = d[i + 3] / 255;
+      const v = Math.round(c * a + 236 * (1 - a));
+      d[i] = d[i + 1] = d[i + 2] = v; d[i + 3] = 255;
+    }
+    const salida = jpeg.encode({ data: d, width: img.width, height: img.height }, 85).data;
+    return `data:image/jpeg;base64,${Buffer.from(salida).toString('base64')}`;
+  } catch {
+    return url;
+  }
+}
+
+const estrella = (tam) => ({
+  type: 'img',
+  props: { width: tam, height: tam, style: { marginRight: 10 }, src: `data:image/svg+xml;utf8,${encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="#141412" d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7-6.2-3.8-6.2 3.8 1.6-7L2 9.5l7.1-.6z"/></svg>')}` },
+});
+
 export async function GET(request) {
   const url = new URL(request.url);
   const en = url.searchParams.get('lang') === 'en';
@@ -45,18 +77,21 @@ export async function GET(request) {
     cuerpo = h('div', { flex: 1, alignItems: 'center', justifyContent: 'center', fontFamily: 'Old Standard', fontSize: 72, textAlign: 'center', padding: 40 },
       en ? 'Public figures who died today' : 'Figuras públicas que murieron hoy');
   } else {
-    const fechas = [p.nacimiento ? `★ ${fechaNum(p.nacimiento, en)}` : '', `† ${fechaNum(p.muerte, en)}`].filter(Boolean).join('   ');
+    const foto = p.foto ? await fotoEnGrises(p.foto) : null;
     const edad = p.edad != null ? (en ? ` · Age ${p.edad}` : ` · ${p.edad} años`) : '';
     const nombre = p.nombre.toUpperCase();
     const tam = nombre.length > 22 ? 64 : nombre.length > 16 ? 78 : 92;
     cuerpo = h('div', { flex: 1, alignItems: 'center', gap: 44, padding: '30px 48px' },
-      p.foto ? h('div', { width: 290, height: 362, border: `3px solid ${TINTA}`, overflow: 'hidden', flexShrink: 0, backgroundColor: '#dcd8cd' },
-        { type: 'img', props: { src: p.foto, width: 290, height: 362, style: { objectFit: 'cover' } } }) : null,
+      foto ? h('div', { width: 296, height: 368, border: `3px solid ${TINTA}`, overflow: 'hidden', flexShrink: 0, backgroundColor: '#dcd8cd' },
+        { type: 'img', props: { src: foto, width: 290, height: 362, style: { objectFit: 'cover' } } }) : null,
       h('div', { flexDirection: 'column', flex: 1, gap: 14 },
         pais(p, en) ? h('div', { fontFamily: 'Space Mono', fontSize: 22, color: GRIS, letterSpacing: 3 }, pais(p, en).toUpperCase()) : null,
         h('div', { fontFamily: 'Old Standard', fontSize: tam, lineHeight: 1, color: TINTA }, nombre),
         descripcion(p, en) ? h('div', { fontFamily: 'Space Mono', fontSize: 24, color: GRIS, letterSpacing: 1 }, descripcion(p, en).toUpperCase().slice(0, 110)) : null,
-        h('div', { fontFamily: 'Space Mono', fontWeight: 700, fontSize: 30, marginTop: 10 }, fechas + edad),
+        h('div', { fontFamily: 'Space Mono', fontWeight: 700, fontSize: 30, marginTop: 10, alignItems: 'center' },
+          p.nacimiento ? estrella(26) : null,
+          p.nacimiento ? `${fechaNum(p.nacimiento, en)}   ` : '',
+          `† ${fechaNum(p.muerte, en)}${edad}`),
       ),
     );
   }
