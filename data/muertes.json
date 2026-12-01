@@ -1,6 +1,78 @@
 {
-  "actualizado": "2026-12-01T23:12:03.427Z",
+  "actualizado": "2026-12-01T23:40:25.437Z",
   "personas": [
+    {
+      "id": "Q47213",
+      "nombre": "Warren Buffett",
+      "descripcion": "inversor y empresario estadounidense",
+      "descripcionEn": "American investor, entrepreneur and businessman",
+      "nacimiento": "1930-08-30",
+      "argentino": false,
+      "pais": {
+        "nombre": "Estados Unidos",
+        "nombreEn": "United States",
+        "codigo": "us"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Warren%20Buffett%20KU%20Visit.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Warren_Buffett_KU_Visit.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Warren_Buffett",
+      "muerte": "2026-12-01",
+      "edad": 96,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-01T23:40:25.437Z",
+      "fuentes": [
+        {
+          "titulo": "A los 96 años murió Warren Buffett, el multimillonario inversor conocido como el “Oráculo de Omaha”",
+          "medio": "La Voz del Interior",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdFVyWFBxcXFpOVpEZzBmR2QxOEV1SmxlcjNUME9saFZPMUIwbTlGdUxSRThfdkhNXzl1UDV2SVg4Sl9HalduMFpQbEYza21GYlVCX015eWpxQ3BGTmVEQXZlTHJXeE4zRXgteUw5TS10OUJoaGlyNHhxUmVRX3paVkxPalpCLTJVOS1laWRmcTlpckduS2VPVFpRRUhCWHJya3FsdHM2RnVNbWdFdFVnLVdDZkdqTkpjbkhqR3JGUmNZR3c?oc=5",
+          "fecha": "2026-12-01T23:23:33.000Z"
+        },
+        {
+          "titulo": "Murió a los 96 años Warren Buffett, el legendario gurú de las inversiones que creó un imperio financiero",
+          "medio": "La Nación",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS1Z1aDhDbGdiMFNlbGkwUlRoeUdHNzJUQTRYTmRqMXhDYTBCa3I1d05Od1Z5Mm5QaWd4MVhHSHVicGUzdGhyY0pDSkt2VFFqc0xjWHNLOEJjd013aHpuTEdzcmVtZUphdDBTRGkxQmVLUWw4TzllV0MwOXU1TDFoUWN2b2lxbzBTMUEySTdjWklZZWJ0cHA4bnRqLUVWcW5wcW93NGpuX18tb1B3SEJockNLbF9YY0xudjJLTUZR?oc=5",
+          "fecha": "2026-12-01T23:29:00.000Z"
+        },
+        {
+          "titulo": "Murió el empresario Warren Buffett, uno de los hombres más ricos del mundo",
+          "medio": "TN",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQnBkTzhVVUkyU0NpN3Y0b1lReVBoYXppMEFQSkNkeHlYNG9JdTExdnZZV2Zmb29OckYzNEhzdzc4RUZSbVhidVBXZWZFNjBZeU9zU0Y3S0pudTRzTUw0LWVNbEhTQW9sdTVNTUV0RXJpR19Ca0loM0VsTEkxSVpaQjZXREItMFJBazNKU0xCVnJQZ9IBpgFBVV95cUxOTVVrUWw4RU5fV1lBcDRWREhOTnkwdldPazNmc1R2WHJVMTNwT2pCRENhMEJ2Ykp5cEpDSFhWOTBLZGgwbnZoTURVRU92NWQ0d1BRT2JXRWxyVzhIOGNUY2NjM0V1ampXQnhpY0dtaGRtTFZLLV80NVQ1SER0elF5dk5NVG9fZWdNRm5GUkpYakhSelhHTjZYa1d5VnM4ekRLemZQZ1p3?oc=5",
+          "fecha": "2026-12-01T23:29:07.000Z"
+        },
+        {
+          "titulo": "Murió el legendario inversor Warren Buffett, el “Oráculo de Omaha”: compró sus primeras acciones a los 11 años y creó un imperio de más de US$ 1 billón",
+          "medio": "Canal26",
+          "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNcmQ0Z0FTOElCTVlxcl83ZXpEa3FKZXZkTzVWdHVzU3cxUHktWG9Tc2R0djFCWlpFX0hmdVBncGNiUk5YX3RrUm80NGFIN3J2VFhzVXV6dGZxNXZvNEw4SThjaUVjUjRyN0UxZTZCSGlFX2hkUnZnb3p6THNZT0wzTExuOXJuaUV4MUl2VGlqcHdELUl5VzRvVkRGcV9qRW1zdnNHbEpZNDl6TFpMaUN4RWlQc0wzek9fUkVFVDAzZC1UUzJ1V0ZsdXllcTJHWFlMaFJEazVUemRtaVB2ZHU5anA2LVpoLVdLR0JjVENra0xlcDlJWVJrUmNzemNQejY4NUR6ZDdJa1ROT0cxTkd5NkpjQnVNREQ0ZkdaMVBzMGZPWm5F?oc=5",
+          "fecha": "2026-12-01T23:28:50.000Z"
+        },
+        {
+          "titulo": "Murió Warren Buffett, uno de los inversores más exitosos de la historia",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMEJyeW13WEVuSXQ5SC1MQzJOYm8zUEpTWlB6dHFBY24zc1V5MVZKRV9valJvNWlFa0JhanBlWDRHSEtwWE81bVpnLUZMbWVXQWdIQkwyOHBkV3E3MjlrelVzSVZIWEFTeFJZSXZDN0J2STlCeTZ4ZEVycTY5dmlTRDVoWnNJSVBrQXE4VDJubDlIbGtMS2pDMVpKVlQxalNzNUpYWC03SWUtaTNNTE5jOEdDOFQxSWxoZXUwazZR0gHYAUFVX3lxTE1JTVdPa0FQc2szcktQc1FFWmk1R2E4LThPU1lEcnVER3hYeUI1dTljX2d1dldkbzQ5YzVnZEczamNBa185ZVBJb2hrSzNYZS05QTc3NERoSXhlMUROY3dkOHBBbTIwTm9GNkRjSHJaMjVKeU1RRHMzc2t2NklMc2VnQ2Z5djJEVDdzWExha2ktWlh5aGJCM1ZLODNQZXhRczllVVRaQVd0RldxSFhNOHRLN3A2dUpUNmFicVYwSlJ2bjE5cnJMYmFKZmtTeGlRNWszRnVZb1g5MA?oc=5",
+          "fecha": "2026-12-01T23:14:00.000Z"
+        },
+        {
+          "titulo": "Murió Warren Buffett a los 96 años, uno de los mayores inversores de la historia",
+          "medio": "www.noticiero9.com.ar",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUVNPR0I0dHhYMnE1eXBaQklacGJ6UzJZVUttaWk2MkdlUWR1T3c5ZVQ1eHpDRVktazFiSUFydVNfUnVWUkVSNmxuaVd0dFZlWHhUQ3VUY1ZRZEVNS2Y1aHhYTzB4ZEFOMXc1V3Rnbml0UXluSHJxUzUzUmxsZFVYcGh1ZGdmS2tBQ0xhY19NVmVTT3RHaTN4a1N5elhrZFhFOWFNUWh0cC03TW1RN090bTFsMHdNdw?oc=5",
+          "fecha": "2026-12-01T23:32:31.000Z"
+        },
+        {
+          "titulo": "Murió Warren Buffett, el millonario estadounidense considerado uno de los inversores más exitosos del mundo - Diario El Norte",
+          "medio": "Diario El Norte - San Nicolás",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTElwbi1CZ1VtdU11R0lTLVgxbWdYbm10MDJTSUstNjZjd1BqV0xfaDlKbXg2TUFZWFhGd0hYMDh6SEZEeFF3Smd3YjJYVmRCcUg3QTFPUTZvNzhYVTl5X00yWFdNSGRRNmpBZDZhTjA3WmVfajZ3ZlpMSTRvZUFRLWlLOTlqVE01MjFRbS0xb0pPS04tU3BRWVlIRmxEb0hWUDVTQy1OV0s1UVBDbWo5UnJia01aV3QyWk5PbWFuRFo4bTVRTUxLeEZFUWptaG1BYmc?oc=5",
+          "fecha": "2026-12-01T23:32:52.000Z"
+        },
+        {
+          "titulo": "Murió el magnate estadounidense Warren Buffett a los 96 años",
+          "medio": "Clarin.com",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaXdLZXNZUjVRTjA0ZGJSWVg4Y1FzVDVqWFBVTllxUDdtYkVMOTJDbXJWaDRkVXRBX0M3MzFjQnZldWl5VkljRVRNS2hpbGV6S25XUlhFUzhUUmwxSXpVSjRGcVV1U3M4dk5Bc20xbjNkSkpTOFZnUWJLb0JINmdQTi1vOHNwcWRmOUdBLVZ2azlHZzBKc0F6WWpSNVVDUW8?oc=5",
+          "fecha": "2026-12-01T23:20:16.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:daniel tomalino",
       "nombre": "Daniel Tomalino",
