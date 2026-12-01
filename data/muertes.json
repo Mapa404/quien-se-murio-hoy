@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T01:49:16.979Z",
+  "actualizado": "2026-12-01T02:17:40.194Z",
   "personas": [
     {
       "id": "prensa:eliseo fabian cordoba",
@@ -250,7 +250,7 @@
     {
       "id": "prensa:hector paglia",
       "nombre": "Héctor Paglia",
-      "descripcion": "exministro de Córdoba y expresidente del Banco Provincia - El Objetivo",
+      "descripcion": "economista",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
