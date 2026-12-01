@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-01T17:58:15.130Z",
+  "actualizado": "2026-12-01T18:27:02.941Z",
   "personas": [
+    {
+      "id": "prensa:sir michael caine",
+      "nombre": "Sir Michael Caine",
+      "descripcion": "actor de \"Hannah y sus hermanas\"",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-01",
+      "edad": 93,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-01T18:27:02.941Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Sir Michael Caine, actor de \"Hannah y sus hermanas\", \"Alfie\" y \"Batman Begins\" a los 93 años",
+          "medio": "Perfil",
+          "url": "https://www.perfil.com/entretenimiento/murio-sir-michael-caine-actor-de-hannah-y-sus-hermanas-alfie-y-batman-begins-a-los-93-anos-afyWG4j8BbzU",
+          "fecha": "2026-12-01T18:10:32.000Z"
+        }
+      ]
+    },
     {
       "id": "Q123351",
       "nombre": "Michael Caine",
@@ -430,6 +454,12 @@
           "medio": "Olé",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSlMwYWExTWRoZDlBZXJuT05YT05EeGMzQlNzVFRla2VkVkdXVGM5ODJJc1VMY2FyT1JFaVFIN2FLMFJhQ0dsTUdCVVBUOFc3QkpibVItUDl6b0dmOGZJbXliUW5FS29oWk9FNTROUmYtbnphS3JoRzZ4d2xLRVk3YUJxUXZSQ0pXQWlZd1liT1Z4VWJsaXNIRUcwWnNFaXJEWS1wOEZrVlBvWnk3d3lJbVZrQ2h3dWVvU3BVMNIBwgFBVV95cUxQZ25IXzBJS1F6OFlERHU3N3YtMFJmUi1wdXZ3bldzVkVVbUlsQldaLUotbFhhT2VUNC1jVVd5T00zMDdMTjYwT3ZObEc1VUs5S3pKa296Z21tdWxSUmx6UEVVV01qa3I5d1I2ak5ZbEhnMXhUNFNzMlBRUGhZZVNGRWtyLVRZcWhPcHFRbVdXQzRXMmtSZlNDbnE2dXk5OE1SZDY0VUpiZVNzN1hPbUxuZHpwUUxUR3Jvbk9kcXZheVQ1UQ?oc=5",
           "fecha": "2026-12-01T15:40:37.000Z"
+        },
+        {
+          "titulo": "Dolor en la NFL: murió Haloti Ngata, leyenda de Baltimore Ravens, a los 42 años",
+          "medio": "TyC Sports",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTmEzeVM3bnhrWkVCcDl2QV9sOEF2bk8tR2M5Zk5HTHdaRXplamZLaVZfejVoZDBBSzY2aDhsYWQ2VFUwdXZ0aWtwTVBRbEVhNmtSbmNEWUxFSTJ1bWZlOHFoSUMzNlpZTWY2VHBxc19ESmJudXlXYmpCSWdCejdvTm5jRmJ6RFh4U3k5amNmRXl1dzdKLWwzNFJ6MFZzdjNVT081SGFSbzFaUXNmTEZhZ1RGRzg3VkdNMVI2UWhWc1ZmbDIyQ3R6ZkNGSjNZMU9rV1RvRDc1MGZEYVRKNFVv?oc=5",
+          "fecha": "2026-12-01T18:01:45.000Z"
         }
       ]
     },
