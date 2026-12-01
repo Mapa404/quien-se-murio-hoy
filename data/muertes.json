@@ -1,6 +1,78 @@
 {
-  "actualizado": "2026-12-01T17:01:20.653Z",
+  "actualizado": "2026-12-01T17:29:44.619Z",
   "personas": [
+    {
+      "id": "Q123351",
+      "nombre": "Michael Caine",
+      "descripcion": "actor británico",
+      "descripcionEn": "English actor (1933–2026)",
+      "nacimiento": "1933-03-14",
+      "argentino": false,
+      "pais": {
+        "nombre": "Reino Unido",
+        "nombreEn": "United Kingdom",
+        "codigo": "gb"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Caine%20-%20Viennale%202012%20a%20(cropped).jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Michael_Caine_-_Viennale_2012_a_(cropped).jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Michael_Caine",
+      "muerte": "2026-12-01",
+      "edad": 93,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-01T17:29:44.619Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Michael Caine a los 93 años: adiós a una leyenda del cine británico",
+          "medio": "El Esquiu",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUTBqcDNsQU9mem1tbnE5WWNFR3FHVHZmMHZOSHVLd1l6WTl2dHNaeVhvMXhzYld4M2Y1NHRvWE5rTEg3VnhReHNHcUVPZjZ6eHhCME1CTzN5U3VKazhzb3QxeElMUlppeVFsZkkycGU0cEY5ckxRQkxDQjAtWjdZUzB3c2Q1NGozbmp5OWE4eGZ3QlZVUm1qc2MtZkFqa0pUdXBJNnZJYkFDUjZNM1FQY243Y25tOWk4VS1oTWVWTmZRRGw4bWNYMUhGd3k?oc=5",
+          "fecha": "2026-12-01T17:23:28.000Z"
+        },
+        {
+          "titulo": "Murió Michael Caine a los 93 años: la despedida del actor que ganó dos premios Oscar y protagonizó más de 160 películas",
+          "medio": "El Destape",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMVp3eVd5aklQY2tzaE5BVjNsNWVQM2F1a3FLalA3cFBEeXRNZlJGQ2ppWGVoZi1vTVVRemRVNnRSRjY3Q2N2ak5QaHZXOG1zenhpRDRPNFBVTHlsOXJNREZWcDhMQjQ2ODVEeTR5amxrUTk2MWtqVVJkTndvMFpjZ0EzVDJic1dFYTRrbHc2N1RjaHVoSzBVSkhzNjE4dXFMUkJWcHdsX005NEhpRDFUTG1OdlJCUDA3WkQyR1lEYVhwTFZkRnBzSWxCbUE1U1ZIeVJNSdIB6AFBVV95cUxNWGZjbGdOWjJ2YWQ4X3NYcUEyNU9jRk5jbE9qaUJWODJLRkFHTkM4ZFBDS0tmNUM0eGJNTU5pTzh3d0wzb0tWMEo4LUpBWHJNcnRZRHhvRkM3N2xuSC1KY2RUNnVGZWlqeXJXQ3ZpV2lDNTVzbE4zRWg5Yk1DQVljMW16MFJlSHpNWmJTaWkwbTU2cGE4TDFhRDF5aHpHYXdmNzdscUwxdjYybEhNN1Q1UThLaGhZWHFJZ0FvQjhIalYxY0Vidi0xVUhjMFRBUVMxQU9OWUxjYnJGUHBHY0h5SERxR0YxVFR0?oc=5",
+          "fecha": "2026-12-01T17:23:38.000Z"
+        },
+        {
+          "titulo": "Murió Michael Caine: se fue una leyenda absoluta del cine",
+          "medio": "Que Pasa Salta",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLXdnVE82RThRQ0h5dzYtZzdYWTlWTWpLWUU1UFN1OE90ZFdlTmhfN1F5TTEtN2NkYlpUdzVTVjdnck1paTYwMFhKOHg3Z25XRElLRGJUY0NkT3NkX0hDdFlqRnZfZDlBWnFuVEtyVGx1bW1lSnBwdms1X2djaW1xeUp6ekpIT1BHX0JsdlVqUm5nblB4QnhHZ3RUR1dmZ9IBngFBVV95cUxQLXdnVE82RThRQ0h5dzYtZzdYWTlWTWpLWUU1UFN1OE90ZFdlTmhfN1F5TTEtN2NkYlpUdzVTVjdnck1paTYwMFhKOHg3Z25XRElLRGJUY0NkT3NkX0hDdFlqRnZfZDlBWnFuVEtyVGx1bW1lSnBwdms1X2djaW1xeUp6ekpIT1BHX0JsdlVqUm5nblB4QnhHZ3RUR1dmZw?oc=5",
+          "fecha": "2026-12-01T17:04:57.000Z"
+        },
+        {
+          "titulo": "Michael Caine, el inolvidable Alfred de ‘Batman’, falleció a los 93 años",
+          "medio": "El Comercio",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVTg4TUNSOHNEYjZ1c3VQUkY2ZW50LXU1eDczTTZ4LW1zN3JBR1gzMUNkX2Q3TkNYeWpGTVBYTTRtX01OcmF4bzBsajlZa3RPNW5UUHBla0xJQ1laV19ReEtuYkhyei1TemFSc0E3RGxCZUcweHh0bEJlY01wdFA4Ym1yUmxuS1NSMVdmVzZfdVRSY3JsUUNWRVRPaGZNTmQtQ2tDUGVZZjVibFVheTloNEpR?oc=5",
+          "fecha": "2026-12-01T17:07:18.000Z"
+        },
+        {
+          "titulo": "Michael Caine, el querido actor británico y el favorito de Nolan, falleció a los 93 años",
+          "medio": "QueVer",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSHUyaGRDOWFldkxnRnhyRVdMMjVlSEhaN3p3M19oeExnTV9EQ0VsZm9ueC1vR2pSbUNrSk5hTWJHaHU2MjNYSFhXMWhpMm92NDFocmVzb09oWHFJWE9MYVNWYnlJSy1FaThfak5FbmJYRG40TFhaR3VCNDdBeEdnSlZ2TVltdTBpWGQzUHVvRmRzZ0JMRDM4QWx4QjdjcTVIcGN1U2U4bGpZX2Jja1B3T0V0TWRTa2gtQnNaQjQwWDA5dHcxUWR4TkRKNEU1dlN0b0NrMFVzV1VrUQ?oc=5",
+          "fecha": "2026-12-01T17:11:44.000Z"
+        },
+        {
+          "titulo": "Murió Michael Caine, actor de ‘Batman’ y ganador de dos premios Oscar",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/entretenimiento/2026/12/01/murio-michael-caine-actor-de-batman-y-ganador-de-dos-premios-oscar/",
+          "fecha": "2026-12-01T17:19:41.000Z"
+        },
+        {
+          "titulo": "Qué se sabe de la muerte de Michael Caine",
+          "medio": "La Nación",
+          "url": "https://www.lanacion.com.ar/espectaculos/de-que-murio-michael-caine-nid01122026/",
+          "fecha": "2026-12-01T17:26:56.000Z"
+        },
+        {
+          "titulo": "Murió Michael Caine a los 93 años",
+          "medio": "La Nación",
+          "url": "https://www.lanacion.com.ar/espectaculos/murio-michael-cane-a-los-93-anos-nid01122026/",
+          "fecha": "2026-12-01T17:21:17.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:hugo omar curto",
       "nombre": "Hugo Omar Curto",
@@ -274,7 +346,7 @@
     {
       "id": "prensa:luis moyano",
       "nombre": "Luis Moyano",
-      "descripcion": "reconocido abogado penalista de San Francisco",
+      "descripcion": "abogado de extensa trayectoria en San Francisco",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
