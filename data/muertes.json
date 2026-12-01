@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-01T12:16:15.052Z",
+  "actualizado": "2026-12-01T12:44:50.139Z",
   "personas": [
+    {
+      "id": "Q5935527",
+      "nombre": "Jorge Macri",
+      "descripcion": "político argentino",
+      "descripcionEn": "Argentinian politician and businessperson",
+      "nacimiento": "1965-03-05",
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Jorge%20Macri%2C%20Teatro%20Col%C3%B3n%20(cropped).jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Jorge_Macri%2C_Teatro_Col%C3%B3n_(cropped).jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Jorge_Macri",
+      "muerte": "2026-12-01",
+      "edad": 61,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-01T12:44:50.139Z",
+      "fuentes": [
+        {
+          "titulo": "Priscila Romero murió bajo custodia y Jorge Macri debe dar explicaciones",
+          "medio": "Palermo Online Noticias",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTEtfcVoyUFUyZ2VWSmRhMkdnOUxLMzlaNE43TEpwT2R1VnVfeVBsSVpIZnAwWVQ1MUVjNDVRVW84WjhfYjVEY3ZXRjA1VUhtZ3pMWWN0ZzZjb2NocU1DNk9NZjd2ZFBlUmJpV1BmWWJZUG8weGx0bmpLb0htQ0N4S1F0WmJtYjFtVEI4c2F6V212ankzZkgtSk9QT1h6V3RmWkZqdG5NQ0xrNEFrTUVlNA?oc=5",
+          "fecha": "2026-12-01T12:30:27.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:fabian eliseo cordoba",
       "nombre": "Fabián Eliseo Córdoba",
@@ -22,6 +52,36 @@
           "medio": "El Esquiu",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTGs5ZW9zc2h4aUpfWFFIa0tqSU0yV2ZzMWcyZ2ZKQWJNR3c2Qy0yR3dLY0lQU05XLVg4TVQxeTM4RGItbDVkU1VxcHlELVlhQWZkMGV5WUF2Q0hIbm9GNFR1alM1X0M3SWdqVzhPMklnU3RPM0Z1WVRDX295NlIycEFPZ2RGaGg1dy1GSkVsNTlqQTc1OUs1TzcxZGRVMjV0V1JzcTZ6TnktX2h2Vlhabi12bC0?oc=5",
           "fecha": "2026-12-01T03:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "prensa:raul barreda",
+      "nombre": "Raúl Barreda",
+      "descripcion": "entrenador",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-01",
+      "edad": 85,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2026-11-30T15:52:39.497Z",
+      "fuentes": [
+        {
+          "titulo": "Falleció Raúl Barreda, entrenador que impulsó a Ana Guevara",
+          "medio": "ESPN Argentina",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdGVfdUprc3NrbnJ6UjFoSFpuUDJUVGMwRmNpYlMwQ00tbEpmTFBxYzYySFdLZnVhcDVENnFIaHl5ZU02SkFnaUNNQ1B0R0RSUEVKd0V2RUk1Z1hQSVE5QjVWTmFSbjJkeFZvZjh4RkNRTXVWdTZOdHVhbjJOSU94NnRpemxhUGNUSFJ6cS1PNnZCUGpDREZrVEQ4MFZGX3NMaXBBMmpn?oc=5",
+          "fecha": "2026-11-30T15:30:00.000Z"
+        },
+        {
+          "titulo": "Falleció a los 85 años el entrenador Raúl Barreda, maestro de la velocidad",
+          "medio": "La Jornada",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfODBqQU9yLUdYLVhpUjFzQ1JLMUl5cEYtY2cwc0F6S1daVTNVZzN6TmJpVWZpejNwck5fdm8weGo3Z2hjZk9TMXZVeno0OURSTFdIN3FFLWh2c1o4Tk5uY3BSVy1YQQ?oc=5",
+          "fecha": "2026-12-01T10:00:00.000Z"
         }
       ]
     },
@@ -88,6 +148,12 @@
           "medio": "Canal26",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdHItWTNGOEE1eURCaW0xMWxQTHRVcUpkLXpIOXFYUExKaTFnRUs4SEtzRW9lVGZZdS1HUXZITnZQMC1oczEyQndydzFIMlFGTHNyYnJYc1hyMy1sR1k2Q0hMR3ppcXRjRFhnd2xUdkVZRmpsblh6aFNXN1JsUmF0SnVhdF83aERPZVVJYnhCN1R4TXdLU0NzWERmejQ4M19ZNl9XeWZFd1EtaFEtY3hXcUI4VTZ0VFVlUVM3aFBQNFNTaVdDaDgzejg2QWwzUDA?oc=5",
           "fecha": "2026-12-01T10:37:32.000Z"
+        },
+        {
+          "titulo": "Conmoción en la NFL: murió Haloti Ngata, leyenda de Baltimore Ravens, a los 42 años",
+          "medio": "La Gaceta",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRE93M3VUSVB6UG9HbEZmeVlkcUc1QV9IYkVfdGw5UE1TQmc1THZiWU9XeEx0aHJ4eHAxd0FHWEh6a1loRWFYeEd3VXpweGZJWEZvNl9wY3FpbGhTN3hvVkRFZWsxSGZ3NXR0RjZueHlOYzM1WXRHYU5NM01lOEc4V2hHanQ0UGo1SjBIYnFkbG81WXdVYUJqd3RDc3JCdDhEWE9wVzZNeTdsTkNyQ3BYdTdPRzdjVTVsQTdjRdIBwgFBVV95cUxQRDNwNDdnOEQ1djhYcXJmdmlQaTA2SVpFRWkwSFRlbDRZa19OeWw1WGlTR1ZYZUF1dnUtdXVubW9FSnI1aTJyT25rTGl0QWVObVRiVTVaWEhuMTJDWUNQTHBac0tLeGcyQWF5NmhybFlleFdXT3hNMmNTZGY4d21BOUpoSDRBWHJjaFlpd2VpeldLMTJUb1RkRkotYkdpaHZOZU5icm85bUZzQzFadmpqUk91MjNqM05aUV9MNG8zUzFIZw?oc=5",
+          "fecha": "2026-12-01T12:36:05.000Z"
         }
       ]
     },
@@ -274,30 +340,6 @@
           "medio": "Presente Noticias",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON056MG10eWNmZXAwbzctcXJvdW1RWkJQZlFRUF9pbTVXOUdxT3hJVVBYMmRyajJEcVpwUU5jWEhRdEJGNEQzMy03TUhKUEo1OHo5Tm85dzVIOGZsb3NSN2tRT01yUmd6X1dfMW9ncHBDUlhkQ0xiNkhZWkVzWjlWZUgtOGN5SGs1SnJZbkpDYW1mTzNURE9XWmUtcTHSAaIBQVVfeXFMTThXMjZ6QU5jei12M1hwU081VUZwN2Mtb1RldlR0dzQ4b0I4ZTJZeGphbWFxdVUxYWpqWUdZZ2YxOTdrZEY1VVpjTy1xTmY2b21FM2dnTzg3T1dGblI5TGlFNVhWS0E1elhZWG43M3dTWlBkMmFCXzIycFZ1bUV0eGtFZFl1X3F2OWFxc2lnUTdiNVBMN1ZUOTk1YklZS19vcXNn?oc=5",
           "fecha": "2026-11-30T13:50:22.000Z"
-        }
-      ]
-    },
-    {
-      "id": "prensa:raul barreda",
-      "nombre": "Raúl Barreda",
-      "descripcion": "entrenador que impulsó a Ana Guevara",
-      "nacimiento": null,
-      "argentino": false,
-      "pais": null,
-      "foto": null,
-      "wikipedia": null,
-      "muerte": "2026-11-30",
-      "edad": null,
-      "confirmado": false,
-      "fuenteDatos": "prensa",
-      "publicable": false,
-      "detectado": "2026-11-30T15:52:39.497Z",
-      "fuentes": [
-        {
-          "titulo": "Falleció Raúl Barreda, entrenador que impulsó a Ana Guevara",
-          "medio": "ESPN Argentina",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdGVfdUprc3NrbnJ6UjFoSFpuUDJUVGMwRmNpYlMwQ00tbEpmTFBxYzYySFdLZnVhcDVENnFIaHl5ZU02SkFnaUNNQ1B0R0RSUEVKd0V2RUk1Z1hQSVE5QjVWTmFSbjJkeFZvZjh4RkNRTXVWdTZOdHVhbjJOSU94NnRpemxhUGNUSFJ6cS1PNnZCUGpDREZrVEQ4MFZGX3NMaXBBMmpn?oc=5",
-          "fecha": "2026-11-30T15:30:00.000Z"
         }
       ]
     },
