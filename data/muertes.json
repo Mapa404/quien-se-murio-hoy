@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-01T20:21:16.955Z",
+  "actualizado": "2026-12-01T20:49:40.947Z",
   "personas": [
+    {
+      "id": "prensa:daniel tomalino",
+      "nombre": "Daniel Tomalino",
+      "descripcion": "dirigente elegido para conducir La Bancaria de Necochea",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-01",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-01T20:49:40.947Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Daniel Tomalino, el dirigente elegido para conducir La Bancaria de Necochea",
+          "medio": "Noticias de Necochea",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT24wVUVGeEF0bjhTVi0tbE5XYjBIVVlSSTNJcGxBbkF0MGxSZVRlS2tXWHRJZ1QwYjdDRjltVFc2MmdSVGFSV1BydXZ3SEJwazd4Y09kUlFKVVpfV0dVdGs1Qk9fc2lacWY5WFRrZXJpclhCTGlIam5COVlNdmFtOW1WcWc3X3ZuNExZUFhVTnQzbDdMUVVvV2Z5Q1RJa0l6NEI4RjFPemFGY2ptbGRwdDFB?oc=5",
+          "fecha": "2026-12-01T20:25:12.000Z"
+        }
+      ]
+    },
     {
       "id": "Q57402",
       "nombre": "Daniel Ortega",
