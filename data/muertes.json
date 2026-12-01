@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T17:29:44.619Z",
+  "actualizado": "2026-12-01T17:58:15.130Z",
   "personas": [
     {
       "id": "Q123351",
@@ -76,7 +76,7 @@
     {
       "id": "prensa:hugo omar curto",
       "nombre": "Hugo Omar Curto",
-      "descripcion": "exintendente de Tres de Febrero",
+      "descripcion": "emblemático intendente y líder sindical de Tres de Febrero",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
@@ -755,7 +755,7 @@
       "foto": null,
       "wikipedia": null,
       "muerte": "2026-11-29",
-      "edad": 57,
+      "edad": null,
       "confirmado": false,
       "fuenteDatos": "prensa",
       "publicable": true,
@@ -914,76 +914,6 @@
       ]
     },
     {
-      "id": "prensa:javier lozano",
-      "nombre": "Javier Lozano",
-      "descripcion": "histórico periodista de TN y eltrece",
-      "nacimiento": null,
-      "argentino": true,
-      "pais": {
-        "nombre": "Argentina",
-        "nombreEn": "Argentina",
-        "codigo": "ar"
-      },
-      "foto": null,
-      "wikipedia": null,
-      "muerte": "2026-11-28",
-      "edad": 66,
-      "confirmado": false,
-      "fuenteDatos": "prensa",
-      "publicable": true,
-      "detectado": "2026-11-28T20:05:06.304Z",
-      "fuentes": [
-        {
-          "titulo": "De qué murió Javier Lozano, periodista de TN y eltrece, a los 66 años",
-          "medio": "La Nación",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTGdfcTYzRXFrWXkxNUNCSmh6MlZrc09fYWJCLXJoTjg2eE5CMy0tRVQ1eWJkS2FFa0dzamV1QmpmTzVLcjlGRXZHekdtYW1nMGJvMVRodHFURlJad2FFVTFWN2Rua014ZXpTVWo0cHI2UlBKU0YxMjVicTQ5dXhFZDg3eTJrZi1YTVRGaEprS01MNHdLOEtfeXRNQ3JmMWcxM1RuQWozdEQ5UjRrdWRjN3QtTTBmU3BqdnlCY2tn?oc=5",
-          "fecha": "2026-11-28T17:37:00.000Z"
-        },
-        {
-          "titulo": "Murió Javier Lozano, un histórico periodista de TN que era hincha de Estudiantes",
-          "medio": "0221",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbTkzWmpzbHhjYlhmeThEdEVad2xTOGRsbF9GODIwWk9VdUFRMlMxME1JdTlvRTFDUkZDY3pjY3FpVFZEMGY1R2NhQk9BR2J3RmVKOHd3enN0b2JKRWtsNUl4MGxVVV9oWkhlQkNVdjV1ejFXc2pPem5BNUN0ZW9YMUVDMHNfWVpzeEg4clhZZmVxSjR4ckV6U1MzMUZ6ZjBGdnVoV013UmJhNEFZeTV5cG1leUl2bzY40gG-AUFVX3lxTE9RbmFuVWpEU3pwSmNBU2tlQ3dndWJaT1JpdjVNRkhtOWVPOTNPUTFHUWtnWDJ4akhqZ0F0czVlUmd0T1BZSmt0SEtYSHp2ajd0bzBJWlhZeDUtM1RiVmdMUGdQT1lrc0pLeTlXYjNIeF80dy1ObFZsYnBjTWNiWk10anh6MkdDWG1MaHNqNWdGOVRfMEtIREtPak1mdnhZRWdTT29PYU5FYWF2ZGJKYWdONzhOZ18wMDdqWFhjX0E?oc=5",
-          "fecha": "2026-11-28T16:26:00.000Z"
-        },
-        {
-          "titulo": "Murió Javier Lozano, histórico cronista de TN y eltrece",
-          "medio": "TN",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUV9kY2ZtbTBKMDJvZHQ0Q0dtNERCT2ZnWjF1dGZwY0tZRnI2U2FSRmtNOGtxYmdqbGRTemNneW9GQXAtbW9qNkVPekV3NS1TczVsOXVIalpTNURZbW5iQjFtMTBJYmtxSTVTdXZwSHJOOF90Z0Rpc3lNZnpvWmVyTWFOZ3hkQWlvZWVSaXM1aGYzNUdaLThVdGpIcDdqd9IBsgFBVV95cUxPNklNV0ota0xodjRBa2p2RE9SeG5jblJmQlNHRUE4WkhSVHNxWW9Bb2xXZ05RazdYc3I4eXpDdHRUYjdrTVRLM1h6Y0RmOV9VQWE4RktSS1BEWjZldTl6MWNnR01HQWFwdUtzdUM0LVdsQ1laanZSTFhaQ1ozVTlJZU9vWnZxMGp4aDVUUWxnaUpIR3A1eUFvdTNEbzAwOHVZdWVTQml5aGZ5d2VuZUMxUzh3?oc=5",
-          "fecha": "2026-11-28T14:21:47.000Z"
-        },
-        {
-          "titulo": "Murió Javier Lozano, histórico periodista de TN y eltrece: tenía 66 años y atravesaba una dura enfermedad",
-          "medio": "Ciudad Magazine",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWE5qal9nU2M1RUpOYUhzYS1WRnhRbXRkSzB0aE9hb3d1WXJZSWFDS1dzbGlBdmhKRlRCRVVXNUpOaWdXN3dZWGFicHVPUHVONkRYcnhUVG9qdXFfY1A2UHZyM2FOODVLQUd6ODJfRzhaT2lJY3VNTlRrRXVCbmJ2akt6WEhndTBPTm5aUHBmLTZIOG16aU85M1gzTlJhVm5HVkxjQ0gyY3Z5dUs3NmhER21kbjdnT1hHcXJlUmMtdGtfLUdlVU1DRU1mYm5KQ2ZuSVpUU2UzVXdGUWNSN0puQmVITko0dlJnaWfSAf4BQVVfeXFMTUhrZUFFek55WU9RNVNZSkRfY1N1ZXpBYXFMRmRrd0w3c2Y5TFFCbThueExFeUVFWEY4aU1rSjNwaG45bUhCeTdhYXZ2U3JWV2VNMk1WanBSR2hhR3cwbjJnLURqaDZ4STRuS2ZCWnpMMUszbk5yMDRkUmVBalF5WFhaZEotSW9XdXZRbnJCbDk2dHgyaXVsaTZWeDE3dHYyU1lMN3RKT1Fmb1pjdjdHbG0tTlpZM2FMZTNrNjh0dFM2TjM4VDRNblJ3dEREY1d6aUxabklfbFRHUXpHRGhGVWUwV0ttM3B4Zzk0M3BUWTZPaTJGaW51TE1PWW52enc?oc=5",
-          "fecha": "2026-11-28T15:21:58.000Z"
-        },
-        {
-          "titulo": "Murió a los 66 años Javier Lozano, histórico periodista de TN y El Trece",
-          "medio": "Infobae",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRzlFU0Q1NWlVNjN4OUdVbjhiMk43RXoyVUpoeWRxZVBleWRybUdJLVh1bkdGaVRpX1I3NXQ0eERDLTQ4ak5UNnpNdllreHVKT0c4M2k3LVhfYkstTVlrZ0JxUlc2YkQ4WUMycksxTWpoV3lJN20wcXpYelpOZ3BSMDJXMFN4Ym5vLXdJMGV3eHlDeFF3VkVReWoxNmU4LXlrS0JWbktNUnNzcGpJSFhGNUl0NmRQbmPSAdIBQVVfeXFMUGtvcWxUU1NJY25HZ2Q3bEoxM2hfeFFIUlFKTGtDWURFLU1FYkhIM29fZDQ4bThCNjNCR2ZaUHhlQjJzWVlMQlhZWVgzMURnSzhqRW12LWlIbDZuV0lodkJacDZjRTUtd1N5czZsM01RWFBVNThpX2otbUU0RkVCa29ZZFpDYTJXOU9yNzIzLTlkZElrbzBKOVhwQy1VcEc5WHJVV0pWSmo3NEJZX25CckpQbUZWYlNUVWZOVDhjeGNpQ3IydnlsTldMdW5XUkN6N3ZB?oc=5",
-          "fecha": "2026-11-28T14:56:00.000Z"
-        },
-        {
-          "titulo": "Falleció Javier Lozano, reconocido periodista de TN",
-          "medio": "BHInfo",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPclhCdHpPY3l1NDN3OW9RRE0wbGFwMll0MVJoRlQzUTVwZzd6U3JRbnRxWEpyM1JSWG9oUlU1RGFYVnc5Z210VDVXV0tZb1U0NlhJRllIaElWbE5rSFFXTVl0dFFFVjRVZTFQTjlob2ZpZWRHYTl5Rmc3VzFrRXRmVWdLY2lxNjRGTHpaWHVLOXRmeHRDUm5ybjJpTEVlZlEy?oc=5",
-          "fecha": "2026-11-28T14:33:28.000Z"
-        },
-        {
-          "titulo": "Murió Javier Lozano, histórico periodista de la televisión argentina, a los 66 años",
-          "medio": "Filo News",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeFF5RmZyY3Vna25hRWJ5ZWh3alBaaGJaOE9UTmZ4TlpmWDk0R1J5YTB1RXJod25KT2EyY1Fyb1ZsbmVQSVZpTVMwRWd6RWdzaGJ0U1A1M1dxREliU2wzUGI2amwxOF9JclMtdkV3TE5VYk03WHJwUVNMalNCYVpwaG5pSWUtX1BGYXE4c1B2c19mQkRTRmZwUzhIaklDRk1QNUlVWlk1cnAtR0VQRF91bUxZSjZCWmxFaEhSbTBVdw?oc=5",
-          "fecha": "2026-11-28T16:36:20.000Z"
-        },
-        {
-          "titulo": "Murió Javier Lozano, histórico cronista de TN y eltrece",
-          "medio": "eldoce",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV0lKWFVkQzRzUjhLeC15cmVFUGpBdGhXbTA3b2dmMndkN1NQQkFWZDQ0dWxnZUM2TnB2WE1peHFzaHNQRGx3MVdLUUtZOHZLSnloMkxyZXBubnhwejM0Vmh5WHpwNHJkSHBKRDlydzdOWFhMaFU2bXlWSmFOVGFiNzhQQ0lTejR3ZnJJb1psY2VURWNtVVRfMjJFd9IBrwFBVV95cUxOc3ZFTFJ4cDE5VHRSdGlfOUNOUy1YVk1HSFVuZ2I1WjYtTnZQUExCcm5JZ09TTGE4U2lwYXBWcThnT3lMbXZ4Q1BlOXJjS2pqSUVyLTlndU56SEZtYVR6RHFsbkh4ZW02bkVTTHFmcGpyZ2tleW9USlFnMUdQRjdGRzc3MGFZckNTLXZDTUUzZ2Ntd0JQLUNPR09RbGZSdlkwbUFOamctaGxwU19yZVRj?oc=5",
-          "fecha": "2026-11-28T15:29:11.000Z"
-        }
-      ]
-    },
-    {
       "id": "Q453330",
       "nombre": "Mike Love",
       "descripcion": "cantante y letrista estadounidense (1941–2026)",
@@ -1052,6 +982,76 @@
           "medio": "Informat.ro",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb0Y2SEZMcmwyd2RpMldwYVFLNXc2VDlkWVNHYUw5OXdOSkxBdmdTR0ZxUXVMNE9sYlRTeS00VjI4VXhJTURxZjBmODkzRW1DZ1d2M2VUdVBPZUpudE1GR0ZWVHRXcG9nd2l3VHU1Ymw3eXFNbFJqdlpmN3h1Z01hVVVyQXdteGZVTDgwNXRJNTQtTGwxLWd1a2ZEd09EY05wQ1B0QTZnYklTZEcyMjY0?oc=5",
           "fecha": "2026-11-29T08:35:16.000Z"
+        }
+      ]
+    },
+    {
+      "id": "prensa:javier lozano",
+      "nombre": "Javier Lozano",
+      "descripcion": "histórico periodista de TN y eltrece",
+      "nacimiento": null,
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-11-28",
+      "edad": 66,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2026-11-28T20:05:06.304Z",
+      "fuentes": [
+        {
+          "titulo": "De qué murió Javier Lozano, periodista de TN y eltrece, a los 66 años",
+          "medio": "La Nación",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTGdfcTYzRXFrWXkxNUNCSmh6MlZrc09fYWJCLXJoTjg2eE5CMy0tRVQ1eWJkS2FFa0dzamV1QmpmTzVLcjlGRXZHekdtYW1nMGJvMVRodHFURlJad2FFVTFWN2Rua014ZXpTVWo0cHI2UlBKU0YxMjVicTQ5dXhFZDg3eTJrZi1YTVRGaEprS01MNHdLOEtfeXRNQ3JmMWcxM1RuQWozdEQ5UjRrdWRjN3QtTTBmU3BqdnlCY2tn?oc=5",
+          "fecha": "2026-11-28T17:37:00.000Z"
+        },
+        {
+          "titulo": "Murió Javier Lozano, un histórico periodista de TN que era hincha de Estudiantes",
+          "medio": "0221",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbTkzWmpzbHhjYlhmeThEdEVad2xTOGRsbF9GODIwWk9VdUFRMlMxME1JdTlvRTFDUkZDY3pjY3FpVFZEMGY1R2NhQk9BR2J3RmVKOHd3enN0b2JKRWtsNUl4MGxVVV9oWkhlQkNVdjV1ejFXc2pPem5BNUN0ZW9YMUVDMHNfWVpzeEg4clhZZmVxSjR4ckV6U1MzMUZ6ZjBGdnVoV013UmJhNEFZeTV5cG1leUl2bzY40gG-AUFVX3lxTE9RbmFuVWpEU3pwSmNBU2tlQ3dndWJaT1JpdjVNRkhtOWVPOTNPUTFHUWtnWDJ4akhqZ0F0czVlUmd0T1BZSmt0SEtYSHp2ajd0bzBJWlhZeDUtM1RiVmdMUGdQT1lrc0pLeTlXYjNIeF80dy1ObFZsYnBjTWNiWk10anh6MkdDWG1MaHNqNWdGOVRfMEtIREtPak1mdnhZRWdTT29PYU5FYWF2ZGJKYWdONzhOZ18wMDdqWFhjX0E?oc=5",
+          "fecha": "2026-11-28T16:26:00.000Z"
+        },
+        {
+          "titulo": "Murió Javier Lozano, histórico cronista de TN y eltrece",
+          "medio": "TN",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUV9kY2ZtbTBKMDJvZHQ0Q0dtNERCT2ZnWjF1dGZwY0tZRnI2U2FSRmtNOGtxYmdqbGRTemNneW9GQXAtbW9qNkVPekV3NS1TczVsOXVIalpTNURZbW5iQjFtMTBJYmtxSTVTdXZwSHJOOF90Z0Rpc3lNZnpvWmVyTWFOZ3hkQWlvZWVSaXM1aGYzNUdaLThVdGpIcDdqd9IBsgFBVV95cUxPNklNV0ota0xodjRBa2p2RE9SeG5jblJmQlNHRUE4WkhSVHNxWW9Bb2xXZ05RazdYc3I4eXpDdHRUYjdrTVRLM1h6Y0RmOV9VQWE4RktSS1BEWjZldTl6MWNnR01HQWFwdUtzdUM0LVdsQ1laanZSTFhaQ1ozVTlJZU9vWnZxMGp4aDVUUWxnaUpIR3A1eUFvdTNEbzAwOHVZdWVTQml5aGZ5d2VuZUMxUzh3?oc=5",
+          "fecha": "2026-11-28T14:21:47.000Z"
+        },
+        {
+          "titulo": "Murió Javier Lozano, histórico periodista de TN y eltrece: tenía 66 años y atravesaba una dura enfermedad",
+          "medio": "Ciudad Magazine",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWE5qal9nU2M1RUpOYUhzYS1WRnhRbXRkSzB0aE9hb3d1WXJZSWFDS1dzbGlBdmhKRlRCRVVXNUpOaWdXN3dZWGFicHVPUHVONkRYcnhUVG9qdXFfY1A2UHZyM2FOODVLQUd6ODJfRzhaT2lJY3VNTlRrRXVCbmJ2akt6WEhndTBPTm5aUHBmLTZIOG16aU85M1gzTlJhVm5HVkxjQ0gyY3Z5dUs3NmhER21kbjdnT1hHcXJlUmMtdGtfLUdlVU1DRU1mYm5KQ2ZuSVpUU2UzVXdGUWNSN0puQmVITko0dlJnaWfSAf4BQVVfeXFMTUhrZUFFek55WU9RNVNZSkRfY1N1ZXpBYXFMRmRrd0w3c2Y5TFFCbThueExFeUVFWEY4aU1rSjNwaG45bUhCeTdhYXZ2U3JWV2VNMk1WanBSR2hhR3cwbjJnLURqaDZ4STRuS2ZCWnpMMUszbk5yMDRkUmVBalF5WFhaZEotSW9XdXZRbnJCbDk2dHgyaXVsaTZWeDE3dHYyU1lMN3RKT1Fmb1pjdjdHbG0tTlpZM2FMZTNrNjh0dFM2TjM4VDRNblJ3dEREY1d6aUxabklfbFRHUXpHRGhGVWUwV0ttM3B4Zzk0M3BUWTZPaTJGaW51TE1PWW52enc?oc=5",
+          "fecha": "2026-11-28T15:21:58.000Z"
+        },
+        {
+          "titulo": "Murió a los 66 años Javier Lozano, histórico periodista de TN y El Trece",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRzlFU0Q1NWlVNjN4OUdVbjhiMk43RXoyVUpoeWRxZVBleWRybUdJLVh1bkdGaVRpX1I3NXQ0eERDLTQ4ak5UNnpNdllreHVKT0c4M2k3LVhfYkstTVlrZ0JxUlc2YkQ4WUMycksxTWpoV3lJN20wcXpYelpOZ3BSMDJXMFN4Ym5vLXdJMGV3eHlDeFF3VkVReWoxNmU4LXlrS0JWbktNUnNzcGpJSFhGNUl0NmRQbmPSAdIBQVVfeXFMUGtvcWxUU1NJY25HZ2Q3bEoxM2hfeFFIUlFKTGtDWURFLU1FYkhIM29fZDQ4bThCNjNCR2ZaUHhlQjJzWVlMQlhZWVgzMURnSzhqRW12LWlIbDZuV0lodkJacDZjRTUtd1N5czZsM01RWFBVNThpX2otbUU0RkVCa29ZZFpDYTJXOU9yNzIzLTlkZElrbzBKOVhwQy1VcEc5WHJVV0pWSmo3NEJZX25CckpQbUZWYlNUVWZOVDhjeGNpQ3IydnlsTldMdW5XUkN6N3ZB?oc=5",
+          "fecha": "2026-11-28T14:56:00.000Z"
+        },
+        {
+          "titulo": "Falleció Javier Lozano, reconocido periodista de TN",
+          "medio": "BHInfo",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPclhCdHpPY3l1NDN3OW9RRE0wbGFwMll0MVJoRlQzUTVwZzd6U3JRbnRxWEpyM1JSWG9oUlU1RGFYVnc5Z210VDVXV0tZb1U0NlhJRllIaElWbE5rSFFXTVl0dFFFVjRVZTFQTjlob2ZpZWRHYTl5Rmc3VzFrRXRmVWdLY2lxNjRGTHpaWHVLOXRmeHRDUm5ybjJpTEVlZlEy?oc=5",
+          "fecha": "2026-11-28T14:33:28.000Z"
+        },
+        {
+          "titulo": "Murió Javier Lozano, histórico periodista de la televisión argentina, a los 66 años",
+          "medio": "Filo News",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeFF5RmZyY3Vna25hRWJ5ZWh3alBaaGJaOE9UTmZ4TlpmWDk0R1J5YTB1RXJod25KT2EyY1Fyb1ZsbmVQSVZpTVMwRWd6RWdzaGJ0U1A1M1dxREliU2wzUGI2amwxOF9JclMtdkV3TE5VYk03WHJwUVNMalNCYVpwaG5pSWUtX1BGYXE4c1B2c19mQkRTRmZwUzhIaklDRk1QNUlVWlk1cnAtR0VQRF91bUxZSjZCWmxFaEhSbTBVdw?oc=5",
+          "fecha": "2026-11-28T16:36:20.000Z"
+        },
+        {
+          "titulo": "Murió Javier Lozano, histórico cronista de TN y eltrece",
+          "medio": "eldoce",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV0lKWFVkQzRzUjhLeC15cmVFUGpBdGhXbTA3b2dmMndkN1NQQkFWZDQ0dWxnZUM2TnB2WE1peHFzaHNQRGx3MVdLUUtZOHZLSnloMkxyZXBubnhwejM0Vmh5WHpwNHJkSHBKRDlydzdOWFhMaFU2bXlWSmFOVGFiNzhQQ0lTejR3ZnJJb1psY2VURWNtVVRfMjJFd9IBrwFBVV95cUxOc3ZFTFJ4cDE5VHRSdGlfOUNOUy1YVk1HSFVuZ2I1WjYtTnZQUExCcm5JZ09TTGE4U2lwYXBWcThnT3lMbXZ4Q1BlOXJjS2pqSUVyLTlndU56SEZtYVR6RHFsbkh4ZW02bkVTTHFmcGpyZ2tleW9USlFnMUdQRjdGRzc3MGFZckNTLXZDTUUzZ2Ntd0JQLUNPR09RbGZSdlkwbUFOamctaGxwU19yZVRj?oc=5",
+          "fecha": "2026-11-28T15:29:11.000Z"
         }
       ]
     },
