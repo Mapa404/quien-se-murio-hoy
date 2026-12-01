@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-01T02:46:23.444Z",
+  "actualizado": "2026-12-01T03:15:14.968Z",
   "personas": [
+    {
+      "id": "prensa:fabian eliseo cordoba",
+      "nombre": "Fabián Eliseo Córdoba",
+      "descripcion": "destacado jugador en los 90",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-01",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-01T03:15:14.968Z",
+      "fuentes": [
+        {
+          "titulo": "Falleció Fabián Eliseo Córdoba, destacado jugador en los 90",
+          "medio": "El Esquiu",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTGs5ZW9zc2h4aUpfWFFIa0tqSU0yV2ZzMWcyZ2ZKQWJNR3c2Qy0yR3dLY0lQU05XLVg4TVQxeTM4RGItbDVkU1VxcHlELVlhQWZkMGV5WUF2Q0hIbm9GNFR1alM1X0M3SWdqVzhPMklnU3RPM0Z1WVRDX295NlIycEFPZ2RGaGg1dy1GSkVsNTlqQTc1OUs1TzcxZGRVMjV0V1JzcTZ6TnktX2h2Vlhabi12bC0?oc=5",
+          "fecha": "2026-12-01T03:00:00.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:eliseo fabian cordoba",
       "nombre": "Eliseo Fabián Córdoba",
