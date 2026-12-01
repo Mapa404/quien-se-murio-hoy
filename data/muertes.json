@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T19:24:14.338Z",
+  "actualizado": "2026-12-01T19:52:44.325Z",
   "personas": [
     {
       "id": "prensa:sir michael caine",
@@ -234,7 +234,7 @@
       "wikipedia": "https://es.wikipedia.org/wiki/Ra%C3%BAl_Perrone",
       "muerte": "2026-12-01",
       "edad": 74,
-      "confirmado": false,
+      "confirmado": true,
       "fuenteDatos": "wikipedia",
       "publicable": true,
       "detectado": "2026-12-01T15:07:33.206Z",
