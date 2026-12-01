@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T16:04:28.673Z",
+  "actualizado": "2026-12-01T16:32:54.210Z",
   "personas": [
     {
       "id": "prensa:hugo omar curto",
@@ -34,6 +34,12 @@
           "medio": "Maraco Digital",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcEpNc21TaEUyaV9IUnRQRHV4OTNxZEtjTURBYWRERzhyTzNjcjhOZ0NYdWZEMmM4RlBudmYzX19lR1gwVEVLRm1sZWVOQTZSUTZvcWxjaFdIN0ZXRE4wWXhFZ2pjeDU5VkZTZ3JUdnYtOHFMbm1OSTJLY24tUmNmR1lpQ3kyVXRuMXl3SzZHOVZsdw?oc=5",
           "fecha": "2026-12-01T16:01:17.000Z"
+        },
+        {
+          "titulo": "Murió Hugo Omar Curto, histórico intendente de Tres de Febrero y referente sindical",
+          "medio": "0223.com.ar",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQS2ZkcW8ycHZQeUVGTTVha2xLT2w1cjBab3QwTUJUb3ZhcU9WUXpZSHVGaUlrOTlBdjZMVjhFZHVXVjM2Zm1LSVdaZzJpNWZ5Ukc0SnhIbklGbDdKeFFBbFcxa1lSVFZOdUkzYVpUeW1MVmxLQlVHUl9XQmtFMVluaWlXOU9XU1hhZnR5T3ZjMTdZS3VDODhtRWVlT1JxSXJ5Umh1a2F2V2VVNzQwcUMycUVTNHV1eHZWbks5VnBvd1JURTFmV1Y3VQ?oc=5",
+          "fecha": "2026-12-01T16:07:00.000Z"
         }
       ]
     },
@@ -54,7 +60,7 @@
       "wikipedia": "https://es.wikipedia.org/wiki/Hugo_Curto",
       "muerte": "2026-12-01",
       "edad": 88,
-      "confirmado": false,
+      "confirmado": true,
       "fuenteDatos": "wikipedia",
       "publicable": true,
       "detectado": "2026-12-01T15:36:04.637Z",
@@ -268,7 +274,7 @@
     {
       "id": "prensa:luis moyano",
       "nombre": "Luis Moyano",
-      "descripcion": "abogado de extensa trayectoria en San Francisco",
+      "descripcion": "reconocido abogado penalista de San Francisco",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
@@ -346,6 +352,12 @@
           "medio": "Cuestión Entrerriana",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMHhmRHFHV3otWjBwRWpjOHotOFQyZG0xcDhZNDRXYVhMYURVTDd3eDFYV3FtbGczc1lqTXM0elQ2UWJDSEFsWDRvSnJmOWhIQ05XclJ0VXo4R1paeHo4bjhCWnd2VDFoN0pvTTBEcWFHVTFyczBHeFFaNmlESGE4M3Nfc2JPUnJfc2I5dWtGZjhKSXpiV2ppSXVEZWJlaVFrZHJtRm5jYTZBbC1ReU5BSmVNTUoxNUk?oc=5",
           "fecha": "2026-12-01T13:49:50.000Z"
+        },
+        {
+          "titulo": "Murió Haloti Ngata, leyenda de los Baltimore Ravens y campeón del Super Bowl",
+          "medio": "Olé",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSlMwYWExTWRoZDlBZXJuT05YT05EeGMzQlNzVFRla2VkVkdXVGM5ODJJc1VMY2FyT1JFaVFIN2FLMFJhQ0dsTUdCVVBUOFc3QkpibVItUDl6b0dmOGZJbXliUW5FS29oWk9FNTROUmYtbnphS3JoRzZ4d2xLRVk3YUJxUXZSQ0pXQWlZd1liT1Z4VWJsaXNIRUcwWnNFaXJEWS1wOEZrVlBvWnk3d3lJbVZrQ2h3dWVvU3BVMNIBwgFBVV95cUxQZ25IXzBJS1F6OFlERHU3N3YtMFJmUi1wdXZ3bldzVkVVbUlsQldaLUotbFhhT2VUNC1jVVd5T00zMDdMTjYwT3ZObEc1VUs5S3pKa296Z21tdWxSUmx6UEVVV01qa3I5d1I2ak5ZbEhnMXhUNFNzMlBRUGhZZVNGRWtyLVRZcWhPcHFRbVdXQzRXMmtSZlNDbnE2dXk5OE1SZDY0VUpiZVNzN1hPbUxuZHpwUUxUR3Jvbk9kcXZheVQ1UQ?oc=5",
+          "fecha": "2026-12-01T15:40:37.000Z"
         }
       ]
     },
@@ -664,7 +676,7 @@
     {
       "id": "prensa:juan amador",
       "nombre": "Juan Amador",
-      "descripcion": "chef que hizo historia con tres estrellas Michelin en Austria",
+      "descripcion": "chef con tres estrellas Michelin que transformó la alta cocina global",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
@@ -694,6 +706,12 @@
           "medio": "Infobae",
           "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQd2EwejBWZnpvZmc1MEhOdHNnNDRJRU5BdnJmMktlQjhVOUdlc1JoNll2TVN2QzNpeEJtUGs2ZXNLclJ5R2UtY2dVaC1sWU1wbXhtUW9iTFRwTHdzdTk5NFY2bkRyOVUydkJTcklEUUM3UDhUQ3FzVGIxNnRxWUMxem9GbG9KWGJ5RGlYcG54M0RvRFp2S0hEbDZvdUVDMUlPaTI3M2pqZEZUUm1HblFwYVZ3Z2hoSWFDZXRNcXB3RzZucFFFc0dmcGJsMmxIQXZtTVBzaTdOdzNRM1hfcUJyYUJfaG81RVBoa3NUSkp30gGIAkFVX3lxTE9DeGhrcHBxRl9rQ1RJcjFuV0oxNDdhdGRVZzFsc21HNWxfaWpCd1lmdzRkWHNNbWliMm9PTGoyaE5SbzJ4SnVXTWlPUndTcFB4MHlmbVBvYnQ4Uk9Ld0Z5TnVfT19TV2RTSnhmYXRSZ3JGVVdEVUxxODZxOGhiS1RKaGxTWGRZN2pnWGE2VmxEVmtkVUQxOHdpYWlCcVZrVnI5dC1lNnEzNy1vSXNJSm4yVEd5RHBISW5EV0dKeXo3cnJnd0xrUHlDVlA2WWdxSkpxSnNrNUhtV2hhV25yTV9oMHQxVlJhMFlCYktYNU4tdkpSZnViVGV4MTdrbWhFMVYwdmw1OVkzVw?oc=5",
           "fecha": "2026-11-29T20:36:00.000Z"
+        },
+        {
+          "titulo": "Murió a los 57 años Juan Amador, el chef hispano-alemán que hizo historia con tres estrellas Michelin en Austria",
+          "medio": "Contexto Tucumán",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZlFiTWotTVplUG1UMkRYUDhJV3R1d0dZYXQ3MWdoVzBQcUJMZHliQ3lMM0ZMbHo1T3JMX09TSWJPalppMi12SnA5aTdIQkdKWVFxVmV4czA3X081bUpsTjVuckx1Q2ZRaWNsTXZqZGVvOFcyc0lLX0hwNHoySkxCY1NqTGo4OGV5YWltcVhJNUFXZ01EX2dic1RTVUpoWXhqMFR6UjU3UkNySUZ6S3N1UG8ycEZrbXpqSzdILXZFZ3NsdU9fdWNzZ1FFM2dUY3FpakZBMG1JaFRGaTMyRzV1SjA1U3M5dFROMUUwUnRmWVBzQQ?oc=5",
+          "fecha": "2026-11-29T17:52:00.000Z"
         }
       ]
     },
