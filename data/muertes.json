@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T14:10:25.555Z",
+  "actualizado": "2026-12-01T14:38:58.050Z",
   "personas": [
     {
       "id": "Q5935527",
@@ -88,7 +88,7 @@
     {
       "id": "prensa:luis moyano",
       "nombre": "Luis Moyano",
-      "descripcion": "abogado de extensa trayectoria en San Francisco",
+      "descripcion": "reconocido abogado penalista de San Francisco",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
@@ -918,6 +918,36 @@
           "medio": "Ecos Diarios Necochea",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcDVEX2xPdFNPUUZwbTZZaE15NW13QUU5cFhlb010WXQwcE1XelhHMTRfX1dqZHcxYndfdXIyVlFvVHJjVFA5bHdFdFlOc05tR3dxZENJd2lVUk1FTVBuR1ltM2hMR1phRFFWUU5ERUdVN1FuS09Ka19vdHRGUWxjYm9EZFFYSEZKZEE0SkdGMXhfUmg0Q3Zjb2h1Z0RyRDBxOXBUNnhJU3htaU0z?oc=5",
           "fecha": "2026-11-27T18:32:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Q142319986",
+      "nombre": "Manuel Ramírez Giménez",
+      "descripcion": "editor español",
+      "descripcionEn": "",
+      "nacimiento": "1952",
+      "argentino": false,
+      "pais": {
+        "nombre": "España",
+        "nombreEn": "Spain",
+        "codigo": "es"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Manuel_Ram%C3%ADrez_Gim%C3%A9nez",
+      "muerte": "2026-11-27",
+      "edad": null,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-01T14:38:58.050Z",
+      "fuentes": [
+        {
+          "titulo": "Falleció Manuel Ramírez Giménez, cofundador de Pre-Textos",
+          "medio": "Letralia, Tierra de Letras",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9PSWJDYkE5d1BIQTc3QlhLbjA5algtRXBmVHN0YWVHZW5hNWluUXU3SjE0Rk5WTEFHV0R0WjhoZzhfNVVOTzZYa294TEhTQlVPd3dkQ0t4RTZ5eUlRNkpGLXNqMVJvbF9ZT0VOMjM1enBVYkxOSWZkVlJ3?oc=5",
+          "fecha": "2026-12-01T14:13:38.000Z"
         }
       ]
     },
