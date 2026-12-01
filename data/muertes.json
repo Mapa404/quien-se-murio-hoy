@@ -1,6 +1,84 @@
 {
-  "actualizado": "2026-12-01T15:07:33.206Z",
+  "actualizado": "2026-12-01T15:36:04.637Z",
   "personas": [
+    {
+      "id": "prensa:hugo omar curto",
+      "nombre": "Hugo Omar Curto",
+      "descripcion": "exintendente de Tres de Febrero",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-01",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2026-12-01T15:36:04.637Z",
+      "fuentes": [
+        {
+          "titulo": "Falleció Hugo Omar Curto",
+          "medio": "La Noticia Web",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1DUzJBcFI5MnZxR3p0YlgxTEQzMXhBQzdiSmE1RG9PYUVDVFk4Y0tlSEx6SkZIVmp4WDBwcUlGaGhwVU5SWTZicUdXMXlmZGxSVnN1TXNGb1J0YlBNM3ktY1VyOHJoUEhU?oc=5",
+          "fecha": "2026-12-01T15:29:34.000Z"
+        },
+        {
+          "titulo": "Murió Hugo Omar Curto, exintendente de Tres de Febrero",
+          "medio": "MinutoUno",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNDFIZXRvektTTXNtVFVXOGpUU1RiOHl3MXFQaUxkWk5XTWZTWFJNRDhzM0ZGMDVCaDBUU2Ryb0dpMWIyZUtxdUJFOUZ4TExjVVpfMkVNZ0VzWEVCWEU1clB5a0Z6MTZEaEdNcHRVSldORzg1QlFJMWxoMG1rTWhMbElKcXMzS0JUdS1SVHZHRUVxdEJ3aXfSAZYBQVVfeXFMTTQxSGV0b3pLU01zbVRVVzhqVFNUYjh5dzFxUGlMZFpOV01mU1hSTUQ4czNGRjA1QmgwVFNkcm9HaTFiMmVLcXVCRTlGeExMY1VaXzJFTWdFc1hFQlhFNXJQeWtGejE2RGhHTXB0VUpXTkc4NUJRSTFsaDBta01oTGxJSnFzM0tCVHUtUlR2R0VFcXRCd2l3?oc=5",
+          "fecha": "2026-12-01T15:15:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Q5904438",
+      "nombre": "Hugo Curto",
+      "descripcion": "político argentino",
+      "descripcionEn": "Argentinian politician",
+      "nacimiento": "1938-08-22",
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Hugo%20Curto.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Hugo_Curto.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Hugo_Curto",
+      "muerte": "2026-12-01",
+      "edad": 88,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-01T15:36:04.637Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Hugo Curto, uno de los últimos Barones peronistas del Conurbano",
+          "medio": "La Tecla",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNW1hR1ZLQ0k2WWtGb05YM0hBYk5KRXVFZTBDd0ZtczR4N1c0c3hGSkZyYmdOYzhXMmZDT2dUUmNHZ20xc05hYTdZcDczVlRMSTZsMDZMQTcyY0o3WVNuMWdCbWNqdHdiemFJeVN5MS1LTklZSWJjUmlYZzRSd3BGOU9ySkZrWEhNS0RhNTV4cDBZLV9NamVsQnI5bWhDbmNtMGc?oc=5",
+          "fecha": "2026-12-01T15:18:50.000Z"
+        },
+        {
+          "titulo": "Falleció Hugo Curto, histórico intendente de Tres de Febrero durante 24 años",
+          "medio": "InfoBAN",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMTViRUQwT3FfNEpNQkZ4QUdtUHg5dHl2TlZja3V3UklSdUh5Y0lyakNDb1RoVXhKbjJMZngxWUtnZTN1RUh0WjM2aE5fYzNQYTBOcnc3a2tGeHI3WWVyRllKdTJVRFNYdDFJVll6NDJ5STM0amtqTml1elMyeGJRamJKQ290S04tcnM4cWVHam1ZczB2X0J5OTAxN0pGUmxvWjZVWnRlajk3b1liN3JMTkpSRnA?oc=5",
+          "fecha": "2026-12-01T15:22:44.000Z"
+        },
+        {
+          "titulo": "De qué murió Hugo Curto, el exintendente de Tres de Febrero que gobernó durante 24 años",
+          "medio": "MinutoUno",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOW1xSEVxNWZ5NlVUaDdZUmMxMTd4R3RLVjBMY2c1WkNvZ0R2aXNualZlYVRIMjdxalBvc05kRHQ1dU10TUhTMV84YWFoV0ZWSE1PdUc3NGY1ZlRyUmRXTjFSNGQtVkxNdU5ZVU5zb0pESFBSZjh6YzRKN1hwZHJVQWt5aU1ES0RlSGdnZTIwTU5uZUVwRTM4azRGcWVpTm9jLTZLT2E4aEtHVlNhWGQ5SVY1SnBYX0nSAbcBQVVfeXFMUDltcUhFcTVmeTZVVGg3WVJjMTE3eEd0S1YwTGNnNVpDb2dEdmlzbmpWZWFUSDI3cWpQb3NOZER0NXVNdE1IUzFfOGFhaFdGVkhNT3VHNzRmNWZUclJkV04xUjRkLVZMTXVOWVVOc29KREhQUmY4emM0SjdYcGRyVUFreWlNREtEZUhnZ2UyME1ObmVFcEUzOGs0RnFlaU5vYy02S09hOGhLR1ZTYVhkOUlWNUpwWF9J?oc=5",
+          "fecha": "2026-12-01T15:22:00.000Z"
+        },
+        {
+          "titulo": "Murió Hugo Curto, uno de los históricos barones del conurbano bonaerense que gobernó Tres de Febrero durante 24 años",
+          "medio": "Ámbito",
+          "url": "https://www.ambito.com/politica/murio-hugo-curto-el-historico-jefe-peronista-que-goberno-tres-febrero-24-anos-n6351239",
+          "fecha": "2026-12-01T15:20:11.000Z"
+        }
+      ]
+    },
     {
       "id": "Q6101366",
       "nombre": "Raúl Perrone",
@@ -20,7 +98,7 @@
       "edad": 74,
       "confirmado": false,
       "fuenteDatos": "wikipedia",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-01T15:07:33.206Z",
       "fuentes": [
         {
@@ -33,6 +111,24 @@
           "titulo": "Murió Raúl Perrone, el emblemático director del cine independiente argentino",
           "medio": "La Nación",
           "url": "https://www.lanacion.com.ar/espectaculos/cine/murio-raul-perrone-el-emblematico-director-del-cine-independiente-argentino-nid01122026/",
+          "fecha": "2026-12-01T14:47:18.000Z"
+        },
+        {
+          "titulo": "Tristeza. Murió Raúl Perrone, emblemático director de cine independiente argentino",
+          "medio": "La Voz del Interior",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaDVVQWY2NVo2SEVHVzhHMWcyZ0xuczRQenU3cFBwVXhReGRGeDU0N1J4N1pDZ1psSzB3R2JTTTFnLTJGR3doM0hXeF9VUlZuLTBheVlaMF9GTFBkWHRpTV9CNFVDeV9SRFJycFdrd1VKQUY4RHZISW05dzdnS2lCdFBodl81ZnJSRlp2aTVjVTFMVWxtQXNla1lwQXR2bGVkbHFwRFZ4aEdvNW9rdWJ4eVRoanlHbkRRSnozQW9hUXRVdw?oc=5",
+          "fecha": "2026-12-01T15:28:26.000Z"
+        },
+        {
+          "titulo": "Murió el director Raúl Perrone, a los 74 años, uno de los grandes referentes del cine independiente",
+          "medio": "Clarin.com",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUHdFWEJRcHV1eHBWSjlBWmR0eU4yTE95TTRWVjQ1SlQtSGZ4UU56b2pXMmtFc0pmVC1Nc2xUcXZyRTJsbEl5dml6UjZvaVo4cjlkalREeWVsMXlYSlBSbzNzLUxZQ3pENkdwWk1xNFNwYUM5MHMxZzJFcHhJQXpGdG5Ba1NYd3JtZzJqVnJTbVlibk1ySnJYeGo3MnN1ZndjT21pWVZBblhlandiOTBoX2F5ZTBSQy1OZXRUVUZUaVh3ZE42aVHSAcsBQVVfeXFMTWJYTFNmS292ZmUzNTlHSkJKUDlvb1lQSWQ0cFR6ZTFGN0prZnYwcHJRdENoZnB5Tk5TLU94RTJvZUdUdl81RS14M202c3RYVG8td3dxNklRNWlFT3ZVajJicm9KVmRCRFhDM2drTksyYW1FbFd3Z0lxVnh5THRJNmZ2LUNMMURJZDJieGxpYWh1allHaGRWdjhFOUtDcmNNNWhqcEsycFRsOWg2RG80Q0RLQW9uVWhhUHY2MWlqUDI1eUVwRk1lbGhJdUU?oc=5",
+          "fecha": "2026-12-01T15:09:10.000Z"
+        },
+        {
+          "titulo": "Murió Raúl Perrone, el emblemático director del cine independiente argentino",
+          "medio": "Yahoo en Español Vida y Estilo",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbHJMUmFhZ3BscThFSmU1R1ZtRzdoX0JLTmcwZ18tUllZLWhNVVpCQ21iYk90ZjFwNXU0RDJXOGd2NldzbWdzSjNQZGtzODhDVEZRUHVVNVN0VkNQcWNiWXltc1Bsbm9Dd3RmdUw1bFN6bzQ3VU1SSHJFSC1Ccm84S3Z1d203TmtESzlHOVI1OFRuRzEyY3o0Z3psUlJpMklCTnlXVG1Ic04?oc=5",
           "fecha": "2026-12-01T14:47:18.000Z"
         }
       ]
