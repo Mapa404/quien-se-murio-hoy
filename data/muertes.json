@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-01T14:38:58.050Z",
+  "actualizado": "2026-12-01T15:07:33.206Z",
   "personas": [
+    {
+      "id": "Q6101366",
+      "nombre": "Raúl Perrone",
+      "descripcion": "director de cine argentino",
+      "descripcionEn": "Argentinian film director",
+      "nacimiento": "1952-02-05",
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Ra%C3%BAl_Perrone",
+      "muerte": "2026-12-01",
+      "edad": 74,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-01T15:07:33.206Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Raúl Perrone, el emblemático director del cine independiente argentino",
+          "medio": "La Nación",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQc1dwbWlOdndpTkY0X1puYUNfMTZzOXFXWUJwMS1ZbnVmc2FhQWlpWHlMci1ORmJFeHdCek1ocXF6cXRKTmJqclpUY21WSlFiX1BfSFhKNkxOUVpWN0VkZVQxcE01Y201bnVNZjVBcHlnQS16VXNILVNQeUFQek5rbHRxRm9hYVFJOC1ia3otRDVPUjdMNGxHZC1CZ2ZaYTBFMUZxMG5WMDVmdUZCdEQ4QVFnQnY4clYxZlp4Z1dITENqN1lHaTRtWDAtbXJfV1E?oc=5",
+          "fecha": "2026-12-01T14:47:00.000Z"
+        },
+        {
+          "titulo": "Murió Raúl Perrone, el emblemático director del cine independiente argentino",
+          "medio": "La Nación",
+          "url": "https://www.lanacion.com.ar/espectaculos/cine/murio-raul-perrone-el-emblematico-director-del-cine-independiente-argentino-nid01122026/",
+          "fecha": "2026-12-01T14:47:18.000Z"
+        }
+      ]
+    },
     {
       "id": "Q5935527",
       "nombre": "Jorge Macri",
@@ -88,7 +124,7 @@
     {
       "id": "prensa:luis moyano",
       "nombre": "Luis Moyano",
-      "descripcion": "reconocido abogado penalista de San Francisco",
+      "descripcion": "abogado de extensa trayectoria en San Francisco",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
