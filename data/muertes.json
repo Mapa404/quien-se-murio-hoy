@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T12:44:50.139Z",
+  "actualizado": "2026-12-01T13:13:19.124Z",
   "personas": [
     {
       "id": "Q5935527",
@@ -88,7 +88,7 @@
     {
       "id": "prensa:luis moyano",
       "nombre": "Luis Moyano",
-      "descripcion": "reconocido abogado penalista de San Francisco",
+      "descripcion": "abogado de extensa trayectoria en San Francisco",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
@@ -118,6 +118,12 @@
           "medio": "La Radio 102.9",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ1F5Mkc4d0R3UHVnODM2UlAyNENYdVRGRmUzaWhTVzJNWlVTMlpEcXFoZHBRRF9TYUpHYUgwY0ZnYTIyM2FYT0hWUVFxbWZXZjlKMnJqYTRXMmxrS0lCOXJHMWFDcF9IZkpwZVFOci1PZjZOOFFBbHBoV2dBR1lLbGVvcVFFMnhKXzUwT1Y4N0tCV3cyMGRlYkFwTnI5MkVCSEZCa1VJeWtLQnU0RUtzbkVjSGg0LVllTzdfVFBFRjU?oc=5",
           "fecha": "2026-12-01T09:17:27.000Z"
+        },
+        {
+          "titulo": "Falleció Luis Moyano, un abogado de extensa trayectoria en San Francisco",
+          "medio": "Radiocanal",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMHBSMmFRMmREMUpNT0JWMGY2MUhfSXpvc19HWGpaNERmRUZlVm1GcW5GaHJhQmxqeURKWnJ0Q1M5OVpnTW5hazdaeW9UbXh5Z2JOVmRxU3dPWGlvREtxQUJZTkFZc084Rzhxc0xENjJjSG12djlldWJMXzRXRWpXT194ZDFWTUZlMXlxbzh5bkdlWDdNLThwRkluRU5RNDhsUjlfQ1FQYzFiZl9MaXl2cGRNNklCaVU?oc=5",
+          "fecha": "2026-12-01T12:49:12.000Z"
         }
       ]
     },
