@@ -64,21 +64,14 @@ function aviso(p) {
 }
 
 function compartir(p, boton) {
-  boton.addEventListener('click', async () => {
-    const desc = I18N.descripcion(p);
-    const texto = `${p.nombre} (${vidaTexto(p)})${desc ? ` — ${desc}` : ''}`;
-    const url = new URL('/', location.href).href;
-    try {
-      if (navigator.share) await navigator.share({ title: t('titulo'), text: texto, url });
-      else { await navigator.clipboard.writeText(`${texto}\n${url}`); boton.textContent = t('copiado'); setTimeout(() => (boton.textContent = t('compartir')), 2000); }
-    } catch {}
-  });
+  boton.addEventListener('click', () => Compartir.abrir(p, 'b'));
 }
 
 function nota(p) {
   const n = $('#tpl-nota').content.firstElementChild.cloneNode(true);
   const pais = n.querySelector('.nota__pais');
   I18N.pais(p) ? (pais.textContent = I18N.pais(p)) : pais.remove();
+  n.id = `p-${encodeURIComponent(p.id)}`;
   n.querySelector('.nota__nombre').textContent = p.nombre;
   const bajada = n.querySelector('.nota__bajada');
   I18N.descripcion(p) ? (bajada.textContent = I18N.descripcion(p)) : bajada.remove();
@@ -109,6 +102,7 @@ function principal(p, sinNovedadesHoy = false) {
     return;
   }
   art.className = 'principal';
+  art.dataset.id = `p-${encodeURIComponent(p.id)}`;
   const etiqueta = [
     sinNovedadesHoy ? t('hoySinNovedades', { f: fmtDia().format(aFecha(p.muerte)) }) : t('hoy'),
     I18N.pais(p),
@@ -218,6 +212,18 @@ function revisarNuevos() {
   guardar('conocidos', [...new Set([...conocidos, ...personas.map((p) => p.id)])].slice(-300));
 }
 
+// Al llegar desde un enlace compartido (#p-<id>), se baja hasta esa ficha y se la destaca
+let yaFue = false;
+function irAFicha() {
+  if (yaFue || !location.hash.startsWith('#p-')) return;
+  const id = location.hash.slice(1);
+  const f = document.getElementById(id) || document.querySelector(`[data-id="${CSS.escape(id)}"]`);
+  if (!f) return;
+  yaFue = true;
+  f.classList.add('resaltada');
+  f.scrollIntoView({ block: 'center' });
+}
+
 // ---------- datos ----------
 function cargar() {
   return fetch(`${DATOS_GITHUB}?v=${Date.now()}`)
@@ -228,6 +234,7 @@ function cargar() {
       datosActualizado = d.actualizado;
       pintarTextos();
       render();
+      irAFicha();
       revisarNuevos();
     });
 }

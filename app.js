@@ -77,15 +77,8 @@ function ficha(p) {
   p.wikipedia ? (wiki.href = p.wikipedia) : wiki.remove();
   // El contenido de los <template> no lo traduce i18n.js: se pone acá
   n.querySelector('.compartir').textContent = t('compartir');
-  n.querySelector('.compartir').addEventListener('click', async (e) => {
-    const desc = I18N.descripcion(p);
-    const texto = `${p.nombre} (${vida})${desc ? ` — ${desc}` : ''}`;
-    const url = location.origin + location.pathname;
-    try {
-      if (navigator.share) await navigator.share({ title: t('titulo'), text: texto, url });
-      else { await navigator.clipboard.writeText(`${texto}\n${url}`); e.target.textContent = t('copiado'); setTimeout(() => (e.target.textContent = t('compartir')), 2000); }
-    } catch {}
-  });
+  n.querySelector('.compartir').addEventListener('click', () => Compartir.abrir(p, 'a'));
+  n.id = `p-${encodeURIComponent(p.id)}`;
   return n;
 }
 
@@ -183,6 +176,17 @@ function revisarNuevos() {
   guardar('conocidos', [...new Set([...conocidos, ...personas.map((p) => p.id)])].slice(-300));
 }
 
+// Al llegar desde un enlace compartido (#p-<id>), se baja hasta esa ficha y se la destaca
+let yaFue = false;
+function irAFicha() {
+  if (yaFue || !location.hash.startsWith('#p-')) return;
+  const f = document.getElementById(location.hash.slice(1));
+  if (!f) return;
+  yaFue = true;
+  f.classList.add('resaltada');
+  f.scrollIntoView({ block: 'center' });
+}
+
 function cargar() {
   // Los datos se leen directo del repo de GitHub (se actualizan cada media hora sin tener que
   // republicar la web); si GitHub no responde, se usa la copia publicada en Vercel.
@@ -194,6 +198,7 @@ function cargar() {
       datosActualizado = d.actualizado;
       pintarTextos();
       render();
+      irAFicha();
       revisarNuevos();
     });
 }

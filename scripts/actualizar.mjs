@@ -284,11 +284,13 @@ async function main() {
 
   // 3. confirmar en Wikipedia; si no hay artículo (o es un homónimo), usar lo que dice la prensa
   for (const [clave, { nombre, notas }] of candidatos) {
-    // Fecha de muerte según la prensa: el día en que más notas lo publicaron
-    // (una nota suelta de otro día, mal fechada o de otro tema, no la mueve)
+    // Fecha de muerte según la prensa (una nota suelta de otro día, mal fechada o de otro tema, no la mueve)
     const conteo = {};
     for (const n of notas) { const d = fechaAR(n.fecha); conteo[d] = (conteo[d] || 0) + 1; }
-    const muerteNoticia = Object.entries(conteo).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0][0];
+    // El primer día con 2 notas o más (al día siguiente suelen salir más notas, pero la muerte fue antes);
+    // si ningún día tiene 2, el día con más notas
+    const dias = Object.entries(conteo).sort((a, b) => a[0].localeCompare(b[0]));
+    const muerteNoticia = (dias.find(([, n]) => n >= 2) || dias.sort((a, b) => b[1] - a[1])[0])[0];
     const medios = new Set(notas.map((n) => n.medio));
     // Datos del titular: profesión, descripción ("cronista de TN y eltrece") y edad
     const datos = notas.map((n) => extraerDatos(n.titulo, nombre));
@@ -347,13 +349,14 @@ async function main() {
     porId.set(`prensa:${clave}`, {
       id: `prensa:${clave}`,
       nombre,
-      descripcion: titular.descripcion,
+      // Una vez publicada, la ficha no pierde una descripción más completa ni cambia de fecha
+      descripcion: previo?.descripcion?.includes(' ') && !titular.descripcion.includes(' ') ? previo.descripcion : titular.descripcion,
       nacimiento: null,
       argentino,
       pais: argentino ? { nombre: 'Argentina', nombreEn: 'Argentina', codigo: 'ar' } : null,
       foto: null,
       wikipedia: null,
-      muerte: muerteNoticia,
+      muerte: previo?.muerte || muerteNoticia,
       edad: titular.edad,
       confirmado: false,
       fuenteDatos: 'prensa',

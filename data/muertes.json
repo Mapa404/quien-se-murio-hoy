@@ -916,7 +916,7 @@
     {
       "id": "prensa:javier lozano",
       "nombre": "Javier Lozano",
-      "descripcion": "periodista",
+      "descripcion": "histórico periodista de TN y eltrece",
       "nacimiento": null,
       "argentino": true,
       "pais": {
@@ -926,7 +926,7 @@
       },
       "foto": null,
       "wikipedia": null,
-      "muerte": "2026-11-29",
+      "muerte": "2026-11-28",
       "edad": 66,
       "confirmado": false,
       "fuenteDatos": "prensa",

@@ -11,5 +11,20 @@
     }
   ],
   "ignoreCommand": "git diff --quiet HEAD^ HEAD -- . ':(exclude)data'",
-  "trailingSlash": true
+  "trailingSlash": true,
+  "rewrites": [
+    {
+      "source": "/p/:id/",
+      "destination": "/api/p?id=:id"
+    },
+    {
+      "source": "/p/:id",
+      "destination": "/api/p?id=:id"
+    }
+  ],
+  "functions": {
+    "api/og.js": {
+      "includeFiles": "api/fuentes/**"
+    }
+  }
 }

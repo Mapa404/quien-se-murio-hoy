@@ -1,0 +1,9 @@
+{
+  "name": "quien-se-murio-hoy",
+  "private": true,
+  "type": "module",
+  "description": "La web es estática; esta dependencia es solo para generar la imagen de vista previa al compartir (api/og.js).",
+  "dependencies": {
+    "@vercel/og": "^0.6.8"
+  }
+}

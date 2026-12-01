@@ -1,0 +1,52 @@
+/* Modal "Compartir" (las dos versiones). Cada versión ajusta los colores y formas con las variables --sm-* */
+.compartir-modal {
+  --sm-papel: #fbfaf6; --sm-tinta: #1c1b19; --sm-gris: #5c5850; --sm-linea: #d9d3c7;
+  --sm-radio: 18px; --sm-radio-chico: 999px; --sm-titulo: "Newsreader", Georgia, serif; --sm-texto: "Inter", system-ui, sans-serif;
+  width: min(460px, calc(100% - 2rem)); padding: 2.75rem 2rem 1.75rem; margin: auto;
+  background: var(--sm-papel); color: var(--sm-tinta); border: 1px solid var(--sm-linea); border-radius: var(--sm-radio);
+  font: 400 .9375rem/1.5 var(--sm-texto); text-align: center; overflow: visible;
+  box-shadow: 0 24px 60px -20px rgb(0 0 0 / .35);
+}
+.compartir-modal::backdrop { background: rgb(20 20 18 / .45); }
+.compartir-modal__cerrar-form { position: absolute; top: .9rem; right: .9rem; margin: 0; }
+.compartir-modal__cerrar {
+  width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--sm-linea); background: none;
+  font: 400 1.25rem/1 var(--sm-texto); color: var(--sm-tinta); cursor: pointer;
+}
+.compartir-modal__icono {
+  position: absolute; top: -34px; left: 50%; transform: translateX(-50%);
+  width: 68px; height: 68px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--sm-papel); border: 1px solid var(--sm-linea); color: var(--sm-tinta);
+}
+.compartir-modal__titulo { margin: 0; font: 600 1.6rem/1.15 var(--sm-titulo); }
+.compartir-modal__bajada { margin: .4rem 0 1.5rem; color: var(--sm-gris); text-wrap: balance; }
+.compartir-modal__etiqueta { display: block; margin: 0 0 .5rem; font-weight: 600; font-size: .8125rem; text-align: left; }
+.compartir-modal__enlace {
+  display: flex; align-items: center; gap: .5rem; padding: .35rem .35rem .35rem .85rem;
+  border: 1px solid var(--sm-linea); border-radius: calc(var(--sm-radio) / 1.6); background: rgb(0 0 0 / .03);
+}
+.compartir-modal__enlace input {
+  flex: 1; min-width: 0; border: 0; background: none; font: inherit; font-size: .8125rem; color: var(--sm-gris);
+  text-overflow: ellipsis;
+}
+.compartir-modal__copiar {
+  flex: none; min-height: 36px; padding: 0 .9rem; border-radius: var(--sm-radio-chico); border: 0; cursor: pointer;
+  background: var(--sm-tinta); color: var(--sm-papel); font: 600 .8125rem/1 var(--sm-texto);
+}
+.compartir-modal__etiqueta--redes { margin-top: 1.5rem; }
+.compartir-modal__redes { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: .5rem; }
+.compartir-modal__redes a { display: flex; flex-direction: column; align-items: center; gap: .4rem; text-decoration: none; color: var(--sm-gris); font-size: .72rem; }
+.compartir-modal__red {
+  width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center;
+  border: 1px solid var(--sm-tinta); color: var(--sm-tinta); transition: background .2s, color .2s;
+}
+.compartir-modal__redes a:hover .compartir-modal__red, .compartir-modal__redes a:focus-visible .compartir-modal__red { background: var(--sm-tinta); color: var(--sm-papel); }
+.compartir-modal__mas {
+  margin-top: 1.25rem; width: 100%; min-height: 42px; border-radius: var(--sm-radio-chico); cursor: pointer;
+  border: 1px solid var(--sm-tinta); background: none; color: var(--sm-tinta); font: 600 .875rem/1 var(--sm-texto);
+}
+.compartir-modal__mas[hidden] { display: none; }
+.compartir-modal__nota { margin: 1.25rem 0 0; font-size: .75rem; color: var(--sm-gris); text-wrap: balance; }
+
+/* Ficha destacada al llegar desde un enlace compartido */
+.resaltada { outline: 2px solid currentColor; outline-offset: 6px; }

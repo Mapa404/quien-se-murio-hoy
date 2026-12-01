@@ -144,3 +144,13 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   .grilla .nota, .mas-hoy .nota { border-right: 0 !important; }
   .cintillo { padding: 1rem 1.25rem; }
 }
+
+/* Modal de compartir con el estilo diario */
+.compartir-modal {
+  --sm-papel: #efece4; --sm-tinta: #141412; --sm-gris: #55524c; --sm-linea: #141412;
+  --sm-radio: 0px; --sm-radio-chico: 0px; --sm-titulo: "Old Standard TT", serif; --sm-texto: "Space Mono", monospace;
+  border-width: 1.5px;
+}
+.compartir-modal__titulo { text-transform: uppercase; font-weight: 700; }
+.compartir-modal__etiqueta, .compartir-modal__copiar, .compartir-modal__mas { text-transform: uppercase; letter-spacing: .08em; }
+.compartir-modal__enlace { border-width: 1.5px; }
