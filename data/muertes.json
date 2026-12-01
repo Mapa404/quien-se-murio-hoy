@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T23:55:27.731Z",
+  "actualizado": "2026-12-01T00:23:48.208Z",
   "personas": [
     {
       "id": "prensa:eliseo fabian cordoba",
@@ -250,7 +250,7 @@
     {
       "id": "prensa:hector paglia",
       "nombre": "Héctor Paglia",
-      "descripcion": "exministro de Córdoba y expresidente del Banco Provincia - El Objetivo",
+      "descripcion": "economista",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
@@ -304,6 +304,42 @@
           "medio": "puntoapunto.com.ar",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcWthZlc5VHVFcFBfRm8tRmZ0ODBkN0N6R0ozalhsU3pOSk9CcXA1QWR4QlA4Rnlkdm50cGV4N2d2LWdHaGlWRUlxUFZFVk5JanNmcW9uUE8zV3ZwRHhLTlJKQTBWMGhlVElvVl9fVEJjY1UwVEx4OEFLZnFXNUZ2emRkN0xobkJsWEFST2dnVzF6WEx3Wjk5ZmlNeEt2WlFyTzdoWTdzSFFHVG44cUVNc091eUh2MXJCeVFDQWg5R1FCMEMx?oc=5",
           "fecha": "2026-11-30T15:00:47.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Q456856",
+      "nombre": "Thomas Noguchi",
+      "descripcion": "American coroner",
+      "descripcionEn": "American coroner",
+      "nacimiento": "1927-01-04",
+      "argentino": false,
+      "pais": {
+        "nombre": "Japón",
+        "nombreEn": "Japan",
+        "codigo": "jp"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20Noguchi%20at%20the%20American%20Academy%20of%20Forensic%20Sciences%20Las%20Vegas%20conference%202016.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Thomas_Noguchi_at_the_American_Academy_of_Forensic_Sciences_Las_Vegas_conference_2016.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Thomas_Noguchi",
+      "muerte": "2026-11-29",
+      "edad": 99,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-01T00:23:48.208Z",
+      "fuentes": [
+        {
+          "titulo": "Murió a los 99 años Thomas Noguchi, el médico que convirtió cada autopsia de Hollywood en un show mediático",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQd0tWQTNrcWFqZWx5NWZpVFZQc2dXWDBSLWZ0RjZRN3owdktUY1dXN0Jrak5FNkY0ek04N3dkY2hCN001UXE5WmFsalVOODBGR1JkTV9JVXdZVEgxTUEzemR4NGJvWFBtSmFpQVBjaWtlUkRMVmpHTUJ0NmZtSXd3Z2FJZklmTVllN1Q4d2hscFZWYTJ1UFZGWVhLb0dOTWhCZTFwY2Y4dmNUNkVvQlY4bDBYLVhGR0R6RXlCdndOWFRjb0Ffcl9pRElqQ2M4QnNSM2tZZmFadTc0akhPZzhEQnhHa3o2U0MxNmh2TG9ONNIBigJBVV95cUxOX0t0THJ4MXBsbUMwUlAxT0tZaEJUSE9HS2lXNzd2cWhVVURQNTM2eXBQdjNQSENzbVJwbVFsTTdQZlctUjN6TWY4bGtfSmpjM09GVEFKRFp6b2JmUEhmc0hUY3Z0LWJiSUlISFFIcGdZNVNHMWg1UEJqVlNQRHdVbFhJM3JaeWFqc2Y1ZjljOW96cEw4RWg5WnJqekxGYWxRZ2czNkU3Si03ZjRsU19CRjV6Y2s5SVE5aEtZVGtpY3NsWjVRckJKbUNCZ2hYLVBwa2Q4aHNaV2F5ZG0yZ0tNRXhZa3g2TzVaM2pjcDdsX0NUbGtyVzNpZUc4d2VOcVNVcEQybHZtWlVQdw?oc=5",
+          "fecha": "2026-12-01T00:06:00.000Z"
+        },
+        {
+          "titulo": "Murió a los 99 años Thomas Noguchi, el médico que convirtió cada autopsia de Hollywood en un show mediático",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/entretenimiento/2026/12/01/murio-a-los-99-anos-thomas-noguchi-el-medico-que-convirtio-cada-autopsia-de-hollywood-en-un-show-mediatico/",
+          "fecha": "2026-12-01T00:10:23.000Z"
         }
       ]
     },
