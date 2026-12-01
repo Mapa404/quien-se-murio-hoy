@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-01T19:52:44.325Z",
+  "actualizado": "2026-12-01T20:21:16.955Z",
   "personas": [
+    {
+      "id": "Q57402",
+      "nombre": "Daniel Ortega",
+      "descripcion": "revolucionario sandinista y presidente de Nicaragua de 1985 a 1990 y de nuevo desde 2007, copresidente junto con Rosario Murillo desde 2025",
+      "descripcionEn": "Leader of Nicaragua (1979–1990; 2007–present)",
+      "nacimiento": "1945-11-11",
+      "argentino": false,
+      "pais": {
+        "nombre": "Nicaragua",
+        "nombreEn": "Nicaragua",
+        "codigo": "ni"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Daniel%20Ortega%20on%20July%2020%2C%202024.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Daniel_Ortega_on_July_20%2C_2024.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Daniel_Ortega",
+      "muerte": "2026-12-01",
+      "edad": 81,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-01T20:21:16.955Z",
+      "fuentes": [
+        {
+          "titulo": "El politólogo Manuel Orozco advierte que la muerte de Daniel Ortega no derribaría al régimen de Nicaragua",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/nicaragua/2026/12/01/el-politologo-manuel-orozco-advierte-que-la-muerte-de-daniel-ortega-no-derribaria-al-regimen-de-nicaragua/",
+          "fecha": "2026-12-01T19:49:57.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:sir michael caine",
       "nombre": "Sir Michael Caine",
