@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T10:50:59.622Z",
+  "actualizado": "2026-12-01T11:19:27.228Z",
   "personas": [
     {
       "id": "prensa:fabian eliseo cordoba",
@@ -22,6 +22,72 @@
           "medio": "El Esquiu",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTGs5ZW9zc2h4aUpfWFFIa0tqSU0yV2ZzMWcyZ2ZKQWJNR3c2Qy0yR3dLY0lQU05XLVg4TVQxeTM4RGItbDVkU1VxcHlELVlhQWZkMGV5WUF2Q0hIbm9GNFR1alM1X0M3SWdqVzhPMklnU3RPM0Z1WVRDX295NlIycEFPZ2RGaGg1dy1GSkVsNTlqQTc1OUs1TzcxZGRVMjV0V1JzcTZ6TnktX2h2Vlhabi12bC0?oc=5",
           "fecha": "2026-12-01T03:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "prensa:luis moyano",
+      "nombre": "Luis Moyano",
+      "descripcion": "reconocido abogado penalista de San Francisco",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-01",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2026-11-30T15:24:16.279Z",
+      "fuentes": [
+        {
+          "titulo": "Falleció Luis Moyano, reconocido abogado penalista de San Francisco",
+          "medio": "La Voz de San Justo",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd2RpTGJEOTRtWUVHRWtrdGdZQkpqc1NNaF9jYUM3cURTZFp3ZVpoT0ZkTGhEeVNiWGo3WXI1S2xHQnp2YmZZNEhfbXVUSlVuZmxYaGl6U3NuZzJ0YXdOTjFERnVDQWJVdTNfYVdCdFZleWJoWVhkbmpWQ3RpeDB5N1FYUHkycGQ0dU9BR3Jtai15NGktRldIdTZ6Z2IyNHJISWZj?oc=5",
+          "fecha": "2026-11-30T15:03:06.000Z"
+        },
+        {
+          "titulo": "Murió el abogado penalista Luis Moyano tras sufrir una descompensación en Tribunales - El Periódico",
+          "medio": "El Periódico - San Francisco",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQjhPT05JcWNQMlpuQzA0SkVKdWNPRWkxcFVyM3gzQUpzaWExUGV0T0VuWjdiNjFfTXN1dWR2SEJIeFd4c3plVWt5aDBHdVVCQ2hVSjliZVNIaG1aYlh3X2F2UnFKOEI1cXhZWERTYXBrQnRBNmFZT2Exck1jSy1Lbnl6akhUWUh1alU3dGlXdWh4aWZrYnFoeEJlM3NlMlNUSG5iTWl3OFhRRHhYcDl5WGZlYmQ3WEt3bVdocWxsT25BaHYwaGVJRDg4R2dXcVNjTWpWd2lhTmd5dTJ4Wi0xVnN6WdIB8gFBVV95cUxQYTA2cGlXT2NSYS1nVlY3VFBNcTN3UTJZUV9tY1JlSS1CN3ZtZVBjdzhaVUwzX2tiZzljQ3FzcVFfanpBcE5xRnpEOWFHbHJJU0k0M0RZZ29CZERrNEluWkpJMzlYVFZja1JfTngyellHM0tiaXBCX2xIQ29PSzV5Yk9GWFgzSWdob21mdHlGYVZFS1NtUVNxUFR4bHc5R3RzVVVZb3JsTWVYWlM2dTFzZU1kSEZaVzllN2NDVFN4cmcweXhoQV9QYmZFX1NFVXVweGIxM3ppdk56VlI2S01BTHB0Rll1UmZ5Nmd2UDd4Z0JpQQ?oc=5",
+          "fecha": "2026-11-30T15:13:54.000Z"
+        },
+        {
+          "titulo": "Falleció, en Tribunales, Luis Moyano, reconocido abogado penalista de San Francisco",
+          "medio": "La Radio 102.9",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ1F5Mkc4d0R3UHVnODM2UlAyNENYdVRGRmUzaWhTVzJNWlVTMlpEcXFoZHBRRF9TYUpHYUgwY0ZnYTIyM2FYT0hWUVFxbWZXZjlKMnJqYTRXMmxrS0lCOXJHMWFDcF9IZkpwZVFOci1PZjZOOFFBbHBoV2dBR1lLbGVvcVFFMnhKXzUwT1Y4N0tCV3cyMGRlYkFwTnI5MkVCSEZCa1VJeWtLQnU0RUtzbkVjSGg0LVllTzdfVFBFRjU?oc=5",
+          "fecha": "2026-12-01T09:17:27.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Q1151501",
+      "nombre": "Haloti Ngata",
+      "descripcion": "jugador estadounidense de fútbol americano",
+      "descripcionEn": "American football defensive tackle",
+      "nacimiento": "1984-01-21",
+      "argentino": false,
+      "pais": {
+        "nombre": "Tonga",
+        "nombreEn": "Tonga",
+        "codigo": "to"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Haloti%20Ngata%202011%20stadium%20practice.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Haloti_Ngata_2011_stadium_practice.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Haloti_Ngata",
+      "muerte": "2026-11-30",
+      "edad": 42,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-01T11:19:27.228Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Haloti Ngata, campeón del Super Bowl y leyenda de los Baltimore Ravens, a los 42 años",
+          "medio": "Canal26",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdHItWTNGOEE1eURCaW0xMWxQTHRVcUpkLXpIOXFYUExKaTFnRUs4SEtzRW9lVGZZdS1HUXZITnZQMC1oczEyQndydzFIMlFGTHNyYnJYc1hyMy1sR1k2Q0hMR3ppcXRjRFhnd2xUdkVZRmpsblh6aFNXN1JsUmF0SnVhdF83aERPZVVJYnhCN1R4TXdLU0NzWERmejQ4M19ZNl9XeWZFd1EtaFEtY3hXcUI4VTZ0VFVlUVM3aFBQNFNTaVdDaDgzejg2QWwzUDA?oc=5",
+          "fecha": "2026-12-01T10:37:32.000Z"
         }
       ]
     },
@@ -232,36 +298,6 @@
           "medio": "ESPN Argentina",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdGVfdUprc3NrbnJ6UjFoSFpuUDJUVGMwRmNpYlMwQ00tbEpmTFBxYzYySFdLZnVhcDVENnFIaHl5ZU02SkFnaUNNQ1B0R0RSUEVKd0V2RUk1Z1hQSVE5QjVWTmFSbjJkeFZvZjh4RkNRTXVWdTZOdHVhbjJOSU94NnRpemxhUGNUSFJ6cS1PNnZCUGpDREZrVEQ4MFZGX3NMaXBBMmpn?oc=5",
           "fecha": "2026-11-30T15:30:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "prensa:luis moyano",
-      "nombre": "Luis Moyano",
-      "descripcion": "reconocido abogado penalista de San Francisco",
-      "nacimiento": null,
-      "argentino": false,
-      "pais": null,
-      "foto": null,
-      "wikipedia": null,
-      "muerte": "2026-11-30",
-      "edad": null,
-      "confirmado": false,
-      "fuenteDatos": "prensa",
-      "publicable": true,
-      "detectado": "2026-11-30T15:24:16.279Z",
-      "fuentes": [
-        {
-          "titulo": "Falleció Luis Moyano, reconocido abogado penalista de San Francisco",
-          "medio": "La Voz de San Justo",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd2RpTGJEOTRtWUVHRWtrdGdZQkpqc1NNaF9jYUM3cURTZFp3ZVpoT0ZkTGhEeVNiWGo3WXI1S2xHQnp2YmZZNEhfbXVUSlVuZmxYaGl6U3NuZzJ0YXdOTjFERnVDQWJVdTNfYVdCdFZleWJoWVhkbmpWQ3RpeDB5N1FYUHkycGQ0dU9BR3Jtai15NGktRldIdTZ6Z2IyNHJISWZj?oc=5",
-          "fecha": "2026-11-30T15:03:06.000Z"
-        },
-        {
-          "titulo": "Murió el abogado penalista Luis Moyano tras sufrir una descompensación en Tribunales - El Periódico",
-          "medio": "El Periódico - San Francisco",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQjhPT05JcWNQMlpuQzA0SkVKdWNPRWkxcFVyM3gzQUpzaWExUGV0T0VuWjdiNjFfTXN1dWR2SEJIeFd4c3plVWt5aDBHdVVCQ2hVSjliZVNIaG1aYlh3X2F2UnFKOEI1cXhZWERTYXBrQnRBNmFZT2Exck1jSy1Lbnl6akhUWUh1alU3dGlXdWh4aWZrYnFoeEJlM3NlMlNUSG5iTWl3OFhRRHhYcDl5WGZlYmQ3WEt3bVdocWxsT25BaHYwaGVJRDg4R2dXcVNjTWpWd2lhTmd5dTJ4Wi0xVnN6WdIB8gFBVV95cUxQYTA2cGlXT2NSYS1nVlY3VFBNcTN3UTJZUV9tY1JlSS1CN3ZtZVBjdzhaVUwzX2tiZzljQ3FzcVFfanpBcE5xRnpEOWFHbHJJU0k0M0RZZ29CZERrNEluWkpJMzlYVFZja1JfTngyellHM0tiaXBCX2xIQ29PSzV5Yk9GWFgzSWdob21mdHlGYVZFS1NtUVNxUFR4bHc5R3RzVVVZb3JsTWVYWlM2dTFzZU1kSEZaVzllN2NDVFN4cmcweXhoQV9QYmZFX1NFVXVweGIxM3ppdk56VlI2S01BTHB0Rll1UmZ5Nmd2UDd4Z0JpQQ?oc=5",
-          "fecha": "2026-11-30T15:13:54.000Z"
         }
       ]
     },
