@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-02T08:12:34.465Z",
+  "actualizado": "2026-12-02T08:40:56.289Z",
   "personas": [
+    {
+      "id": "Q1898726",
+      "nombre": "Mario Conejo",
+      "descripcion": "Ecuadorian sociologist and politician",
+      "descripcionEn": "Ecuadorian sociologist and politician",
+      "nacimiento": "1959-06-25",
+      "argentino": false,
+      "pais": {
+        "nombre": "Ecuador",
+        "nombreEn": "Ecuador",
+        "codigo": "ec"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Mario_Conejo",
+      "muerte": "2026-12-02",
+      "edad": 67,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-02T08:40:56.289Z",
+      "fuentes": [
+        {
+          "titulo": "Laura G se enteró de la muerte de “El Conejo” al aire: “Transmití el programa de radio más difícil de mi carrera”",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/mexico/2026/12/02/laura-g-se-entero-de-la-muerte-de-el-conejo-al-aire-transmiti-el-programa-de-radio-mas-dificil-de-mi-carrera/",
+          "fecha": "2026-12-02T08:13:50.000Z"
+        }
+      ]
+    },
     {
       "id": "Q27108094",
       "nombre": "Francisco Javier Gómez Gálligo",
