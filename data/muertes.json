@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-01T23:40:25.437Z",
+  "actualizado": "2026-12-02T00:08:57.696Z",
   "personas": [
     {
       "id": "Q47213",
       "nombre": "Warren Buffett",
       "descripcion": "inversor y empresario estadounidense",
-      "descripcionEn": "American investor, entrepreneur and businessman",
+      "descripcionEn": "American investor, entrepreneur and businessman (1930-2026)",
       "nacimiento": "1930-08-30",
       "argentino": false,
       "pais": {
@@ -952,7 +952,7 @@
     {
       "id": "Q456856",
       "nombre": "Thomas Noguchi",
-      "descripcion": "American coroner",
+      "descripcion": "forense estadounidense",
       "descripcionEn": "American coroner",
       "nacimiento": "1927-01-04",
       "argentino": false,
