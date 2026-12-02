@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T22:54:24.272Z",
+  "actualizado": "2026-12-02T23:22:47.311Z",
   "personas": [
     {
       "id": "Q471128",
@@ -18,7 +18,7 @@
       "wikipedia": "https://es.wikipedia.org/wiki/Chi_McBride",
       "muerte": "2026-12-02",
       "edad": 65,
-      "confirmado": false,
+      "confirmado": true,
       "fuenteDatos": "wikipedia",
       "publicable": true,
       "detectado": "2026-12-02T22:25:54.601Z",
@@ -268,7 +268,7 @@
     {
       "id": "prensa:federico steiger",
       "nombre": "Federico Steiger",
-      "descripcion": "concejal",
+      "descripcion": "histórico dirigente radical y exconcejal de Rosario",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
@@ -278,7 +278,7 @@
       "edad": null,
       "confirmado": false,
       "fuenteDatos": "prensa",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-02T02:59:48.167Z",
       "fuentes": [
         {
@@ -286,6 +286,12 @@
           "medio": "Concejo Municipal de Rosario",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUTkyVkNGZGpRaFZ6VUNUTndSNlVEdDNTVEFlaXNIdEdDY2dHMmZpdlJqQklKSnZBYmlucE5yamFYcG5PQS1EblF3QWtMZXUzNzhmOXQ3eW10YmV6SGYzMU5JdFRFM3FTVkFRcE1pd0I4S0RjWEdNM3VHNDdJaFA4Yw?oc=5",
           "fecha": "2026-12-01T19:41:27.000Z"
+        },
+        {
+          "titulo": "Falleció Federico Steiger, histórico dirigente radical y exconcejal de Rosario",
+          "medio": "La Capital",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS1VCc1ZLOGVLa2tOVDV0NjNhM0JLNlVsUXpYb0dQU3duOUxlcDJvY3VBZGVLNDk3d29ZZEx0b3JSNmt3bXZGbHYwYWIwazRQU2VISG5uWi1OUEdBaUU3T1c4OWMwVkVtUkFhVnRHUkt5SS1xRm0zYkF4MGZRLTdSRVZPVjZJTEZEcS14aWtCM3RFUkstazNwUVhNTVhPTzloLXFGVF9iTGQyci1STXJTM2NaVTNnUmNjSWN4NGhLc9IBvwFBVV95cUxNS1VCc1ZLOGVLa2tOVDV0NjNhM0JLNlVsUXpYb0dQU3duOUxlcDJvY3VBZGVLNDk3d29ZZEx0b3JSNmt3bXZGbHYwYWIwazRQU2VISG5uWi1OUEdBaUU3T1c4OWMwVkVtUkFhVnRHUkt5SS1xRm0zYkF4MGZRLTdSRVZPVjZJTEZEcS14aWtCM3RFUkstazNwUVhNTVhPTzloLXFGVF9iTGQyci1STXJTM2NaVTNnUmNjSWN4NGhLcw?oc=5",
+          "fecha": "2026-12-02T21:15:17.000Z"
         }
       ]
     },
@@ -448,7 +454,7 @@
     {
       "id": "Q123351",
       "nombre": "Michael Caine",
-      "descripcion": "actor británico",
+      "descripcion": "actor británico (1933–2026)",
       "descripcionEn": "English actor (1933–2026)",
       "nacimiento": "1933-03-14",
       "argentino": false,
