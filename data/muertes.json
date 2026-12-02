@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T17:41:11.242Z",
+  "actualizado": "2026-12-02T18:09:43.586Z",
   "personas": [
     {
       "id": "Q455018",
@@ -116,7 +116,7 @@
       "edad": 67,
       "confirmado": false,
       "fuenteDatos": "wikipedia",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-02T08:40:56.289Z",
       "fuentes": [
         {
@@ -136,6 +136,12 @@
           "medio": "Infobae",
           "url": "https://www.infobae.com/mexico/2026/12/02/de-que-murio-el-conejo-famoso-locutor-de-la-mejor-fm-restos-de-francisco-javier-gomez-serian-trasladados-a-cuernavaca/",
           "fecha": "2026-12-02T12:48:41.000Z"
+        },
+        {
+          "titulo": "¿De qué murió 'El Conejo'? Esto se sabe del locutor de La Mejor FM que falleció a los 29 años",
+          "medio": "ViveUSA.mx",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVWV5c1VjbXF6NFI5YnNhdHRNbXA4RmtNZ0JVeVpZUzJNaE9hOGh2UElBR1lNdjhqNnBJTk1ndEcxeXlBSnZYSGtoUDg4Y3JuVmtSQ2kxMkVDVEl6OFhINmdfamZYNXlGYnRIM3l1Vy1ITjdKUWVWdnQtMkZwWTVSWkpaOG9xRHM5a0FwcUZBQ0sxbXZieFB3V3BxZm1uYnFwc1BzY2ZqYjVkS1FYb2U2bmVSTXhkbWFLWG1mV1R30gHSAUFVX3lxTE95Y0QxbzlVaG9McFU3TU9QcHY3cEdIakFZQVVFanEzRERKQVZtYVQtUTJQb3pySmNqUHFsTDJoMjYzdHRHMklLVk9Zc2xtdUN6bFRKTWlVV252Z18wRWYwampzVnRQeXRPUXI1d25TQUt2V1ZrZmgwbHhNZldpWFVIYXhOYVVtUVkxcUNPMnlrcHlCVlp4dFc5blU1bExrOU5pMVlPZVJwWXV1dlVrZ1ZYN3dkUWZST0JxNXNwY3NOU0ZYN0o4enp1eVprOGgtZkdkZw?oc=5",
+          "fecha": "2026-12-02T18:02:40.000Z"
         }
       ]
     },
