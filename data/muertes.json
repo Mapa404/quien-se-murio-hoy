@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-02T18:09:43.586Z",
+  "actualizado": "2026-12-02T18:38:13.706Z",
   "personas": [
+    {
+      "id": "prensa:ramiro de bonis",
+      "nombre": "Ramiro De Bonis",
+      "descripcion": "piloto",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-02",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2026-12-02T18:38:13.706Z",
+      "fuentes": [
+        {
+          "titulo": "Panamericana: murió el piloto Ramiro De Bonis tras una persecución",
+          "medio": "Impacto Castex",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaDBHdU56U0ZTMjFDQlBBeVR4ckZkTEFiZExOcnBVbFlHbFBBdEZwSFdfQkl3akctTGFQZHBfb3UteXh4V0ZVM0hubUxOM2dGQTEyc1BqcW11TjJ5eVRQMDViV0VaWTJ3cDUxRTctZVBTbVdMVkdyVnVJVXNTeTJqUjl5el9VaEQ2aWNMZmhBcU10WjJBUzBYUUpZbnlmTWRkTW03RW53Q2g2YUZVMzh5aw?oc=5",
+          "fecha": "2026-12-02T18:30:07.000Z"
+        },
+        {
+          "titulo": "Falleció Ramiro De Bonis en un enfrentamiento con la policía",
+          "medio": "Solo Motores",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNenNwa2tiU2hWX3o3Y1R4RVh2MUtmWjZoVFBaeGRrQVhTRmVSeVFIaHNDR2U5Z09Wc0xGaGN5Z0JPSEJIUWRvT2R6a3laWnJyOVdqRG1FOWtVeDE3Z25PbGpzeFY1WFY3Z2JXbVFmU0ZxWGtPeGxrMTR3R2UtUEF3U2lEUnZfUU1pVXZ6bmF1RUJKUQ?oc=5",
+          "fecha": "2026-12-02T16:52:46.000Z"
+        }
+      ]
+    },
     {
       "id": "Q455018",
       "nombre": "Maceo Parker",
@@ -58,6 +88,18 @@
           "medio": "La Nación",
           "url": "https://www.lanacion.com.ar/espectaculos/musica/murio-maceo-parker-el-gran-saxofonista-del-funk-y-el-arma-secreta-de-james-brown-nid02122026/",
           "fecha": "2026-12-02T17:36:27.000Z"
+        },
+        {
+          "titulo": "Luto en la música: murió Maceo Parker a los 83 años, el histórico saxofonista que tocó con James Brown y Prince y dedicó más de 6 décadas al funk",
+          "medio": "Canal26",
+          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNSnBlOFMwQmF2bmphcXhzTkUyYlNxVjZnYWRicUxieFRQM09UQ0JnUUt2cVdWQmF6WGlKaDF4RS1ydi0wM1BYSnZRZkVBMFlFWS1TUEtrOGJwcHpFQ0dLb2Vvd0trZGY4dmYyV25Ea3M2VldwUHl4eGU0R2hGWHM3RjdhaTF3Q3FyOGJDQUJjc29iWXZHTDY4dTk3LVVwYkNSSkJoRU5xdVhRcGlrWDYyVTJrc2dwWjd5alF0ZVBjWmNCM29KdENGekpVVW1rVmU1dW02RHB3NEQtMkdWTTJydjRIb0VEVGlTR2oxdTRLUlNxUlVlenAxNkRLMWlramYxN3Y3QjVOakNVbUhwaVdEM2NBSkpIdzFXRzBGSQ?oc=5",
+          "fecha": "2026-12-02T17:59:32.000Z"
+        },
+        {
+          "titulo": "Murió Maceo Parker, el legendario saxofonista del funk y el R&B que tocó con Prince y James Brown",
+          "medio": "Clarin.com",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRGFyTXF6Sk44Y0Z0OFFYUUFCLXJta1V4TVF3Uks1anRBYk9ZWUVHMUR0T3doeDI0b21NTmdCQVpiU1p0eXFSVHRhV3NITTFqQVJGZzZ4eDlCWEEwUUUyRjVnY3dRUGZHR2tIdzBQUnNmSTBPaFFRdFdTX1dvbGxyMEtQZGMzYTVzWHdvU0gyZll6bXhpQ3FCOFg1S1RhLVhiVElnbk95WDhjd0NYQWs1Z3l2RnZ0SV9zZXJkYTZLREhsV2VMSkHSAcsBQVVfeXFMTS1LdnllLXhOVGkyR1phOGJVd3RwcEtBNFpFNkg2WFRQM3lJNTd3SnpsSDdEYWhuM2pBcjBjRWZQTWpqUkNhcXZZZEZNWkxWcHo4VjVKQml4Y3U3dlE3TXYwNVUzbEN6VWFkYWtmS1ExbHNoRXFpU005LVpxLVJsR3NiYXp2dFZ4YXNCQ29ZUmIwTzdTSlFrTzNIVVhEVlo3elpRSzExQTE0d1VOZllwQ3BHUjlFZXVEMmRueVM4dFB5SGF6bnFxR1VZZ2s?oc=5",
+          "fecha": "2026-12-02T17:39:46.000Z"
         }
       ]
     },
