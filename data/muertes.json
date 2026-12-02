@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T04:25:12.327Z",
+  "actualizado": "2026-12-02T04:53:40.682Z",
   "personas": [
     {
       "id": "prensa:federico steiger",
@@ -184,7 +184,7 @@
     {
       "id": "Q123351",
       "nombre": "Michael Caine",
-      "descripcion": "actor británico (1933–2026)",
+      "descripcion": "actor británico",
       "descripcionEn": "English actor (1933–2026)",
       "nacimiento": "1933-03-14",
       "argentino": false,
