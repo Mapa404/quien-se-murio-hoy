@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-02T07:15:52.861Z",
+  "actualizado": "2026-12-02T07:44:14.796Z",
   "personas": [
+    {
+      "id": "Q27108094",
+      "nombre": "Francisco Javier Gómez Gálligo",
+      "descripcion": "jurista y registrador de la propiedad español (n. 1960)",
+      "descripcionEn": "",
+      "nacimiento": "1960-07-19",
+      "argentino": false,
+      "pais": {
+        "nombre": "España",
+        "nombreEn": "Spain",
+        "codigo": "es"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Francisco_Javier_G%C3%B3mez_G%C3%A1lligo",
+      "muerte": "2026-12-02",
+      "edad": 66,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-02T07:44:14.796Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Francisco Javier Gómez, “El Conejo”, locutor de La Mejor FM, a los 29 años",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdDZINFNlQ0VPVWZLOXd5M3pTRUZxdTdzN2FJNV9oQmRsd3Brc3VtVE4wSWpqZUJHd3ZncW01ZUlzdklYQk1BQmZ3Q0pyMktFUW1wSlBZS2czMXAzQXhvdzQwTnlmM0Z3VTJUMnNhd3dMTi1sZjQ1NWxaQzBFeGNKTHJBTjFXeE0zYlFEc0ZsazBxMVdhY3lMQWpEenNyWDh2WTlJYi16dlFmbHRkamR0QlFiZEZ5dFBuTWfSAdQBQVVfeXFMTkVjcW1OOUtSMW1zdHFjX1FXVHpsbUM3R3RnVWhISHlNQWw1QzRfVVRhNmZHdkYzQmpXbF8xazhfMUVIVW9NLVFrM1d6b19rcVdTN0ZTa2ticUplU3NBN3RVWDZOenRDQ1ZCdVNTVnoxSFFTSTE2MmRibWlXRGRfeU5uaTdPdGpDOU9KWGFEaXViUDN5SDF1LS1aNXdrZkhnYXpiMnlJWGc2YXFyOGhsR2dBOERzSFg2cEVYVXJ6OVQ3ZGtXNmhuUDRBRThLUGZzRTRVdU8?oc=5",
+          "fecha": "2026-12-02T07:30:00.000Z"
+        },
+        {
+          "titulo": "Murió Francisco Javier Gómez, “El Conejo”, locutor de La Mejor FM, a los 29 años",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/mexico/2026/12/02/murio-francisco-javier-gomez-el-conejo-locutor-de-la-mejor-fm-a-los-29-anos/",
+          "fecha": "2026-12-02T07:30:57.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:federico steiger",
       "nombre": "Federico Steiger",
