@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-02T02:31:26.743Z",
+  "actualizado": "2026-12-02T02:59:48.167Z",
   "personas": [
+    {
+      "id": "prensa:federico steiger",
+      "nombre": "Federico Steiger",
+      "descripcion": "concejal",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-01",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-02T02:59:48.167Z",
+      "fuentes": [
+        {
+          "titulo": "Falleció el ex concejal Federico Steiger",
+          "medio": "Concejo Municipal de Rosario",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUTkyVkNGZGpRaFZ6VUNUTndSNlVEdDNTVEFlaXNIdEdDY2dHMmZpdlJqQklKSnZBYmlucE5yamFYcG5PQS1EblF3QWtMZXUzNzhmOXQ3eW10YmV6SGYzMU5JdFRFM3FTVkFRcE1pd0I4S0RjWEdNM3VHNDdJaFA4Yw?oc=5",
+          "fecha": "2026-12-01T19:41:27.000Z"
+        }
+      ]
+    },
     {
       "id": "Q47213",
       "nombre": "Warren Buffett",
