@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-02T00:08:57.696Z",
+  "actualizado": "2026-12-02T00:37:29.053Z",
   "personas": [
     {
       "id": "Q47213",
       "nombre": "Warren Buffett",
       "descripcion": "inversor y empresario estadounidense",
-      "descripcionEn": "American investor, entrepreneur and businessman (1930-2026)",
+      "descripcionEn": "American investor, entrepreneur and businessman (1930–2026)",
       "nacimiento": "1930-08-30",
       "argentino": false,
       "pais": {
