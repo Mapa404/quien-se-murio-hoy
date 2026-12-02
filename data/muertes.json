@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-02T14:50:35.650Z",
+  "actualizado": "2026-12-02T15:19:00.391Z",
   "personas": [
+    {
+      "id": "Q455018",
+      "nombre": "Maceo Parker",
+      "descripcion": "cantante y saxofonista estadounidense",
+      "descripcionEn": "American saxophonist and composer",
+      "nacimiento": "1943-02-14",
+      "argentino": false,
+      "pais": {
+        "nombre": "Estados Unidos",
+        "nombreEn": "United States",
+        "codigo": "us"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Maceo%20Parker%202002.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Maceo_Parker_2002.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Maceo_Parker",
+      "muerte": "2026-12-02",
+      "edad": 83,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-02T15:19:00.391Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Maceo Parker, el legendario saxofonista que acompañó a James Brown, George Clinton y Prince",
+          "medio": "Diario Panorama",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZlNTTEZQLUFMeVg3bmZMM0Z2MUUzMmEtMWF1R0U4ckc4ZHpOcUxrMjRuSy1mZmtFV3NuRzRTWko4ZGZlNEhkX3dJdDdKdWI1TXZ1MmpiM3hvUUtiem9QYkh1T1VJRmZwSlljTE45NTIySlB4MmQwRXlqX0JKLVV4ZWhsRjJ4cGR0SWR4aVZHYkh4SXZRUUtnSXQwTHVfUlg0cHcwb19ISUgxSUVOYlIwbTN2cm5vQm9fRHI0S1JYQXI3V183NTZKNHZR?oc=5",
+          "fecha": "2026-12-02T14:24:58.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:eduardo patinella",
       "nombre": "Eduardo Patinella",
