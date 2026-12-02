@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T22:25:54.601Z",
+  "actualizado": "2026-12-02T22:54:24.272Z",
   "personas": [
     {
       "id": "Q471128",
@@ -20,7 +20,7 @@
       "edad": 65,
       "confirmado": false,
       "fuenteDatos": "wikipedia",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-02T22:25:54.601Z",
       "fuentes": [
         {
@@ -28,6 +28,18 @@
           "medio": "Infobae",
           "url": "https://www.infobae.com/entretenimiento/2026/12/02/murio-chi-mcbride-estrella-de-hawaii-five-0/",
           "fecha": "2026-12-02T22:20:39.000Z"
+        },
+        {
+          "titulo": "Murió Chi McBride, estrella de ‘Hawaii Five-0′",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOElkM3dvWDhHbDZJYk1WYjVSZko4c0xkUkxtX3hxVXZwM0NvRW5ibEF1VzRncV9tWll3cVdkQ2hTZTRqWHl4S3FJNmNKRFhpSVJGSzFDQVF6VVp2b0JmUXVWQzlhR0dKaldEVGRrYXhZSC1mcjIyRE5LZkgzSWdlaUR4TFZYMjVZQkZfTFBObmJwc1BTT2xVT25mTdIBtgFBVV95cUxQMlZPZDNsWWtrZkhrdmxuMjQwNEFrZVVsQXAyM18zSVc4SmUzTXhFUkNDTXNUdjNlOEhhX2tXS0F5ZU8yREE1ZWx0b3dueWVuUFRLUng5WU9fY3NURkVVb3dtNnVGelE4UGFrT2x1Ukk5T3cxYWdCdjkyOHB6cWJBN3hSTGJZUXo1cWYxQ1JrMGdhOVBJcXZFLUFvaFcyb0M0Znl4R242R2o1VUtVaEpvc1JmUXUtdw?oc=5",
+          "fecha": "2026-12-02T22:20:00.000Z"
+        },
+        {
+          "titulo": "Conmoción en Hollywood: murió Chi McBride, actor de ‘Hawaii Five-0’ y ‘Boston Public’, a los 65 años",
+          "medio": "InfoVeloz.com",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOazY0QkxSdTBLS1dlWUpCZjZ3QzYwVVp6MDFrQUk1ZERWV0hRMW9MVXFZUHJuTHh4aEk3blUyemVncHQzdHQwNDhET19rMFdXY2N3b2ZKSVgzSFVIM1VHQmFUZEZmcUVkb1ZBaFZuT1cteGZHSjcxYl9HdnROUUJWSmVPMGgxa2Y5VUpBaEU1QWNiQmZhZUVtS2Q1X2Z2SzU4a2dwdzZ6YlRFNmhQT2tCMjh3RjJQT1lIb2xyVm1ad0FqMUp4NGVHd19sdw?oc=5",
+          "fecha": "2026-12-02T22:37:38.000Z"
         }
       ]
     },
