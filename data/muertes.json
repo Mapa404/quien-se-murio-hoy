@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-02T11:03:04.243Z",
+  "actualizado": "2026-12-02T11:31:38.214Z",
   "personas": [
+    {
+      "id": "prensa:eduardo patinella",
+      "nombre": "Eduardo Patinella",
+      "descripcion": "empresario que marcó una época en la noche sanjuanina",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-02",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2026-12-02T11:31:38.214Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Eduardo Patinella, un nombre fuerte de la noche sanjuanina",
+          "medio": "Del Sur Diario",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeVBtTkpIN1pHSHJ4RFpFbmF0b0ZMZzRLQ09TN3JIaHVOenI3RGxmZVdDaVliajU4UEw2ZWVfcEdBS1ptdVB4QlJITzI4SFBWUm9rLXNWal9XdW80TGNFbUJMblhKbU9GTzhSdE1nY3lwQTVNQjRYdFpCZ0pIdHRrOUFqaElYWDUyT3IwUUl5Mk9MSkRuZV85YXNfUkFBY1JndjI0?oc=5",
+          "fecha": "2026-12-02T10:38:58.000Z"
+        },
+        {
+          "titulo": "Murió Eduardo Patinella, el empresario que marcó una época en la noche sanjuanina",
+          "medio": "Diario 13 San Juan",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZ2o5amEyLThEVEZCSlVwMnlnNnFFSXFEMk5SQ1V5TGtQM1lDclNMRzFNNmU0SkFmeGJoZlZ1RWFtNUpNMG5nV213NElvLURWdm5SNU9TazNHenV2SFc2Y241Y0UyTlJ0eU9Uc05XUExYeGR5V0x3aTV3dGl5QVpfZDBZa3BBdXJQSmlpd196YUFQLXBGTk9qb0lCV3UxY1JpMGEtWVF3OXJaYkxPOUtLZFRCc3h1OG5OTFkwVjNjN1dCekZyeGdTaGFROVY3a3d1SlJkdHRPaldoU011TWJ4ZtIB7wFBVV95cUxPTXpDVklwaU5ZMWVKRU9iWDdHbE9KSVlvT1hWVjlaRTdQUmNONF85N3VqNlIzbGRkSFFUMHkwb2JfUTByQzFvOGJCV1N4dHNYWXBZWG1NeXdvckRzSk9JYk1ja3F0Z0R0Z2dmN3dZNWxnbERZOUd6MVRYSU9WNVlJVzd4cWVuNzdMQ2RkblFha2hUbkVFQV80aG1GOTdvaTZXLUo3dEtJSDdTNUJ2cHRSU2Q1MnN1MzF2S0xJaHN3REkycTAtR3c1MDhtTG5GTmFRQmdBNkVyUUFWUURWNTNkYXJhNzEwRTF6dXh0c2R6Yw?oc=5",
+          "fecha": "2026-12-02T10:36:03.000Z"
+        }
+      ]
+    },
     {
       "id": "Q1898726",
       "nombre": "Mario Conejo",
