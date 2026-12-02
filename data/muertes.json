@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-02T21:57:29.798Z",
+  "actualizado": "2026-12-02T22:25:54.601Z",
   "personas": [
+    {
+      "id": "Q471128",
+      "nombre": "Chi McBride",
+      "descripcion": "actor estadounidense",
+      "descripcionEn": "American actor (1961–2026)",
+      "nacimiento": "1961-09-23",
+      "argentino": false,
+      "pais": {
+        "nombre": "Estados Unidos",
+        "nombreEn": "United States",
+        "codigo": "us"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/ChiMcBrideSDCCJuly10.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:ChiMcBrideSDCCJuly10.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Chi_McBride",
+      "muerte": "2026-12-02",
+      "edad": 65,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-02T22:25:54.601Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Chi McBride, estrella de ‘Hawaii Five-0′",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/entretenimiento/2026/12/02/murio-chi-mcbride-estrella-de-hawaii-five-0/",
+          "fecha": "2026-12-02T22:20:39.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:ramiro de bonis",
       "nombre": "Ramiro De Bonis",
