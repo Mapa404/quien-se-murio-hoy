@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-03T12:40:05.861Z",
+  "actualizado": "2026-12-03T13:08:28.666Z",
   "personas": [
+    {
+      "id": "prensa:jose luis franchini",
+      "nombre": "José Luis Franchini",
+      "descripcion": "director de Asistencia Directa del Municipio",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-03",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-03T13:08:28.666Z",
+      "fuentes": [
+        {
+          "titulo": "Tras ser internado de urgencia, falleció José Luis Franchini, director de Asistencia Directa del Municipio",
+          "medio": "La Opinión Semanario",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTVozQzB2WjFtMWlIb2FqRlhLQ1F6SG1pQ25lalI1em81TVctSVJvNWFtVTk1ZHEwOGtEUFJRRWwtVTFHNS1obEJUeVBDTUFuZ2pGdnhIVURVd3JKTlRScndCYVRiZkxZNmxmWjYxTTNERWpOanBiNl9EeVItbXR2WVlERVhEOUFDNW9acHktdEJfSU4xZUsxUEJvOGJkTE1zOURfOFdfU3dtcGRSYklSWV9iMlQ0UFI3aXZBZEtwNklCS2EtN1J3ODB4WGw2cC16cHJ0REJ3RDhySEdWenpaV3k1ci0?oc=5",
+          "fecha": "2026-12-03T12:46:29.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:bettu barrios",
       "nombre": "Bettu Barrios",
