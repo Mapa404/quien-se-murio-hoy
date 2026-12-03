@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T13:08:28.666Z",
+  "actualizado": "2026-12-03T13:37:00.483Z",
   "personas": [
     {
       "id": "prensa:jose luis franchini",
@@ -22,6 +22,36 @@
           "medio": "La Opinión Semanario",
           "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTVozQzB2WjFtMWlIb2FqRlhLQ1F6SG1pQ25lalI1em81TVctSVJvNWFtVTk1ZHEwOGtEUFJRRWwtVTFHNS1obEJUeVBDTUFuZ2pGdnhIVURVd3JKTlRScndCYVRiZkxZNmxmWjYxTTNERWpOanBiNl9EeVItbXR2WVlERVhEOUFDNW9acHktdEJfSU4xZUsxUEJvOGJkTE1zOURfOFdfU3dtcGRSYklSWV9iMlQ0UFI3aXZBZEtwNklCS2EtN1J3ODB4WGw2cC16cHJ0REJ3RDhySEdWenpaV3k1ci0?oc=5",
           "fecha": "2026-12-03T12:46:29.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Q142365053",
+      "nombre": "Ramiro De Bonis",
+      "descripcion": "piloto de automovilismo argentino",
+      "descripcionEn": "Argentine racing driver",
+      "nacimiento": "1997-07-04",
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Ramiro_De_Bonis",
+      "muerte": "2026-12-02",
+      "edad": 29,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-03T13:37:00.483Z",
+      "fuentes": [
+        {
+          "titulo": "Cómo murió Ramiro De Bonis, el expiloto de TC Mouras que se enfrentó a tiros con la Policía durante una persecución",
+          "medio": "Revista GENTE",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQMUpJM04zU2laUjl4bGwyODd0M1cxTHFSM2oyTWpoVkx1TEQ0dTZlcHhOTk9UR2NETERZX2xheVdwVjRyUUxsbmVqSDhFMl9oRnI4bWdmU2pKOWowZ25zZ1gyRXVidHhwNVl0UjNyd2NJT1RYUllGbkZFaWNaNDFhblZJM1dmcnIteG9YZFJpUXBxYUk2SlZUS1NLS0FUdTh6anRYLUhOMnZCTHZuSWx3NWs1eHhtbWVmaXFpUWNwb2VYWUVBVW1uQWJudTRBa0tNZi1mQ2dtTlJvTjhMbkxTTmdtd3o1Q1I2amUzTFBKRHFBM0tzVXRral93?oc=5",
+          "fecha": "2026-12-03T13:14:21.000Z"
         }
       ]
     },
@@ -118,36 +148,6 @@
           "medio": "La 100",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRHJWOXhlLUczREVjTXZGaW9oX1h4V21WRGZzWHphcUtwWnF5dG9rTHozTVJiU2hYVk9Nd3M0Mm5LZEg5YWxkZjBEUnVVWk9URXBUUDZJZlItckI0bFkwNWROZ1BCN3NGUlhRNElmZXpxbVlxNVZ6a3Bzcm9RRkN2VDA1RVJ6d1JWVk5xb1c1NGVrdFNnZXpMYnBvaWU0SHFXLVpEUGhMX1p1aUVBYnlv?oc=5",
           "fecha": "2026-12-03T04:04:39.000Z"
-        }
-      ]
-    },
-    {
-      "id": "prensa:ramiro de bonis",
-      "nombre": "Ramiro De Bonis",
-      "descripcion": "piloto",
-      "nacimiento": null,
-      "argentino": false,
-      "pais": null,
-      "foto": null,
-      "wikipedia": null,
-      "muerte": "2026-12-02",
-      "edad": null,
-      "confirmado": false,
-      "fuenteDatos": "prensa",
-      "publicable": true,
-      "detectado": "2026-12-02T18:38:13.706Z",
-      "fuentes": [
-        {
-          "titulo": "Panamericana: murió el piloto Ramiro De Bonis tras una persecución",
-          "medio": "Impacto Castex",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaDBHdU56U0ZTMjFDQlBBeVR4ckZkTEFiZExOcnBVbFlHbFBBdEZwSFdfQkl3akctTGFQZHBfb3UteXh4V0ZVM0hubUxOM2dGQTEyc1BqcW11TjJ5eVRQMDViV0VaWTJ3cDUxRTctZVBTbVdMVkdyVnVJVXNTeTJqUjl5el9VaEQ2aWNMZmhBcU10WjJBUzBYUUpZbnlmTWRkTW03RW53Q2g2YUZVMzh5aw?oc=5",
-          "fecha": "2026-12-02T18:30:07.000Z"
-        },
-        {
-          "titulo": "Falleció Ramiro De Bonis en un enfrentamiento con la policía",
-          "medio": "Solo Motores",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNenNwa2tiU2hWX3o3Y1R4RVh2MUtmWjZoVFBaeGRrQVhTRmVSeVFIaHNDR2U5Z09Wc0xGaGN5Z0JPSEJIUWRvT2R6a3laWnJyOVdqRG1FOWtVeDE3Z25PbGpzeFY1WFY3Z2JXbVFmU0ZxWGtPeGxrMTR3R2UtUEF3U2lEUnZfUU1pVXZ6bmF1RUJKUQ?oc=5",
-          "fecha": "2026-12-02T16:52:46.000Z"
         }
       ]
     },
