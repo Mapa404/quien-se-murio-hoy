@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T14:33:55.837Z",
+  "actualizado": "2026-12-03T15:02:25.641Z",
   "personas": [
     {
       "id": "prensa:jose luis franchini",
@@ -544,7 +544,7 @@
     {
       "id": "Q123351",
       "nombre": "Michael Caine",
-      "descripcion": "actor británico (1933–2026)",
+      "descripcion": "actor británico (1933-2026)",
       "descripcionEn": "English actor (1933–2026)",
       "nacimiento": "1933-03-14",
       "argentino": false,
