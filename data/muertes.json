@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-03T17:53:52.712Z",
+  "actualizado": "2026-12-03T18:22:22.065Z",
   "personas": [
+    {
+      "id": "Q2126970",
+      "nombre": "Rafael Infantino",
+      "descripcion": "ciclista colombiano",
+      "descripcionEn": "Colombian bicycle racer",
+      "nacimiento": "1984-08-28",
+      "argentino": false,
+      "pais": {
+        "nombre": "Colombia",
+        "nombreEn": "Colombia",
+        "codigo": "co"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Rafael%20Infantino%202014.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Rafael_Infantino_2014.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Rafael_Infantino",
+      "muerte": "2026-12-03",
+      "edad": 42,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-03T18:22:22.065Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Rafael Infantino, ganador del Clásico RCN: qué fue lo que pasó",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbTZlZDBaNGIzMnZ4ZVlQVVhablZIaTBxTmlYOFgyWVliQmhJSHU4b1JIV3VKSV94TkNfUFlTSVN0WHc5X3VyMk1jNXVMYmZZelVYeFU5NkFGT3d5QmtzOE9xNXBrNVktanlkZ2hKR2tCbmhfQ1Bodi13SFpzOHg4aWllOEtVSTFQXzRoMjFWRmh5Nm5LcUFTN3RFUlY5Z0lENzZpLTB1dV94T0ZkaWIxZlRsRU4xUldPc0E4TNIB1wFBVV95cUxPbEpobEl6S19iS2lTX1VOT1BTOUUtVGdDcHpEOFFCOFVXTHVSSXJjWEtxalZhNzdtNjRMaGJQSVJFd3c5cFg4dU1SUGwyUkhrNkZSUWdUWUs3LV91NTRtMVhySGdaQlY2a0NtWTBidTRxZlVYWnp5SEZLbzNBZVBmbDBqcllmQ1ZuUHpjM1lJRThkTlBvYVFaRVoxc21NVkFFVEVQTjI4cVBGMkdsdndHMmZjUllzUk1ZTWI4QldTVm5sRnBpcFNBZkRMaGsyQ253SnRCTjM2RQ?oc=5",
+          "fecha": "2026-12-03T17:59:00.000Z"
+        },
+        {
+          "titulo": "Murió Rafael Infantino, ganador del Clásico RCN: qué fue lo que pasó",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/colombia/deportes/2026/12/03/murio-rafael-infantino-ganador-del-clasico-rcn-que-fue-lo-que-paso/",
+          "fecha": "2026-12-03T17:59:44.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:jose luis franchini",
       "nombre": "José Luis Franchini",
