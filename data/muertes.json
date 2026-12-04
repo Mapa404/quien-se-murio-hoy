@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T17:38:00.634Z",
+  "actualizado": "2026-12-04T18:06:20.265Z",
   "personas": [
     {
       "id": "Q9011634",
@@ -34,6 +34,12 @@
           "medio": "El Litoral",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOblRQWXFrMi1FOFF1bk92cXh6Rm8xaVpSVFV1djdzbzlXZXF1bHlPMmRJYTFaY2pCLXlCeS1KRGJUd3BlaS1ZaHQtXzF5N21QUUEtcC01T0ZHeDY3RVRyb1NfeTM1bFBZNXd5d3ZQdk42X1RxQ2tZdzFidXF0bTNoV0NISlc2bVRQUExVd2ZVUXJOU3pIT2kxWXFLcV9OaE4yTTJPQ2x0bmxHZ3hTZHQ1U2NHZHY2NnlIbHVBbEl1ejF1OGxsbGM3Y1BUM0U5UUNEMkxJbg?oc=5",
           "fecha": "2026-12-04T15:23:42.000Z"
+        },
+        {
+          "titulo": "El sorteo más doloroso en la Copa del Rey: Andorra y Tenerife volverán a cruzarse tras la muerte de Jesús de Miguel y se produjo un silencio en la gala",
+          "medio": "Clarín",
+          "url": "https://www.clarin.com/deportes/sorteo-doloroso-copa-rey-andorra-tenerife-volveran-cruzarse-muerte-jesus-miguel-produjo-silencio-gala_0_5xUVwjrsk8.html",
+          "fecha": "2026-12-04T16:33:15.000Z"
         }
       ]
     },
@@ -70,7 +76,7 @@
     {
       "id": "prensa:alessandro scialanga",
       "nombre": "Alessandro Scialanga",
-      "descripcion": "exjugador del Lecce",
+      "descripcion": "exfutbolista del Lecce",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
