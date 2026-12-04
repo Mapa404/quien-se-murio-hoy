@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-04T20:56:54.861Z",
+  "actualizado": "2026-12-04T21:25:11.617Z",
   "personas": [
+    {
+      "id": "prensa:egle martin",
+      "nombre": "Egle Martin",
+      "descripcion": "artista",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-04",
+      "edad": 86,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-04T21:25:11.617Z",
+      "fuentes": [
+        {
+          "titulo": "A los 86 años murió la artista Egle Martin y su hija, Barbarita Palacios, la despidió en redes",
+          "medio": "El Ciudadano",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNEIyeVdUSHEtRWc1YzBsQTNkNi02TTN4Q0JlWXE3azhtLVQ4c0tmaXJORWhxUTFCekJLRjlUZUZXX0ttSHlCbDZ0czZOVVpVX19LVXota0h2UmdrNnl5WU0xWUdEaW4zUU0zNldiQ2R0X29CMy1Kd1JJY1MwcGdiY3RMZjh5T2Y1NkZtZWR1clJuMUtfRXdtdEdKalhvc2laMTNpbHFnd3gyMlAzRlRyWm1ibHFtVEdJZFp5N0dSNnZKUdIBwgFBVV95cUxNNEIyeVdUSHEtRWc1YzBsQTNkNi02TTN4Q0JlWXE3azhtLVQ4c0tmaXJORWhxUTFCekJLRjlUZUZXX0ttSHlCbDZ0czZOVVpVX19LVXota0h2UmdrNnl5WU0xWUdEaW4zUU0zNldiQ2R0X29CMy1Kd1JJY1MwcGdiY3RMZjh5T2Y1NkZtZWR1clJuMUtfRXdtdEdKalhvc2laMTNpbHFnd3gyMlAzRlRyWm1ibHFtVEdJZFp5N0dSNnZKUQ?oc=5",
+          "fecha": "2026-12-04T06:45:58.000Z"
+        }
+      ]
+    },
     {
       "id": "Q9011634",
       "nombre": "Jesús M. de Miguel Rodríguez",
