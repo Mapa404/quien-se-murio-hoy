@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T15:15:56.708Z",
+  "actualizado": "2026-12-04T15:44:19.874Z",
   "personas": [
     {
       "id": "Q9011634",
@@ -20,7 +20,7 @@
       "edad": null,
       "confirmado": false,
       "fuenteDatos": "wikipedia",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-04T14:19:09.677Z",
       "fuentes": [
         {
@@ -28,6 +28,12 @@
           "medio": "Infobae",
           "url": "https://www.infobae.com/espana/deportes/2026/12/04/el-capricho-mas-amargo-de-la-copa-del-rey-andorra-tenerife-en-dieciseisavos-un-mes-despues-del-fallecimiento-de-jesus-de-miguel/",
           "fecha": "2026-12-04T14:01:15.000Z"
+        },
+        {
+          "titulo": "Andorra y Tenerife volverán a enfrentarse tras la muerte de Jesús de Miguel",
+          "medio": "El Litoral",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOblRQWXFrMi1FOFF1bk92cXh6Rm8xaVpSVFV1djdzbzlXZXF1bHlPMmRJYTFaY2pCLXlCeS1KRGJUd3BlaS1ZaHQtXzF5N21QUUEtcC01T0ZHeDY3RVRyb1NfeTM1bFBZNXd5d3ZQdk42X1RxQ2tZdzFidXF0bTNoV0NISlc2bVRQUExVd2ZVUXJOU3pIT2kxWXFLcV9OaE4yTTJPQ2x0bmxHZ3hTZHQ1U2NHZHY2NnlIbHVBbEl1ejF1OGxsbGM3Y1BUM0U5UUNEMkxJbg?oc=5",
+          "fecha": "2026-12-04T15:23:42.000Z"
         }
       ]
     },
