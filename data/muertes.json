@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-04T10:31:23.159Z",
+  "actualizado": "2026-12-04T10:59:46.619Z",
   "personas": [
+    {
+      "id": "Q82772659",
+      "nombre": "Viviana Gómez Echeverry",
+      "descripcion": "Cineasta colombiana",
+      "descripcionEn": "film director and cinematographer",
+      "nacimiento": "1981",
+      "argentino": false,
+      "pais": {
+        "nombre": "Colombia",
+        "nombreEn": "Colombia",
+        "codigo": "co"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Viviana_G%C3%B3mez_Echeverry",
+      "muerte": "2026-12-04",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-04T10:59:46.619Z",
+      "fuentes": [
+        {
+          "titulo": "Viviana Gómez murió atropellada por un camión municipal en Berazategui",
+          "medio": "Infosur Diario",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUU0taFhlR0x2U19HdHZrYkkybElYQmdMTEZsY25yOXZKdVN1SFFGUzZrZkRIamZuQjQtbkxhTDJLazNNUmlScWp2SDZnWlFNWXFpeGdGX3ZLR0hJT2FObFNJb2ZHX2JZU3U5bFhsX054Z0dCMlJ5TUdoS3JSUFUydVBiWEpVLUVlUUdRUw?oc=5",
+          "fecha": "2026-12-04T10:28:49.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:alessandro scialanga",
       "nombre": "Alessandro Scialanga",
@@ -359,7 +389,7 @@
       "id": "Q439417",
       "nombre": "Mitsuo Tsukahara",
       "descripcion": "gimnasta artístico japonés",
-      "descripcionEn": "gymnast (1947-2026)",
+      "descripcionEn": "Japanese gymnast (1947-2026)",
       "nacimiento": "1947-12-22",
       "argentino": false,
       "pais": {
