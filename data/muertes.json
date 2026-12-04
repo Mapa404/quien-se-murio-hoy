@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-04T13:50:39.066Z",
+  "actualizado": "2026-12-04T14:19:09.677Z",
   "personas": [
+    {
+      "id": "Q9011634",
+      "nombre": "Jesús M. de Miguel Rodríguez",
+      "descripcion": "sociólogo y escritor",
+      "descripcionEn": "sociologist",
+      "nacimiento": "1947",
+      "argentino": false,
+      "pais": {
+        "nombre": "España",
+        "nombreEn": "Spain",
+        "codigo": "es"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Jes%C3%BAs_M._de_Miguel_Rodr%C3%ADguez",
+      "muerte": "2026-12-04",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-04T14:19:09.677Z",
+      "fuentes": [
+        {
+          "titulo": "El capricho más amargo de la Copa del Rey: Andorra-Tenerife en dieciseisavos un mes después de la muerte de Jesús de Miguel",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/espana/deportes/2026/12/04/el-capricho-mas-amargo-de-la-copa-del-rey-andorra-tenerife-en-dieciseisavos-un-mes-despues-del-fallecimiento-de-jesus-de-miguel/",
+          "fecha": "2026-12-04T14:01:15.000Z"
+        }
+      ]
+    },
     {
       "id": "Q82772659",
       "nombre": "Viviana Gómez Echeverry",
@@ -70,6 +100,12 @@
           "medio": "radio master lujan",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMXloeEh4dFNCSzRkVWxTSDJQVlZOeGZYQjY5SUkxNTcybTdtRENpUWNpSkVNZlRrN01sTFNzc3VoWTFLb0RlelM4ZkhfX1VJc280MlNDSmFQQnJVV1I4emJxclFhWk41czZ2b01ydmZlV1gyNDJIWTlwX2VXWFFLZGo4a3pUdDZZSzdqNXFiLUJCZlVVUExSN2xBYmZsd2hQYmY5dkhDSVpDaFJTSUpuQmsyekozcEZ1U204UGp2TEh0WDg?oc=5",
           "fecha": "2026-12-04T05:04:48.000Z"
+        },
+        {
+          "titulo": "Murió el joven futbolista Alessandro Scialanga tras descompensarse mientras jugaba un partido de tenis",
+          "medio": "Radio Mitre",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcFlneUVsOUJKQlV4TGlrcTRuSmRFQ05OV09BQ3lpQ2tFUmk3VzNvQUVlM3hHZFFERkU2R0JUQzJ5VC14bnZpeG1hVFo5bVVSNll2aG5RZjUwTzY3YlJncl9tM2JWX3lDUm1YU3ROdllpOUR1QVhQQ0ZxMVRHY3ZWWlNYUFVJaVpxTkhuOEhPaTFKNno3UXB3bllSV3ozQmVxSkFZX1lSc2wyaWZ5TG1KczI3X01ZZElXdEd1TUdaQ1pPb3pZeTBfTnRzWkJHYVBTalg1ZEdyQ25Ed0NDZ2ww?oc=5",
+          "fecha": "2026-12-04T13:48:20.000Z"
         }
       ]
     },
