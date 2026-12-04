@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T09:34:33.686Z",
+  "actualizado": "2026-12-04T10:02:53.401Z",
   "personas": [
     {
       "id": "prensa:alessandro scialanga",
@@ -352,6 +352,36 @@
           "medio": "Infobae",
           "url": "https://www.infobae.com/mexico/2026/12/02/murio-francisco-javier-gomez-el-conejo-locutor-de-la-mejor-fm-a-los-29-anos/",
           "fecha": "2026-12-02T07:30:57.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Q439417",
+      "nombre": "Mitsuo Tsukahara",
+      "descripcion": "gimnasta artístico japonés",
+      "descripcionEn": "gymnast (1947-2026)",
+      "nacimiento": "1947-12-22",
+      "argentino": false,
+      "pais": {
+        "nombre": "Japón",
+        "nombreEn": "Japan",
+        "codigo": "jp"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Mitsuo%20Tsukahara.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Mitsuo_Tsukahara.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Mitsuo_Tsukahara",
+      "muerte": "2026-12-01",
+      "edad": 78,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-04T10:02:53.401Z",
+      "fuentes": [
+        {
+          "titulo": "Mitsuo Tsukahara murió a los 78 años / El legendario gimnasta japonés conquistó cinco títulos olímpicos",
+          "medio": "Informat.ro",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcndOQ1Y0ZmVYSFVNTUI3ZndPX2V4V3FkbmRCTnIxOFRvR2U0elViNm5HVHNXdHI5TWc2MDJWNFZMVmxfelVLUV9LbkVJU3ZJemd1X1prNTY5Y2F6TGd1OXlOVkp4ZlRBaDBZZkYxOG1sMFdrb294VHVpcXRaZFVMb2hMZ0l4V19DMXh1VnJTREI0U3BhZjMwckphTkV3UlJETU5kVnpZczY0dw?oc=5",
+          "fecha": "2026-12-04T08:48:21.000Z"
         }
       ]
     },
