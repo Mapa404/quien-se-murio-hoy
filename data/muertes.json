@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-03T23:35:57.599Z",
+  "actualizado": "2026-12-04T00:04:33.650Z",
   "personas": [
+    {
+      "id": "prensa:alessandro scialanga",
+      "nombre": "Alessandro Scialanga",
+      "descripcion": "exjugador del Lecce",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-03",
+      "edad": 23,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-04T00:04:33.650Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Alessandro Scialanga, exjugador del Lecce, a los 23 años en pleno partido de tenis",
+          "medio": "Radio del Plata",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVTN4Wmd1YXZLY1FZdXVpTWduSkl4UVF0bzRFbGVfQWZ0ODg1OEJ2OExnZG9qcU41Z1FrRG13aVo1ZWJGRTFYVFNDVTRRZkVzTk91WFFQcEx2SE42bWRIUmllLW0zZUFjQ1FKNDkxWUI1OEFTNERjdURKTmh0U0lRSmZqbXRRRlhHemZqUUY4aUYzT2VNeXVXdVFSeEtYeXA5Mkw2Rjl1bE1MUXc5TEVZ?oc=5",
+          "fecha": "2026-12-03T23:39:44.000Z"
+        }
+      ]
+    },
     {
       "id": "Q2126970",
       "nombre": "Rafael Infantino",
