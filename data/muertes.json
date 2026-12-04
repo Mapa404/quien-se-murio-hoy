@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T01:59:05.554Z",
+  "actualizado": "2026-12-04T02:27:30.004Z",
   "personas": [
     {
       "id": "prensa:alessandro scialanga",
@@ -142,7 +142,7 @@
     {
       "id": "Q471128",
       "nombre": "Chi McBride",
-      "descripcion": "actor estadounidense",
+      "descripcion": "actor estadounidense (1961–2026)",
       "descripcionEn": "American actor (1961–2026)",
       "nacimiento": "1961-09-23",
       "argentino": false,
@@ -616,7 +616,7 @@
     {
       "id": "Q123351",
       "nombre": "Michael Caine",
-      "descripcion": "actor británico (1933-2026)",
+      "descripcion": "actor inglés (1933–2026)",
       "descripcionEn": "English actor (1933–2026)",
       "nacimiento": "1933-03-14",
       "argentino": false,
