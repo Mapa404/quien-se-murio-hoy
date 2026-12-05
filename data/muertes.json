@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T03:05:37.561Z",
+  "actualizado": "2026-12-05T03:33:54.284Z",
   "personas": [
     {
       "id": "Q19943",
@@ -490,8 +490,8 @@
     {
       "id": "Q439417",
       "nombre": "Mitsuo Tsukahara",
-      "descripcion": "gimnasta artístico japonés",
-      "descripcionEn": "Japanese gymnast (1947-2026)",
+      "descripcion": "gimnasta artístico japonés (1947–2026)",
+      "descripcionEn": "Japanese gymnast (1947–2026)",
       "nacimiento": "1947-12-22",
       "argentino": false,
       "pais": {
