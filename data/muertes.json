@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-05T19:40:04.908Z",
+  "actualizado": "2026-12-05T20:08:29.034Z",
   "personas": [
+    {
+      "id": "prensa:chuck o rear",
+      "nombre": "Chuck O’Rear",
+      "descripcion": "fotógrafo que capturó la famosa imagen de Windows XP",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-05",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-05T20:08:29.034Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Chuck O’Rear, el fotógrafo que capturó la famosa imagen de Windows XP",
+          "medio": "Diario Noticias De La Calle de Misiones",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcXkySUFKR2EyQTNVZlF3RWVMWlRIZ29WaDJ2OWdsOE81a3pNYS1BaExieVhTek1YTG1wTTI5eExGbDZ0UGdtYmZSNzczanQ0d281MHJ6TzNsdk8zRWxBaGY1Rkthd0MxRjR2cVpVSWZpYjZwLTFEMXFSR0NrWUNGWHMwMXhkb3U4OGl0cWFNamltUktaMlZ3TzZqSWpOaHc0VnJpRTJGVUVwSzA1eFdtSjhnSFZwamJKWmpXaHlJUHVDMGZpclVBcE94bHZncG9NVzN30gHYAUFVX3lxTE5IWXE4Q1NhVkZRNEdTYVJlSkp5MVJ2QVNKcE5TNWFOUXM4SFh1aklCTTczTjh3RGl5THJvM1RxVmQzdHhreWlCTE5CRGZfU0hPLVNwYlYwWWdnTGJoQnN3UUdQNmZnbGFrQkNaUE5xQVV3Vm9nVzhHZFFWUll3YWF0c2ZpSjRLcFJXcDd2RFdFNzkzMFpldGJ3dGdmZVFiUEtQWXA1NTNUWGI2YjgteV8tWlFLRmtoNkVHYVBOQTBFSTItQ2FRNjEtUEozRThLdWg5Q3NmenVNTA?oc=5",
+          "fecha": "2026-12-05T11:52:28.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:raul rivarola",
       "nombre": "Raúl Rivarola",
