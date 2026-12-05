@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-05T22:01:53.305Z",
+  "actualizado": "2026-12-05T22:30:10.351Z",
   "personas": [
+    {
+      "id": "Q6772019",
+      "nombre": "Marlyne Barrett",
+      "descripcion": "actriz estadounidense",
+      "descripcionEn": "American actress",
+      "nacimiento": "1978-09-13",
+      "argentino": false,
+      "pais": {
+        "nombre": "Estados Unidos",
+        "nombreEn": "United States",
+        "codigo": "us"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Marlyne_Barrett",
+      "muerte": "2026-12-05",
+      "edad": 48,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-05T22:30:10.351Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Marlyne Barrett, actriz de \"Chicago Med\", a los 48 años: cuál fue la causa",
+          "medio": "Perfil",
+          "url": "https://www.perfil.com/entretenimiento/murio-marlyne-barrett-actriz-de-chicago-med-a-los-48-anos-cual-fue-la-causa-arElh3v33kEc",
+          "fecha": "2026-12-05T22:00:58.000Z"
+        }
+      ]
+    },
     {
       "id": "Q51003630",
       "nombre": "Roberto Salvarezza",
@@ -58,6 +88,18 @@
           "medio": "Ámbito",
           "url": "https://www.ambito.com/politica/murio-roberto-salvarezza-exministro-ciencia-la-nacion-n6352981",
           "fecha": "2026-12-05T21:43:13.000Z"
+        },
+        {
+          "titulo": "Murió Roberto Salvarezza, exministro de Ciencia y expresidente del Conicet",
+          "medio": "Perfil",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMjRVbC1nWTZFYWRCOVZyTEF5R2QzRnplUE9pRGc2NWJLeDdtcENjSGs5emFORHdMa2JGUWcyUmtCbmpFQjk2aUx3aHFaMHpxTFRUeDBiTnNvZkpFYTQxXzZ4S3VRVW5YNkpEckt0d0ZwLVBfN3JRMzFLcEhFMkQ4N2pRN1RnbFBh?oc=5",
+          "fecha": "2026-12-05T22:18:45.000Z"
+        },
+        {
+          "titulo": "Murió Roberto Salvarezza, exministro de Ciencia e investigador del Conicet y la UNLP",
+          "medio": "0221",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY3RlYWpNcXI3b2g2a1pfdVBKR0pSVGVlVFRNaWdQSGRCOGRpWEZKNkNCdXg1TDJhODhXWWliOGtnS1dHNmNYMldwOVBTRnRNNGhqZDBkRDVXdVJVVFlFLTdzWDNEMUN2QTB6bUFtWV9JcG1PWldXU1dXUXVsbm9jaE40WmZkamMwSW1GdWd2SjBEcEFjRlgtZ09GczVja1gyMXRET19LbmFJSmZldWVQTUhHNFhnUmNPOGxNNXd30gHDAUFVX3lxTFBRYjY2WmFDS0hzMldHcFRocVNUdDFkWlE0aExHYXA5enhSYzV1SmQ2MFRfR2xiM2tpcEdaOFJHWHZ6eHpySHBxNFF3UVViU0o4U0I0WE5CcHMzNnZLdk5ZUE01LVNZZDdhV0dHd3NBdlNrMjI3WmtPMmlmOGlFMFlKRjlHSExONWpQanRoWm8wdUtjQnNabkNvczhYOHdJRWNRcGU5VzFXSV9Ydm9mUTc3SGMyZjBPaEg5VWpDWFgzbUxIZw?oc=5",
+          "fecha": "2026-12-05T22:04:00.000Z"
         }
       ]
     },
