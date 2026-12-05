@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-05T01:40:21.921Z",
+  "actualizado": "2026-12-05T02:08:49.415Z",
   "personas": [
+    {
+      "id": "Q19943",
+      "nombre": "Juan Carlos I de España",
+      "descripcion": "Rey de España (1975-2014)",
+      "descripcionEn": "King of Spain from 1975 to 2014",
+      "nacimiento": "1938-01-05",
+      "argentino": false,
+      "pais": {
+        "nombre": "España",
+        "nombreEn": "Spain",
+        "codigo": "es"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Rey%20Juan%20Carlos%202013.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Rey_Juan_Carlos_2013.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Juan_Carlos_I_de_Espa%C3%B1a",
+      "muerte": "2026-12-04",
+      "edad": 88,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-05T02:08:49.415Z",
+      "fuentes": [
+        {
+          "titulo": "Falleció Juan Carlos “Yudica” Gerez, reconocido árbitro del básquet santiagueño",
+          "medio": "Radio LV11",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdEo2MGI0Zk81OWk5Mkl6MkN6aVo4a3NRT1hKUVQxQW1wMGQtQ0ZqZERseklSdlN6NmNrOEN3TEc1cGlwUHp3VXQtRTVjNlNjZ2VSdXVxQVgzWGhIY05GVVJVeUg3X2ZNRWlna1pQMGRIeHI2QTlDUkIzdFdtZW5lWFBJdTRrN2xucVNQUDVrcUs5cnJVVmNXOXFCVFZBVk1XY1ROVHVCbTgzRTFqXzZFV1ROOA?oc=5",
+          "fecha": "2026-12-05T01:43:00.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:egle martin",
       "nombre": "Egle Martin",
