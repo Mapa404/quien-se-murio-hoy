@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T04:02:14.638Z",
+  "actualizado": "2026-12-05T04:30:44.315Z",
   "personas": [
     {
       "id": "Q19943",
@@ -20,7 +20,7 @@
       "edad": 88,
       "confirmado": false,
       "fuenteDatos": "wikipedia",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-05T02:08:49.415Z",
       "fuentes": [
         {
@@ -28,6 +28,12 @@
           "medio": "Radio LV11",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdEo2MGI0Zk81OWk5Mkl6MkN6aVo4a3NRT1hKUVQxQW1wMGQtQ0ZqZERseklSdlN6NmNrOEN3TEc1cGlwUHp3VXQtRTVjNlNjZ2VSdXVxQVgzWGhIY05GVVJVeUg3X2ZNRWlna1pQMGRIeHI2QTlDUkIzdFdtZW5lWFBJdTRrN2xucVNQUDVrcUs5cnJVVmNXOXFCVFZBVk1XY1ROVHVCbTgzRTFqXzZFV1ROOA?oc=5",
           "fecha": "2026-12-05T01:43:00.000Z"
+        },
+        {
+          "titulo": "Falleció Juan Carlos “Yudica” Gerez, reconocido árbitro del básquet santiagueño",
+          "medio": "Nuevo Diario Web",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdFZiMlNyMXlzTTNHRE1Ja2NKMFNkRDJmZTFlZlQ0dFBZRTNzeG1pblZVWFA4bXF0WHJzSlJpWVZ3ZjBBQXhUaWZ1RUZNZnl1eFR2eEY0OEhVOVBCUndTMnhYdHN3Y2RyWHlYTWVkc0g4bzdDaXRReEZYeVZTYnROTDdxTC1WU0xiY28wWHgzZ2VYajFIZlVDcEFIMURQR05pM3dLcnl2RjNGNTVJMjNVRDB5M3ZBTzhRWUFZ?oc=5",
+          "fecha": "2026-12-05T01:42:00.000Z"
         }
       ]
     },
