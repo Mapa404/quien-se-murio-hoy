@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-05T21:05:10.018Z",
+  "actualizado": "2026-12-05T21:33:29.289Z",
   "personas": [
+    {
+      "id": "Q51003630",
+      "nombre": "Roberto Salvarezza",
+      "descripcion": "investigador y político argentino",
+      "descripcionEn": "Argentine biochemist and politician",
+      "nacimiento": "1952-01-30",
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Roberto%20Salvarezza.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Roberto_Salvarezza.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Roberto_Salvarezza",
+      "muerte": "2026-12-05",
+      "edad": 74,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-05T21:33:29.289Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Roberto Salvarezza, exministro de Ciencia y Tecnología",
+          "medio": "MinutoUno",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYXpyYUtxR0l1Q3hIaXB5aTFUcmttMm41ZU9lZXo2LVl3YkhVTkQwRkkyYlJIaFZzY3VvTUpuemlUVUlvV09WbG1yV2FtOFpoYlh5TGlVTVY4MFZBUVB5a2pDRFpWMXBIbGFZWDNxdXBVYnBvWUNMT1RTV0FqVlpfb1Y3YXhDc1lXLU82eWRFZGJmRWlVU043bTlybExxRlJXNnfSAaIBQVVfeXFMT2F6cmFLcUdJdUN4SGlweWkxVHJrbTJuNWVPZWV6Ni1Zd2JIVU5EMEZJMmJSSGhWc2N1b01KbnppVFVJb1dPVmxtcldhbThaaGJYeUxpVU1WODBWQVFQeWtqQ0RaVjFwSGxhWVgzcXVwVWJwb1lDTE9UU1dBalZaX29WN2F4Q3NZVy1PNnlkRWRiZkVpVVNON205cmxMcUZSVzZ3?oc=5",
+          "fecha": "2026-12-05T21:21:00.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:chuck o rear",
       "nombre": "Chuck O’Rear",
@@ -361,8 +391,8 @@
         "nombreEn": "United States",
         "codigo": "us"
       },
-      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/ChiMcBrideSDCCJuly10.jpg?width=480",
-      "fotoCredito": "https://commons.wikimedia.org/wiki/File:ChiMcBrideSDCCJuly10.jpg",
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Chi%20McBride%202.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Chi_McBride_2.jpg",
       "wikipedia": "https://es.wikipedia.org/wiki/Chi_McBride",
       "muerte": "2026-12-02",
       "edad": 65,
