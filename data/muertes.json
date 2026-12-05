@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-05T14:55:51.401Z",
+  "actualizado": "2026-12-05T15:24:27.180Z",
   "personas": [
+    {
+      "id": "prensa:raul rivarola",
+      "nombre": "Raúl Rivarola",
+      "descripcion": "exsenador",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-05",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-05T15:24:27.180Z",
+      "fuentes": [
+        {
+          "titulo": "Falleció el exsenador Raúl Rivarola y el Municipio decretó 72 horas de duelo",
+          "medio": "CasildaPlus",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOR3RmeWgwU1dnSl9ud2dFTTY2c1NoLU9ZU2t6NHlhOTNsQlNrOHhpRGx2M0dTeWdMZFBGVVNhVEdMbWttbTc5UjZxRXZTTnp1SjRzbkJWX3F5TU02WmVYdl85cDc4emwzcE1XOHZMT21fZ3p2SWF5YkJpaGFSMzY5NVZBdjB4emRhS1RGb3Zzb0xfQzl4V2xWOFRTVTdBbFlaaXdBOXRtaXR5OU9Oc1BrT2tYaEQteFpodUpPTXF1ZklJVk40cVBpWGc1TTdESHZ1NEFMUkZXMms0bUxEdWFWSjA0SkQ2LTBHMU5CQmljOFVkU3hkcjFnTXdtTFNTeHAyMkN30gGDAkFVX3lxTE5HdGZ5aDBTV2dKX253Z0VNNjZzU2gtT1lTa3o0eWE5M2xCU2s4eGlEbHYzR1N5Z0xkUEZVU2FUR0xta21tNzlSNnFFdlNOenVKNHNuQlZfcXlNTTZaZVh2XzlwNzh6bDNwTVc4dkxPbV9nenZJYXliQmloYVIzNjk1VkF2MHh6ZGFLVEZvdnNvTF9DOXhXbFY4VFNVN0FsWVppd0E5dG1pdHk5T05zUGtPa1hoRC14Wmh1Sk9NcXVmSUlWTjRxUGlYZzVNN0RIdnU0QUxSRlcyazRtTER1YVZKMDRKRDYtMEcxTkJCaWM4VWRTeGRyMWdNd21MU1N4cDIyQ3c?oc=5",
+          "fecha": "2026-12-05T14:14:00.000Z"
+        }
+      ]
+    },
     {
       "id": "Q19943",
       "nombre": "Juan Carlos I de España",
