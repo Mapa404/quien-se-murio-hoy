@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T18:43:23.106Z",
+  "actualizado": "2026-12-05T19:11:46.767Z",
   "personas": [
     {
       "id": "prensa:raul rivarola",
@@ -40,7 +40,7 @@
       "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Rey%20Juan%20Carlos%202013.jpg?width=480",
       "fotoCredito": "https://commons.wikimedia.org/wiki/File:Rey_Juan_Carlos_2013.jpg",
       "wikipedia": "https://es.wikipedia.org/wiki/Juan_Carlos_I_de_Espa%C3%B1a",
-      "muerte": "2026-12-04",
+      "muerte": "2026-12-05",
       "edad": 88,
       "confirmado": false,
       "fuenteDatos": "wikipedia",
@@ -58,6 +58,12 @@
           "medio": "Nuevo Diario Web",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdFZiMlNyMXlzTTNHRE1Ja2NKMFNkRDJmZTFlZlQ0dFBZRTNzeG1pblZVWFA4bXF0WHJzSlJpWVZ3ZjBBQXhUaWZ1RUZNZnl1eFR2eEY0OEhVOVBCUndTMnhYdHN3Y2RyWHlYTWVkc0g4bzdDaXRReEZYeVZTYnROTDdxTC1WU0xiY28wWHgzZ2VYajFIZlVDcEFIMURQR05pM3dLcnl2RjNGNTVJMjNVRDB5M3ZBTzhRWUFZ?oc=5",
           "fecha": "2026-12-05T01:42:00.000Z"
+        },
+        {
+          "titulo": "Dolor en el básquet santiagueño: falleció Juan Carlos “Yudica” Gerez",
+          "medio": "Exclusiva | Plataforma de noticias",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaXIyR1I0NVZ3SDFreWgxLTlVWU9iUDJqRGliT3ZfNGdOYlQyZ2Zwa1NFNTdxNlh4dXBMNTBveG1qZUFheklGX1EyTS16QWUxMFhteU12S1YzNDZqR0w4U0ptNk92bFBrb1JncGEwYkFXdTYxbnRVZU0tUEE3WUh2THRQbGd3RzduSFZWZm5oTTlQcVljRTRwQW9oa2IxeERFYU82b1FSZDlpeHc?oc=5",
+          "fecha": "2026-12-05T18:43:34.000Z"
         }
       ]
     },
