@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-06T12:12:46.504Z",
+  "actualizado": "2026-12-06T12:41:03.959Z",
   "personas": [
+    {
+      "id": "Q3626210",
+      "nombre": "Eduardo Casanova",
+      "descripcion": "actor español",
+      "descripcionEn": "Spanish actor",
+      "nacimiento": "1991-03-24",
+      "argentino": false,
+      "pais": {
+        "nombre": "España",
+        "nombreEn": "Spain",
+        "codigo": "es"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Eduardo%20Casanova%2C%20director%2C%20at%20the%20Locarno%20Film%20Festival%20in%20Locarno%2C%20Switzerland%20in%20August%202025%2004.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Eduardo_Casanova%2C_director%2C_at_the_Locarno_Film_Festival_in_Locarno%2C_Switzerland_in_August_2025_04.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Eduardo_Casanova",
+      "muerte": "2026-12-06",
+      "edad": 35,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-06T12:41:03.959Z",
+      "fuentes": [
+        {
+          "titulo": "Murió a los 86 años el escritor venezolano Eduardo Casanova",
+          "medio": "Letralia, Tierra de Letras",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CZTFIZHhsYnBrNHZqNlpGYm1veGk4a2RoZHcweGdXUkhJZENVM3piZk9Id2M4TXNOa3U3M1FKOTR6NmFtbUNMZ2gycGNVZ2Y2VjYxdkk5S1lFaGE0NVVuVHNnbmhla2VZVy1zTlA3bXdaQQ?oc=5",
+          "fecha": "2026-12-06T12:30:05.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:bernardo zupnik",
       "nombre": "Bernardo Zupnik",
