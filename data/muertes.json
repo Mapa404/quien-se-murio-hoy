@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T18:49:56.942Z",
+  "actualizado": "2026-12-06T19:18:18.508Z",
   "personas": [
     {
       "id": "prensa:santino molina",
@@ -14,7 +14,7 @@
       "edad": 18,
       "confirmado": false,
       "fuenteDatos": "prensa",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-06T18:49:56.942Z",
       "fuentes": [
         {
@@ -22,6 +22,12 @@
           "medio": "Radio Mitre",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUHhrX2lTY3QwWXBxTUxMM0ZNSm1FTVRwaEQ3WjY0NEIxRWN6V20zTHh4Q1dxQmpZSTBseGlKZU1mY2RjbllwMWVfcmZHZUdSbVFyMGdTYW03RXByRGlkcjNWOHMzVGNaN0VMS0hzMXhaYlduZXFMVXJYRzh2T3lXVEhNcElJM3Y0NjRVOGFJU29ueTJfcHJHckY2bW1qajN1LUt3U1VXMTgxTklLMHNv?oc=5",
           "fecha": "2026-12-06T18:28:18.000Z"
+        },
+        {
+          "titulo": "Conmoción en el fútbol: murió a los 18 años el arquero Santino Molina",
+          "medio": "La 100",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNE1ldDJHZEgzMDNpcDdWNU03aXRGNHFYbFMzRGwxRllEaGp1SUhqalZtOU1vZ3ExcGFIS0hiRkxxUEJvSVl2NGdYZEFkSG9uSGVlRklVUUd3WXhyUWJnRVhDZGNMWmxJbC1qTHhtZnRtRmlsbGpvbTlUNXVBSlk1a2wzUjdIMGFnY1VaSUNncHNlb2xycUVzbVRGUGdqOWc4SUxCSmx2ejdjdGc?oc=5",
+          "fecha": "2026-12-06T19:10:35.000Z"
         }
       ]
     },
