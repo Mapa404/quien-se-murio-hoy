@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-06T15:31:07.482Z",
+  "actualizado": "2026-12-06T15:59:25.854Z",
   "personas": [
+    {
+      "id": "Q311391",
+      "nombre": "Juan Manuel Vargas",
+      "descripcion": "futbolista peruano",
+      "descripcionEn": "Peruvian footballer",
+      "nacimiento": "1983-10-05",
+      "argentino": false,
+      "pais": {
+        "nombre": "Perú",
+        "nombreEn": "Peru",
+        "codigo": "pe"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Juan%20Manuel%20Vargas%20(19-02-2011).jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Juan_Manuel_Vargas_(19-02-2011).jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Juan_Manuel_Vargas",
+      "muerte": "2026-12-06",
+      "edad": 43,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-06T15:59:25.854Z",
+      "fuentes": [
+        {
+          "titulo": "Último adiós a Juan Vargas en Salta: caravana y pedido de justicia en San Benito",
+          "medio": "Que Pasa Salta",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbDRPcHRfRHBjektXQXc2VG5mT29OcUxVWkM1M1B4UjdER3AtVzNBY3Awd1poOWdjZU5aWlJsazVyQmJlRnlWS1JvdkpuQ0Z2MHdrTmhLSXUxY1J5QnIxRnIyWlgtNzJMVWxDeHdYTlJ1Z21HVUtsQTdQdGdZZXc5R0l3SDktN2RZekdXTHRR0gGOAUFVX3lxTFBsNE9wdF9EcGN6S1dBdzZUbmZPb05xTFVaQzUzUHhSN0RHcC1XM0FjcDB3Wmg5Z2NlTlpaUmxrNXJCYmVGeVZLUm92Sm5DRnYwd2tOaEtJdTFjUnlCcjFGcjJaWC03MkxVbEN4d1hOUnVnbUdVS2xBN1B0Z1lldzlHSXdIOS03ZFl6R1dMdFE?oc=5",
+          "fecha": "2026-12-06T15:17:55.000Z"
+        }
+      ]
+    },
     {
       "id": "Q3626210",
       "nombre": "Eduardo Casanova",
