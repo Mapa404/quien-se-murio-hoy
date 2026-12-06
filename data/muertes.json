@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T21:40:08.777Z",
+  "actualizado": "2026-12-06T22:08:33.704Z",
   "personas": [
     {
       "id": "prensa:santino molina",
@@ -171,7 +171,7 @@
       "id": "Q6772019",
       "nombre": "Marlyne Barrett",
       "descripcion": "actriz estadounidense",
-      "descripcionEn": "American actress (1978-2026)",
+      "descripcionEn": "American actress (1978–2026)",
       "nacimiento": "1978-09-13",
       "argentino": false,
       "pais": {
