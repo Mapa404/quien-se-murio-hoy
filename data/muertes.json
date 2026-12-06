@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-06T09:22:35.459Z",
+  "actualizado": "2026-12-06T09:50:56.774Z",
   "personas": [
+    {
+      "id": "prensa:bernardo zupnik",
+      "nombre": "Bernardo Zupnik",
+      "descripcion": "productor y distribuidor clave del cine argentino",
+      "nacimiento": null,
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-06",
+      "edad": 84,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2026-12-06T09:50:56.774Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Bernardo Zupnik, un prócer auténtico y desconocido de cinco décadas de cine nacional",
+          "medio": "La Nación",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNU1g5Z25TYTNwdzRrLXRVNU0zNGhnSnNnUzRkbDhzSjNpY2RNbGRfVjB6WXJfa3BhT29HdldPdkNsZjg3bU5iR0dXVmJGTGtPalJURHBUdnhGVVhvTlh6UDV5UmE0WkN2TUxoUjVzTmpBMnZRbmNpbGtyeEFIOFAyUUJyb0kzREk1bmFEcno0NklxaXUwM25FRHZhUm5QcHZ2Z2hMLXpCVHJjU185Z3hvbjhzdHNlVmo4ajJlNEp3VzNlZWVxMmdtWlozTnNtcEhpX2VySnAwNncyQ3c?oc=5",
+          "fecha": "2026-12-06T03:43:00.000Z"
+        },
+        {
+          "titulo": "Murió a los 84 años Bernardo Zupnik, productor y distribuidor clave del cine argentino",
+          "medio": "www.examedia.com.ar",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LUTMtWkRITk5VWGl6WURkbjRIV3hlRzFwR2Z0MmFxNE16OU5TdjgyWFQ3RGdyTGU1bDd1T0xVaFI0bG1WZjNyaWxUWFJFb1FiUUFUSERSVHQ1WlRxd0E?oc=5",
+          "fecha": "2026-12-06T09:16:53.000Z"
+        },
+        {
+          "titulo": "Murió Bernardo Zupnik, un prócer auténtico y desconocido de cinco décadas de cine nacional",
+          "medio": "La Nación",
+          "url": "https://www.lanacion.com.ar/espectaculos/murio-bernardo-zupnik-un-procer-autentico-y-desconocido-de-cinco-decadas-de-cine-nacional-nid06122026/",
+          "fecha": "2026-12-06T03:43:19.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:anos roberto salvarezza",
       "nombre": "Años Roberto Salvarezza",
