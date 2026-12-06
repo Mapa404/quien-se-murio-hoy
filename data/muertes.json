@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-06T18:21:35.886Z",
+  "actualizado": "2026-12-06T18:49:56.942Z",
   "personas": [
+    {
+      "id": "prensa:santino molina",
+      "nombre": "Santino Molina",
+      "descripcion": "arquero",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-06",
+      "edad": 18,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-06T18:49:56.942Z",
+      "fuentes": [
+        {
+          "titulo": "Dolor en el fútbol: murió el arquero Santino Molina a los 18 años",
+          "medio": "Radio Mitre",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUHhrX2lTY3QwWXBxTUxMM0ZNSm1FTVRwaEQ3WjY0NEIxRWN6V20zTHh4Q1dxQmpZSTBseGlKZU1mY2RjbllwMWVfcmZHZUdSbVFyMGdTYW03RXByRGlkcjNWOHMzVGNaN0VMS0hzMXhaYlduZXFMVXJYRzh2T3lXVEhNcElJM3Y0NjRVOGFJU29ueTJfcHJHckY2bW1qajN1LUt3U1VXMTgxTklLMHNv?oc=5",
+          "fecha": "2026-12-06T18:28:18.000Z"
+        }
+      ]
+    },
     {
       "id": "Q311391",
       "nombre": "Juan Manuel Vargas",
@@ -64,7 +88,7 @@
     {
       "id": "prensa:bernardo zupnik",
       "nombre": "Bernardo Zupnik",
-      "descripcion": "productor y distribuidor clave del cine argentino",
+      "descripcion": "productor y distribuidor del cine argentino",
       "nacimiento": null,
       "argentino": true,
       "pais": {
@@ -104,6 +128,12 @@
           "medio": "Cuestión Entrerriana",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWlI2Vmpua1E3T2ljbUdIbFFETjFfNjQzTE9GRXlYVmVZenl2dEZ0MzhvWEd2clQwNW50OTZIMFpqdFljSklYbU1aQUtkaE1rREI0LUZibmZPaER2X2FNZlJ2SUtXSkp1YmRtb1A5NlpoLUl2SWQ5cllNcmRoM2pMU2luNldmWFY5T3JxaGZwWkpDNUE4cDIzTHg2OFZGcTROU2Utcll3dmxsSjRXLTc1TTJRQkd1WTVQai1zRXlhQUxnUQ?oc=5",
           "fecha": "2026-12-06T14:06:47.000Z"
+        },
+        {
+          "titulo": "Murió Bernardo Zupnik, productor y distribuidor del cine argentino",
+          "medio": "EscribiendoCine",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ19TNGw1LUpndXpoVnFmSWRNVzU4T2dQeUtXeUdNVF9IV2J2Zm9XcEtXWXVsYnE3OHZrRnNBN1lmaVFoN1FndWlWNmF0cEIxRHlNNk95dWFlX05jSzgtclFScnVST21hU01lR0lZQURjVE1iNkdUVWRmaW1FT294cll0d0xUS01GRVkzUThnWGJMNmJ5cnlMZUJqLTR1Q1Y5ekpwRndTWUtFejlWNWh2MmlTRF9FdnNTbHc3S2ljdld5WWxqTmfSAcYBQVVfeXFMTUNfUzRsNS1KZ3V6aFZxZklkTVc1OE9nUHlLV3lHTVRfSFdidmZvV3BLV1l1bGJxNzh2a0ZzQTdZZmlRaDdRZ3VpVjZhdHBCMUR5TTZPeXVhZV9OY0s4LXJRUnJ1Uk9tYVNNZUdJWUFEY1RNYjZHVFVkZmltRU9veHJZdHdMVEtNRkVZM1E4Z1hiTDZieXJ5TGVCai00dUNWOXpKcEZ3U1lLRXo5VjVodjJpU0RfRXZzU2x3N0tpY3ZXeVlsak5n?oc=5",
+          "fecha": "2026-12-06T16:03:45.000Z"
         }
       ]
     },
