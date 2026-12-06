@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T19:46:40.915Z",
+  "actualizado": "2026-12-06T20:15:01.493Z",
   "personas": [
     {
       "id": "prensa:santino molina",
@@ -94,7 +94,7 @@
     {
       "id": "prensa:bernardo zupnik",
       "nombre": "Bernardo Zupnik",
-      "descripcion": "productor y distribuidor del cine argentino",
+      "descripcion": "productor y distribuidor clave del cine argentino",
       "nacimiento": null,
       "argentino": true,
       "pais": {
