@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T00:51:55.851Z",
+  "actualizado": "2026-12-06T01:20:14.399Z",
   "personas": [
     {
       "id": "Q6772019",
@@ -84,7 +84,7 @@
       "wikipedia": "https://es.wikipedia.org/wiki/Roberto_Salvarezza",
       "muerte": "2026-12-05",
       "edad": 74,
-      "confirmado": false,
+      "confirmado": true,
       "fuenteDatos": "wikipedia",
       "publicable": true,
       "detectado": "2026-12-05T21:33:29.289Z",
