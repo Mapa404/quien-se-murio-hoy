@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-06T08:25:42.633Z",
+  "actualizado": "2026-12-06T08:54:10.002Z",
   "personas": [
+    {
+      "id": "prensa:anos roberto salvarezza",
+      "nombre": "Años Roberto Salvarezza",
+      "descripcion": "Exministro De Ciencia",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-05",
+      "edad": 74,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-06T08:54:10.002Z",
+      "fuentes": [
+        {
+          "titulo": "Murió A Los 74 Años Roberto Salvarezza, Exministro De Ciencia",
+          "medio": "www.elperiodico.digital",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONDBzM01lUm04bklDanpsektybkJsQThVOGJULV8zNmNkYnJpd2tXd040RksyRkpReFU1N1F3N1AyNDRCMGRyalpaWXgwaURNNWNVQ014Qm1NSnVtbE5zQ3NubWxTRFdfWWhTLWtLUG1wSlNlajhpZWZQT1VMdDZRNm5pMUpYZFZQVjZUNi1qY2ZsRWNGSXpwNTZtX3kweHd3NDRiVU1iY0VWVENQMWVVcFpR?oc=5",
+          "fecha": "2026-12-05T23:26:59.000Z"
+        }
+      ]
+    },
     {
       "id": "Q6772019",
       "nombre": "Marlyne Barrett",
