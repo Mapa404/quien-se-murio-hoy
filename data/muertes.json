@@ -1,6 +1,34 @@
 {
-  "actualizado": "2026-12-07T14:14:13.820Z",
+  "actualizado": "2026-12-07T14:42:35.964Z",
   "personas": [
+    {
+      "id": "prensa:ricardo handley",
+      "nombre": "Ricardo Handley",
+      "descripcion": "histórico exjugador de Los Pumas y dirigente del rugby argentino",
+      "nacimiento": null,
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-07",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-07T14:42:35.964Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Ricardo Handley, histórico exjugador de Los Pumas y dirigente del rugby argentino",
+          "medio": "ESPN Argentina",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSkhVSU5naHI5NjdIRmhMdWdwNVlGTzcyRFdJcmJnbzNFUm9wcTFnS3QyNkxCVnlDSTRMUWwwSEdYMGR5eFFTZDNlM1NoOUhoSjJlWFhXUzlPVlNfbWQ3NWg0cWNMUUZNRXRuMFhLblRoRk9qTXBGSUpfbEhPbGhta05FMlNQMm1VMlljWWZYS2F5Mm5xdmFqZ3N5eWVUY3NFQm11NVE2dWNkTVk5bkZvZjVIRlc4QQ?oc=5",
+          "fecha": "2026-12-07T14:07:00.000Z"
+        }
+      ]
+    },
     {
       "id": "Q3081486",
       "nombre": "Francis Heaulme",
