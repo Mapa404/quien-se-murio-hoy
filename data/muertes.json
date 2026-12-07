@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-07T15:11:00.437Z",
+  "actualizado": "2026-12-07T15:39:31.072Z",
   "personas": [
+    {
+      "id": "Q1346874",
+      "nombre": "Kevin Godley",
+      "descripcion": "músico inglés",
+      "descripcionEn": "British musician and music video director (1945–2026)",
+      "nacimiento": "1945-10-07",
+      "argentino": false,
+      "pais": {
+        "nombre": "Reino Unido",
+        "nombreEn": "United Kingdom",
+        "codigo": "gb"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Kevin%20Godley.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Kevin_Godley.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Kevin_Godley",
+      "muerte": "2026-12-07",
+      "edad": 81,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-07T15:39:31.072Z",
+      "fuentes": [
+        {
+          "titulo": "Kevin Godley, ícono de 10cc y MTV, murió a los 81 años",
+          "medio": "AhoraMismo.com",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSVIyRGszcGctUFhWRlBIMlZGTGcySUt5Rm1VUDhMUDR0RkNFY0VSMWVnc1V5Uk94SlJOcW54MnIwLWJlUlk0VGZDallxOF9zUTJkTGFrYk5lMzdWYnVYQm1pN1VleFc3dm0tSl9EcnJaaW9TSnRQc2x1TjYzamNLbUNHdHFhTDdZc1FDaC12S1paUll6NF9wUHV4MkpWdkE?oc=5",
+          "fecha": "2026-12-07T15:18:45.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:ricardo handley",
       "nombre": "Ricardo Handley",
