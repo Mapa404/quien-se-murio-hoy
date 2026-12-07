@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-07T10:55:02.217Z",
+  "actualizado": "2026-12-07T11:23:24.507Z",
   "personas": [
+    {
+      "id": "Q3081486",
+      "nombre": "Francis Heaulme",
+      "descripcion": "French murderer",
+      "descripcionEn": "French murderer",
+      "nacimiento": "1959-02-25",
+      "argentino": false,
+      "pais": {
+        "nombre": "Francia",
+        "nombreEn": "France",
+        "codigo": "fr"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Francis_Heaulme",
+      "muerte": "2026-12-07",
+      "edad": 67,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-07T11:23:24.507Z",
+      "fuentes": [
+        {
+          "titulo": "Murió a los 67 años el asesino en serie Francis Heaulme, condenado por 11 homicidios cometidos entre 1984 y",
+          "medio": "Teledoce.com",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdXBGbmJYZTNEeHMyR215ZmJHeF80RHliQm9PZ05pT1lKbDVsbUZxMkxHQ1BzcHRNRjhmdjJCTmRqMWxldHlZQzFBeFFSRlFrNzNjZ1R3T2ZFYm1GQnEySF9BZjRQQXd1ZjVkaDBJY05wRWZWZUZ6OElXRTl4Y00xVnRwZ2NZeDV6bThsZlNiZXE2WE44M2ZBR044dEE4UXZwRURRemhsQ0ZwQkljRDFzdm1UczR0dXNlaUw3SHduSEl3d0d0Yk1TOFlrczJXdHU3ZzdjNjVCSHlCVWVuZTVkaW92UThSRFZsZElWdWVYU3NWeEYtTGfSAfsBQVVfeXFMTkhsY2pFQ3d6eHM4VUozQjZQQ3NXcHFGaHFsS2tsSmVDX2dCaUtudndRUEY5OGpMTWhOZWJwU1pEMWdnSnlyTGlqbHFzS3h6UHd2SFpIWFVGUXJjUk1teWEteWd5QmZFd0RQcVRtWUQ3Wm95ek82ZThCdXdqNWV4QnA5NFh3NDFJLXZ0YlphODFMUXdvSTVUTXRQRnlJY0FlZjVPalJvbDQyREVkZG1PUmJVSDFSblNQZkp0cTh1RjB5NXg1R2dnZG9qQmtfbjBIa0hON2FPWlFtV0JZOXpGUUlfd1huNjJ3bTViYXVjWklvV0VBSmxSQXF6dDg?oc=5",
+          "fecha": "2026-12-07T10:40:41.000Z"
+        }
+      ]
+    },
     {
       "id": "Q5801804",
       "nombre": "Delia Casanova",
@@ -34,6 +64,18 @@
           "medio": "Infobae",
           "url": "https://www.infobae.com/mexico/2026/12/07/murio-delia-casanova-a-los-78-anos-actriz-de-cadenas-de-amargura-y-ganadora-de-un-ariel/",
           "fecha": "2026-12-07T10:07:18.000Z"
+        },
+        {
+          "titulo": "De qué murió Delia Casanova: los problemas de salud que arrastraba la actriz",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSjVOX2Ntc0tva3k4WmhvOWRLM0lwQzZVYW9vQ3h1YW1ONXI1N25SQTFxalV6Q0M3VTgtM2lPdmRxV2VHMzZPMU9Pb05fcndMZ1pYVWRkbHdxVDI0YTBVOXEyRmZnYWp2NkVlcUZmdHUzRmRrMzJXa3dvMWprMTg0LVRJMGRVRm5ZSkdNRDVXSWNqSWVzZEJqNDJLLUJ2SFBYNEIxakx5QmdlU2d4N3ZNZEVmZl9QbDhYX1HSAdQBQVVfeXFMTkY0YzRzMnJnWXdMWXhRVmo2SmNhODc3aWY4UUxGME5ncjB2dVVpbEFZdVliNWpOTTM1aWRTYkpiZ3NLUFVtQ0ZTeUpPTGF5aDJ5b25TQU9rRTg5SXJSUUx6VXhWdjUtNTlvanVVU1NNVlVRMXA0Nzg5WU1udURIWUZBMEJrV1YtQ19HQ3lPRExZV3Uyd0VtYy1VUmFkTExJejFFU1NhaDZPbUFZSnJXMlBLVGJzT1VONEJHUENGQ0FGVUJuQmFNMmU4QXhiNVFCWmg5akw?oc=5",
+          "fecha": "2026-12-07T10:59:00.000Z"
+        },
+        {
+          "titulo": "De qué murió Delia Casanova: los problemas de salud que arrastraba la actriz",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/mexico/2026/12/07/de-que-murio-delia-casanova-los-problemas-de-salud-que-arrastraba-la-actriz/",
+          "fecha": "2026-12-07T10:59:28.000Z"
         }
       ]
     },
