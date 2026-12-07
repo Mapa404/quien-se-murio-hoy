@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-07T00:30:25.376Z",
+  "actualizado": "2026-12-07T00:58:52.069Z",
   "personas": [
+    {
+      "id": "Q109282703",
+      "nombre": "Rubén Sánchez Sáez",
+      "descripcion": "futbolista español",
+      "descripcionEn": "Spanish footballer",
+      "nacimiento": "2001-01-09",
+      "argentino": false,
+      "pais": {
+        "nombre": "España",
+        "nombreEn": "Spain",
+        "codigo": "es"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/BHA%205%20v%20Espanyol%201%20pre%20season%2030%2007%202022%2027%20(cropped).jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:BHA_5_v_Espanyol_1_pre_season_30_07_2022_27_(cropped).jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Rub%C3%A9n_S%C3%A1nchez_S%C3%A1ez",
+      "muerte": "2026-12-06",
+      "edad": 25,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-07T00:58:52.069Z",
+      "fuentes": [
+        {
+          "titulo": "Rubén Sánchez, esposo de Xóchitl Gálvez, falleció a los 62 años",
+          "medio": "Crónica del Poder",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbmNZY0x3MlBMUjM0VzRGS2pHbnpGbjExSXpjRlZCVWtjMXdQU0l2SWtDUmVIWW1NeC1CcDFfcEhjUTlrNzVVTTRZMklyYXJIX1N0dEpFTF80Y2pNc1dhS0NrT09pWHV5S3Jkczh4NlYxOWVQcGNBZmNKc1F2eUFDOEpxYzlFLWlpV3N3T0R1bWhxWG9SUFdEOWM4Ymd3bkFzbDA0?oc=5",
+          "fecha": "2026-12-07T00:42:20.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:santino molina",
       "nombre": "Santino Molina",
