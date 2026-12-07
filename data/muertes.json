@@ -1,33 +1,33 @@
 {
-  "actualizado": "2026-12-07T16:08:02.786Z",
+  "actualizado": "2026-12-07T16:36:33.863Z",
   "personas": [
     {
-      "id": "Q1346874",
-      "nombre": "Kevin Godley",
-      "descripcion": "músico inglés",
-      "descripcionEn": "British musician and music video director (1945–2026)",
-      "nacimiento": "1945-10-07",
+      "id": "Q105300204",
+      "nombre": "Jéfferson Camacho",
+      "descripcion": "Futbolista ecuatoriano",
+      "descripcionEn": "Ecuadorian footballer",
+      "nacimiento": "1948-05-18",
       "argentino": false,
       "pais": {
-        "nombre": "Reino Unido",
-        "nombreEn": "United Kingdom",
-        "codigo": "gb"
+        "nombre": "Ecuador",
+        "nombreEn": "Ecuador",
+        "codigo": "ec"
       },
-      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Kevin%20Godley.jpg?width=480",
-      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Kevin_Godley.jpg",
-      "wikipedia": "https://es.wikipedia.org/wiki/Kevin_Godley",
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/J%C3%A9fferson_Camacho",
       "muerte": "2026-12-07",
-      "edad": 81,
-      "confirmado": true,
+      "edad": 78,
+      "confirmado": false,
       "fuenteDatos": "wikipedia",
-      "publicable": true,
-      "detectado": "2026-12-07T15:39:31.072Z",
+      "publicable": false,
+      "detectado": "2026-12-07T16:36:33.863Z",
       "fuentes": [
         {
-          "titulo": "Kevin Godley, ícono de 10cc y MTV, murió a los 81 años",
-          "medio": "AhoraMismo.com",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSVIyRGszcGctUFhWRlBIMlZGTGcySUt5Rm1VUDhMUDR0RkNFY0VSMWVnc1V5Uk94SlJOcW54MnIwLWJlUlk0VGZDallxOF9zUTJkTGFrYk5lMzdWYnVYQm1pN1VleFc3dm0tSl9EcnJaaW9TSnRQc2x1TjYzamNLbUNHdHFhTDdZc1FDaC12S1paUll6NF9wUHV4MkpWdkE?oc=5",
-          "fecha": "2026-12-07T15:18:45.000Z"
+          "titulo": "Jefferson Camacho, histórico defensor de Emelec, falleció a los 78 años",
+          "medio": "Ecuavisa",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdHhZdWxxXzVmdkNOZWt1R3BOVi1FdzF5UVBOUUxBbTgwVl9ZWllfNVNOSlAyMHAwU0l2RUpxYzBQRG12cWI4aVRuUVp4ZXJKc3dVcUU5SER6Z0hsdjVlUnlzTmFDUllBdkxkeGZyWDNEa2xjMWxHOWlkcDJwSGJxUndGVEdpU3RWNDlPWlAycU5od2tqY2lnd21tSEtGMG1rX0hXYlJ6OS1xN09Tb2E2MlljWGgyZkU2Zmt0YdIBwgFBVV95cUxOQVhNZXlNZF9sSTZjQV9WcDJXVzZaQkhtN1NpYkQ3ellyUS1nMHdfa3liUWtDR2pENjVILUdVR21nTm10cHlFNldIOVBKMmpxZXllMTdHUUgyeThNYVhBZGF0UWFNQ2JTb1EzVGd0YUJmRzZ2UFVIN2d6QlpnanZ4SE1fM2pURW96WmgzQ0ZwY0diSE1PVzBJMk0xczljR19heTU4N3Y0bzNKMHc1RXRFSW9mTzlEUmVzX3c2aEJ4dXU2dw?oc=5",
+          "fecha": "2026-12-07T15:40:44.000Z"
         }
       ]
     },
@@ -92,6 +92,36 @@
           "medio": "Teledoce.com",
           "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdXBGbmJYZTNEeHMyR215ZmJHeF80RHliQm9PZ05pT1lKbDVsbUZxMkxHQ1BzcHRNRjhmdjJCTmRqMWxldHlZQzFBeFFSRlFrNzNjZ1R3T2ZFYm1GQnEySF9BZjRQQXd1ZjVkaDBJY05wRWZWZUZ6OElXRTl4Y00xVnRwZ2NZeDV6bThsZlNiZXE2WE44M2ZBR044dEE4UXZwRURRemhsQ0ZwQkljRDFzdm1UczR0dXNlaUw3SHduSEl3d0d0Yk1TOFlrczJXdHU3ZzdjNjVCSHlCVWVuZTVkaW92UThSRFZsZElWdWVYU3NWeEYtTGfSAfsBQVVfeXFMTkhsY2pFQ3d6eHM4VUozQjZQQ3NXcHFGaHFsS2tsSmVDX2dCaUtudndRUEY5OGpMTWhOZWJwU1pEMWdnSnlyTGlqbHFzS3h6UHd2SFpIWFVGUXJjUk1teWEteWd5QmZFd0RQcVRtWUQ3Wm95ek82ZThCdXdqNWV4QnA5NFh3NDFJLXZ0YlphODFMUXdvSTVUTXRQRnlJY0FlZjVPalJvbDQyREVkZG1PUmJVSDFSblNQZkp0cTh1RjB5NXg1R2dnZG9qQmtfbjBIa0hON2FPWlFtV0JZOXpGUUlfd1huNjJ3bTViYXVjWklvV0VBSmxSQXF6dDg?oc=5",
           "fecha": "2026-12-07T10:40:41.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Q1346874",
+      "nombre": "Kevin Godley",
+      "descripcion": "músico inglés",
+      "descripcionEn": "British musician and music video director (1945–2026)",
+      "nacimiento": "1945-10-07",
+      "argentino": false,
+      "pais": {
+        "nombre": "Reino Unido",
+        "nombreEn": "United Kingdom",
+        "codigo": "gb"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Kevin%20Godley.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Kevin_Godley.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Kevin_Godley",
+      "muerte": "2026-12-06",
+      "edad": 81,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-07T15:39:31.072Z",
+      "fuentes": [
+        {
+          "titulo": "Kevin Godley, ícono de 10cc y MTV, murió a los 81 años",
+          "medio": "AhoraMismo.com",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSVIyRGszcGctUFhWRlBIMlZGTGcySUt5Rm1VUDhMUDR0RkNFY0VSMWVnc1V5Uk94SlJOcW54MnIwLWJlUlk0VGZDallxOF9zUTJkTGFrYk5lMzdWYnVYQm1pN1VleFc3dm0tSl9EcnJaaW9TSnRQc2x1TjYzamNLbUNHdHFhTDdZc1FDaC12S1paUll6NF9wUHV4MkpWdkE?oc=5",
+          "fecha": "2026-12-07T15:18:45.000Z"
         }
       ]
     },
