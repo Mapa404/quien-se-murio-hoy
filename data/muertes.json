@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-07T16:36:33.863Z",
+  "actualizado": "2026-12-07T17:05:17.117Z",
   "personas": [
+    {
+      "id": "Q17629913",
+      "nombre": "Sergio Sosa",
+      "descripcion": "futbolista argentino",
+      "descripcionEn": "Argentinian association football player",
+      "nacimiento": "1994-03-15",
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Sergio_Sosa",
+      "muerte": "2026-12-07",
+      "edad": 32,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-07T17:05:17.117Z",
+      "fuentes": [
+        {
+          "titulo": "Falleció Sergio Sosa, ex integrante de bomberos de “El Fortín” y de Defensa Civil en Villa Mercedes",
+          "medio": "El Chorrillero",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRHJYM3JlamRxZTBKREpMVHpWR0lnZVEwbjB1b21ZZ3ZBM2ZWdnJVVVRndkhxSkJFSGtKdEZLQ18tckM2dlhEUXdjWVZpVFdqbEdUeURnb0tJa2lsajVCRUZsSG5RM21Gd1ZXY3hvWXlnWjY1Sy03NmtXN2VmUVJMcFNGcHdtRnFHSjk5TVQyUWo0ejJiTjAzcXEydUlsaHdGVUkwZFlLMVhBTk5ndmFoVDFCRlZrRDJVSkd6dDBrdEZZNXlaY080RXRRVi1zSm9oTHM2Ul8zWDh2elQ5RHE3anM1dVrSAeQBQVVfeXFMUERyWDNyZWpkcWUwSkRKTFR6VkdJZ2VRMG4wdW9tWWd2QTNmVnZyVVVUZ3ZIcUpCRUhrSnRGS0NfLXJDNnZYRFF3Y1lWaVRXamxHVHlEZ29LSWtpbGo1QkVGbEhuUTNtRndWV2N4b1l5Z1o2NUstNzZrVzdlZlFSTHBTRnB3bUZxR0o5OU1UMlFqNHoyYk4wM3FxMnVJbGh3RlVJMGRZSzFYQU5OZ3ZhaFQxQkZWa0QyVUpHenQwa3RGWTV5WmNPNEV0UVYtc0pvaExzNlJfM1g4dnpUOURxN2pzNXVa?oc=5",
+          "fecha": "2026-12-07T16:37:37.000Z"
+        }
+      ]
+    },
     {
       "id": "Q105300204",
       "nombre": "Jéfferson Camacho",
