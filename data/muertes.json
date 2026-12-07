@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-07T09:58:15.000Z",
+  "actualizado": "2026-12-07T10:26:43.176Z",
   "personas": [
+    {
+      "id": "Q5801804",
+      "nombre": "Delia Casanova",
+      "descripcion": "actriz mexicana",
+      "descripcionEn": "Mexican actress",
+      "nacimiento": "1948-11-04",
+      "argentino": false,
+      "pais": {
+        "nombre": "México",
+        "nombreEn": "Mexico",
+        "codigo": "mx"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Zdelia%20casanova%20(cropped).jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Zdelia_casanova_(cropped).jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Delia_Casanova",
+      "muerte": "2026-12-06",
+      "edad": 78,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-07T10:26:43.176Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Delia Casanova a los 78 años, actriz de 'Cadenas de amargura' y ganadora de un Ariel",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQmxMTjhBYUxiWHUzX1hSWUhjaTVRaV9fZEZBRXc5THZheHhrZWM4MHcwOVZxcUIxQ2NVVURoYnZNd2p3SWdtSU5QQU94Smd2a2llOEtVQloxQVh0UUNZcWZzdHNFakczRjRQNmpWTTBFOElHU2J3VWJmV3Vhd3ZrZFJVZzU1VlEyVHBiUnc3dFZtTW9zZTNYTER0T1BYRlJzWUVUMFhodTZoSXBFRDc4a1puYTJmODItdXlPUV9BeXdGZHVJbHVubFN30gHkAUFVX3lxTE9ieldocmFxRFhxYUc0SlQ2cDVHOC14WElFZm5BTFRycnVTb0dyNDZFYmd0YXBWRm1ZaEVoNDQ5SzJ3eGtlcC1FNXVSb2RQTlVyR09aNkF4LVlBcU45a3pvQmlhZDQ4WGNtaURXRk5qWGp6VXdUTlRmdmlYaTg3WTN3Uy1PTTRHSF9JSW5kNnNidHRfNVpxS2VOZjZpWkNnTkN4WkVZT3ZhRW1WQ0tDNXFQTHg3aGppbjk3OURnel9VY2M3dmZLMU50RWh1dGpvT2JOeElMV2hYQnVROGY3cnI1NU1DOA?oc=5",
+          "fecha": "2026-12-07T10:07:00.000Z"
+        },
+        {
+          "titulo": "Murió Delia Casanova a los 78 años, actriz de 'Cadenas de amargura' y ganadora de un Ariel",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/mexico/2026/12/07/murio-delia-casanova-a-los-78-anos-actriz-de-cadenas-de-amargura-y-ganadora-de-un-ariel/",
+          "fecha": "2026-12-07T10:07:18.000Z"
+        }
+      ]
+    },
     {
       "id": "Q109282703",
       "nombre": "Rubén Sánchez Sáez",
