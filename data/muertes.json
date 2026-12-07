@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T14:42:35.964Z",
+  "actualizado": "2026-12-07T15:11:00.437Z",
   "personas": [
     {
       "id": "prensa:ricardo handley",
@@ -18,7 +18,7 @@
       "edad": null,
       "confirmado": false,
       "fuenteDatos": "prensa",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-07T14:42:35.964Z",
       "fuentes": [
         {
@@ -26,6 +26,12 @@
           "medio": "ESPN Argentina",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSkhVSU5naHI5NjdIRmhMdWdwNVlGTzcyRFdJcmJnbzNFUm9wcTFnS3QyNkxCVnlDSTRMUWwwSEdYMGR5eFFTZDNlM1NoOUhoSjJlWFhXUzlPVlNfbWQ3NWg0cWNMUUZNRXRuMFhLblRoRk9qTXBGSUpfbEhPbGhta05FMlNQMm1VMlljWWZYS2F5Mm5xdmFqZ3N5eWVUY3NFQm11NVE2dWNkTVk5bkZvZjVIRlc4QQ?oc=5",
           "fecha": "2026-12-07T14:07:00.000Z"
+        },
+        {
+          "titulo": "Dolor en el rugby argentino. Murió Ricardo Handley, “puma” de la histórica gira de 1965",
+          "medio": "La Voz del Interior",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdDFmWTlnYUJTV0xSRnA1cElHc2hnVklfYlZGX0Zmc05DcmxIczZEaTVEQUZ1RmtsUkdtYWh2WmJaSDhtWko3czVIQnJYUjJ2enFsdGVEU0NnMVRWM2lLV21zanRycDJ1SWNXWUJRaUJKdkhaRXEzTGRBdnFHZGl6dDFWQ1RJbE5RbS1DVlBXLUIxWXktX0FJVWktRE04QWs?oc=5",
+          "fecha": "2026-12-07T15:03:21.000Z"
         }
       ]
     },
