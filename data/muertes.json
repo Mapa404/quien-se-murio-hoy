@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-08T13:28:51.493Z",
+  "actualizado": "2026-12-08T13:57:15.693Z",
   "personas": [
+    {
+      "id": "prensa:charles o rear",
+      "nombre": "Charles O’Rear",
+      "descripcion": "fotógrafo detrás del icónico fondo de pantalla de Windows XP",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-08",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2026-12-08T13:57:15.693Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Charles O’Rear, el fotógrafo detrás del icónico fondo de pantalla de Windows XP",
+          "medio": "El Esquiu",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWFJycmJQYnYwNzBMRk1kQWFRaVRaek5fU0dsZG81YnFjU1J3TVNPNXQyQTM5dHhTWGdNYk9jOWRneU80R3RDR1JWXzhIdDZqd3Jvb0Nmc2xEZm5KU21oMGhIb0pZRzFHd3pLZXFGVFg2Ql9EWS12aThOeFI3YW8wamZDZW9BMnhibktpRVFqVTI2dzdCclhhZ2dtYWgwNjdTVV9iSW1aWXk1Nl85bl9VVjVORjc0YWpSLVFseHdvOEs4dFRXTVBCTG9wYWkyQk1GTGRZMGVqSGxZMGcxSVpR?oc=5",
+          "fecha": "2026-12-08T13:40:00.000Z"
+        },
+        {
+          "titulo": "Murió Charles O’Rear, el autor de la fotografía que se convirtió en el fondo de pantalla de Windows",
+          "medio": "TN",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVGpFZFR3QXJ0VWdhdXU0ME9jZ0VwcEVOalNuVzlJaGZSMURWLTNvSk1yLVZicG9JcmduVDNoQW5mVFRDUTlUSzNlcW94bmZ6ZFZmbDhYUndHdGNHZmkwa0t6UnlfQlhsRlJhVnNodEVmVGFYdkRIeTYyY0xkYWpQeFZOd3F5aHNZMjladDFSUC1ILXdPSUQxdFc4aGdWc3pLWnZ0N3lxZWgtbHV1Q0FXNGM2TFNIXzZpME4yT3JoWFVsMlBSRG1EdXRIRmFTUmRmc29RbGViOTIxZ9IB7gFBVV95cUxOelpnWTRaR1lwd21IT051djRJek1vVS10Nl92ZTVyWUl3ODV6UzlDU3pIUXNQQ1BwUDBpZVZ4UmRwQ1NGTVk1WXo0Y1R6RWhCQ3NDUUlya0pEQTNTMUtHM3drU0JMYUFwZWNoQ0NUVzNIOHpXMmI3WjFkV1pOTWprYzBjMkpEcHllcnpVTldscGE0c2wzMmo5N2lLZmJPWl9sNldaNUxBUlM2MzZTUXhXT0Vtbzg0dWtCMTJUdnktcUJVNjJhX1NtUTNCTktDTUFGMWg3WFdmOFZzakx4UE15a2FGR0lFeUM5WnJkMzln?oc=5",
+          "fecha": "2026-12-08T13:01:43.000Z"
+        },
+        {
+          "titulo": "Murió Charles O’Rear, el autor de la fotografía que se convirtió en el fondo de pantalla de Windows",
+          "medio": "TN",
+          "url": "https://tn.com.ar/tecno/internet/2026/12/08/murio-charles-orear-el-autor-de-la-fotografia-que-se-convirtio-en-el-fondo-de-pantalla-de-windows/",
+          "fecha": "2026-12-08T13:01:43.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:carlitos roman",
       "nombre": "Carlitos Román",
