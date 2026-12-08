@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T23:27:02.177Z",
+  "actualizado": "2026-12-08T23:55:34.003Z",
   "personas": [
     {
       "id": "prensa:allan perez",
@@ -41,7 +41,7 @@
       "foto": null,
       "wikipedia": null,
       "muerte": "2026-12-08",
-      "edad": null,
+      "edad": 54,
       "confirmado": false,
       "fuenteDatos": "prensa",
       "publicable": true,
