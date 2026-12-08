@@ -1,6 +1,96 @@
 {
-  "actualizado": "2026-12-07T18:59:04.429Z",
+  "actualizado": "2026-12-08T05:24:31.885Z",
   "personas": [
+    {
+      "id": "prensa:carlitos roman",
+      "nombre": "Carlitos Román",
+      "descripcion": "histórico conductor e impulsor de la música tropical",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-07",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2026-12-08T05:24:31.885Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Carlitos Román, referente de la música tropical en Santa Fe",
+          "medio": "El Litoral",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb2RMYTdZdFpfM0RremhsTUNvLUx6T1FmV3RjZy1kbTM4S1JGR3FyeEhGTjJrdzZuRHVORFlEWU83YTFLZEdJcjVvbnV2NDBBNzN4c2wzQ3ZYaDlCZnlTajRXR1dlZmJGV3FFR0Q3ejNySEFteUxSbVpvUHBDdG9JcUZoYUFPbUNCbTFpb0xPSnpwTXJ5Y2c5WUxQcW1wcEdLQjU2REpkQWZmc2FZWEpIWld6UzJLcHpoYndoOXBpRQ?oc=5",
+          "fecha": "2026-12-07T22:55:00.000Z"
+        },
+        {
+          "titulo": "Murió Carlitos Román, una figura histórica de la difusión de la cumbia santafesina",
+          "medio": "lt9.com.ar",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUnlpako1RTdjU3pfamlFb3ptNzhPTmpnbENQUFl4aE00Z094WFZuUnk1N3dUaW1XYUZ2cE9uWHhBOXdxcGFCajB1V1Fwa1JHc2FPSzJzS1ZwdmdNOU1hN0txM1FtLXJGcm4zSnpzTjFJZFYyZ1R3THlLRzBXcDlSZ0FPRWZNWEgwSENSNUg3RE41b05oeWZpU0JQSXpXLTd1aTU5VkJPVDLSAa4BQVVfeXFMT244S0wyaDU4OS1ON09zRTMwX29OdVQyVUg4MmpoR1JrbUE3dkdCMEdYUFJlSHFTSXRGOThiX3YwNkFUWlQzWHhib1l5UjA3eVFxMWZZeHN6NzFyMGk0LXZSelJSeldOZ0V4QWc3MXZfVWhIQmkxZVBVb3FHckdRNkROMFFwNzBpTzNhNnktNVpFbk9MQWh3S1ZqcXh1S0ZKMFVmUnJDQXczLU1zZHd3?oc=5",
+          "fecha": "2026-12-08T01:39:01.000Z"
+        },
+        {
+          "titulo": "Falleció Carlitos Román, una figura de la música tropical santafesina",
+          "medio": "CFIN Noticias",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT3ZQb2lWY1UtanpMVnhlTF9vckE2N3lyNUY3SjBORXExRHl2b19PeHQ3SUVTcVRJd0IwNDVYMzlpV2dUTWxrdUY2d3JMZ0thd3d4YXMzU0ZaODNRc2U2eXAxVFdTX1BIUHpvSDJUbFVQN0RzVzdYd29DdjhVRjlCSEhRZDBZZDEwOThXZnVB?oc=5",
+          "fecha": "2026-12-07T22:26:15.000Z"
+        },
+        {
+          "titulo": "Murió Carlitos Román, el histórico conductor que marcó una época en la cumbia santafesina",
+          "medio": "Diario La Opinión de Rafaela",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQXAxNDhrMmZSRGFGZjVOTVlpYWM4TldvcTg1UzltU0dvRGpOX0preW02a3N5Z083X1h6YWZSTDlxbjNnTTNnQl93a0JEaGtjYWtJdFBJYjdPOF9qWVBRa0RBbUU3TVlKSS1KRFJJRU5rQ2ZQV1NqRWw4RmhUSnBVVnc2czdBa0NXMl9YdC1hNGRSQlVxbTVQRXVfU3JOMkxVM3ExdmJiaU5vR0d2amRRWnp1MVZhYXlYSGRrWk9COGY4TWNfdnfSAcYBQVVfeXFMTkFwMTQ4azJmUkRhRmY1Tk1ZaWFjOE5Xb3E4NVM5bVNHb0RqTl9Ka3ltNmtzeWdPN19YemFmUkw5cW4zZ00zZ0Jfd2tCRGhrY2FrSXRQSWI3TzhfallQUWtEQW1FN01ZSkktSkRSSUVOa0NmUFdTakVsOEZoVEpwVVZ3NnM3QWtDVzJfWHQtYTRkUkJVcW01UEV1X1NyTjJMVTNxMXZiYmlOb0dHdmpkUVp6dTFWYWF5WEhka1pPQjhmOE1jX3Z3?oc=5",
+          "fecha": "2026-12-07T23:49:15.000Z"
+        },
+        {
+          "titulo": "Murió Carlitos Román, histórico conductor e impulsor de la música tropical",
+          "medio": "AHORA Entre Ríos",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTEpxbGJHTVdqUDlYMm1DUGFaQTJFVUpzT0FnVHczTDhPdWVsNXRvT3kzSkRiVTlkTEpwcEdhT1JLT0EzOVVMZ2g4WXotYW9oVUxYUUsyMXppX0FJUmhUVU5OTzdjdHpFU0hHX3JiNjdZTEN3bmxsa3pueExGc0lTMDltQ2x4X1NVTDFYZ1lvU2xUd1ZScXZDZ04xelRVM0FMdFN2bkJn?oc=5",
+          "fecha": "2026-12-07T22:32:05.000Z"
+        },
+        {
+          "titulo": "Murió Carlitos Román, histórico conductor y referente de la movida tropical santafesina",
+          "medio": "Rafaela Noticias",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPXzF4R2U5Tlp3akJwYVJ6elVNNDZyZGdLUlk1cV9Oc0lpclVtM1hSRjN0Um41RmNQeVI4a0R5eFBrQ20yVDJHMUQ0V2wtTGgtaHhKN0xwVUtPajd3ZmJLb0F2aUc1SkY4c3dYdnhZb3FpWFVzNTNsQV9OSlRfNDVlT1pITUo2VjBmbElMWlk5RkkyenlxQ0F0Sk5PYUg5WFNNMzFjb25oYk1MQTJzQ0YtRENMVlpzQlJpSEdEcGZqa3NEVzTSAcMBQVVfeXFMT18xeEdlOU5ad2pCcGFSenpVTTQ2cmRnS1JZNXFfTnNJaXJVbTNYUkYzdFJuNUZjUHlSOGtEeXhQa0NtMlQyRzFENFdsLUxoLWh4SjdMcFVLT2o3d2ZiS29BdmlHNUpGOHN3WHZ4WW9xaVhVczUzbEFfTkpUXzQ1ZU9aSE1KNlYwZmxJTFpZOUZJMnp5cUNBdEpOT2FIOVhTTTMxY29uaGJNTEEyc0NGLURDTFZac0JSaUhHRHBmamtzRFc0?oc=5",
+          "fecha": "2026-12-07T22:41:39.000Z"
+        },
+        {
+          "titulo": "Murió Carlitos Román, histórico referente de la cumbia santafesina",
+          "medio": "www.examedia.com.ar",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02anJMSjI4bkd1NWlTYzR1bW1uUjNPYlBZSmliZERaM2g2eUE4c3BOZjROMHZmQWVGeDhEanNjOW8xY08tM2t0aEVtcmJ4dmR3Q2dLZ0NqUmh3X2FKVmc?oc=5",
+          "fecha": "2026-12-08T02:24:24.000Z"
+        },
+        {
+          "titulo": "Murió Carlitos Román, histórico conductor y referente de la cumbia santafesina",
+          "medio": "Elonce.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQemZ3MjY4MUFGYlR0MUlFNExIZmYtUWM3WlFoYW5jLTVacEdKdE5nLXBDTVF0ZnBJVS1mZTZYN29wTV9lRXZfYXNZVzdFbWFMeTdTUDZWdVlKdEtoaUNNbGhjTllwVTRiOHI1MDRiaGIwUDU5WWl2VElULVBZOF85bHZxeFd4MG14blhOSlNHVWxQclllZ2ZxS3JvRU82QmNUWmVYVEtnSjBabmFX0gGsAUFVX3lxTFB6ZncyNjgxQUZiVHQxSUU0TEhmZi1RYzdaUWhhbmMtNVpwR0p0TmctcENNUXRmcElVLWZlNlg3b3BNX2VFdl9hc1lXN0VtYUx5N1NQNlZ1WUp0S2hpQ01saGNOWXBVNGI4cjUwNGJoYjBQNTlZaXZUSVQtUFk4XzlsdnF4V3gwbXhuWE5KU0dVbFByWWVnZnFLcm9FTzZCY1RaZVhUS2dKMFpuYVc?oc=5",
+          "fecha": "2026-12-07T21:49:37.000Z"
+        }
+      ]
+    },
+    {
+      "id": "prensa:alexis blanco",
+      "nombre": "Alexis Blanco",
+      "descripcion": "escritor",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-07",
+      "edad": 69,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-08T05:24:31.885Z",
+      "fuentes": [
+        {
+          "titulo": "Falleció a los 69 años el periodista y escritor Alexis Blanco",
+          "medio": "El Regional del Zulia",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNDd2VmJqQU9aT2dHZlkzSVJkbmxwUkFGRVgyYm55NVFsNVprOXc2M1dCOGpGeDE0SkV0ZW5FZllUU3ZMS0tJdy1qcjJlT0VhbXNzUEhUckl4RFF3SEE0ZDNSeEVrRlZHc2U2bGlpLVpib1pHMTZDc0d3N1Y2YThOeV9TRDFSNjl2ZnAtY0pfTTVMV2pVaXZHNUpiTlp5SWRl?oc=5",
+          "fecha": "2026-12-08T01:11:02.000Z"
+        }
+      ]
+    },
     {
       "id": "Q17629913",
       "nombre": "Sergio Sosa",
@@ -48,9 +138,9 @@
       "wikipedia": "https://es.wikipedia.org/wiki/J%C3%A9fferson_Camacho",
       "muerte": "2026-12-07",
       "edad": 78,
-      "confirmado": false,
+      "confirmado": true,
       "fuenteDatos": "wikipedia",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-07T16:36:33.863Z",
       "fuentes": [
         {
@@ -92,6 +182,12 @@
           "medio": "La Voz del Interior",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdDFmWTlnYUJTV0xSRnA1cElHc2hnVklfYlZGX0Zmc05DcmxIczZEaTVEQUZ1RmtsUkdtYWh2WmJaSDhtWko3czVIQnJYUjJ2enFsdGVEU0NnMVRWM2lLV21zanRycDJ1SWNXWUJRaUJKdkhaRXEzTGRBdnFHZGl6dDFWQ1RJbE5RbS1DVlBXLUIxWXktX0FJVWktRE04QWs?oc=5",
           "fecha": "2026-12-07T15:03:21.000Z"
+        },
+        {
+          "titulo": "Una pérdida irreparable para el rugby argentino, falleció Ricardo Handley",
+          "medio": "Rugby Champagne",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbU9pbjNKdFk0UXl5dUctX0g3M2QzeXpfdkkwVGNuRUZYc2ppUEl6SzBmRlBNREhzOE80UHhhbDVQcU5nbGkyX2ZvOTBKVGxCdEhPTWZMYkhEaXpXeEJ4UlBMekJoZDJ2a1F6d0FWbEdSU3ZVRU9mbUZQbDg5QnM2MTJ3WGduLTVCQnRNSTY3cUsxUVctaTVsU3lVWjZWWlFublJJUDI3dnozYThkY2t3?oc=5",
+          "fecha": "2026-12-07T21:47:00.000Z"
         }
       ]
     },
@@ -408,7 +504,7 @@
     {
       "id": "Q6772019",
       "nombre": "Marlyne Barrett",
-      "descripcion": "actriz estadounidense",
+      "descripcion": "actriz estadounidense (1978–2026)",
       "descripcionEn": "American actress (1978–2026)",
       "nacimiento": "1978-09-13",
       "argentino": false,
