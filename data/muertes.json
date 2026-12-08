@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-08T22:30:03.750Z",
+  "actualizado": "2026-12-08T22:58:33.348Z",
   "personas": [
+    {
+      "id": "prensa:allan perez",
+      "nombre": "Allan Pérez",
+      "descripcion": "bajista de CODA",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-08",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-08T22:58:33.348Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Allan Pérez, bajista de CODA, tras someterse a una delicada cirugía",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbW5iWXVzWHJJTUxzN1BVTEpwZmxMN0FWbTR0emN6Q3MzcWE2OW1fQUN4ZFR1UVV0Q3dsZEtLaUNnUFY3VC1jRHBENktqY0w0QktIbllYY1FlY2JZUk1oVzYxMENBYS1HbkpBV2F2Y05RLXNGZ3ZhSGxiRVRUUkYtNHdSWWVUZGpfVXVuRFl4My1HcXlkRjFhM1R1ODZwb1ZuXzRURDlHNTQ2N0o4VU5IaENET3HSAc8BQVVfeXFMTldNcEo5NmlRV0U4RzRFUWpDNGotU2NiWUZ5UzlmQ1ZEYTVrVGlpemplY29qQnlwUHdQRkg4Z0twdXFMVWhObkdHU2tlN1NGdkNsU3hmSWhYZjQ1RHE5NjdJbFB1SWlDQm9CSnhVLWNpcy1YckhjOFVaQkxwaklyUk5tSy14VGZZVGZJVHg3bEJROUJrN3NyaE5OLVg2QjcwMzNYOHRjamN1Ql9oS1d5NG05V0lnaDAxS3FURnR3MlJONUJtWDdCR1picUdaWTBR?oc=5",
+          "fecha": "2026-12-08T22:37:00.000Z"
+        },
+        {
+          "titulo": "Murió Allan Pérez, bajista de CODA, tras someterse a una delicada cirugía",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/mexico/2026/12/08/murio-allan-perez-bajista-de-coda-tras-someterse-a-una-delicada-cirugia/",
+          "fecha": "2026-12-08T22:53:49.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:jim maelo",
       "nombre": "Jim Maelo",
