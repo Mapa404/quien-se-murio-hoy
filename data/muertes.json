@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T17:17:01.752Z",
+  "actualizado": "2026-12-08T17:45:37.501Z",
   "personas": [
     {
       "id": "prensa:jim maelo",
@@ -34,6 +34,18 @@
           "medio": "América TV",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcEliZHIxLXVxQ1phNDRzbjNGQ25rd1VWVXZwQ3d1WDFpNl9XSXRFMVRsUUFubzVVRWJvTGNYdFNQb2YwRm1RcWFSRF83QzFqNWRiQ256NVhudmUxUERHSW8zWDVGYjBWdXRjdXJMYjBMbkludUJaVEJXU0htNEZHcllGZ1hnRXBuSkp2d2cybGo3Vl9NY0RPSXNPejZINmF3cTdfUA?oc=5",
           "fecha": "2026-12-08T16:22:30.000Z"
+        },
+        {
+          "titulo": "Falleció Jim Maelo: Quién era el salsero y qué se sabe de las complicaciones que causaron su muerte",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdEl2NlRBYndFVFA2aW4wV0lDX3BfYlFIMGdmZ3duVHZxNDQxWHh1MHYyOEJ1RUl2YVJDdHE3TmU2NVRfeG1zRjdjS0s3Q2J0NUFjb25GY3JPbkVOZmFPUE10cXpVV0JQbzV4S0dOcWY5Z3JIRkM4S3FsMG9UODdLSlJLalVtMFBTdmMySW9QSmVjelVHdFpkcmF6UFN5SmlpcWhpYXZKSUhqXzZBMlV4dVp1VGR4Rmt6QXZoQXhMTXREWnRQSmtYTjVoeXR3aFVyVTRXaGE3ZUVXaFdubl9oVFUwWjhXMUtx0gGDAkFVX3lxTE9Ub2xKWC1pZVU1dTFNNE1QbzBYS3VBcFBDS2hXclVXZllxMFZVMm1md0ZwbWhwTDl4QVZoMmlHVzNfZVlFM2cwVlppX3N6TnVqa2xvVHVmNUs3T0hjeUNNMzVNaUF6X2ZpaDdBZkVDbF9sbGdVM1VOTThHeTFsbTVBOUhpY1dHdVZPY1RlQkY3bjAwM1JEMUs5eU5aWDVUT2ZNdDgwc181RG50TWFaa1M4d0k3UEVXYmZBM1lSUXEzR3ZTOW03Q0xneHplMVA3RlhYdlVkMTJzMEhSaktkVFotdWNjM3F4WWp4V18wbjFER2FqWHc2dV9OMURFTUIwOTZLYmc?oc=5",
+          "fecha": "2026-12-08T17:33:00.000Z"
+        },
+        {
+          "titulo": "Falleció Jim Maelo: Quién era el salsero y qué se sabe de las complicaciones que causaron su muerte",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/peru/2026/12/08/fallecio-jim-maelo-quien-era-el-salsero-y-que-se-sabe-de-las-complicaciones-que-causaron-su-muerte-a-los-54-anos/",
+          "fecha": "2026-12-08T17:42:41.000Z"
         }
       ]
     },
@@ -106,7 +118,7 @@
     {
       "id": "prensa:carlitos roman",
       "nombre": "Carlitos Román",
-      "descripcion": "histórico conductor y referente de la cumbia santafesina",
+      "descripcion": "histórico conductor que marcó una época en la movida tropical",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
