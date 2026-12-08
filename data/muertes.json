@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T13:57:15.693Z",
+  "actualizado": "2026-12-08T14:25:46.351Z",
   "personas": [
     {
       "id": "prensa:charles o rear",
@@ -2472,6 +2472,36 @@
           "medio": "La Opinión Austral",
           "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYXZxalZuWWs4aFlJUkRvRVF4UF9xYlZuTlgxR1JSWE80MDJKeF9XSUM0TElVVm9COFBtREFZSUREampjRmJjeEs4NFZ4ODFKLVAzOGo5MnZGb2FmRk5RbHNzYUFISDZnZXdmMngzQjJWNzNRMnM3WTd3TTZDZlRUVmdJWmNnZUlxT09weXpQTVpZcm8tVFZIc0dOLXdZOHJrZEUzdUxlenB4ZklMMWRfeUU2Mzl3X1ZKVTVpcnFTMDJOQlYyVFgwX2lId0lFS25LQ0g2ZzZCb2dVdw?oc=5",
           "fecha": "2026-11-29T18:59:51.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Q683407",
+      "nombre": "Jun Maeda",
+      "descripcion": "escritor y músico japonés",
+      "descripcionEn": "Japanese game/anime writer, novelist, manga author, songwriter, producer (1975–2026)",
+      "nacimiento": "1975-01-03",
+      "argentino": false,
+      "pais": {
+        "nombre": "Japón",
+        "nombreEn": "Japan",
+        "codigo": "jp"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Jun_Maeda",
+      "muerte": "2026-11-28",
+      "edad": 51,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-08T14:25:46.351Z",
+      "fuentes": [
+        {
+          "titulo": "Jun Maeda, creador de animes como “Clannad” y “Angel Beats”, falleció a los 51 años de edad",
+          "medio": "El Comercio Perú",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdmpncW5tSlk4ekFLUVgtWWMxODM3blZFc0F4N0JTdXRDUzNOMHljRlVwNHcxNWhTTVMyUDEzNnNnVDFuNHNXTFZxeXRwUU9nTlRlODV6TE1wNXZOM3MxaGZwN0lPWm16dnNTQ3V1MU9XNHp5MXRIY0g5SmFnS0hKYlJsMXFzUnQxZThwSWVKenVISzcxNE1pN3BWb21SdFhmT3lGOEZkQVRmcDUwTGRIc3g2R3hPZEh0N3hZazU0VkNDSmtScXVsUng3a1VSXzRwd1HSAeYBQVVfeXFMTjVkSXNlaW1FendRUzltN2RJM2N0R3ZrTTN6Zm5fdjVpU1JZUVJVMXVmTEhqT1ZWQk9mUWl6UWQyQWRrbXAzR0Q2SjhxTF9EcDhpLTBwMXZ3cnROLU9FQU5QUy1YWk5SdVlWZEZFM3FQZUN4dHRaaHJkcTd0SnFrS0d4NmdGRjJGbURjRmNoNmREQWdUUHdDY085UTAtQ280RXQwdDJvbWdQZXY5aGhIV0tlbTQzX3dmeXlCRzZLQ3hVeklMY2docDd2YUFwT25LN25Xa0dKZGdsZGxsZnZTWHNiUTQzLVE?oc=5",
+          "fecha": "2026-12-08T13:53:04.000Z"
         }
       ]
     },
