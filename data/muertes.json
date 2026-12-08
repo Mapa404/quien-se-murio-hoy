@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T19:10:51.636Z",
+  "actualizado": "2026-12-08T19:39:22.491Z",
   "personas": [
     {
       "id": "prensa:jim maelo",
@@ -118,7 +118,7 @@
     {
       "id": "prensa:carlitos roman",
       "nombre": "Carlitos Román",
-      "descripcion": "histórico conductor que marcó una época en la movida tropical",
+      "descripcion": "histórico conductor que llevó la cumbia santafesina a la televisión durante casi 30 años",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
@@ -353,8 +353,8 @@
         "nombreEn": "United States",
         "codigo": "us"
       },
-      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/FrankMillerSanDiego%20crop.jpg?width=480",
-      "fotoCredito": "https://commons.wikimedia.org/wiki/File:FrankMillerSanDiego_crop.jpg",
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Frank%20Miller%20-%20Lucca%20Comics%20%26%20Games%202016.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Frank_Miller_-_Lucca_Comics_%26_Games_2016.jpg",
       "wikipedia": "https://es.wikipedia.org/wiki/Frank_Miller",
       "muerte": "2026-12-06",
       "edad": 69,
