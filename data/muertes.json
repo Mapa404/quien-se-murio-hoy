@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T12:03:36.058Z",
+  "actualizado": "2026-12-08T12:32:05.061Z",
   "personas": [
     {
       "id": "prensa:carlitos roman",
@@ -356,7 +356,7 @@
     {
       "id": "prensa:santino molina",
       "nombre": "Santino Molina",
-      "descripcion": "arquero",
+      "descripcion": "arquero de 18 años",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
@@ -380,6 +380,12 @@
           "medio": "La 100",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNE1ldDJHZEgzMDNpcDdWNU03aXRGNHFYbFMzRGwxRllEaGp1SUhqalZtOU1vZ3ExcGFIS0hiRkxxUEJvSVl2NGdYZEFkSG9uSGVlRklVUUd3WXhyUWJnRVhDZGNMWmxJbC1qTHhtZnRtRmlsbGpvbTlUNXVBSlk1a2wzUjdIMGFnY1VaSUNncHNlb2xycUVzbVRGUGdqOWc4SUxCSmx2ejdjdGc?oc=5",
           "fecha": "2026-12-06T19:10:35.000Z"
+        },
+        {
+          "titulo": "Dolor en Catamarca: murió Santino Molina, arquero de 18 años",
+          "medio": "Identidad Correntina",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNTN5cDFFSThYYjFXT3J4Mm9nMWpWT0RuYTNudWlveVVxTnEzMHRSNUMwc1VIT2hlbWFqN29jRU5YWjVPWnNrY1Z5RXdFTEVIcGVORjczT3RmejQweUVOZFNEQnd3cE9FSzZUZ0FqQkdaNk9lcVEyR2JqWWg0dzJlR2ZWY2xsQXFVZjR0cmo2bGhSc3VxUFQ1bnlpV0FwVmR5OVpvU0NzdHhwZ2RHS0o2VzNCYw?oc=5",
+          "fecha": "2026-12-08T09:02:08.000Z"
         }
       ]
     },
