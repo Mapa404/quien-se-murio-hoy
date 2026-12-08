@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-08T15:51:28.965Z",
+  "actualizado": "2026-12-08T16:20:02.497Z",
   "personas": [
+    {
+      "id": "Q115524588",
+      "nombre": "Arturo Cebrián Sevilla",
+      "descripcion": "general español",
+      "descripcionEn": "",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": {
+        "nombre": "España",
+        "nombreEn": "Spain",
+        "codigo": "es"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Arturo_Cebri%C3%A1n_Sevilla",
+      "muerte": "2026-12-08",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-08T16:20:02.497Z",
+      "fuentes": [
+        {
+          "titulo": "“Se le acabaron las fuerzas”: murió Arturo Cebrián, el hombre que estuvo cuatro meses en coma por una golpiza en plena calle",
+          "medio": "La 100",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPYkFibkFiTlRvUVhSSG1xeC1ZVkpwQ2R1TmxvMHdYMFh1cnVCWVZ1REFWb1NydHFzM1o0RnJxbjJGQmR4RXp6ZTdYYWpsdUtqVXFLZkFXN0tXWk9CZDJEU3R2UFh5SlJWS3pmU3I1c05wMDFpX0t0bzgwY0stcVRvSnBJYS0wbEpkUVZqQnU2bi0zSUZHWlluOXVHYXJNdEQ1OHk3S09vQzlrNnJDcW55UF9UZDBhVDBzdmk3WC0yTVEwek43aVpORy1EMW1zV1R4cG1QVERfMGlmdUxpaXJORS14MGZKLXVGRmxwMlVmdy1YY2c?oc=5",
+          "fecha": "2026-12-08T15:51:38.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:charles o rear",
       "nombre": "Charles O’Rear",
@@ -2502,6 +2532,12 @@
           "medio": "El Comercio Perú",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdmpncW5tSlk4ekFLUVgtWWMxODM3blZFc0F4N0JTdXRDUzNOMHljRlVwNHcxNWhTTVMyUDEzNnNnVDFuNHNXTFZxeXRwUU9nTlRlODV6TE1wNXZOM3MxaGZwN0lPWm16dnNTQ3V1MU9XNHp5MXRIY0g5SmFnS0hKYlJsMXFzUnQxZThwSWVKenVISzcxNE1pN3BWb21SdFhmT3lGOEZkQVRmcDUwTGRIc3g2R3hPZEh0N3hZazU0VkNDSmtScXVsUng3a1VSXzRwd1HSAeYBQVVfeXFMTjVkSXNlaW1FendRUzltN2RJM2N0R3ZrTTN6Zm5fdjVpU1JZUVJVMXVmTEhqT1ZWQk9mUWl6UWQyQWRrbXAzR0Q2SjhxTF9EcDhpLTBwMXZ3cnROLU9FQU5QUy1YWk5SdVlWZEZFM3FQZUN4dHRaaHJkcTd0SnFrS0d4NmdGRjJGbURjRmNoNmREQWdUUHdDY085UTAtQ280RXQwdDJvbWdQZXY5aGhIV0tlbTQzX3dmeXlCRzZLQ3hVeklMY2docDd2YUFwT25LN25Xa0dKZGdsZGxsZnZTWHNiUTQzLVE?oc=5",
           "fecha": "2026-12-08T13:53:04.000Z"
+        },
+        {
+          "titulo": "Japón: murió Jun Maeda, creador de Clannad y Angel Beats!",
+          "medio": "MinutoUno",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY0dWbmxUODJNYWQ5WlRzUU50eHVDUFJZN3FPTUl5SkhRWDJzMDZPU2xYdUlSeFlZS2FvY1p1Y2NkMWE4LXRxdjh6Uk96OXdCRFpqYmdCRTdzMU9LdURqdVRqamVVM0VlQ3EtX0lmeFUxUllXeFAtTkJVS1J1QmhsWkc1aGcxYlh5TGdUSWFWNkZZamJobVF6Zmh5TU9GMk5I0gGgAUFVX3lxTFBjR1ZubFQ4Mk1hZDlaVHNRTnR4dUNQUlk3cU9NSXlKSFFYMnMwNk9TbFh1SVJ4WVlLYW9jWnVjY2QxYTgtdHF2OHpST3o5d0JEWmpiZ0JFN3MxT0t1RGp1VGpqZVUzRWVDcS1fSWZ4VTFSWVd4UC1OQlVLUnVCaGxaRzVoZzFiWHlMZ1RJYVY2RllqYmhtUXpmaHlNT0YyTkg?oc=5",
+          "fecha": "2026-12-08T16:01:07.000Z"
         }
       ]
     },
