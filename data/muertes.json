@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T16:48:36.403Z",
+  "actualizado": "2026-12-08T17:17:01.752Z",
   "personas": [
     {
       "id": "prensa:jim maelo",
@@ -11,10 +11,10 @@
       "foto": null,
       "wikipedia": null,
       "muerte": "2026-12-08",
-      "edad": null,
+      "edad": 54,
       "confirmado": false,
       "fuenteDatos": "prensa",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-08T16:48:36.403Z",
       "fuentes": [
         {
@@ -28,6 +28,12 @@
           "medio": "Infobae",
           "url": "https://www.infobae.com/peru/2026/12/08/murio-jim-maelo-actor-comico-y-cantante-salsero-tras-varios-dias-internado-en-uci/",
           "fecha": "2026-12-08T16:35:42.000Z"
+        },
+        {
+          "titulo": "Jim Maelo falleció a los 54 años: el cantante y actor cómico no resistió en UCI",
+          "medio": "América TV",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcEliZHIxLXVxQ1phNDRzbjNGQ25rd1VWVXZwQ3d1WDFpNl9XSXRFMVRsUUFubzVVRWJvTGNYdFNQb2YwRm1RcWFSRF83QzFqNWRiQ256NVhudmUxUERHSW8zWDVGYjBWdXRjdXJMYjBMbkludUJaVEJXU0htNEZHcllGZ1hnRXBuSkp2d2cybGo3Vl9NY0RPSXNPejZINmF3cTdfUA?oc=5",
+          "fecha": "2026-12-08T16:22:30.000Z"
         }
       ]
     },
@@ -356,6 +362,42 @@
           "medio": "TN",
           "url": "https://tn.com.ar/show/2026/12/08/murio-frank-miller-el-legendario-historietista-que-revoluciono-batman-y-creo-clasicos-como-sin-city-y-300/",
           "fecha": "2026-12-08T16:46:44.000Z"
+        },
+        {
+          "titulo": "Murió Frank Miller, el guionista y dibujante que creó \"300\" y \"Sin City\" y le dio forma al Batman más oscuro",
+          "medio": "Clarin.com",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOY20wR0k5UENVblFVN2RiZTh0RHZEcW5WVTg3VUhrVFgzczlWSzVMMGhaYTdMRlZwWlpweG5wZk1kYlhQZ3dEZTBJNXFBVVM0eWppYTgtUXVOSEkzdjdxdUtvcmd6TGFwUlc2dHpvYnViZl85LWZKVGc2clM2N1hQcV9qSG9DZ2Y2TGljVXh5Tk1GVjVBSmxlOWVFZE9ZREY2emo0dl9Yb09jaDNnSHdqQ0Z1SGtSdHFSNFlROHZJMkRMRjFoSTBFVWZB0gHPAUFVX3lxTE9GNi1Icno2bnVRM0FrOHJIV0lVSzJGTlhFQXpSSl85aXlmMHl4MG5NRG4tdnc5YjNreW9CYWc2TnhiX0x3eWhRT2ZNVHVnLWZoblM0VTlyLXZXY2lSRXJDNXlrNDdtVHpjVkNHc3VpME5GWXIyQ3VqVWx6QzBIWFRhYWY5WERfY2k1OFhrMGtmV0p5S1J1bFczY2VodGVyclQ4TGpyTnR1dWRKVnFvbXo1cEI1a1hrbGNJQjExSGFRWDJzLV9aandtWTQtLWFjRQ?oc=5",
+          "fecha": "2026-12-08T16:52:35.000Z"
+        },
+        {
+          "titulo": "Murió Frank Miller, el legendario historietista que revolucionó Batman y creó clásicos como “Sin City” y “300”",
+          "medio": "TN",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNb0Y5NE5yTWZzVGV1dTg4THl2NlZtSFp2cS14WXpRWkZMSmVfV09wQUJhTjZKR2VnYVRCTTBVblhPUHJRVWhHX0lfeXFTQXd6RGNBY1pVTXYxMFQ5R1ZsWmdNSVh4RlpKRFhBU2ZnQm04UWZneDB1cTBvbFJuTWE2LTV4QWIyeFV0c1FYX1RFMDh4Snp1UVQwb1M0X0dBTWtyc3QxSnZEUTZtbjdLY3AxZmNIVjhXa0NGdnJ2QlZ5LUhpTlhRa0RIN2o4VDZJZC1rR0ZlM29SUdIB6wFBVV95cUxNNVRLUDVQc0dSNkFLUXFDR0ZwMTg1VXo2SkZzMGZPSnh6NC15SjViUkhpcHZiV2xnTFZsR05zMHZXTnR5QWhERktDRjNQUWVyWGhFVVdVVk9oMlVQNGhSQ1ZhTEc3S3d5VTBIMl9ab3lEeE9kbzRualpHeFVnQUN2a3k0MWw5NHNSZW04NXNPb3lCbnpocFFadnRDcGc4U3lTa3Mya2JmZVNhRE5fRU95bHdFellIekZNdHpDaHpUeXRGbTBwQmRiRmt5ZHIyUXJLcUZmNU9McWJDM1I0V3o0Rmk4cHhXdDBnMHhJ?oc=5",
+          "fecha": "2026-12-08T16:46:44.000Z"
+        },
+        {
+          "titulo": "Murió Frank Miller, legendario creador de ‘Batman: The Dark Knight Returns’ y ‘Sin City’",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjF2WkF6SXlfMU9WeGh5Z0dpQjVaZUVCUXdBdnJFTU1MNGJIcVRSMjdZTUJqOXZWSmExZGxQTGhFbjNXZkRySk1HZUUtYW1kaXMxSzlnMWpSaE5kSFRKMENGRjhyR1VrLUVsRGNSQjlJZEtDaGtnSlpBWWlVRE04Ry1ULXNBRjJCbjZOUjh5SXk2S25kT2lZV0FiMXJuZU5UTVlCYjJld0FQREpOOXBJQ0V6NHAwVl9UVGM4Y25aeWw2Y0ttWHJsc3ltQ3pXejTSAeoBQVVfeXFMTkNfV0dZY3E3RFFfSEJVdGVaRVdsQmg0aFBWNmV3b2xNVDd1RG5tbEdoSEM3U0s5TkRxM3pJbnJhZ1Z0WFZvcHNQdWV4ajNPbXNGc1VmYnl3am5YLXl4anBickNTTk1JNWpiU2lJN3hZX2tHT001VjRfaEdZaTdhMFpidUlEUm9MMGt6MndRZTVCQktyY2FYcWg4YmpPTTFTaWctRGc0OEVma092alZZLXlBdXU1WE85eHJLVVVZNVN0ejRiYUJwemE4YUpuaHhRSlh4VlVLelNPeExtQ1JfWm8taWtMY3RoNHBn?oc=5",
+          "fecha": "2026-12-08T17:04:00.000Z"
+        },
+        {
+          "titulo": "Murió Frank Miller, creador de «The Dark Knight Returns», «Sin City» y «300», a los 69 años",
+          "medio": "Radiofonica 100.7",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU3QtYXQtUXZacHhTQzJURGRyejRKa2tfMnhvZWYxMEg1bFVVT29tN0JOaUlMaXA1ODFYTEpDZGVJcGxpVmJBaHJPRVpXRXRKb1Y4MXYwQ1E3RG9SNVJvN1h4N3lNaTBDQVA0YXpQTHlYWXY0dTBmSElkV3lFT0E5a01zNnBxYmlqVVFIWUthMUlNeUhrUnlTSXk0cXNraTRSYXZWRWpYX2JYTFE?oc=5",
+          "fecha": "2026-12-08T17:01:18.000Z"
+        },
+        {
+          "titulo": "Murió Frank Miller, el legendario creador de Batman: El regreso del Caballero Oscuro, Sin City y 300",
+          "medio": "C5N",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcVdkZUNxdnI4Z3pMaXlSVUo2ZUpTcWo4eUJFbUc0WmxKMUtiaDNxVHdiOGpWQW5pdk1JN3dvUnBEMmUzRVVKek5iLTZBTlJYQTlPQ05VWEdhLWxEYXM0bFZqd2RJUkFHazZYSDlvYXNTdG1rOWROc2VvX2VlLUZCTTRVSEhiOUVselJpUXlIV0NCd1FPN1V2XzJadE1NamRRd1YwczViS1NMNHNWa0ZKRGVuU3F4ZWxJbUxaTndEeVlMLTlnQ0FIY9IBzgFBVV95cUxQZC1ZWG15U3VkRGU3ZktGdzNJclpTcVAzS3A4ZDdMM0UzQi1sSHlQUjllMF9wQkp5N01XME4wLTRJLThFRy1oM1VLZHh5V0F6SjlSMWViQTkxeFBURHBsSHE2bU93ZnN6RlFQbktqZGpid3dkaDRzS1hidE5hdlNCb0hITHhVRTlaVFZJbmlBcTBsb3c5S0tCUEQyLWZnNkJDRzJXcDZhaHhyQzFYUmhjY3FyS01ldVpEVEpaUWJhdk5URWYtUXBvMUNnUHdDUQ?oc=5",
+          "fecha": "2026-12-08T16:53:00.000Z"
+        },
+        {
+          "titulo": "Frank Miller, famoso por cómics de Batman y Daredevil, murió a los 69 años",
+          "medio": "La Jornada",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd3RYdGlVdm54cUJWTjUydHZzVUV0d09JbktRUEtnT082N2hyOVp2MWRBNXdQUTdwSFNvdnhvbDFXQTd0Sk1Ob3M3N2RpR1FRQXg4VzNTNGttTUJLTHhzdkp5Z0lZcmIyWThwaHBJTVNqZjUwbHBUcG81eEp6dVhFZUdSRkd4NHI4aHZuZW5JR1M4WjFRa0YwSmMwUFAybWZ3Q1VFMnJBWFBLWlN5YmIyOTdzbFBsa2wwa1JTNkJpaUhOYXFJdVhYZHZPYw?oc=5",
+          "fecha": "2026-12-08T16:50:00.000Z"
         }
       ]
     },
