@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-08T16:20:02.497Z",
+  "actualizado": "2026-12-08T16:48:36.403Z",
   "personas": [
+    {
+      "id": "prensa:jim maelo",
+      "nombre": "Jim Maelo",
+      "descripcion": "actor cómico y cantante salsero",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-08",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-08T16:48:36.403Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Jim Maelo, actor cómico y cantante salsero, tras varios días internado en UCI",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZ1hsUzdHZ0JRc1pzUHBSNVdRQ3NOclYwWmhzb0tJNTdSLVdZQzIyWjVnVkpvWDNqRXc2WF9XcmRFSnRtOVdoU19xYm14aTJpRmZwUUd6VGYxRURibnA0dW9ZUDBpczhodlA4V29NR25YWVJSZk00TUpfc2RIeDlTSDBfNUluZTQydy1XTklCOGlIZ25rdm5rQlVfbldYNWVXcGJXdFptRDVSQnFkaHNrZDllNFBaTDJtaWE2Wm81VdIB2gFBVV95cUxQTUlMRm40czFqbE83c21wTFU0RDJMQXpPLXJQckFGUlRCako2SjdjYlRMRzVjVld4OW5qWGpFenFvM1hGWVNpMktSbnVRU0xpcnRKb1R3ajhfRmthLVdRNTJ0UFpPRF9rZXB5aEtwODBmZGl0SUhvT0F1OHNSdlh4VFh4eFptS0VPd0c2UVlGNkxWUHNpbWhrME54ckdlUERTenJBVExvYU1NXzNEWjM0cDB5MF85UjdxVzJpUHFWMThaenN0aGFqWFpPekdSWWNCRWQxLW9ScFlOQQ?oc=5",
+          "fecha": "2026-12-08T16:35:00.000Z"
+        },
+        {
+          "titulo": "Murió Jim Maelo, actor cómico y cantante salsero, tras varios días internado en UCI",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/peru/2026/12/08/murio-jim-maelo-actor-comico-y-cantante-salsero-tras-varios-dias-internado-en-uci/",
+          "fecha": "2026-12-08T16:35:42.000Z"
+        }
+      ]
+    },
     {
       "id": "Q115524588",
       "nombre": "Arturo Cebrián Sevilla",
@@ -70,7 +100,7 @@
     {
       "id": "prensa:carlitos roman",
       "nombre": "Carlitos Román",
-      "descripcion": "histórico conductor de la cumbia santafesina",
+      "descripcion": "histórico conductor y referente de la cumbia santafesina",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
@@ -290,6 +320,42 @@
           "medio": "Teledoce.com",
           "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdXBGbmJYZTNEeHMyR215ZmJHeF80RHliQm9PZ05pT1lKbDVsbUZxMkxHQ1BzcHRNRjhmdjJCTmRqMWxldHlZQzFBeFFSRlFrNzNjZ1R3T2ZFYm1GQnEySF9BZjRQQXd1ZjVkaDBJY05wRWZWZUZ6OElXRTl4Y00xVnRwZ2NZeDV6bThsZlNiZXE2WE44M2ZBR044dEE4UXZwRURRemhsQ0ZwQkljRDFzdm1UczR0dXNlaUw3SHduSEl3d0d0Yk1TOFlrczJXdHU3ZzdjNjVCSHlCVWVuZTVkaW92UThSRFZsZElWdWVYU3NWeEYtTGfSAfsBQVVfeXFMTkhsY2pFQ3d6eHM4VUozQjZQQ3NXcHFGaHFsS2tsSmVDX2dCaUtudndRUEY5OGpMTWhOZWJwU1pEMWdnSnlyTGlqbHFzS3h6UHd2SFpIWFVGUXJjUk1teWEteWd5QmZFd0RQcVRtWUQ3Wm95ek82ZThCdXdqNWV4QnA5NFh3NDFJLXZ0YlphODFMUXdvSTVUTXRQRnlJY0FlZjVPalJvbDQyREVkZG1PUmJVSDFSblNQZkp0cTh1RjB5NXg1R2dnZG9qQmtfbjBIa0hON2FPWlFtV0JZOXpGUUlfd1huNjJ3bTViYXVjWklvV0VBSmxSQXF6dDg?oc=5",
           "fecha": "2026-12-07T10:40:41.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Q207676",
+      "nombre": "Frank Miller",
+      "descripcion": "artista, escritor y guionista estadounidense",
+      "descripcionEn": "American writer, artist, film director (1957–2026)",
+      "nacimiento": "1957-01-27",
+      "argentino": false,
+      "pais": {
+        "nombre": "Estados Unidos",
+        "nombreEn": "United States",
+        "codigo": "us"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/FrankMillerSanDiego%20crop.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:FrankMillerSanDiego_crop.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Frank_Miller",
+      "muerte": "2026-12-06",
+      "edad": 69,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-08T16:48:36.403Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Frank Miller, el legendario creador de Batman: El regreso del Caballero Oscuro, Sin City y 300",
+          "medio": "Diario Panorama",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQS09oV3JlMjFpSGpac2lLNU42aTJ6QlZjeFpjQnVJTW9saTNtY0tQUU5rTlRvZDF1eG9MWkY4b0JOdWtWdUQ4Ylk1emZjczQ1QmZqOUtaVzNhbGY2MHZmWEw5Q1Yxa2FDU2VPVzBBYU9lbWtuSWxRWXJKYmduc2xFMDZHcEpfYXk0YTY2S01tdktZb1JINGhaRFZ2cjlrRF9XdWxwUTBsN2ZSSFZPVS12T0xHSUl4SkpvVHJhaUptYmhVMHVmWUpR?oc=5",
+          "fecha": "2026-12-08T16:29:59.000Z"
+        },
+        {
+          "titulo": "Murió Frank Miller, el legendario historietista que revolucionó Batman y creó clásicos como “Sin City” y “300”",
+          "medio": "TN",
+          "url": "https://tn.com.ar/show/2026/12/08/murio-frank-miller-el-legendario-historietista-que-revoluciono-batman-y-creo-clasicos-como-sin-city-y-300/",
+          "fecha": "2026-12-08T16:46:44.000Z"
         }
       ]
     },
