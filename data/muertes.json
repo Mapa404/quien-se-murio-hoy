@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-09T16:31:26.935Z",
+  "actualizado": "2026-12-09T16:59:51.021Z",
   "personas": [
+    {
+      "id": "Q5928664",
+      "nombre": "Jean Carlos Centeno",
+      "descripcion": "músico colombiano",
+      "descripcionEn": "Colombian musician (born 1976)",
+      "nacimiento": "1976-12-13",
+      "argentino": false,
+      "pais": {
+        "nombre": "Colombia",
+        "nombreEn": "Colombia",
+        "codigo": "co"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Concierto%20vallenato%20JCC.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Concierto_vallenato_JCC.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Jean_Carlos_Centeno",
+      "muerte": "2026-12-09",
+      "edad": 49,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-09T16:59:51.021Z",
+      "fuentes": [
+        {
+          "titulo": "De qué murió Jean Carlo \"El Yanki\", locutor de La Sabrosita FM",
+          "medio": "Ambito",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb3pLVjV0M1V2ak55aGNybUZ4MktrT0pNQV9lNWJJRXJDWmFzQ0VwTjdkcXdpZFZYWE9QbHIwYTZIbk9RU1Z3OGQ1VER2Z0pIdlduYjJsYjM1Skh3WV9YOVF6bVZnUGZOVW0ybC1zZkxEX1pnUEtZZkVrMHZkeEpieFJkdEd1cmRpRHZpN3ZJNlR4dDV1cGVKUXk4WG84QmJQenA2cWZR0gGrAUFVX3lxTE52VEdHLUR2UjBOLXpJZFd6dm1xazBrQVpMbnFKaEQxTzVqNGo4QS16OEVtYjZFWnZFTU5PMEg2RE9kMlhBUkROX2t4clMteUdhaWs3aVl1N2hwQWh0NVYxZWNlSDRaX0E5LTlfNDFyN2x1Q1ZaNXJ3TWs3UmtRM0VtWWpfakNjeXJ1djBUNHpuVjBkbHBWQXNlZDdZa3dXZi1xSmNnRlYza25sQQ?oc=5",
+          "fecha": "2026-12-09T16:09:00.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:rj mitte",
       "nombre": "RJ Mitte",
@@ -65,7 +95,7 @@
       "fotoCredito": null,
       "wikipedia": "https://es.wikipedia.org/wiki/Jim_Maelo",
       "muerte": "2026-12-08",
-      "edad": null,
+      "edad": 54,
       "confirmado": true,
       "fuenteDatos": "wikipedia",
       "publicable": true,
