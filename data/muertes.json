@@ -1,14 +1,18 @@
 {
-  "actualizado": "2026-12-09T08:55:21.635Z",
+  "actualizado": "2026-12-09T09:23:46.212Z",
   "personas": [
     {
       "id": "Q142432715",
       "nombre": "Jim Maelo",
       "descripcion": "cantante, bailarín y actor cómico peruano",
-      "descripcionEn": "",
+      "descripcionEn": "Peruvian singer, dancer, and comedic actor",
       "nacimiento": null,
       "argentino": false,
-      "pais": null,
+      "pais": {
+        "nombre": "Perú",
+        "nombreEn": "Peru",
+        "codigo": "pe"
+      },
       "foto": null,
       "fotoCredito": null,
       "wikipedia": "https://es.wikipedia.org/wiki/Jim_Maelo",
