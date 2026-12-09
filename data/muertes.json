@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T22:13:10.983Z",
+  "actualizado": "2026-12-09T22:41:44.607Z",
   "personas": [
     {
       "id": "prensa:fernando jumar",
@@ -21,6 +21,12 @@
           "titulo": "Murió Fernando Jumar, reconocido historiador y docente de la UNLP",
           "medio": "Diario El Día de La Plata",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMXR6eTZYZWMyVnZDYVEzWGtkZ0JjQnRuQkt4TElnNm1sNkpZV2F5ek83MDV1RS1fQlV1QURPOThuRWdJd0xrMkVLZ0VBVXE1bWIzV1J0aUswam01ZEktbFhyQXRZa2d5dU8wd2hieHJLUjdUcFhldUZ4ZWdLN2Qzd21Fd0htWVpsZHc5cmUtR01Ed25OaF9yZDlhMExnZ3dreUZiTS1qajNkTHJQMW15RUluYm1obFlw?oc=5",
+          "fecha": "2026-12-09T20:20:58.000Z"
+        },
+        {
+          "titulo": "Murió Fernando Jumar, reconocido historiador y docente de la UNLP",
+          "medio": "Diario El Día de La Plata",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY3NscUFSWGtyUHFoa3lNakFFYjQ1ZFZod24yU1JiMUVHUTZncWxHb3BRMDVRR3dDWkwtN25EYmJMTEtmeDVUbFBxU2h0eTZPZkRUMENHeE5DdWxvVGRHcmQwQXpSY0JFQXRkOHdHNm8yRFN5NVdady1KMXlPel8tNGt2dmNRbUh4dXVDd3lBSkRoMWVfQTB6UDRra2FxaWdxWFB2aXdCbllrSjR6WVlqM3l4cnJ3WUREZnpKMkJB?oc=5",
           "fecha": "2026-12-09T20:20:58.000Z"
         }
       ]
@@ -276,12 +282,8 @@
       "nombre": "Vitico Bereciartúa",
       "descripcion": "bajista que fundó Riff junto a Pappo en 1980",
       "nacimiento": null,
-      "argentino": true,
-      "pais": {
-        "nombre": "Argentina",
-        "nombreEn": "Argentina",
-        "codigo": "ar"
-      },
+      "argentino": false,
+      "pais": null,
       "foto": null,
       "wikipedia": null,
       "muerte": "2026-12-08",
