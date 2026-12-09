@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T01:20:52.379Z",
+  "actualizado": "2026-12-09T01:49:18.027Z",
   "personas": [
     {
       "id": "prensa:vitico bereciartua",
@@ -32,6 +32,12 @@
           "medio": "Cba24n",
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOX2RhY0lzSk5zMjlWR1ZsVXdmNmtHS2NOX2g5UzF2TEtZa0NXVUt0VzA0UTZ6TmxRbzFra19nY2pCRGFpeERnRDJaaU9CZzk4bnYzaTZmVnJxU1ZkSTJTYV9GM3BTc3UzOTJnaTAtS0djOUlMVU9mMmFubGxFVW85NHcyNFhRRjNGUEtvNk5lVU1hbEkyeDVlVUF6eVBPM0xOQVZ4SlBOUHNCeHVMOHF4ekRyQnE5VGE5bGhobTdDRHdjMVlJVFdkTEJPWXFwWVdxN1dMRU5TQnh5eHFIdU5NdGxUdw?oc=5",
           "fecha": "2026-12-09T00:58:00.000Z"
+        },
+        {
+          "titulo": "Murió Vitico Bereciartua a los 78 años, histórico bajista de Riff y referente del rock argentino - Diario El Norte",
+          "medio": "Diario El Norte - San Nicolás",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObHdkRmJmazVETnZYV2lzT0t4Z3l4M2d0SmZaTkgxNTlkYVRyODA2b0xkUUtpR1d5ODdRemJjYnhrQUJsZ0Q4cWZwUm84NEFRNG80akxSSFF0UjJpNU9odzVaWVptS09NN2JUd003RUZtMTdFRVFiMGpEUmFQWlFReUhaSWJIc1dBVFNwaUVsZ3g0ZFhSaEZOUkQxQURUSjVuVndidURVTFgzSEZrdHJINlplMGY5RlpyMXhuTnh1ZkhFMVRI?oc=5",
+          "fecha": "2026-12-09T01:25:16.000Z"
         }
       ]
     },
@@ -115,7 +121,7 @@
       "foto": null,
       "wikipedia": null,
       "muerte": "2026-12-08",
-      "edad": null,
+      "edad": 54,
       "confirmado": false,
       "fuenteDatos": "prensa",
       "publicable": true,
