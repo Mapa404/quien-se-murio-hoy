@@ -1,20 +1,48 @@
 {
-  "actualizado": "2026-12-09T00:23:54.682Z",
+  "actualizado": "2026-12-09T00:52:19.281Z",
   "personas": [
     {
-      "id": "prensa:vitico berenciartua",
-      "nombre": "Vitico Berenciartua",
-      "descripcion": "bajista de Riff y referente del rock pesado en la Argentina",
+      "id": "prensa:vitico bereciartua",
+      "nombre": "Vitico Bereciartúa",
+      "descripcion": "legendario bajista de Riff y pilar del rock nacional",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
       "foto": null,
       "wikipedia": null,
       "muerte": "2026-12-08",
-      "edad": null,
+      "edad": 78,
       "confirmado": false,
       "fuenteDatos": "prensa",
       "publicable": false,
+      "detectado": "2026-12-09T00:52:19.281Z",
+      "fuentes": [
+        {
+          "titulo": "Murió a los 78 años Vitico Bereciartúa, legendario bajista de Riff y pilar del rock nacional",
+          "medio": "El Esquiu",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOa3Q0SUJLeFpLQVlwaHNfbHlCWDV4SHpLNnFwbHpOTjNCMUF6LWUxcEJBY0l2cmJRNWdlZk5MYVpVOVJUTDA5MTVTQjlvR2tMaXlRVjVfNlM1TWZtbmstaF9zSGFUaVpPQ0JlRnRCZ0hmMUN2SWRaV01yTTFWLWFMVkFNUUFZTWdtV1VRdGpraHhXSnN5VHZRWVNyeTdCVXQ5eXlCTGxnZnhLN3VUUmVoekRkNU9iSHB3dGdDdHRmaHRtdHFua3ZRTEVOTWpCYzdLNjdpTXY0M2FyWGdTSGJEMmJ4ajJIdw?oc=5",
+          "fecha": "2026-12-09T00:40:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "prensa:vitico berenciartua",
+      "nombre": "Vitico Berenciartua",
+      "descripcion": "histórico bajista de Riff",
+      "nacimiento": null,
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-08",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
       "detectado": "2026-12-09T00:23:54.682Z",
       "fuentes": [
         {
@@ -22,6 +50,18 @@
           "medio": "TN",
           "url": "https://tn.com.ar/musica/noticias/2026/12/08/murio-vitico-berenciartua-bajista-de-riff-y-referente-del-rock-pesado-en-la-argentina/",
           "fecha": "2026-12-09T00:16:57.000Z"
+        },
+        {
+          "titulo": "Tristeza. Murió Vitico Berenciartua, histórico bajista de Riff y referente del rock nacional",
+          "medio": "La Voz del Interior",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY1lPSXBNYTFBc3J0MXZ0UE05cVU0ZWRGbVEtakN1OVBOZHhOSnFGUWhUWE85c1Y1QnpiTXZYVVRHNktIOFIteHBRLWpoSGp0WlJDd2tlQkVVaVBXTURuNXNnU0VzZ2g5cUhseUlwVTZIR2JqY2pOcDZwR0hfVS1BUndSdmpXUmpDUnlUMWJ4Sko2SlFhSEJtMzRuS3RoS2pPZmZ4dUJUU1RoSXBjeFBmM3NQcUpudG1wQmJIUW1CLTJRc0pCWGtN?oc=5",
+          "fecha": "2026-12-09T00:28:39.000Z"
+        },
+        {
+          "titulo": "El rock pesado argentino despide a un referente: murió Vitico Berenciartua, histórico bajista de Riff",
+          "medio": "La Gaceta",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQ3VYS2M3Y2tZejF1bHRaT29iZnlvbGdwcGIxRkFBSUdBV2tDSV84N2RFX3lBaUcyRFFVMmxNbENUSzFVU2NLSHEyQlBWdjBQUHRjWXJmaXVWWGpwd1d4cXNhS2dBamk0eEJyMkUyd09CV0xCUUV0dW9iSnBsc1lFVUtPWmF2SVBKY09RRVMyMnBJUzBUd29YT1A4NUxhWDhqNXNrSHY5Z0VsRXRiNWtJOE1tNXhMYlVBUFVoVkRFclFQUGdlU0diX0ZZUVltcC1IQkctTG9CZG9Id9IB3wFBVV95cUxNM25WOS11cVVyR1FzeEUteXZzVUNQM0RIazBqRjJ0UVZVVjU1SmdTYmdBaUJ0di1VdXpvWDlHTHFFRGpzcFRxZDJoUHlpWFZIT1NBMUtadnV5M05ZRnJ3cjJTMTc4TFJMRDlYUG1hVk5PdDh6My11UEVDMVFmRkp4ZWFBd2pIODIxT2xGTTBoWXE5WFFBOFl3MzdVVl9mVWZBSUo4RG9xNEtUWldzVkYyaTFXSUVaX1o0UzRTVFRmOWI1N0phLWc4a193VFZZWm8wOEljdmt5S2NnVVZ5Qi13?oc=5",
+          "fecha": "2026-12-09T00:32:57.000Z"
         }
       ]
     },
