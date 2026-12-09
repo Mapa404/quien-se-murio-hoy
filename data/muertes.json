@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T09:23:46.212Z",
+  "actualizado": "2026-12-09T09:52:17.864Z",
   "personas": [
     {
       "id": "Q142432715",
@@ -76,7 +76,7 @@
     {
       "id": "prensa:vitico bereciartua",
       "nombre": "Vitico Bereciartúa",
-      "descripcion": "legendario bajista de Riff y pilar del rock nacional",
+      "descripcion": "bajista de Riff y \"el Canciller\" del rock",
       "nacimiento": null,
       "argentino": true,
       "pais": {
@@ -122,6 +122,12 @@
           "medio": "Elonce.com",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQVdiNmFRclZsZVB3aHdYVDNxVGRBWkFNc3JlZ3Z3bHRwRjVvWGI0djVRVm9lcGl4R1doVk1IOGl5MEdmUWtITXlneHU4WGpEUC03VEV3di1hYkd5V3NXUm1rdmdwN2pqcFI1dFoxaWpJcnFuN1hEYVRVUmJzWXUtM2JGLTI5Z3B1Mk8wMktSTlBrWFFocDlQbGJfaTRoX3VVSU1hMklVQXRzd0nSAZ8BQVVfeXFMTXhHVkNMU1ZqV3A3ZnpQWlRia3dRd1hEdDNNNTh3OWREbHpOZE5TdzUyRmdIYVhXM3QtYkI4aW1sNDFEQVpWcy14ajRZVVhpT2FGUm5ja3FiM0c3QjBOSWoyUnNTbFBvcV93VHE4LUZtRjdUQ0ttVURJTW9sOWtqWkNETV9RZGFZMTlnaU40SzZFbWVLczdJREVTbm9JSXhZ?oc=5",
           "fecha": "2026-12-09T07:45:33.000Z"
+        },
+        {
+          "titulo": "Murió Vitico Bereciartúa, bajista de Riff y \"el Canciller\" del rock",
+          "medio": "VirasoroVirtual",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOU3JKQTRteWhrUTJtbV9jY0QtbEVqdUFHNGhWU3hfb2xCZl96cjZBa2NyLWlTMW96bHpWb2FYXzB0d3MydEtmb0lPTjVxaDdIbWE1Znd2SGdPUEpEdTB5b1k5Y09mbUVTXzRDV19GTHdhTjRhMmdBLTBGRzJHcUxFcHh3SnRfdjdWSXltRzYxS3lURFlhYzVmZUNRTUNObmdFSDZkMHFB?oc=5",
+          "fecha": "2026-12-09T09:01:10.000Z"
         }
       ]
     },
@@ -181,10 +187,10 @@
       "foto": null,
       "wikipedia": null,
       "muerte": "2026-12-08",
-      "edad": null,
+      "edad": 57,
       "confirmado": false,
       "fuenteDatos": "prensa",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-08T22:58:33.348Z",
       "fuentes": [
         {
@@ -198,6 +204,12 @@
           "medio": "Infobae",
           "url": "https://www.infobae.com/mexico/2026/12/08/murio-allan-perez-bajista-de-coda-tras-someterse-a-una-delicada-cirugia/",
           "fecha": "2026-12-08T22:53:49.000Z"
+        },
+        {
+          "titulo": "Murió Allan Pérez, bajista de CODA, a los 57 años",
+          "medio": "Plaza de Armas | Querétaro",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOGdwY2h6TzJ0T2hVZ3BJZXQ4Y1BkblNrTEtndTRrOEgyLVJPd2dvSWxjYlc1akZWU2RGZ09WdFNmbVkzNFFMaWFjby1CVkhxWUNDTy1hTF8wSHIyLUREMnE3SkY4TkE3RWN1bUxLb2FYZlpMd3RxS1ZpVzhuMXJuRFNB?oc=5",
+          "fecha": "2026-12-09T03:40:18.000Z"
         }
       ]
     },
