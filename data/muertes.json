@@ -1,20 +1,24 @@
 {
-  "actualizado": "2026-12-09T00:52:19.281Z",
+  "actualizado": "2026-12-09T01:20:52.379Z",
   "personas": [
     {
       "id": "prensa:vitico bereciartua",
       "nombre": "Vitico Bereciartúa",
       "descripcion": "legendario bajista de Riff y pilar del rock nacional",
       "nacimiento": null,
-      "argentino": false,
-      "pais": null,
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
       "foto": null,
       "wikipedia": null,
       "muerte": "2026-12-08",
       "edad": 78,
       "confirmado": false,
       "fuenteDatos": "prensa",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-09T00:52:19.281Z",
       "fuentes": [
         {
@@ -22,6 +26,12 @@
           "medio": "El Esquiu",
           "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOa3Q0SUJLeFpLQVlwaHNfbHlCWDV4SHpLNnFwbHpOTjNCMUF6LWUxcEJBY0l2cmJRNWdlZk5MYVpVOVJUTDA5MTVTQjlvR2tMaXlRVjVfNlM1TWZtbmstaF9zSGFUaVpPQ0JlRnRCZ0hmMUN2SWRaV01yTTFWLWFMVkFNUUFZTWdtV1VRdGpraHhXSnN5VHZRWVNyeTdCVXQ5eXlCTGxnZnhLN3VUUmVoekRkNU9iSHB3dGdDdHRmaHRtdHFua3ZRTEVOTWpCYzdLNjdpTXY0M2FyWGdTSGJEMmJ4ajJIdw?oc=5",
           "fecha": "2026-12-09T00:40:00.000Z"
+        },
+        {
+          "titulo": "Murió Vitico Bereciartúa, histórico bajista de Riff y “el Canciller” del rock argentino",
+          "medio": "Cba24n",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOX2RhY0lzSk5zMjlWR1ZsVXdmNmtHS2NOX2g5UzF2TEtZa0NXVUt0VzA0UTZ6TmxRbzFra19nY2pCRGFpeERnRDJaaU9CZzk4bnYzaTZmVnJxU1ZkSTJTYV9GM3BTc3UzOTJnaTAtS0djOUlMVU9mMmFubGxFVW85NHcyNFhRRjNGUEtvNk5lVU1hbEkyeDVlVUF6eVBPM0xOQVZ4SlBOUHNCeHVMOHF4ekRyQnE5VGE5bGhobTdDRHdjMVlJVFdkTEJPWXFwWVdxN1dMRU5TQnh5eHFIdU5NdGxUdw?oc=5",
+          "fecha": "2026-12-09T00:58:00.000Z"
         }
       ]
     },
@@ -105,7 +115,7 @@
       "foto": null,
       "wikipedia": null,
       "muerte": "2026-12-08",
-      "edad": 54,
+      "edad": null,
       "confirmado": false,
       "fuenteDatos": "prensa",
       "publicable": true,
