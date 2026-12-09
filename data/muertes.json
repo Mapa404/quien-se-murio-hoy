@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T16:03:02.720Z",
+  "actualizado": "2026-12-09T16:31:26.935Z",
   "personas": [
     {
       "id": "prensa:rj mitte",
@@ -65,7 +65,7 @@
       "fotoCredito": null,
       "wikipedia": "https://es.wikipedia.org/wiki/Jim_Maelo",
       "muerte": "2026-12-08",
-      "edad": 54,
+      "edad": null,
       "confirmado": true,
       "fuenteDatos": "wikipedia",
       "publicable": true,
