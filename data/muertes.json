@@ -1,6 +1,44 @@
 {
-  "actualizado": "2026-12-09T05:07:54.896Z",
+  "actualizado": "2026-12-09T05:36:28.231Z",
   "personas": [
+    {
+      "id": "Q142432715",
+      "nombre": "Jim Maelo",
+      "descripcion": "cantante, bailarín y actor cómico peruano",
+      "descripcionEn": "",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Jim_Maelo",
+      "muerte": "2026-12-08",
+      "edad": 54,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-09T05:36:28.231Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Jim Maelo, actor cómico y cantante salsero, tras varios días internado en UCI",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZ1hsUzdHZ0JRc1pzUHBSNVdRQ3NOclYwWmhzb0tJNTdSLVdZQzIyWjVnVkpvWDNqRXc2WF9XcmRFSnRtOVdoU19xYm14aTJpRmZwUUd6VGYxRURibnA0dW9ZUDBpczhodlA4V29NR25YWVJSZk00TUpfc2RIeDlTSDBfNUluZTQydy1XTklCOGlIZ25rdm5rQlVfbldYNWVXcGJXdFptRDVSQnFkaHNrZDllNFBaTDJtaWE2Wm81VdIB2gFBVV95cUxQTUlMRm40czFqbE83c21wTFU0RDJMQXpPLXJQckFGUlRCako2SjdjYlRMRzVjVld4OW5qWGpFenFvM1hGWVNpMktSbnVRU0xpcnRKb1R3ajhfRmthLVdRNTJ0UFpPRF9rZXB5aEtwODBmZGl0SUhvT0F1OHNSdlh4VFh4eFptS0VPd0c2UVlGNkxWUHNpbWhrME54ckdlUERTenJBVExvYU1NXzNEWjM0cDB5MF85UjdxVzJpUHFWMThaenN0aGFqWFpPekdSWWNCRWQxLW9ScFlOQQ?oc=5",
+          "fecha": "2026-12-08T19:57:00.000Z"
+        },
+        {
+          "titulo": "Falleció Jim Maelo: Quién era el salsero y qué se sabe de las complicaciones que causaron su muerte",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdEl2NlRBYndFVFA2aW4wV0lDX3BfYlFIMGdmZ3duVHZxNDQxWHh1MHYyOEJ1RUl2YVJDdHE3TmU2NVRfeG1zRjdjS0s3Q2J0NUFjb25GY3JPbkVOZmFPUE10cXpVV0JQbzV4S0dOcWY5Z3JIRkM4S3FsMG9UODdLSlJLalVtMFBTdmMySW9QSmVjelVHdFpkcmF6UFN5SmlpcWhpYXZKSUhqXzZBMlV4dVp1VGR4Rmt6QXZoQXhMTXREWnRQSmtYTjVoeXR3aFVyVTRXaGE3ZUVXaFdubl9oVFUwWjhXMUtx0gGDAkFVX3lxTE9Ub2xKWC1pZVU1dTFNNE1QbzBYS3VBcFBDS2hXclVXZllxMFZVMm1md0ZwbWhwTDl4QVZoMmlHVzNfZVlFM2cwVlppX3N6TnVqa2xvVHVmNUs3T0hjeUNNMzVNaUF6X2ZpaDdBZkVDbF9sbGdVM1VOTThHeTFsbTVBOUhpY1dHdVZPY1RlQkY3bjAwM1JEMUs5eU5aWDVUT2ZNdDgwc181RG50TWFaa1M4d0k3UEVXYmZBM1lSUXEzR3ZTOW03Q0xneHplMVA3RlhYdlVkMTJzMEhSaktkVFotdWNjM3F4WWp4V18wbjFER2FqWHc2dV9OMURFTUIwOTZLYmc?oc=5",
+          "fecha": "2026-12-08T17:47:00.000Z"
+        },
+        {
+          "titulo": "Jim Maelo falleció a los 54 años: el cantante y actor cómico no resistió en UCI",
+          "medio": "América TV",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcEliZHIxLXVxQ1phNDRzbjNGQ25rd1VWVXZwQ3d1WDFpNl9XSXRFMVRsUUFubzVVRWJvTGNYdFNQb2YwRm1RcWFSRF83QzFqNWRiQ256NVhudmUxUERHSW8zWDVGYjBWdXRjdXJMYjBMbkludUJaVEJXU0htNEZHcllGZ1hnRXBuSkp2d2cybGo3Vl9NY0RPSXNPejZINmF3cTdfUA?oc=5",
+          "fecha": "2026-12-08T16:22:30.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:antonio cuba badiola",
       "nombre": "Antonio Cuba Badiola",
@@ -138,54 +176,6 @@
           "medio": "Infobae",
           "url": "https://www.infobae.com/mexico/2026/12/08/murio-allan-perez-bajista-de-coda-tras-someterse-a-una-delicada-cirugia/",
           "fecha": "2026-12-08T22:53:49.000Z"
-        }
-      ]
-    },
-    {
-      "id": "prensa:jim maelo",
-      "nombre": "Jim Maelo",
-      "descripcion": "actor cómico y cantante salsero",
-      "nacimiento": null,
-      "argentino": false,
-      "pais": null,
-      "foto": null,
-      "wikipedia": null,
-      "muerte": "2026-12-08",
-      "edad": 54,
-      "confirmado": false,
-      "fuenteDatos": "prensa",
-      "publicable": true,
-      "detectado": "2026-12-08T16:48:36.403Z",
-      "fuentes": [
-        {
-          "titulo": "Murió Jim Maelo, actor cómico y cantante salsero, tras varios días internado en UCI",
-          "medio": "Infobae",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZ1hsUzdHZ0JRc1pzUHBSNVdRQ3NOclYwWmhzb0tJNTdSLVdZQzIyWjVnVkpvWDNqRXc2WF9XcmRFSnRtOVdoU19xYm14aTJpRmZwUUd6VGYxRURibnA0dW9ZUDBpczhodlA4V29NR25YWVJSZk00TUpfc2RIeDlTSDBfNUluZTQydy1XTklCOGlIZ25rdm5rQlVfbldYNWVXcGJXdFptRDVSQnFkaHNrZDllNFBaTDJtaWE2Wm81VdIB2gFBVV95cUxQTUlMRm40czFqbE83c21wTFU0RDJMQXpPLXJQckFGUlRCako2SjdjYlRMRzVjVld4OW5qWGpFenFvM1hGWVNpMktSbnVRU0xpcnRKb1R3ajhfRmthLVdRNTJ0UFpPRF9rZXB5aEtwODBmZGl0SUhvT0F1OHNSdlh4VFh4eFptS0VPd0c2UVlGNkxWUHNpbWhrME54ckdlUERTenJBVExvYU1NXzNEWjM0cDB5MF85UjdxVzJpUHFWMThaenN0aGFqWFpPekdSWWNCRWQxLW9ScFlOQQ?oc=5",
-          "fecha": "2026-12-08T16:35:00.000Z"
-        },
-        {
-          "titulo": "Murió Jim Maelo, actor cómico y cantante salsero, tras varios días internado en UCI",
-          "medio": "Infobae",
-          "url": "https://www.infobae.com/peru/2026/12/08/murio-jim-maelo-actor-comico-y-cantante-salsero-tras-varios-dias-internado-en-uci/",
-          "fecha": "2026-12-08T16:35:42.000Z"
-        },
-        {
-          "titulo": "Jim Maelo falleció a los 54 años: el cantante y actor cómico no resistió en UCI",
-          "medio": "América TV",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcEliZHIxLXVxQ1phNDRzbjNGQ25rd1VWVXZwQ3d1WDFpNl9XSXRFMVRsUUFubzVVRWJvTGNYdFNQb2YwRm1RcWFSRF83QzFqNWRiQ256NVhudmUxUERHSW8zWDVGYjBWdXRjdXJMYjBMbkludUJaVEJXU0htNEZHcllGZ1hnRXBuSkp2d2cybGo3Vl9NY0RPSXNPejZINmF3cTdfUA?oc=5",
-          "fecha": "2026-12-08T16:22:30.000Z"
-        },
-        {
-          "titulo": "Falleció Jim Maelo: Quién era el salsero y qué se sabe de las complicaciones que causaron su muerte",
-          "medio": "Infobae",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdEl2NlRBYndFVFA2aW4wV0lDX3BfYlFIMGdmZ3duVHZxNDQxWHh1MHYyOEJ1RUl2YVJDdHE3TmU2NVRfeG1zRjdjS0s3Q2J0NUFjb25GY3JPbkVOZmFPUE10cXpVV0JQbzV4S0dOcWY5Z3JIRkM4S3FsMG9UODdLSlJLalVtMFBTdmMySW9QSmVjelVHdFpkcmF6UFN5SmlpcWhpYXZKSUhqXzZBMlV4dVp1VGR4Rmt6QXZoQXhMTXREWnRQSmtYTjVoeXR3aFVyVTRXaGE3ZUVXaFdubl9oVFUwWjhXMUtx0gGDAkFVX3lxTE9Ub2xKWC1pZVU1dTFNNE1QbzBYS3VBcFBDS2hXclVXZllxMFZVMm1md0ZwbWhwTDl4QVZoMmlHVzNfZVlFM2cwVlppX3N6TnVqa2xvVHVmNUs3T0hjeUNNMzVNaUF6X2ZpaDdBZkVDbF9sbGdVM1VOTThHeTFsbTVBOUhpY1dHdVZPY1RlQkY3bjAwM1JEMUs5eU5aWDVUT2ZNdDgwc181RG50TWFaa1M4d0k3UEVXYmZBM1lSUXEzR3ZTOW03Q0xneHplMVA3RlhYdlVkMTJzMEhSaktkVFotdWNjM3F4WWp4V18wbjFER2FqWHc2dV9OMURFTUIwOTZLYmc?oc=5",
-          "fecha": "2026-12-08T17:33:00.000Z"
-        },
-        {
-          "titulo": "Falleció Jim Maelo: Quién era el salsero y qué se sabe de las complicaciones que causaron su muerte",
-          "medio": "Infobae",
-          "url": "https://www.infobae.com/peru/2026/12/08/fallecio-jim-maelo-quien-era-el-salsero-y-que-se-sabe-de-las-complicaciones-que-causaron-su-muerte-a-los-54-anos/",
-          "fecha": "2026-12-08T17:42:41.000Z"
         }
       ]
     },
