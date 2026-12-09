@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T23:10:10.690Z",
+  "actualizado": "2026-12-09T23:38:34.178Z",
   "personas": [
     {
       "id": "prensa:fernando jumar",
@@ -282,8 +282,12 @@
       "nombre": "Vitico Bereciartúa",
       "descripcion": "bajista que fundó Riff junto a Pappo en 1980",
       "nacimiento": null,
-      "argentino": false,
-      "pais": null,
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
       "foto": null,
       "wikipedia": null,
       "muerte": "2026-12-08",
