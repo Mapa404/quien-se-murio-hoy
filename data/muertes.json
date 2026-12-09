@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T11:45:58.239Z",
+  "actualizado": "2026-12-09T12:14:25.774Z",
   "personas": [
     {
       "id": "prensa:jeremy leven",
@@ -70,6 +70,12 @@
           "medio": "Infobae",
           "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdEl2NlRBYndFVFA2aW4wV0lDX3BfYlFIMGdmZ3duVHZxNDQxWHh1MHYyOEJ1RUl2YVJDdHE3TmU2NVRfeG1zRjdjS0s3Q2J0NUFjb25GY3JPbkVOZmFPUE10cXpVV0JQbzV4S0dOcWY5Z3JIRkM4S3FsMG9UODdLSlJLalVtMFBTdmMySW9QSmVjelVHdFpkcmF6UFN5SmlpcWhpYXZKSUhqXzZBMlV4dVp1VGR4Rmt6QXZoQXhMTXREWnRQSmtYTjVoeXR3aFVyVTRXaGE3ZUVXaFdubl9oVFUwWjhXMUtx?oc=5",
           "fecha": "2026-12-08T17:47:00.000Z"
+        },
+        {
+          "titulo": "Falleció Jim Maelo: Quién era el salsero y qué se sabe de las complicaciones que causaron su muerte",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/peru/2026/12/08/fallecio-jim-maelo-quien-era-el-salsero-y-que-se-sabe-de-las-complicaciones-que-causaron-su-muerte-a-los-54-anos/",
+          "fecha": "2026-12-09T11:48:53.000Z"
         }
       ]
     },
@@ -176,14 +182,10 @@
     {
       "id": "prensa:vitico berenciartua",
       "nombre": "Vitico Berenciartúa",
-      "descripcion": "histórico músico del rock argentino",
+      "descripcion": "bajista de Riff y referente del rock pesado en la Argentina",
       "nacimiento": null,
-      "argentino": true,
-      "pais": {
-        "nombre": "Argentina",
-        "nombreEn": "Argentina",
-        "codigo": "ar"
-      },
+      "argentino": false,
+      "pais": null,
       "foto": null,
       "wikipedia": null,
       "muerte": "2026-12-08",
@@ -287,8 +289,8 @@
     },
     {
       "id": "prensa:charles o rear",
-      "nombre": "Charles O’Rear",
-      "descripcion": "fotógrafo detrás del icónico fondo de pantalla de Windows XP",
+      "nombre": "Charles O'Rear",
+      "descripcion": "fotógrafo que capturó el icónico fondo de pantalla de Windows XP",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
@@ -318,6 +320,18 @@
           "medio": "TN",
           "url": "https://tn.com.ar/tecno/internet/2026/12/08/murio-charles-orear-el-autor-de-la-fotografia-que-se-convirtio-en-el-fondo-de-pantalla-de-windows/",
           "fecha": "2026-12-08T13:01:43.000Z"
+        },
+        {
+          "titulo": "Murió Charles O'Rear, el fotógrafo que capturó el icónico fondo de pantalla de Windows XP",
+          "medio": "La Pirámide",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUnhidXVDanpyaElJQUVfR3BKUXRWLTMtTUV5VkhoTnlwd1E1U1FEMThPQ0RlWEpkdTFlYW1kN1IyTUpwNW1velhPNGM1MDBXbnhMYnNhSXpxeFB5U2h3VEo5ak95MG9KLWhuZm41UWdWTkJPOG5CZWhFbThLdHBiX2FlTjVZSVpJcmJMdlY4ZXVNckVLdElndkRmcU1NSVlTRm1tU3NFUF9BalFHeGJIWjZjdzlISmNhMjA4VUZ5SS01aTdKZkh6ZGhTVUY1VXBzTzhwYlFLZXXSAd4BQVVfeXFMUGEtT2xEVDNaMWNvVGZGaU1xSnRKOEU4MWRYYUdBanJFT2dGM1VyLVJaV2JNRjU0MWhrajl3bnpNLVMxZ00xTmVwMzkzWDdpTjVTVkRNQlRNcTJxY1R3N18yeTJpdlhxNWRMZUpCbXBNRFRpTDBFYzRSYlFUVVJYdVUyaGxlVDVFRmRlcVg5NURReE9PMGJsMldKSmpKUWl3ZGlYNkZYQ19YT05VWVduRHZRS2NtZjJ3NjliVjRCZ2RMZ0JJWkJBOEJCeS1PbTlYaUNybVRBXzA3NGZ3NkNB?oc=5",
+          "fecha": "2026-12-09T11:51:18.000Z"
+        },
+        {
+          "titulo": "Murió Charles O'Rear, el hombre que viajaba por amor, frenó su auto y sacó la foto que millones tuvieron en su computadora",
+          "medio": "Clarin.com",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQR2tBdlRWWncyemY4emw5SVY5RXV0RGZqbGxVVFNJQzVZcEhIZlQ2X0Z0OV9uUk04Vms5S3pRSkJYd3ZoRGpNX3hQRUJHUHRyVEdMc1BaZU8zNHpITkQ3WWNBYW5pQUdySGx2Zm4wbFg2Qko3VThnXzhFSmdnVV9UaDAwTlgxLVVpcjFCZ3ZOeDg1dUh3bzI4RktyOWZ1OXJpYjRQSnI0ZW1TeXVzLXA1WldxbExTZFkwdWdNbDF4QVMwWU9VNWtWc09vTnFOM0NzS2fSAdcBQVVfeXFMT0poak91eWJsVTFTS0Z3al82T3BSaUJudXVEdGtEd1RqQldGc2pHd0ZXVTVtSERlNXd6Z2JjMUhaTjhScXdZSDVCbDVBWVNNWHYwc05LQ2lEYzlNUmRpSFNQQjFQWVljTEhOaEJ1bzlSMFNUajNBcEZ6RXdNcFBIR1BvR3VhRHpJRUZtTU9vRmFZMFFkclVrY1FrNWxDUTNTWXMwNmw2eUt0MVdrck93YmxtdW90dkdDMU9JM0xmZlRXSmdvbS0wN1FyQldkMjZVdVRfVHktblU?oc=5",
+          "fecha": "2026-12-09T01:48:33.000Z"
         }
       ]
     },
