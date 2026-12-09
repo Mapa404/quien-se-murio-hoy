@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-09T13:11:41.191Z",
+  "actualizado": "2026-12-09T13:40:15.898Z",
   "personas": [
+    {
+      "id": "prensa:rj mitte",
+      "nombre": "RJ Mitte",
+      "descripcion": "recordado actor de “Breaking Bad”",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-09",
+      "edad": 34,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-09T13:40:15.898Z",
+      "fuentes": [
+        {
+          "titulo": "RJ Mitte, recordado actor de “Breaking Bad”, falleció a los 34 años",
+          "medio": "El Comercio Perú",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNME9XWkRkVzlXRnZnUjlzTFFmWU1wcGNEbzE2ZFlOU0Y1U1F4d2twLWlpaFc2VExLd1JYZFhHd0Nla0J6Qi11am9PTjVEOFViRDdFaFFXenFqWXozQkhqOVd6eEp5bl9kcVVlYzV4VU9ISEx4Z2hqX1hkNW9PQ3NZNC1iLTU2RWxqWFZqUzRFN1RiS3FRVGNjZDJCNnZkYTFjLWxrMWM2YTRVNWtt0gHAAUFVX3lxTE0zdU9UZ1pJNkpxSVpzcFdUU1M2UWxUbGUwcXdWM2h6ZWZqaFFPZWNLM01rUDdDcG5ES0RiTzFyVGZqYTZrYkEtc1NOblNwRzA3cGx3V0VUWTl1b2hNQUkyS1p5V1Z0dXBYT1E3UjRhZXpRajJnajlwVmVpOXF0blprM2FlLTlwNFdfVXZURGtfZnNRcUk1NXNJRmtrbDRFUWJFSWM2SnJQRTIxMEQzbnRiNEVvNDd1OU1CVXNhbDVXbA?oc=5",
+          "fecha": "2026-12-09T11:43:06.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:jeremy leven",
       "nombre": "Jeremy Leven",
@@ -332,6 +356,12 @@
           "medio": "Clarin.com",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQR2tBdlRWWncyemY4emw5SVY5RXV0RGZqbGxVVFNJQzVZcEhIZlQ2X0Z0OV9uUk04Vms5S3pRSkJYd3ZoRGpNX3hQRUJHUHRyVEdMc1BaZU8zNHpITkQ3WWNBYW5pQUdySGx2Zm4wbFg2Qko3VThnXzhFSmdnVV9UaDAwTlgxLVVpcjFCZ3ZOeDg1dUh3bzI4RktyOWZ1OXJpYjRQSnI0ZW1TeXVzLXA1WldxbExTZFkwdWdNbDF4QVMwWU9VNWtWc09vTnFOM0NzS2fSAdcBQVVfeXFMT0poak91eWJsVTFTS0Z3al82T3BSaUJudXVEdGtEd1RqQldGc2pHd0ZXVTVtSERlNXd6Z2JjMUhaTjhScXdZSDVCbDVBWVNNWHYwc05LQ2lEYzlNUmRpSFNQQjFQWVljTEhOaEJ1bzlSMFNUajNBcEZ6RXdNcFBIR1BvR3VhRHpJRUZtTU9vRmFZMFFkclVrY1FrNWxDUTNTWXMwNmw2eUt0MVdrck93YmxtdW90dkdDMU9JM0xmZlRXSmdvbS0wN1FyQldkMjZVdVRfVHktblU?oc=5",
           "fecha": "2026-12-09T01:48:33.000Z"
+        },
+        {
+          "titulo": "Murió Charles O'Rear, el fotógrafo que capturó el icónico fondo de pantalla de Windows XP",
+          "medio": "La Pirámide",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYS1PbERUM1oxY29UZkZpTXFKdEo4RTgxZFhhR0FqckVPZ0YzVXItUlpXYk1GNTQxaGtqOXduek0tUzFnTTFOZXAzOTNYN2lONVNWRE1CVE1xMnFjVHc3XzJ5Mml2WHE1ZExlSkJtcE1EVGlMMEVjNFJiUVRVUlh1VTJobGVUNUVGZGVxWDk1RFF4T08wYmwyV0pKakpRaXdkaVg2RlhDX1hPTlVZV25EdlFLY21mMnc2OWJWNEJnZExnQklaQkE4QkJ5LU9tOVhpQ3JtVEFfMDc0Znc2Q0HSAd4BQVVfeXFMUGEtT2xEVDNaMWNvVGZGaU1xSnRKOEU4MWRYYUdBanJFT2dGM1VyLVJaV2JNRjU0MWhrajl3bnpNLVMxZ00xTmVwMzkzWDdpTjVTVkRNQlRNcTJxY1R3N18yeTJpdlhxNWRMZUpCbXBNRFRpTDBFYzRSYlFUVVJYdVUyaGxlVDVFRmRlcVg5NURReE9PMGJsMldKSmpKUWl3ZGlYNkZYQ19YT05VWVduRHZRS2NtZjJ3NjliVjRCZ2RMZ0JJWkJBOEJCeS1PbTlYaUNybVRBXzA3NGZ3NkNB?oc=5",
+          "fecha": "2026-12-09T11:51:20.000Z"
         }
       ]
     },
