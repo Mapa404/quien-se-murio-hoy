@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T07:30:00.898Z",
+  "actualizado": "2026-12-09T07:58:27.585Z",
   "personas": [
     {
       "id": "Q142432715",
@@ -106,13 +106,19 @@
           "medio": "Diario El Norte - San Nicolás",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObHdkRmJmazVETnZYV2lzT0t4Z3l4M2d0SmZaTkgxNTlkYVRyODA2b0xkUUtpR1d5ODdRemJjYnhrQUJsZ0Q4cWZwUm84NEFRNG80akxSSFF0UjJpNU9odzVaWVptS09NN2JUd003RUZtMTdFRVFiMGpEUmFQWlFReUhaSWJIc1dBVFNwaUVsZ3g0ZFhSaEZOUkQxQURUSjVuVndidURVTFgzSEZrdHJINlplMGY5RlpyMXhuTnh1ZkhFMVRI?oc=5",
           "fecha": "2026-12-09T01:25:16.000Z"
+        },
+        {
+          "titulo": "Murió Vitico Bereciartúa, el bajista de Riff y una leyenda del rock pesado argentino",
+          "medio": "estas informado",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMHNGYmNYRVlXUDZyMTBKMGUtOUQ3RW1lUk81RnlDOU9tUUFwdUMxb083MFFzRnV4eXJudUxGc21DQk5PZVBORGdaWHBTUW9lbEF1am00dGg1TGJmV0dDbi1LaXY5N0lRMExxbDIwQVREYXdtOTBtTnYwWTdqLXpzajMzUUo3eklGcWdOZFJzZDJDR2tpV0IyWmZGZWt1SkRMY18xOXR0Q05IY0lYLU4wRGxwUWU?oc=5",
+          "fecha": "2026-12-09T01:55:07.000Z"
         }
       ]
     },
     {
       "id": "prensa:vitico berenciartua",
-      "nombre": "Vitico Berenciartua",
-      "descripcion": "histórico bajista de Riff",
+      "nombre": "Vitico Berenciartúa",
+      "descripcion": "histórico músico del rock argentino",
       "nacimiento": null,
       "argentino": true,
       "pais": {
@@ -146,6 +152,12 @@
           "medio": "La Gaceta",
           "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQ3VYS2M3Y2tZejF1bHRaT29iZnlvbGdwcGIxRkFBSUdBV2tDSV84N2RFX3lBaUcyRFFVMmxNbENUSzFVU2NLSHEyQlBWdjBQUHRjWXJmaXVWWGpwd1d4cXNhS2dBamk0eEJyMkUyd09CV0xCUUV0dW9iSnBsc1lFVUtPWmF2SVBKY09RRVMyMnBJUzBUd29YT1A4NUxhWDhqNXNrSHY5Z0VsRXRiNWtJOE1tNXhMYlVBUFVoVkRFclFQUGdlU0diX0ZZUVltcC1IQkctTG9CZG9Id9IB3wFBVV95cUxNM25WOS11cVVyR1FzeEUteXZzVUNQM0RIazBqRjJ0UVZVVjU1SmdTYmdBaUJ0di1VdXpvWDlHTHFFRGpzcFRxZDJoUHlpWFZIT1NBMUtadnV5M05ZRnJ3cjJTMTc4TFJMRDlYUG1hVk5PdDh6My11UEVDMVFmRkp4ZWFBd2pIODIxT2xGTTBoWXE5WFFBOFl3MzdVVl9mVWZBSUo4RG9xNEtUWldzVkYyaTFXSUVaX1o0UzRTVFRmOWI1N0phLWc4a193VFZZWm8wOEljdmt5S2NnVVZ5Qi13?oc=5",
           "fecha": "2026-12-09T00:32:57.000Z"
+        },
+        {
+          "titulo": "Murió Vitico Berenciartúa, histórico músico del rock argentino",
+          "medio": "Radio Mitre",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ0tCRmU0RmhSLTUyajB2Q1ZmTnJQR1cxeU5UUmdyTm91SjFjaU1Fc2FsdEUtclRpakhvMEwxVWJycUFOak9HWk9LZVZLVE1WNDhaM01xalNPd0JZalEtOVpLX0J1STROUzlfa1VjUXZHbzFJbkdmZGVjM29Fc3cwQTA3cHd6ZUZDaDJ3N0hBeEd0LWRXLTcwY25NLU0yN2ZHSlBVY3k1azFIWFdiT3c?oc=5",
+          "fecha": "2026-12-09T07:41:15.000Z"
         }
       ]
     },
