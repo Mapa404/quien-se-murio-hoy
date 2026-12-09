@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-09T10:20:41.585Z",
+  "actualizado": "2026-12-09T10:49:09.475Z",
   "personas": [
+    {
+      "id": "prensa:jeremy leven",
+      "nombre": "Jeremy Leven",
+      "descripcion": "guionista de \"El diario de Noa\" y director de \"Don Juan DeMarco\"",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-09",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-09T10:49:09.475Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Jeremy Leven, guionista de \"El diario de Noa\" y director de \"Don Juan DeMarco\"",
+          "medio": "Crónica",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVU9pMXV3cXpneXBwcUE3UUF4VUx0TXFQUFAwTllqR05UdHFyUlY0WTVjMGQyLXp0TmlUc3RWX1FLWHhyNmxVOEF5S2pJWWJ6aDhYUm8ybENVZ1NBZ2U0clJyRkFZMUktVm5IbVpmNUpDUno5bjhCcnh6MmZKZHdCeXNKWjlxSGpRYXM3NFNqRElJMGFHUXRaN2o0dExrenBQWmo4bF9sUzVBQndXR0dESFNrTdIBuAFBVV95cUxQdDBEWUc0cGJpOFhIaWtBdjRWN0NldTVFd0pUTlRqMXVPeVVYTThGbEFNUlZpc1RxOVYwdTFPWVM0NzJVN0xOQ3U3LW1KU2I0VkFtZUpWOGpEUkRSRGtXTmFWN0VGdGY1QXdta3dsU2FGR25BN1NTaFVMRUpqR1Q1aXJFTnZ5Zmh2UDMzNkVoM2p5cWU1RGp1MVNBUjg3M294TEVOdUsyZTVLSFptenlvNEZ1bWYxN2g3?oc=5",
+          "fecha": "2026-12-09T10:39:27.000Z"
+        }
+      ]
+    },
     {
       "id": "Q142432715",
       "nombre": "Jim Maelo",
