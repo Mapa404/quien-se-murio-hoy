@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-09T19:51:06.313Z",
+  "actualizado": "2026-12-09T20:19:29.106Z",
   "personas": [
+    {
+      "id": "prensa:raul constantino",
+      "nombre": "Raúl Constantino",
+      "descripcion": "empresario argentino fallecido en Paraguay",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-09",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-09T20:19:29.106Z",
+      "fuentes": [
+        {
+          "titulo": "El último adiós a Raúl Constantino, el empresario argentino fallecido en Paraguay",
+          "medio": "El Liberal",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbDd4UEJKWVd0OGlaUm56ZEpIaXhSNDg4WDNwN3QzY2ZPdV80Q0pidTFaMXVQYlQxNkF2QzRCYzczZHVRNF92dldzTnEyc1RwSnhCWGpJOEptV05oVU4zdTFKaVdlWFBFMmxUU2o0X2xQWnQwUHBaSHlWSk9DMDlOaTdpaDhFQ0l1M3JNV3NzWWtuclZhSnBuX0pOZThRRlV0TzhsWTBzU2l6dy1WWDVuekZvN2FJLWU3Qlh4MVdRaUszT1ZHQTEtZdIB0gFBVV95cUxORDU1bl9GUjBmY1lZUXlPSXRFeXR2a2tCOTNwamtLM0Fab1h2QThCT3JpU2pvaExFaUU0Vl9iNDNsejBabzd1ZXFaNjlMRG9TSGp5UWk3eXJ6VlNTcjJIRlE4eG1GWTNkUFQ0bXAtdzh3Rm5ESV9hUGJxNjk4T3luM1VGSkN5bXUzb05MWlhLcTJoeXNOWFlFVXUwN3VfaDFuR0lQRW1SVXhSUERudUZRckpiUldnSzRHNEpNXzJ2ek1YZF9OLW5EX25nLW5mdXFsTmc?oc=5",
+          "fecha": "2026-12-09T17:44:00.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:tim cunningham",
       "nombre": "Tim Cunningham",
@@ -398,7 +422,7 @@
     {
       "id": "prensa:charles o rear",
       "nombre": "Charles O'Rear",
-      "descripcion": "fotógrafo que capturó el icónico fondo de pantalla de Windows XP",
+      "descripcion": "fotógrafo detrás del icónico fondo de Windows XP",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
@@ -446,6 +470,12 @@
           "medio": "La Pirámide",
           "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYS1PbERUM1oxY29UZkZpTXFKdEo4RTgxZFhhR0FqckVPZ0YzVXItUlpXYk1GNTQxaGtqOXduek0tUzFnTTFOZXAzOTNYN2lONVNWRE1CVE1xMnFjVHc3XzJ5Mml2WHE1ZExlSkJtcE1EVGlMMEVjNFJiUVRVUlh1VTJobGVUNUVGZGVxWDk1RFF4T08wYmwyV0pKakpRaXdkaVg2RlhDX1hPTlVZV25EdlFLY21mMnc2OWJWNEJnZExnQklaQkE4QkJ5LU9tOVhpQ3JtVEFfMDc0Znc2Q0HSAd4BQVVfeXFMUGEtT2xEVDNaMWNvVGZGaU1xSnRKOEU4MWRYYUdBanJFT2dGM1VyLVJaV2JNRjU0MWhrajl3bnpNLVMxZ00xTmVwMzkzWDdpTjVTVkRNQlRNcTJxY1R3N18yeTJpdlhxNWRMZUpCbXBNRFRpTDBFYzRSYlFUVVJYdVUyaGxlVDVFRmRlcVg5NURReE9PMGJsMldKSmpKUWl3ZGlYNkZYQ19YT05VWVduRHZRS2NtZjJ3NjliVjRCZ2RMZ0JJWkJBOEJCeS1PbTlYaUNybVRBXzA3NGZ3NkNB?oc=5",
           "fecha": "2026-12-09T11:51:20.000Z"
+        },
+        {
+          "titulo": "Murió Charles O'Rear, el fotógrafo detrás del icónico fondo de Windows XP",
+          "medio": "NoticiasNQN",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcEYwd0xfdFVqdGw3UDJoVFEtU0tPNTVpNTRoYklPVUtqZVBqRlFVSS1jOGRLMHF1VjdWeHljNFNFLWdGRFdON3FZSVdhaDlVN1k2V0Z4VDd1bnBPVUE0a1FHeUxHc0tzTE5Ya291YVVzWEhwTFNudTBoUjlGcUtuLXd1SGxuWHEyUVVKcGFFcncxcEJ4cFpMUzZUWW9OOXBNWnN6d3NvaW9abElWSFhWRm94Wkp0SXpZc1JxUzZ1WDFxTUo4RDBvbdIBzgFBVV95cUxPbTBKaHJUbXJCU2JBd1dhQmVJcWxkZzgzcWFENVdGQUNtdlZ0bjNJaWhpTi1NSXlKMXUyY1FTY3h4WGxIazlPYUFrZGxvb2p1ckhhSE91SklsRUNwdDltc0xJeTR6OVhOdFBPNmNRc3UybWNZTVJkUklEWGsxUTFrbThsNUoyQnlOWEcyMU9PQUNKbWtqeWNSUTBDRXJzYU15TFNnSkFTeGtJbUk3cUVkZzFYWW9LXzBnSHo5X1BfMFZCZFFVaWozdDJrNEFwQQ?oc=5",
+          "fecha": "2026-12-09T14:37:54.000Z"
         }
       ]
     },
