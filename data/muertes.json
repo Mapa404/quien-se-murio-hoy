@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-09T17:28:30.909Z",
+  "actualizado": "2026-12-09T17:57:00.599Z",
   "personas": [
+    {
+      "id": "prensa:john magee",
+      "nombre": "John Magee",
+      "descripcion": "obispo",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-09",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-09T17:57:00.599Z",
+      "fuentes": [
+        {
+          "titulo": "Falleció el obispo John Magee, secretario personal de tres Papas",
+          "medio": "Vatican News",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdkN5T2I0WHpjV0FPbzNtSHBxTEIxRUtPYWZqeHlLUUhVdGtEaTloeW1QYU9pUzJFaXhVR0ZvMENhbzdNWFhvWFFONDU1ejlJNXRsVTRSTjByZURRa21YaF93SU9DbXU0ZWNjMHU1UjE4R2hFS1ZYUmN4Z3RsUW51OVFJb05fb1hJN3o5RXNDdkloUmd0WXhpd09FTGhhZmxMWmJDcGNxRW9fNGVXZlotSklDSm9ORzNJdGc?oc=5",
+          "fecha": "2026-12-09T17:28:57.000Z"
+        }
+      ]
+    },
     {
       "id": "Q5928664",
       "nombre": "Jean Carlos Centeno",
