@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-09T18:25:29.419Z",
+  "actualizado": "2026-12-09T18:54:01.050Z",
   "personas": [
     {
-      "id": "prensa:john magee",
-      "nombre": "John Magee",
-      "descripcion": "obispo",
+      "id": "prensa:tim cunningham",
+      "nombre": "Tim Cunningham",
+      "descripcion": "actor de Cheers y entrenador de béisbol",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
@@ -15,13 +15,13 @@
       "confirmado": false,
       "fuenteDatos": "prensa",
       "publicable": false,
-      "detectado": "2026-12-09T17:57:00.599Z",
+      "detectado": "2026-12-09T18:54:01.050Z",
       "fuentes": [
         {
-          "titulo": "Falleció el obispo John Magee, secretario personal de tres Papas",
-          "medio": "Vatican News",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdkN5T2I0WHpjV0FPbzNtSHBxTEIxRUtPYWZqeHlLUUhVdGtEaTloeW1QYU9pUzJFaXhVR0ZvMENhbzdNWFhvWFFONDU1ejlJNXRsVTRSTjByZURRa21YaF93SU9DbXU0ZWNjMHU1UjE4R2hFS1ZYUmN4Z3RsUW51OVFJb05fb1hJN3o5RXNDdkloUmd0WXhpd09FTGhhZmxMWmJDcGNxRW9fNGVXZlotSklDSm9ORzNJdGc?oc=5",
-          "fecha": "2026-12-09T17:28:57.000Z"
+          "titulo": "Murió Tim Cunningham, actor de Cheers y entrenador de béisbol",
+          "medio": "Impacto Castex",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ3AwSGY1TnlMeXFxVkFrZHJUb3oxM3ViNDdxUm12YmFiZWtXRmlPbWs3VllpSkZMUVBwSDZMcGhiMHJCSXBCUE5ZYWRFTEZfajFtakJ5SmZ2RDZoSmRLVVl1ZzRtSWpoV0J4UVNnXzhwM0daZjBuZTM1OG50bWd1Nk9GNjR1eXk1c1RvYjV6bU9EY3RkSG0xS1hJUFU1d3RUTzNBTUhXRTNnTHFy?oc=5",
+          "fecha": "2026-12-09T18:30:09.000Z"
         }
       ]
     },
@@ -100,6 +100,36 @@
           "medio": "Crónica",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVU9pMXV3cXpneXBwcUE3UUF4VUx0TXFQUFAwTllqR05UdHFyUlY0WTVjMGQyLXp0TmlUc3RWX1FLWHhyNmxVOEF5S2pJWWJ6aDhYUm8ybENVZ1NBZ2U0clJyRkFZMUktVm5IbVpmNUpDUno5bjhCcnh6MmZKZHdCeXNKWjlxSGpRYXM3NFNqRElJMGFHUXRaN2o0dExrenBQWmo4bF9sUzVBQndXR0dESFNrTdIBuAFBVV95cUxQdDBEWUc0cGJpOFhIaWtBdjRWN0NldTVFd0pUTlRqMXVPeVVYTThGbEFNUlZpc1RxOVYwdTFPWVM0NzJVN0xOQ3U3LW1KU2I0VkFtZUpWOGpEUkRSRGtXTmFWN0VGdGY1QXdta3dsU2FGR25BN1NTaFVMRUpqR1Q1aXJFTnZ5Zmh2UDMzNkVoM2p5cWU1RGp1MVNBUjg3M294TEVOdUsyZTVLSFptenlvNEZ1bWYxN2g3?oc=5",
           "fecha": "2026-12-09T10:39:27.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Q461519",
+      "nombre": "John Magee",
+      "descripcion": "obispo y misionero británico",
+      "descripcionEn": "Roman Catholic bishop in Ireland",
+      "nacimiento": "1936-09-24",
+      "argentino": false,
+      "pais": {
+        "nombre": "Irlanda",
+        "nombreEn": "Ireland",
+        "codigo": "ie"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Magee%20(1984).jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:John_Magee_(1984).jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/John_Magee",
+      "muerte": "2026-12-08",
+      "edad": 90,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-09T18:54:01.050Z",
+      "fuentes": [
+        {
+          "titulo": "Falleció el obispo John Magee, secretario personal de tres Papas",
+          "medio": "Vatican News",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdkN5T2I0WHpjV0FPbzNtSHBxTEIxRUtPYWZqeHlLUUhVdGtEaTloeW1QYU9pUzJFaXhVR0ZvMENhbzdNWFhvWFFONDU1ejlJNXRsVTRSTjByZURRa21YaF93SU9DbXU0ZWNjMHU1UjE4R2hFS1ZYUmN4Z3RsUW51OVFJb05fb1hJN3o5RXNDdkloUmd0WXhpd09FTGhhZmxMWmJDcGNxRW9fNGVXZlotSklDSm9ORzNJdGc?oc=5",
+          "fecha": "2026-12-09T17:28:57.000Z"
         }
       ]
     },
