@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-09T20:19:29.106Z",
+  "actualizado": "2026-12-09T20:47:54.122Z",
   "personas": [
+    {
+      "id": "prensa:fernando jumar",
+      "nombre": "Fernando Jumar",
+      "descripcion": "reconocido historiador y docente de la UNLP",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-09",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-09T20:47:54.122Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Fernando Jumar, reconocido historiador y docente de la UNLP",
+          "medio": "Diario El Día de La Plata",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMXR6eTZYZWMyVnZDYVEzWGtkZ0JjQnRuQkt4TElnNm1sNkpZV2F5ek83MDV1RS1fQlV1QURPOThuRWdJd0xrMkVLZ0VBVXE1bWIzV1J0aUswam01ZEktbFhyQXRZa2d5dU8wd2hieHJLUjdUcFhldUZ4ZWdLN2Qzd21Fd0htWVpsZHc5cmUtR01Ed25OaF9yZDlhMExnZ3dreUZiTS1qajNkTHJQMW15RUluYm1obFlw?oc=5",
+          "fecha": "2026-12-09T20:20:58.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:raul constantino",
       "nombre": "Raúl Constantino",
