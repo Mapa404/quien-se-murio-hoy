@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T14:08:53.608Z",
+  "actualizado": "2026-12-09T14:37:30.011Z",
   "personas": [
     {
       "id": "prensa:rj mitte",
@@ -136,7 +136,7 @@
     {
       "id": "prensa:vitico bereciartua",
       "nombre": "Vitico Bereciartúa",
-      "descripcion": "legendario bajista de Riff y pilar del rock nacional",
+      "descripcion": "bajista que fundó Riff junto a Pappo en 1980",
       "nacimiento": null,
       "argentino": true,
       "pais": {
