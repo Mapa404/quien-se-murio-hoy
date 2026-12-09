@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T09:52:17.864Z",
+  "actualizado": "2026-12-09T10:20:41.585Z",
   "personas": [
     {
       "id": "Q142432715",
@@ -40,6 +40,12 @@
           "medio": "América TV",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcEliZHIxLXVxQ1phNDRzbjNGQ25rd1VWVXZwQ3d1WDFpNl9XSXRFMVRsUUFubzVVRWJvTGNYdFNQb2YwRm1RcWFSRF83QzFqNWRiQ256NVhudmUxUERHSW8zWDVGYjBWdXRjdXJMYjBMbkludUJaVEJXU0htNEZHcllGZ1hnRXBuSkp2d2cybGo3Vl9NY0RPSXNPejZINmF3cTdfUA?oc=5",
           "fecha": "2026-12-08T16:22:30.000Z"
+        },
+        {
+          "titulo": "Falleció Jim Maelo: Quién era el salsero y qué se sabe de las complicaciones que causaron su muerte",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdEl2NlRBYndFVFA2aW4wV0lDX3BfYlFIMGdmZ3duVHZxNDQxWHh1MHYyOEJ1RUl2YVJDdHE3TmU2NVRfeG1zRjdjS0s3Q2J0NUFjb25GY3JPbkVOZmFPUE10cXpVV0JQbzV4S0dOcWY5Z3JIRkM4S3FsMG9UODdLSlJLalVtMFBTdmMySW9QSmVjelVHdFpkcmF6UFN5SmlpcWhpYXZKSUhqXzZBMlV4dVp1VGR4Rmt6QXZoQXhMTXREWnRQSmtYTjVoeXR3aFVyVTRXaGE3ZUVXaFdubl9oVFUwWjhXMUtx?oc=5",
+          "fecha": "2026-12-08T17:47:00.000Z"
         }
       ]
     },
@@ -76,7 +82,7 @@
     {
       "id": "prensa:vitico bereciartua",
       "nombre": "Vitico Bereciartúa",
-      "descripcion": "bajista de Riff y \"el Canciller\" del rock",
+      "descripcion": "legendario bajista de Riff y pilar del rock nacional",
       "nacimiento": null,
       "argentino": true,
       "pais": {
