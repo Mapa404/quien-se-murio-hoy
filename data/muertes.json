@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T01:04:02.597Z",
+  "actualizado": "2026-12-10T01:32:27.333Z",
   "personas": [
     {
       "id": "Q6301490",
@@ -770,8 +770,8 @@
     {
       "id": "Q207676",
       "nombre": "Frank Miller",
-      "descripcion": "artista, escritor y guionista estadounidense",
-      "descripcionEn": "American writer, artist, film director (1957–2026)",
+      "descripcion": "artista, escritor y guionista estadounidense (1957–2026)",
+      "descripcionEn": "American writer, artist, and film director (1957–2026)",
       "nacimiento": "1957-01-27",
       "argentino": false,
       "pais": {
