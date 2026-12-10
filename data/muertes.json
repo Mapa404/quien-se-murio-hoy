@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T08:39:34.517Z",
+  "actualizado": "2026-12-10T09:07:55.912Z",
   "personas": [
     {
       "id": "Q6301490",
@@ -228,7 +228,7 @@
       "nombre": "Jim Maelo",
       "descripcion": "cantante, bailarín y actor cómico peruano (1980-2026)",
       "descripcionEn": "Peruvian singer, dancer, and comedic actor",
-      "nacimiento": "1980-04-07",
+      "nacimiento": null,
       "argentino": false,
       "pais": {
         "nombre": "Perú",
@@ -239,7 +239,7 @@
       "fotoCredito": null,
       "wikipedia": "https://es.wikipedia.org/wiki/Jim_Maelo",
       "muerte": "2026-12-08",
-      "edad": 46,
+      "edad": 54,
       "confirmado": true,
       "fuenteDatos": "wikipedia",
       "publicable": true,
