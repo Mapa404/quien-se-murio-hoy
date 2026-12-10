@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T10:05:01.088Z",
+  "actualizado": "2026-12-10T10:33:24.288Z",
   "personas": [
     {
       "id": "Q6301490",
@@ -34,6 +34,70 @@
           "medio": "Infobae",
           "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPUTQ2MjU0SG82X3M5RE1sRG1BU01jQ2ZNbUVJNm5pdFg1T0pmcHpqQzlueExHamdXWnNPUlRzVGV6MEV0bkgzUVlfR09oZm02RmRNa1RDV1UwcjNJY1dqN1AxWnlma2FRS0dlV2dLYnpBemN6d2puc25OVFJ3bDdVa1F2NUhNNFFPcUNMN29aWkFUMy1fNHNVN09jRTYwckV0NURiQzJTeDl6aDJjbHE3WmNEX2VmZndCTjhMOFJUMU45eTRacWF0RFozaHItdGViRlY5SFFhd3pNNjRlSkp3dldGa3lhSnhYR2dsWVlZNzB1dENrZldDLS1sektvMHg5cmVTWFZNQ3ZwSG5FRGN0cndBaVZUN1lLQW96ZUJrWEw0UEVIVk9KS0pNNjNqU1BfXzJXNDVrY2RsaU5WWlhR0gHaAkFVX3lxTFBzSkREcjNrTkd1dmpXUzExSWZqSUVBcjR2VXlFb3JLZ2w1UnJUYkMzZVZhMWtyYThwSVNSUW9WRDlBUjF4dElfdkRiakxoMV9neEkxSVJnSExUa3I4RVRudVc3TmRyMkItdmFwckZ5Q19FRFVIWDM4UW8zdG5pWFhBakNCOHA1aVRMZlRZbjNDcWYwbWJrTGJDUDcxTlhIZGF2STRYM3g4Tks3bktyc1dwdzltSzBVU2xxaWpNeEpCbkFqMlItU0lnQUdLMlVQU0UzSnRkX3VzdlctVzBxYWM2YUYtNkFVMHhGR0t2UmdrVFNyazFBOWJibnN0TXJVS0JURTZESzA5b1RWLUFwZ25zaC12ZlZPYmJkTkQwVWx3eE1hSGd2ZnJUaGtvd2VJVFZnamN5VnU1Q2Y1Q0xYSDdPOUdFcE9DdG5XMllxQnNOeHlVMkV0N2xzbWc?oc=5",
           "fecha": "2026-12-09T23:59:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "prensa:dante bochini",
+      "nombre": "Dante Bochini",
+      "descripcion": "exfutbolista y hermano del histórico ídolo de Independiente",
+      "nacimiento": null,
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-09",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2026-12-10T10:33:24.288Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Dante Bochini, exfutbolista y hermano del histórico ídolo de Independiente",
+          "medio": "Perfil",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMEVMNmFPZGVlT0ZKRzI3SFdOQm1jbW1vRTdweXV0RXhRUl92c1JQeGNac0cxSlVkYkdjMnU3emRMR2ZVRTB3Y1EyNzJISFpMbW5kU3p5U3FKd0JnYWtxWDljUmhxaEFURS1TZUtQLUhCUlV1MzkxT2xlbGFOTzVJam4yMjJFT2pKU1g1aEZXRUdlcTBFbzZoakpCTkxYVGFBTklETFJaZW5NbWJiMVVpTUV4M211M2VQWnIxRTRjMkxVRV9IMVFj?oc=5",
+          "fecha": "2026-12-10T10:15:51.000Z"
+        },
+        {
+          "titulo": "Murió Dante Bochini, el hermano de Ricardo: el mensaje de Independiente para despedirlo",
+          "medio": "TN",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeVViZW05QXY0V2hmbWxEQ3NFU2RIaFo3RWVrenhmOVFKbTFEU3BJSlpMeC05akdDMlItZm0wajBwTFRsNjhiT1F3X1g3eXdtclVxcDl4bTcycmVEdElpbUFzNFN4d0MzeU1VSjB5NFdfYUlMUk9PZ1E3UllrbmNUNW5XNU5rNWJUbllpTjlHSVJIM1VXUk1UcFF3NExlbnphcmN5UFFId09sWFo0Nk80UWlHM3NZQWQyUmc5N3M4UnNGQzDSAdcBQVVfeXFMTzdsdTNSd1FvTXA4TUVJT0tEMXdNZWZZUHMwaTFsWjZicmdrelV6N3hFX2EzNnFwS1dzeHhDZFhKTE4zcUMtWTRPSEduMHMtNnFVdm5qdDl0bWktN081Um5COWg4VHptMFNUWEZXQlBTZktQTFoxZW1lRUVnbHVRQXp3T0lta2tONjBzT3lOYVBFdUlLZDljX1E2dk5rS0ZLbHB5MGxHanBTdktneW5jcDFJVHpEVnFiTHQyTUMzci1aMDBqTlFSN3E0OXQyc2FyOHFEQnhWeTA?oc=5",
+          "fecha": "2026-12-09T22:11:25.000Z"
+        },
+        {
+          "titulo": "Dolor en el fútbol argentino: falleció Dante Bochini, hermano del histórico ídolo de Independiente",
+          "medio": "C5N",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSlRfV1JucVNOaVhGZkREQ0dmSGt6am5LQmZtRVFvel9HTmVrZEoxbklicHh1ZWtPN2VLVGFFbWhlMzcxUmhDM2FUXzBWLW0tSGk4MFE2Qi15UGg1ckN2TWZxTFFmVFg3WWZCWkJCV0lYc2NYcTZNUTBCZkpYYUFHYUpSRzk0MURFOG43Qno3aFd6ZlVsTGtrRVRoSGI3TXJnOEZfNnBNTHdGRF9aMzUtTGw0alFzcl9SMTZpdVRRX1JjRGdMQ1HSAcsBQVVfeXFMT21HSlh3cjR0ZnFwQWpmemdrZTVmeFJwX0dUVFdBY2JpdU4wZTQzRUNlUWQyWGd4bjZISzdOS2RzZ1dmVTZ6ZmNmLTNZMXhoLTMxVC1yS2t4M2pCdWtQZkNOcVowX1RNNWJlVV9LMkRtNFY0NmQyLS10eGY3RmgtYnZWNU5uX3FNa2pnbzFGZGMyak1ZNFRubnIySmVNUXVNMW1LVVZxSDhJYzRKZlNxbjRsZ1FqTDd0OWs3d0MycW1obU5pRS1rczZYVkU?oc=5",
+          "fecha": "2026-12-10T02:36:00.000Z"
+        },
+        {
+          "titulo": "Murió el ex delantero Dante Bochini, hermano del histórico ídolo de Independiente",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVExqc1otMDl4VkRURFo2ejc3VnQ4ODM4RnJlUHU0NVB6LTlFcE9VMEo3RDVYd0EwT0RUcUhJN0x6bXEtYVVtdllZRjhRczI0MkNlU3JJYjhqb1dIMUk3MEpRMUJEaURCOWxDRmQtT1BjQjdxZ1cwS25UQ2MwSWZzbWp1bHdiOTkyVVFQZkZMcGJmdGlaZlhlM0U5QlN3ZGpSbDliZ2NkRUVFeURDZnNRdUozUFRtalE2cDFyTDZXQUlkRjjSAd4BQVVfeXFMTi1RdGQ0aGozM1dOZDRITURpOENGSmZPQnd1aW9UdDA1LU9qd1lmMFhJdDI1eHFZd2F4bEhUZmhDUVprbUo0OWoycjEtbjAwYU5fb0Fic1RzbkNVZFpvX3YzcU9YWjFnUndQUXFDQ1Q3eTZMOGE2MTRHaWFLczdVOVZSWUFJUTlJSVdTdWVfNFNVc0xwQlUyQXF6NW1mb3N1Wi1lRE5Td1k0VVZmak9yWEtrSXZXZldGZDNjdFAtRWxzN09vUUEwLWRnTUROTGlONEJHZU1LZ2pZeWM5M2ZR?oc=5",
+          "fecha": "2026-12-09T23:54:00.000Z"
+        },
+        {
+          "titulo": "Murió Dante Bochini, el hermano del máximo ídolo de Independiente que también hizo su camino en el fútbol",
+          "medio": "La Gaceta",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZnBHYXVHOVByb085THZueEhTUExkeVA2b0xrczE1MFNOckh5LTlwemQ5MzJLYmJKUEpfSm50TkFEcXhnWFdMX1J2a1RRcjRtSm9EVTF5TGpwUWZLTkRxNzNFbW9Sb0F4aExKQmtLLWFvbkVUNG4xMHFBQ3F4WnFPc1VKbWJ1azg1YXdsSENYbjhkLWN5R3BVMmQzWGFXVEhMUFdOMWNhczBvck1qZ29pUnI4bU5MblpmVnY4blFuem5kYU5Obk80ZEdJREdNdklRMHfSAdcBQVVfeXFMTmRTZFZYeVdHY3drS0xlRlh1Q0JITTJRWTJPV1hzR1JJMG1GczNUc1U5UGp6WDhTTlpKVFhHVDFGb2k3N0VRaWs1dU5xZ0xISkIwRFpvbDNlUC1LV09nRFZRRXRJYTdTWEdXWkptaFo0RDVlMzZHTWx5X0hDOGl6N2xWR0JOOU9mREFiVkYxeVZvYzFMSVVRN1RFd1lRYld3YmROZ0FHekNHcGJfa3haRTBZTlE0S05KTV9CZGhpVXVlbVBiaFQyLTk5SnJKdVpQVFh1b2l5eVk?oc=5",
+          "fecha": "2026-12-10T00:36:41.000Z"
+        },
+        {
+          "titulo": "Murió Dante Bochini, hermano del histórico ídolo de Independiente",
+          "medio": "Ecos Diarios Necochea",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRG5fMmdNbFpWNFo4aV9FWXVBVklYNUZNdlIzU3FMZXhmVGpfcXNFOE8yU2xwdlZ2c1pQcHVOdkFocjN0dHNJZXVzUVlwdm1TNkdYN0RMUk1acGxyRmJORlQwTXhoYnNRanVVa192cWw5bl92WWt6V2VWa1lySlZycFRadVJVTXZncHBSV2x0bw?oc=5",
+          "fecha": "2026-12-09T21:06:00.000Z"
+        },
+        {
+          "titulo": "Murió Dante Bochini, exfutbolista y hermano del histórico ídolo de Independiente",
+          "medio": "Perfil",
+          "url": "https://www.perfil.com/deportes/murio-dante-bochini-exfutbolista-y-hermano-del-historico-idolo-de-independiente-a50-aVu0R2S72oJe",
+          "fecha": "2026-12-10T10:07:41.000Z"
         }
       ]
     },
