@@ -1,6 +1,48 @@
 {
-  "actualizado": "2026-12-10T22:24:46.724Z",
+  "actualizado": "2026-12-10T22:53:10.391Z",
   "personas": [
+    {
+      "id": "Q57339",
+      "nombre": "Don McLean",
+      "descripcion": "cantautor estadounidense",
+      "descripcionEn": "American singer-songwriter (born 1945)",
+      "nacimiento": "1945-10-02",
+      "argentino": false,
+      "pais": {
+        "nombre": "Estados Unidos",
+        "nombreEn": "United States",
+        "codigo": "us"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/DonMcLeanWestport2009.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:DonMcLeanWestport2009.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Don_McLean",
+      "muerte": "2026-12-10",
+      "edad": 81,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-10T22:53:10.391Z",
+      "fuentes": [
+        {
+          "titulo": "Luto. Murió Don McLean, el cantante y compositor de \"American Pie\", a los 81 años",
+          "medio": "La Voz del Interior",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3h5bzlmQlVfQzRjRDFHd1ZRY3F1d0VpZHg5YUV3WHg4UFRtaDVWbkN2NzFrVFdscFkybnBFQkh3WjVLaGpwZ0U5YWJCa2h4dDNBei1uNFR5NlRWSXdscUVJVXdLTm41amdLQ25oQ3gwMjN6YTM2S2NMSUpBUW1KWmpCc1ltdjdCRVFBLUg4RmFWY3JlOUpVLW01OUZxeFBHUUZUSmFHbFFCb1E5VEoxOXR5WQ?oc=5",
+          "fecha": "2026-12-10T22:24:53.000Z"
+        },
+        {
+          "titulo": "Murió a los 81 años Don McLean, cantautor de la icónica canción 'American Pie'",
+          "medio": "NTN24",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeDh6MXlzSUxhVmpLdnl2b2xJb3l3clpGdlpzeTlpNnpUWVo4TFFRY2p5RFFqamtCNUxULWd2Q0hKOTV0TFZmOWRoc2VoSjc5V3FrY0RidjI4RHU3SEFZYWw4UmFFblY5b0xPMkU5NVBocTIwbUZjYjZzWmFDY0tmQjA1Xy00OG9QeDc4Q0paWGZ5Qkx0WnM2d1BRVVJHbjBlTGk2R3A0SXRxdDYwVmR6Y0ZLTzdSLWlobHZkRDZQWHF6T1pfVUxMc9IByAFBVV95cUxPbXNGd2UyZE9iUDBaMHFpU0o0RDNTckFZWDJBdEVBT2hrNUpIVUhRbGZtc2pjZUJaSzVBa1NZTzVyczlaNXVhdkVKdEU2Zmg1bXl0WjdVLXhmdWtNVGd4U0hWYXZ5emI1dk9YWEt2Zm53RHVaa1FBNTB6RU1pa0V3cGdoVGFxakRHb2lzRmI0a3EtRHRxbjExekNfemNFaExHZXVHSGx5ejRlYWRhT2dpY18xT0dfdnAzYXZaNFp5Smo0RkRzdlBEVQ?oc=5",
+          "fecha": "2026-12-10T22:06:01.000Z"
+        },
+        {
+          "titulo": "Falleció Don McLean, el cantautor que marcó generaciones con American Pie",
+          "medio": "La Jornada",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaDN5NFFSOEYtQ1Iyb3pyTnBzOWMyNEFsX0IzeURORk55ZGdoZVRkbWtVYmw0Tkh0REtKSXZUWndrMzdDRDQxMXMxM1JQZkJVYm1hMW1wWUVqWndqWUFtSlVFTGVoSHhjMGZIeW85OTVMS1RLenp1WFlneE8xb2dvS2E1REp6ZGlkYlctQXBqeUlOMWwzdFBUTUplNmlqUENRZHdHcG1GRmpCaWxMRWwyTmJiVlEwM0hHUTNDUllkWDduTHZZQ2M3Rjl3QQ?oc=5",
+          "fecha": "2026-12-10T22:17:00.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:wenceslao aguero",
       "nombre": "Wenceslao Agüero",
