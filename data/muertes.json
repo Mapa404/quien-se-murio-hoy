@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-09T23:38:34.178Z",
+  "actualizado": "2026-12-10T00:07:06.523Z",
   "personas": [
+    {
+      "id": "Q6301490",
+      "nombre": "Juancho De la Espriella",
+      "descripcion": "músico colombiano",
+      "descripcionEn": "Colombian musician",
+      "nacimiento": "1973-02-26",
+      "argentino": false,
+      "pais": {
+        "nombre": "Colombia",
+        "nombreEn": "Colombia",
+        "codigo": "co"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Juancho_de_la_Espriella",
+      "muerte": "2026-12-09",
+      "edad": 53,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-10T00:07:06.523Z",
+      "fuentes": [
+        {
+          "titulo": "El hermano de la mujer que murió en el atentado en Pasto contra el presidente De la Espriella confirmó que el padre de ambos también resultó herido: “Entre la vida y la muerte”",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/colombia/2026/12/09/el-hermano-de-la-mujer-que-murio-en-el-atentado-en-pasto-contra-el-presidente-de-la-espriella-confirmo-que-el-padre-de-ambos-tambien-resulto-herido-entre-la-vida-y-la-muerte/",
+          "fecha": "2026-12-09T23:59:20.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:fernando jumar",
       "nombre": "Fernando Jumar",
@@ -282,12 +312,8 @@
       "nombre": "Vitico Bereciartúa",
       "descripcion": "bajista que fundó Riff junto a Pappo en 1980",
       "nacimiento": null,
-      "argentino": true,
-      "pais": {
-        "nombre": "Argentina",
-        "nombreEn": "Argentina",
-        "codigo": "ar"
-      },
+      "argentino": false,
+      "pais": null,
       "foto": null,
       "wikipedia": null,
       "muerte": "2026-12-08",
