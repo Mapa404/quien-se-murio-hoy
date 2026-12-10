@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-10T11:58:56.832Z",
+  "actualizado": "2026-12-10T12:27:18.257Z",
   "personas": [
+    {
+      "id": "Q6695883",
+      "nombre": "Luca Cumani",
+      "descripcion": "preparador de caballos de carreras italiano",
+      "descripcionEn": "Italian racehorse trainer",
+      "nacimiento": "1949-04-07",
+      "argentino": false,
+      "pais": {
+        "nombre": "Italia",
+        "nombreEn": "Italy",
+        "codigo": "it"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Luca_Cumani",
+      "muerte": "2026-12-10",
+      "edad": 77,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-10T12:27:18.257Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Luca Cumani, un maestro del entrenamiento en el turf mundial",
+          "medio": "Turf Diario",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTkhqdVk0eV9HeDd6UW1lbVNLUVZ6V3hZNGF4MFJabG9uMGJVaGFhQ1VKOHFxb3VSRmJ4VnkxTzFsRmhzbkdoVWppRlJCWXR0YnNST3hrWUpXUzg4YXRyMFVtbkgzZmMzTXc2OWFxUHNtSDJ2TEVTY2prbWVGcFR6QlpROHFIekw1ZklXd0l6RUh3T2NSMG44MHlFeG5KQ3ZjbHVEVw?oc=5",
+          "fecha": "2026-12-10T12:23:55.000Z"
+        }
+      ]
+    },
     {
       "id": "Q6301490",
       "nombre": "Juancho De la Espriella",
