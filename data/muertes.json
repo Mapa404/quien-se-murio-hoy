@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-10T19:34:04.344Z",
+  "actualizado": "2026-12-10T20:02:35.682Z",
   "personas": [
     {
       "id": "prensa:wenceslao aguero",
       "nombre": "Wenceslao Agüero",
-      "descripcion": "querido sacerdote salesiano que dedicó su vida a la educación y a los más necesitados",
+      "descripcion": "querido sacerdote y educador salesiano",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
@@ -14,7 +14,7 @@
       "edad": null,
       "confirmado": false,
       "fuenteDatos": "prensa",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-10T13:52:32.265Z",
       "fuentes": [
         {
@@ -22,6 +22,12 @@
           "medio": "Tendencia de Noticias",
           "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNajR0Vi00Sklwc25MLVNPZmtEMHoyWEFUdkVSV05ZQlZzUTFwVHRMU0hibUx4bFd1STR6XzNLcHI2Tkc1OVFqQ2ZjTGZnNHlZeW1QZlBKbmpMcVNsSWwtMmZKRlQzNG1ZM0pldDczWjJGU0c0UXNMdlVjYnhOLUt4MlFpcldRekc3TGZlVzIxVzg1dWhKSlVab3lhQ0EyemlTWmdoNDdpZ0tnOG9CMHdpcHV5ODY4T3VTdmExVHZzaHhFekVLU2ZWS0lkREdUODN4QV9RdVp5bEpZbUwxSXFaLUZvSzhSaWU4XzVXclRUdlp2NE0xcEVyaGJ3?oc=5",
           "fecha": "2026-12-10T13:27:00.000Z"
+        },
+        {
+          "titulo": "Falleció el padre Wenceslao Agüero, querido sacerdote y educador salesiano",
+          "medio": "Contexto Tucumán",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVjhoLS00RkJzaGp5MEt2Z0dKNjJXUXg0eVB6Y0s4LVJ4ckNDVl9qMU1GV2g5SG1FYjVYUnpoWmZIeVlIWk4xajNjZW1waWtpeVpQSGxnUVFXS2tUdDdqS3RYRGhnMVQ3bFM0NldFd2NLQnlkeW9LbXFyMVNZM1pBeFZGVVpyRDNGX2lVb3lGcVJURGxRODJPcWI0dnIxTThHQ2duYW1OZ2l5WGl3cjhZTVZVUHh6TEJ6akFSalJsRQ?oc=5",
+          "fecha": "2026-12-10T19:19:00.000Z"
         }
       ]
     },
@@ -363,7 +369,7 @@
       "fotoCredito": null,
       "wikipedia": "https://es.wikipedia.org/wiki/Jim_Maelo",
       "muerte": "2026-12-08",
-      "edad": null,
+      "edad": 54,
       "confirmado": true,
       "fuenteDatos": "wikipedia",
       "publicable": true,
