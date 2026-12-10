@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T16:15:03.208Z",
+  "actualizado": "2026-12-10T16:43:24.338Z",
   "personas": [
     {
       "id": "prensa:wenceslao aguero",
@@ -363,7 +363,7 @@
       "fotoCredito": null,
       "wikipedia": "https://es.wikipedia.org/wiki/Jim_Maelo",
       "muerte": "2026-12-08",
-      "edad": 54,
+      "edad": null,
       "confirmado": true,
       "fuenteDatos": "wikipedia",
       "publicable": true,
