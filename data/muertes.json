@@ -1,10 +1,38 @@
 {
-  "actualizado": "2026-12-11T20:12:48.810Z",
+  "actualizado": "2026-12-11T20:41:10.200Z",
   "personas": [
+    {
+      "id": "prensa:pantera rodriguez",
+      "nombre": "Pantera Rodríguez",
+      "descripcion": "arquero que reemplazó a Gatti en el Boca del 81",
+      "nacimiento": null,
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-11",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-11T20:41:10.200Z",
+      "fuentes": [
+        {
+          "titulo": "Murió la Pantera Rodríguez, el arquero que reemplazó a Gatti en el Boca del 81",
+          "medio": "Olé",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSmZ0NWJQSXVKNmFuYmJ1enlJVFNPdFZBcm00R2NsM09tcUJfQlo0Uktzd3gyOFcxSWhOb3h6MGlGTkV6Qk5LYlhFTjBMclJqSzF5S2pUTHBkUXl1cG1za2MzU0pSYzJmQXBydTVQTzFIWVhrQ1FNVmFHRlcxUktZcW9CQ2t4U2Z5ZVlEUk9OQjZpUWtFQU5FZXh3LUJOcUp4U2xuaFVaWERoZFlaZjAzc1p6SDRlUE96Q284ZVUxVGxXdTNyWTdwcnBEbWdMQkloS21KbzFkTE1ZeldsbEZYTUN1ZXBTTk5V0gHuAUFVX3lxTE04WmdhZ1VzbkY0ZzRJUmo5dHpkZ2FQMmo4dldSMjFKSjhnbEFveldvcE5LYjYtLVNRekJKN24zQUJCaWE2MUFmN21IRlliQ3UzcFpseHRuZGdIQi1IcEtFS0NieEpfQ2pONUJmVXN0VEFoYkRZNW5SYTBzMk1Ud0p4OWUzanI0d1BYWWJCSFBRMXNfUEhoY3RiMzkxQjVmN2ZndlFDVkZLQTFpWHpoUk9leUFuT2RSZjdYZnhYMnZJYUhDdjAwaVdzS3RnU3djQzhlbEx3ZDBvd3BUT1NKdnZjdjFNVU4wM2N6SXBDRkE?oc=5",
+          "fecha": "2026-12-11T20:12:09.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:victor hugo cabello",
       "nombre": "Víctor Hugo Cabello",
-      "descripcion": "entrenador que dejó su huella en muchos clubes de la provincia",
+      "descripcion": "histórico entrenador del fútbol sanjuanino",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
@@ -190,6 +218,18 @@
           "medio": "Infobae",
           "url": "https://www.infobae.com/tendencias/2026/12/11/murio-ethel-caterham-la-mujer-mas-longeva-del-mundo-sus-consejos-para-llegar-a-los-117-anos/",
           "fecha": "2026-12-11T20:08:01.000Z"
+        },
+        {
+          "titulo": "Murió Ethel Caterham, la mujer más longeva del mundo: sus consejos para llegar a los 117 años",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbkFTbFNRU1RqSEdBdWUtSDVEeDFJeFZJX2xIcGdWNVdiUUlydE1MUW9FX1JqdFZLaEFKUDZuSl90UGFRNTNwa2ZJcHJ1ZkIwUk9YV1VveWt0XzVfSkViNXp6U1hIcjc1X2lXdjhnTzBrSnZHNXlfdTRvYWVrM3c0RUUwTUZjX1JwdUVBbnMzN001VFlxUzZkRjRURFpjaHdXTzBNMlJWejFob1hyOTF6UUFVUDFTcWVSSTBZWGdyckhucEd0Q3pNTzVfMWNfZTZTR21HadIB7wFBVV95cUxQRVMxbThiem96Ni1VdHF4MWtITURKQTR1UG05Nm5tLUt1LWU0dVZxMW1vNnBnemthQVhFZ0tMZVVqWU9Qa3JBNHpBQXp2Sll5UXFTR09paGd4bGtwWko3aTdWWG1vMVBEbWx2NjFESWpudmNiZVR4X1AtaE5ZXzVNeHJMQ0sySnlFUzM4UUJ3bkdyRDVpYXRXeDlQVGpFdkt1Y0ljZXVSS3ZzTzBMOHR6Ujl1TlZpb2N5T0toSTl3dWltdm5IU0c3WE1QQWtoUGVBYUd1UGpFNTUtQXZ1eDNNVlJ4d3VBQ0JFS3d4cklGRQ?oc=5",
+          "fecha": "2026-12-11T20:02:00.000Z"
+        },
+        {
+          "titulo": "Murió Ethel Caterham, la británica que llegó a los 117 años",
+          "medio": "Del Sur Diario",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcDMzbEwtMHU3eTdMaF9IanFkNF81VkFPLU5rcUk0anNLS01LeVh0VWw2blBPYThETHhDZDFUdk85dVdNUHpYS1hkaG1UOVZJWldQVUl6LVlWbXNpVllYNG8wX0NzUVdXcFJJY3RQc3dRQlhSa3EzY0RkMGtnbTZYcjhyQ044dHBUNjg4UmcxQlBwZi1OTW1xc25rSVNvdw?oc=5",
+          "fecha": "2026-12-11T20:29:46.000Z"
         }
       ]
     },
