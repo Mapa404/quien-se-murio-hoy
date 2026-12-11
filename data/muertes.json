@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-11T11:40:52.068Z",
+  "actualizado": "2026-12-11T12:09:13.832Z",
   "personas": [
+    {
+      "id": "prensa:mario de lucia",
+      "nombre": "Mario De Lucia",
+      "descripcion": "guitarrista referente del rock local",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-11",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-11T12:09:13.832Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Mario De Lucia, un guitarrista referente del rock local",
+          "medio": "El Civismo",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rZWFvREpzUHRGdFY4enNpa202SWxaUC1jQjZUcGpXbF9kSEppZ3F5Ym92TmVsUE9SdWYxdGRPWlhhalJob0dINUQwelc3aW50eHc?oc=5",
+          "fecha": "2026-12-11T11:56:40.000Z"
+        }
+      ]
+    },
     {
       "id": "Q111737628",
       "nombre": "Miguel Ángel de Amor Saavedra",
