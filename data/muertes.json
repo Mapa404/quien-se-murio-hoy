@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-11T15:56:22.057Z",
+  "actualizado": "2026-12-11T16:24:44.722Z",
   "personas": [
     {
       "id": "prensa:victor hugo cabello",
       "nombre": "Víctor Hugo Cabello",
-      "descripcion": "entrenador que dejó su huella en muchos clubes de la provincia",
+      "descripcion": "entrenador con paso por varios clubes de San Juan",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
@@ -98,7 +98,7 @@
       "edad": null,
       "confirmado": false,
       "fuenteDatos": "wikipedia",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-11T11:12:26.240Z",
       "fuentes": [
         {
@@ -112,6 +112,12 @@
           "medio": "Elonce.com",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeUxsemFUb09wMEVPMFdlTUp6NzFfQmtBTF9NSnlHUDZPTFdPOEFJQkVnaEViYjByclY1Ni1ScWRCRFJpVmhhc1pCUDlZcy1vZ0M0dHh4ZFU3VVdwTUJsOWlZRFlnclpZTEVaWnJYSnU3WnRoa1NXcHlCRWd5NEt1em5DVERGSGczRXZST0FaN0FHalJuZDViREUtRXhyODlKcFpuekFGc2xHMVVvRHfSAZoBQVVfeXFMUHVCRDdwTzVpVFBjV1Q4TTNmeUtlUW9GM3pvRmljcmxKVEtVVXhCenBmVTVmbU1XZGV2UF90SjkyUFFwVTU4R05CMHVhSktOSF9zOVZkdzRvWTNGNHU3UDJ3VmJrUlIyZ3hLdXFNTi1acGlGeS02Vi1XV21HZ2ZNbHI5SGJFTEthd2ZZSlpiTVJ6VXpTOENFM3YwUQ?oc=5",
           "fecha": "2026-12-11T10:36:12.000Z"
+        },
+        {
+          "titulo": "Falleció Miguel Ángel Saavedra, primer graduado UTN",
+          "medio": "Cuestión Entrerriana",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdnloTEJLRHpiaXl1UHM5YnMyelJFSlRublhZS01TVzh6M0VvMG0yTTJfUUJDczlRcURoT1dZdnMyUmxhb3Jud2h0d2J0VWhnTUo5NXJyWWFBQnZmNXVBZ2JmamhndVlRRlNONzJsOWR4NjJ3MWdBcVhTX2ZtNFM0dW8zYWlMZ1BmYld4NC12aDYwaXdXWlFlbEtucE1TNmdZZlJ0RmV4NXQxc2Uxa1FQc1l1RERPNEc1bDVhbTB1ZjQyNUVuWEZoN3MxNW92ZU1EQndXZXVGS19pbThqVEdmRC10RjZyR0dtT2tYUlNaZ1E?oc=5",
+          "fecha": "2026-12-11T15:57:11.000Z"
         }
       ]
     },
