@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-11T00:46:41.721Z",
+  "actualizado": "2026-12-11T01:15:05.633Z",
   "personas": [
+    {
+      "id": "prensa:juan rossi",
+      "nombre": "Juan Rossi",
+      "descripcion": "diseñador",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-10",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-11T01:15:05.633Z",
+      "fuentes": [
+        {
+          "titulo": "Falleció Juan Rossi, diseñador, constructor y formador de mecánicos e ingenieros",
+          "medio": "Campeones",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbkhySVNNaEh4cjdNUHJmcW9zTmgxREdiVklJM09rRXNfXzVrX3QySEtHMWFBWGxYb01SUWZpMzFscldUNzgzUXh6aW1YVDNSNGRLUVA3Q1VvZnVuZ3JPaWlLazVBTk5xeWVxS3ozQVBILXBwYkVNNzc1UUFTNFI3ejVRbkh3TDBfekFHYUlrdGFRMjJtNFN4YWtfbDBNVkhHdTdpUjJpVQ?oc=5",
+          "fecha": "2026-12-11T00:58:03.000Z"
+        }
+      ]
+    },
     {
       "id": "Q57339",
       "nombre": "Don McLean",
