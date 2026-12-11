@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-11T18:47:19.720Z",
+  "actualizado": "2026-12-11T19:15:52.102Z",
   "personas": [
     {
       "id": "prensa:victor hugo cabello",
       "nombre": "Víctor Hugo Cabello",
-      "descripcion": "entrenador con paso por varios clubes de San Juan",
+      "descripcion": "entrenador que dejó su huella en muchos clubes de la provincia",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
@@ -58,6 +58,12 @@
           "medio": "TeleSol Diario",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR2trOEVzS0h2eE5mc0plVFI3UlFKdUIwazlfektuUTVTUVhMQ3kzd3lpbmFhYnRFdEZJQlFMbDZMbWFIMHdWTjBmSU1FMUxSYzJxMVVZNUZSaTVFbG5GcU5rSW55M3JQaklBQmhNTk9CMnRNLTFqeEExaktFQy1laFVPS1pZbFZ4WV9WNVNFTDdHNk1Iczd2V0dUZzNjS3JhM2duQ1RoSkN0Vk1GRVRkMXh2SnliUQ?oc=5",
           "fecha": "2026-12-11T14:47:27.000Z"
+        },
+        {
+          "titulo": "Dolor en el fútbol local: murió Víctor Hugo Cabello",
+          "medio": "San Juan 8",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSGNlQ1NVN3NjNEZhXzkzbF92QjItZlI1eUpqNTFLOGVIT0tUcjRhTnBFLWRoR05PSEc2dnJBcm1QSkU0UlVQTVVWdFpEZU5QVGFuZVhjZmx6WU82TldqRnZldGJ0WHdTTFRWYjFGdGs2TnNfRDVaUXl4dXMtdnhxVHE2YktzVXM3N09RYjl0MDRtUWs?oc=5",
+          "fecha": "2026-12-11T16:44:21.000Z"
         }
       ]
     },
@@ -124,6 +130,42 @@
           "medio": "Cuestión Entrerriana",
           "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdnloTEJLRHpiaXl1UHM5YnMyelJFSlRublhZS01TVzh6M0VvMG0yTTJfUUJDczlRcURoT1dZdnMyUmxhb3Jud2h0d2J0VWhnTUo5NXJyWWFBQnZmNXVBZ2JmamhndVlRRlNONzJsOWR4NjJ3MWdBcVhTX2ZtNFM0dW8zYWlMZ1BmYld4NC12aDYwaXdXWlFlbEtucE1TNmdZZlJ0RmV4NXQxc2Uxa1FQc1l1RERPNEc1bDVhbTB1ZjQyNUVuWEZoN3MxNW92ZU1EQndXZXVGS19pbThqVEdmRC10RjZyR0dtT2tYUlNaZ1E?oc=5",
           "fecha": "2026-12-11T15:57:11.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Q124608566",
+      "nombre": "Ethel Caterham",
+      "descripcion": "supercentenaria británica",
+      "descripcionEn": "English supercentenarian (born 1909)",
+      "nacimiento": "1909-08-21",
+      "argentino": false,
+      "pais": {
+        "nombre": "Reino Unido",
+        "nombreEn": "United Kingdom",
+        "codigo": "gb"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Ethel_Caterham",
+      "muerte": "2026-12-10",
+      "edad": 117,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-11T19:15:52.102Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Ethel Caterham, la persona más longeva del mundo, a los 117 años",
+          "medio": "Clarin.com",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbThpTVNzOUxCTDNjX2UxeGY2Nl9XX1o5dThVR2QwMmFKOG1DRWZleGpRR2cxRkthVG9qUDFtQ1V5SF9tYklkZC1WQWpwRTdUZWlOYXBHUXdISjZvRzM0RE1maktCZUhpQVZDOGwtWEwyRzFjblI3R3otUEthdVhIZmZabk4zYzFHeE5OV0JVN21zeFlUdnJFcU5TSkRFWWl6LUFXRmEySG1qZw?oc=5",
+          "fecha": "2026-12-11T19:00:26.000Z"
+        },
+        {
+          "titulo": "Murió a los 117 años Ethel Caterham, la última persona viva nacida antes de 1910",
+          "medio": "QZ | Noticias",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYnprTGlMbFQwQmJFbG5lU2dSMW5ldW5XZWwyX19HV09UR2dQdERKNUdhbkFmYlR2TXV2OXhSZloycE4ybnl3endmNDhiWHVidy1oR0tJdjR5aXMwNWh5R3UxUE1JSVFQVWp3MDB2dnptNGphUDFzZDFNVWk1dFJPRzA4OElnaUtOWkFGdElRb3puRkQ0RlJsdWJhSXd3djZ5bTh3dXp3V0VLbjJuSXhVT3pRTmcwOXczajlMalBONA?oc=5",
+          "fecha": "2026-12-11T19:09:14.000Z"
         }
       ]
     },
