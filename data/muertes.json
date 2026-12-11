@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-11T15:27:59.258Z",
+  "actualizado": "2026-12-11T15:56:22.057Z",
   "personas": [
     {
       "id": "prensa:victor hugo cabello",
       "nombre": "Víctor Hugo Cabello",
-      "descripcion": "entrenador con paso por varios clubes de San Juan",
+      "descripcion": "entrenador que dejó su huella en muchos clubes de la provincia",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
@@ -40,6 +40,18 @@
           "medio": "DameNoticias",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaFdFdVczWlBrLWxMd0x0ZFBZRTA3NUtsbHlibGdsa3c3SUdfTENRY2d3cTdSSTNTOWRKVEVmOVNITWZsNVU3ZnpTUjdEUTVfby1nRGxkRjduRzhYNFJyYVZ1ZjYtOHNvODVSWWlzbGh0MGdxakwwbERwbzFDckpnMHp5WldMQmhNMG4ydzE4NC1YU3pFSFlWdHFyZVpmR01KLWxzcXJBWV9ma1BOQTJXMUFrVzhzVHRYZ2ZhMHpYd0RRQQ?oc=5",
           "fecha": "2026-12-11T15:16:53.000Z"
+        },
+        {
+          "titulo": "Murió Víctor Hugo Cabello, un histórico DT del fútbol sanjuanino",
+          "medio": "Diario 13 San Juan",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObzJlQ21YSVdJZEN3NEFCM3VXODFFUEVuT1MwRllSdnBLYkMza0laUHBpTnVLNDJtYnlFZTdaM3kxcWJzQlZiZ1dlZzhaMXVtWDRmWVNYa1FzbE9QczRmUi1NWjVTVFU4MVNqOFJLZHA0c2NvcWw4VlRxNVdiRXd1djlXZVRRWGdXcHp2bGNEYU5pOGRqNzhLbk9GWTBCRVU4RGx5bDc0cXBDNEZoakFFWTYwNm1FOVU0Y0UtMmVNa3VJWHZUd244azRB0gHYAUFVX3lxTE1faXpuengybk9vX0c1dkdqOTZnUnQ5eEFEZTVsMXAyVWNRVlZKY3N6eHFXbTNtdk1pYjFDcVJsdGphMWpfdktnZDQwY0VJRVAyUTNqLUwzSkpmNjlQMGZ6d3hubnFEeUlqMV81TWRueEZicEZhbkpnMHdWa1JscW5BQ29KR3BZcGpIdmtfUEhUczg4aGVOSGJfYUV2dTdMTzNTaTNoZHJJMno1WHJrZmIzWU5FZExXZ1VMdGVFaGVRdVVuc0xHcGY1UUdGbTduNlVmcEFsNnN2cw?oc=5",
+          "fecha": "2026-12-11T15:28:03.000Z"
+        },
+        {
+          "titulo": "Murió Víctor Hugo Cabello, una figura histórica del fútbol sanjuanino",
+          "medio": "Diario Huarpe",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQY0JkclJ5MDJldmNIdkhyMUZ6UXREd0dsZU5OSEV1bzdZTzRjYmFIQkxzVlNfSnA2czV0ZVp5blZGYS1neE9lYzZMeWNwbkRXMG5rNk80bFVDYWZHQ24yb3hoTjFWbWg3MWJReDBvYnl6Xy1OeEl4S2g0dFNjbWlTVXpKYVRaNXZmWUJUcDNieXRQeGlteG9qaXc0cGxDcDZQMlFRUUpsYTNqaFB2dHc?oc=5",
+          "fecha": "2026-12-11T14:59:02.000Z"
         }
       ]
     },
