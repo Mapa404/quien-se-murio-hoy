@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-11T23:03:20.553Z",
+  "actualizado": "2026-12-11T23:31:41.899Z",
   "personas": [
     {
       "id": "prensa:pantera rodriguez",
       "nombre": "Pantera Rodríguez",
-      "descripcion": "arquero que reemplazó a Gatti en el Boca del 81",
+      "descripcion": "histórico arquero que fue campeón con Maradona",
       "nacimiento": null,
       "argentino": true,
       "pais": {
@@ -18,7 +18,7 @@
       "edad": null,
       "confirmado": false,
       "fuenteDatos": "prensa",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-11T20:41:10.200Z",
       "fuentes": [
         {
@@ -26,6 +26,12 @@
           "medio": "Olé",
           "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSmZ0NWJQSXVKNmFuYmJ1enlJVFNPdFZBcm00R2NsM09tcUJfQlo0Uktzd3gyOFcxSWhOb3h6MGlGTkV6Qk5LYlhFTjBMclJqSzF5S2pUTHBkUXl1cG1za2MzU0pSYzJmQXBydTVQTzFIWVhrQ1FNVmFHRlcxUktZcW9CQ2t4U2Z5ZVlEUk9OQjZpUWtFQU5FZXh3LUJOcUp4U2xuaFVaWERoZFlaZjAzc1p6SDRlUE96Q284ZVUxVGxXdTNyWTdwcnBEbWdMQkloS21KbzFkTE1ZeldsbEZYTUN1ZXBTTk5V0gHuAUFVX3lxTE04WmdhZ1VzbkY0ZzRJUmo5dHpkZ2FQMmo4dldSMjFKSjhnbEFveldvcE5LYjYtLVNRekJKN24zQUJCaWE2MUFmN21IRlliQ3UzcFpseHRuZGdIQi1IcEtFS0NieEpfQ2pONUJmVXN0VEFoYkRZNW5SYTBzMk1Ud0p4OWUzanI0d1BYWWJCSFBRMXNfUEhoY3RiMzkxQjVmN2ZndlFDVkZLQTFpWHpoUk9leUFuT2RSZjdYZnhYMnZJYUhDdjAwaVdzS3RnU3djQzhlbEx3ZDBvd3BUT1NKdnZjdjFNVU4wM2N6SXBDRkE?oc=5",
           "fecha": "2026-12-11T20:12:09.000Z"
+        },
+        {
+          "titulo": "Luto en Boca: murió Pantera Rodríguez, histórico arquero que fue campeón con Maradona",
+          "medio": "Corrientes Hoy",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdF9xSjhEVkFyN1BadU5JM0lzbWV2NlBuWkRKZS1mU192SHRXVElWWmRnRktPQ1ZVbl8xVVRkQ3hKMzNINU9mdWFabGRKQUpRVVNGYXowNl9YTDBBWUxodERhS1cwMFZxZFppUlR5WE1MOVo3eFl4SjRoaEdrODdIUlRWUncydFJ4UW90NkNrSnZ6WVdRRzN0anhoS1hHR3J2QnlFSFNLTG53cUVoSlpDaDFqUGRSRGJkOVNXX2tQYml6RkR6c0gw?oc=5",
+          "fecha": "2026-12-11T23:02:20.000Z"
         }
       ]
     },
