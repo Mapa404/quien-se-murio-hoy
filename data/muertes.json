@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T03:09:00.413Z",
+  "actualizado": "2026-12-11T03:37:28.709Z",
   "personas": [
     {
       "id": "Q79880395",
@@ -58,8 +58,8 @@
     {
       "id": "Q57339",
       "nombre": "Don McLean",
-      "descripcion": "cantautor estadounidense",
-      "descripcionEn": "American singer-songwriter (1945–2026)",
+      "descripcion": "músico estadounidense",
+      "descripcionEn": "American musician (1945–2026)",
       "nacimiento": "1945-10-02",
       "argentino": false,
       "pais": {
