@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-11T14:31:16.952Z",
+  "actualizado": "2026-12-11T14:59:41.466Z",
   "personas": [
+    {
+      "id": "prensa:victor hugo cabello",
+      "nombre": "Víctor Hugo Cabello",
+      "descripcion": "entrenador con paso por varios clubes de San Juan",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-11",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2026-12-11T14:59:41.466Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Víctor Hugo Cabello, un histórico del banco en el fútbol de San Juan",
+          "medio": "Del Sur Diario",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ3RPX0ROdGtQdUVRNDE0aGt5RkpsUEt0ZGp6N1pMeE9FSEdXT3NaSDd5cHRaSU9Oc2NhMnhvNk93TXBLbmEwVlhXVGdMNjdBQTVPMmcyV1YweWxIY3EtbmlyTUxlQWVOVXJZY3plRG5PLThNdmYxUmhJR0h6Ry1sZjhocmxGakRiTW5lMlNkN2F4TDR5elpzRUd1UVNtYnp6emNBUEVoUnNaQjA?oc=5",
+          "fecha": "2026-12-11T14:47:28.000Z"
+        },
+        {
+          "titulo": "Dolor en el fútbol sanjuanino: murió Víctor Hugo Cabello, un entrenador que dejó su huella en muchos clubes de la provincia",
+          "medio": "Tiempo de San Juan",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPT2VrU2Rsd0J6anF3bjE2cEdiRzU0dURWUFNnUzJ2dG5heXRTM19hbHM1WXFTNlVmN2Nfa0MwM3hEMERqREtQVnhnVTJEZm40UmQtc2RNdXhWbmNUOXB3VS14WVd0S2hudGk4NkZBM1RmRVVUR1ZSdlRBYlRkTV8zQ3V5S1RZZTN4RFFTNzMtSmtEajBIWWJ5bV9rSXJkWVhhNmJickU5TXZNSWMzRk1kNXNEcWt1U3VVeUZGZzAtZExzakZCZ0YyQWRsNC1ORFhwaWVhRDBwOU9hMW9sUVFkUTFoRnA0Y3lxM2VsT1hRNFYwYVNyOFBtOU15VGkxcnhpemhr?oc=5",
+          "fecha": "2026-12-11T14:42:00.000Z"
+        },
+        {
+          "titulo": "Murió Víctor Hugo Cabello, entrenador con paso por varios clubes de San Juan",
+          "medio": "El Zonda",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNjFpSl9oc1YzME83dy1zd0ItVkFxODZ6a1RDSWY3bHE1dGNXc2twUzRvUWZxUlJRZ3lKay1KcXRaT05hcGpmSktxMUR5Y3FHT1oxeDZRWmU5WURJZEwySUNBeTMzd05RZHdvQ0ktUlM4RW5sMkZ1RTMwNjhrdE9sdEZBTDlhS2xPUTNhRUpCRUlRNFpodm9HU0ZGa1p4UE9zaEZyWTdDTkV2SnlFSXU5NHJBZll4MWFZWTQw?oc=5",
+          "fecha": "2026-12-11T14:47:27.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:mario de lucia",
       "nombre": "Mario De Lucia",
