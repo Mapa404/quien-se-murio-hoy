@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-11T01:43:38.444Z",
+  "actualizado": "2026-12-11T02:12:00.314Z",
   "personas": [
+    {
+      "id": "Q79880395",
+      "nombre": "Willer Ditta",
+      "descripcion": "futbolista colombiano",
+      "descripcionEn": "Colombian association football player",
+      "nacimiento": "1997-01-23",
+      "argentino": false,
+      "pais": {
+        "nombre": "Colombia",
+        "nombreEn": "Colombia",
+        "codigo": "co"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Willer%20Ditta%20en%20Newell's%20Old%20Boys.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Willer_Ditta_en_Newell's_Old_Boys.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Willer_Ditta",
+      "muerte": "2026-12-10",
+      "edad": 29,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-11T02:12:00.314Z",
+      "fuentes": [
+        {
+          "titulo": "Murió su padre y Willer Ditta fue ovacionado en el Estadio Azteca al jugar la final Cruz Azul vs Chivas",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/mexico/deportes/2026/12/11/murio-su-padre-y-willer-ditta-fue-ovacionado-en-el-estadio-azteca-al-jugar-la-final-cruz-azul-vs-chivas/",
+          "fecha": "2026-12-11T02:04:34.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:juan rossi",
       "nombre": "Juan Rossi",
