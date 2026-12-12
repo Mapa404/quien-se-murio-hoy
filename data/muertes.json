@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T11:50:59.119Z",
+  "actualizado": "2026-12-12T12:19:30.159Z",
   "personas": [
     {
       "id": "prensa:ernestina pais",
@@ -160,7 +160,7 @@
     {
       "id": "prensa:victor hugo cabello",
       "nombre": "Víctor Hugo Cabello",
-      "descripcion": "histórico entrenador del fútbol sanjuanino",
+      "descripcion": "entrenador que dejó su huella en muchos clubes de la provincia",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
