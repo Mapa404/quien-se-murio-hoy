@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-11T23:31:41.899Z",
+  "actualizado": "2026-12-12T00:00:06.805Z",
   "personas": [
     {
       "id": "prensa:pantera rodriguez",
       "nombre": "Pantera Rodríguez",
-      "descripcion": "histórico arquero que fue campeón con Maradona",
+      "descripcion": "arquero que reemplazó a Gatti en el Boca del 81",
       "nacimiento": null,
       "argentino": true,
       "pais": {
@@ -31,6 +31,12 @@
           "titulo": "Luto en Boca: murió Pantera Rodríguez, histórico arquero que fue campeón con Maradona",
           "medio": "Corrientes Hoy",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdF9xSjhEVkFyN1BadU5JM0lzbWV2NlBuWkRKZS1mU192SHRXVElWWmRnRktPQ1ZVbl8xVVRkQ3hKMzNINU9mdWFabGRKQUpRVVNGYXowNl9YTDBBWUxodERhS1cwMFZxZFppUlR5WE1MOVo3eFl4SjRoaEdrODdIUlRWUncydFJ4UW90NkNrSnZ6WVdRRzN0anhoS1hHR3J2QnlFSFNLTG53cUVoSlpDaDFqUGRSRGJkOVNXX2tQYml6RkR6c0gw?oc=5",
+          "fecha": "2026-12-11T23:02:20.000Z"
+        },
+        {
+          "titulo": "Luto en Boca: murió Carlos ‘Pantera' Rodríguez, histórico arquero que fue campeón con Maradona",
+          "medio": "Corrientes Hoy",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOFZzLVpkWGs1bXZJMG1GblhiZmo2T3NTTndhR3VaSDBsVWdkZXAtd0VqUWI3NjlRbHMyVV9jV2k5WlhrWjJNQk9nbGNmVUdyOGE4c2RZemlYNU5YRlA0cFprSnljSVRBS3U4aElzSlg5MGRfTzRKMnpfekpVcThKSV8tLXYwUU9fdV80RHN1U1RDQ01pTldtMVNja2phRlZwMDYwSS1GU2doQWRLVUtQdmhSeDNYSE5zTXg3Zm85SGd4d2hRc28wS0pGcER4Zw?oc=5",
           "fecha": "2026-12-11T23:02:20.000Z"
         }
       ]
