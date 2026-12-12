@@ -1,13 +1,17 @@
 {
-  "actualizado": "2026-12-12T20:51:15.274Z",
+  "actualizado": "2026-12-12T21:19:33.095Z",
   "personas": [
     {
       "id": "prensa:miguel fontes",
       "nombre": "Miguel Fontes",
       "descripcion": "actor",
       "nacimiento": null,
-      "argentino": false,
-      "pais": null,
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
       "foto": null,
       "wikipedia": null,
       "muerte": "2026-12-12",
