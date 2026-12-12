@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T02:22:20.736Z",
+  "actualizado": "2026-12-12T02:50:50.257Z",
   "personas": [
     {
       "id": "prensa:carlos pantera rodriguez",
@@ -60,7 +60,7 @@
     {
       "id": "prensa:pantera rodriguez",
       "nombre": "Pantera Rodríguez",
-      "descripcion": "histórico arquero que fue campeón con Maradona",
+      "descripcion": "arquero que reemplazó a Gatti en el Boca del 81",
       "nacimiento": null,
       "argentino": true,
       "pais": {
