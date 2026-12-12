@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-12T09:28:45.068Z",
+  "actualizado": "2026-12-12T09:57:06.535Z",
   "personas": [
+    {
+      "id": "prensa:ernestina pais",
+      "nombre": "Ernestina Pais",
+      "descripcion": "periodista",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-12",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-12T09:57:06.535Z",
+      "fuentes": [
+        {
+          "titulo": "Murió la periodista Ernestina Pais: su auto fue arrollado por un tren",
+          "medio": "Perspectiva Sur",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZUpuNlY1QnRNMXRrMUxrdXlrVzN3VUFBdzhuREdXMl9oWkZ3aUdyR0QyWURyRUxPT2FZc1dIcHMxSkw2QXNya2NTNlMwMmF6ejl3TXRhV3JvWW1QOHlMbmM1cDRVSjVhbFRvZk1FOUFwYmhyMW1vMUFlSThOUXd0bi12aEtPS24zS3BMWlYyLW4wYUFXV2xIbVRtQ2ZBNk1pMmRsZEpmVDVQVF94X1hz?oc=5",
+          "fecha": "2026-12-12T03:54:45.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:carlos pantera rodriguez",
       "nombre": "Carlos Pantera Rodríguez",
