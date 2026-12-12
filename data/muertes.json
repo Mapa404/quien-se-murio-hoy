@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T20:22:58.016Z",
+  "actualizado": "2026-12-12T20:51:15.274Z",
   "personas": [
     {
       "id": "prensa:miguel fontes",
@@ -46,6 +46,24 @@
           "medio": "Clarín",
           "url": "https://www.clarin.com/espectaculos/murio-miguel-fontes-rey-enanos-actor-cine-television-junto-grandes-comicos-icono-nave-jungla_0_xZDSHCVNzM.html",
           "fecha": "2026-12-12T19:02:49.000Z"
+        },
+        {
+          "titulo": "Murió Miguel Fontes: trabajó en cine, teatro y televisión, y fue una figura clave en un icónico local nocturno de los 90",
+          "medio": "La Nación",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQTzZ1bFdqQTljY21KZTVyV3ZTcHAtV0lBVlh6cVU5S0xVaGVlWHRRWU9UTHZnQTc4aVFGMzlPMG1IRmd6T0x6anFNMWdGdTFxV0ZrYi14c3lickVpN2F4b3VEM2l4UjQ5SFMzRFhZTzFudzJIeXBYNkZPMHpnaWhUejhxT19DU2VDVnZrRUJuWnRhaXBiNU9TT1BZVkV4cW1rRnhXby1vNmE0Z0dGbVpWZHhYSlludm5qZWhTaEtzaF9fZFFHYkp2UV9HZUJSRm5BMWsxOTJIS2hYUlhiUlNieXhBVWJxOHI5THpmOWpPalVhVlFlQUE?oc=5",
+          "fecha": "2026-12-12T20:39:00.000Z"
+        },
+        {
+          "titulo": "Murió a los 88 años Miguel Fontes, el “Rey de los Enanos” que marcó a la noche porteña",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcTdneXBtdHlRR2x3d0czUmVISGVSTVdpbGJObmxvRFZqWkl4dTBSZGQxbkpPU2VwUXVBTmlXNUpTYkRiZjJNV2QxSlFsamh1dFJQN1lrRDBvbUpqZkI2VjZrdElnbDNnd3lEYVo1aUhEMkdPWkRfc2JNeW9xZlMtckM2TFBUM0JmZ3VkTkRoSVhMTWUwRk5PZWxXTE5MZ2hoa3RwU3B5QTRCRFRURlNPZk9MOFhUSmVvb1pIakFzX3NnM3ZfUzFN0gHiAUFVX3lxTE52a29Md2NGRGlKUWJnTlRfY2NERUlGX3I5ellrR2hVMmZoeXZPZHNPVGdxbmtoUTAyaEpGenJySEk1Tk9pRHA3S1ZfSGJlemVpQXdMb2cxdE02MTRqQmRTVWo2N2NoeFNWazlFZVlGM1hvUUhDU3NMMUJSUktRZ2o4aDVwX0VGZjdZbGlRMVNldmNzcXlQU0JMdHZvRUpuUE1DUi1WS0w4RzZxYlBieUcxS3dRWmtGSGRoNndZZWFlQ2xDYlRYclBiN1dMX1ZCNjZ0NElWVWhDMG1jSGt1b3UwUmc?oc=5",
+          "fecha": "2026-12-12T19:49:00.000Z"
+        },
+        {
+          "titulo": "Murió Miguel Fontes, el Rey de los Enanos que marcó una época en la noche porteña",
+          "medio": "La Gaceta",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQelhfOWtXWUtfd00xZGl5ekRLUnlkYjBSR1FMZ1l1OFdIbklFNkZlczk4MFMxMWZib1VMX1RvOWhXTVVQSzFIekZmQVZzc3JVRjVKcTFFZ1VOVEM3Ym5tSUZXRlJBbVVkSGFIZ3IwZ0JpcDJSdUhJWUg4b2otQUxmYTBXN1dFMjYwdHBqNF9MVVRFQ254VUxuQXREb0tvdEVDNGc2YU90MDRQQVNqeGNyLWtjSHVzd9IBuwFBVV95cUxPLUw1VnVKdFBVSUJ1TG9qRXNqTnp0QnpVdzRFNTl3NUdaY3pmVmdMdjB0UGhab1V2NjJ6V1ViYXlKVVlYelZpRlMxUktucWlfTGRWdElSSW5abFlxXy1mSEY4WXdaZE9CTTFsT2UtXzI1RUpMWDBKWEk4NFBheE5tUkh1dzlZb3o3ZVJoR1NQYmFlTzRxOXhJQk1WRDZkMzdDak5icldsNlRmLVFsc2pWai1BZ01QNEpNUlhB?oc=5",
+          "fecha": "2026-12-12T20:35:41.000Z"
         }
       ]
     },
@@ -179,7 +197,7 @@
     },
     {
       "id": "prensa:pantera rodriguez",
-      "nombre": "Pantera Rodríguez",
+      "nombre": "Pantera’ Rodríguez",
       "descripcion": "histórico arquero de Boca",
       "nacimiento": null,
       "argentino": true,
@@ -383,7 +401,7 @@
       "id": "Q1517888",
       "nombre": "Al Leong",
       "descripcion": "actor estadounidense",
-      "descripcionEn": "American actor and stuntman",
+      "descripcionEn": "American actor and stuntman (1952–2026)",
       "nacimiento": "1952-09-30",
       "argentino": false,
       "pais": {
