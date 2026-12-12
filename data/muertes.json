@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T15:10:01.861Z",
+  "actualizado": "2026-12-12T15:38:34.117Z",
   "personas": [
     {
       "id": "prensa:ernestina pais",
@@ -28,7 +28,7 @@
     {
       "id": "prensa:carlos pantera rodriguez",
       "nombre": "Carlos Pantera Rodríguez",
-      "descripcion": "histórico arquero que fue campeón con Maradona",
+      "descripcion": "arquero bicampeón de América con Boca que hizo historia con sus buzos",
       "nacimiento": null,
       "argentino": true,
       "pais": {
@@ -42,7 +42,7 @@
       "edad": null,
       "confirmado": false,
       "fuenteDatos": "prensa",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-12T02:22:20.736Z",
       "fuentes": [
         {
@@ -56,6 +56,18 @@
           "medio": "puntal.com.ar",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSnhsV3hreVZCTWlKV3ZjalM1N3dENDRVeUxWX0d1M2JmZ21ZbkxLY0RVakNzQXBMeUZfRFdET1lPcjAwU2hfc3JVcGVvYlJ1R3Rrc1ZKcExUUTl2Um1FRWMzOHlSVlJMU1pCbWN0dnoweTBEbFU4OXgyOEJIWjlNekNBRjhnY2hMR2VieXpLbF9NckFsVG5XcWdRLW45Q2lyYUYyU3J2Znd2QXZOMjNISDQyd1JINVpVQi11RjFieml6cVVTWEZucVJFZ1lnRTg?oc=5",
           "fecha": "2026-12-12T01:23:30.000Z"
+        },
+        {
+          "titulo": "Murió Carlos Pantera Rodríguez, el arquero bicampeón de América con Boca que hizo historia con sus buzos",
+          "medio": "La Gaceta",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeWRnVUN6bWdlSGVEZUdoOEtDQkVkZG5LVmpqajdIY285cG9CcjNPVzZSUFIyaDhnUGhNa1NVbUJJSEdoQ3VWcnRfYldZaC1IMzNpVWhBTnpRV3E1TV9rSzJFQlBWU2c2RWg2clgtaXc0MEd1UzdUUXIwekZBenVHaHQzS2ZhYUNRYUo3T2dlang1MGFNVk9LM2t5ZFFyWVo0NjIzRjd6ZDREN0ZiWkViRVBlcGtNSXFld2ZQdWVCNFdSQ1Y0RzlhVmxHU3lTeDl0Qm9yNFlnVdIB3AFBVV95cUxQWDgwd25Zblo5bGoxUkFBcklOQnNMcW9sNjczb3pVb29qZ2pHLWVtc1o5dWtINTZJYWNSZENJS3JWMGh6VUV3QUJ1VkRZaFRmaFRjM05mQ01nTm1QVW5lV3UwQm8yb2JYVmxqQWZqNHB0X3dHVHIyUVRhNW5LVFlnME9vZmxaMDYyRzBWei1HaHVocV81cVh3U0ZHY1ltMm82M0pQSGlJeGpVcmYyVGx1SlpwalNIZmtGR0FFdEgyX1o1ay1DM0xpTnl1c1NWWEh6Vi1WMUtwQzdmYXUx?oc=5",
+          "fecha": "2026-12-12T14:05:10.000Z"
+        },
+        {
+          "titulo": "Murió Carlos Pantera Rodriguez, leyenda de Boca Juniors",
+          "medio": "HolaSalta Noticias",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYXNOVW9MQkRsMjlhazNZUTdvbERZenJpSlllME9wWnd0WjBkdEx3SUp1ZEtfWDJKMDRLWjhfSVVqanc5Y0VnWXVhdjNxNzEzUWR5RUY3bjM3UWQ2Qm5yeVNXZDFpbUZnakhYNVdudjZpVWNid21hb0NDNUs5NzhqbnVJTDcwSzgtb0pWN0p0ZU1wejJpUDlWNUthWnljYVBzLVJXc25xb0lqQQ?oc=5",
+          "fecha": "2026-12-12T13:47:41.000Z"
         }
       ]
     },
