@@ -1,10 +1,38 @@
 {
-  "actualizado": "2026-12-12T00:28:33.779Z",
+  "actualizado": "2026-12-12T00:57:02.356Z",
   "personas": [
+    {
+      "id": "prensa:carlos rodriguez",
+      "nombre": "Carlos Rodríguez",
+      "descripcion": "arquero campeón de Boca en 1981",
+      "nacimiento": null,
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-11",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-12T00:57:02.356Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Carlos Rodríguez, arquero campeón de Boca en 1981",
+          "medio": "El Zonda",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbEJ5MkpabUpPb0VHSy1wdF9UdWpUZXlKZ3dFb1RKYnlUSXZfZEFaWkZkVGtvTTlsWlJ0d2xsNEJVVnpVZGE3cHdudlVxWkF0YVF5N3liWUk5eWM2N0t6Y0VLaHF3Y0J1ZHhqbG1VZnkyMTZhY28zR04zUUJiTU83cnNlYzFtZGhabWY0azVrdjdEcFY4RDdETFR5VXd4QWs?oc=5",
+          "fecha": "2026-12-12T00:41:32.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:pantera rodriguez",
       "nombre": "Pantera Rodríguez",
-      "descripcion": "arquero del Boca campeón con Maradona",
+      "descripcion": "arquero que reemplazó a Gatti en el Boca del 81",
       "nacimiento": null,
       "argentino": true,
       "pais": {
