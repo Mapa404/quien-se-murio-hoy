@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-12T19:26:15.755Z",
+  "actualizado": "2026-12-12T19:54:39.235Z",
   "personas": [
+    {
+      "id": "prensa:miguel fontes",
+      "nombre": "Miguel Fontes",
+      "descripcion": "actor",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-12",
+      "edad": 88,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2026-12-12T19:54:39.235Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Miguel Fontes, \"el Rey de los Enanos\": actor de cine y televisión junto a grandes cómicos e ícono de Nave Jungla",
+          "medio": "Clarin.com",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSl9GYTlrLUJ2OUI2TGZUZVl2SUE5LXBCbmszdnZVV05UMlJZRUZKRkI3OEhQY1ZkUU04RVM4YUhlVnlQbE1INnVVNjdSWFhHUzJZZWVMa2pOcDl4NjBxVHlDZVU5S0xfZnZYbnY5RDRScGhNSGxXNU1JYUQxbC1JMjFIVngwYmU4UURMUG15UFM1YXdTV1piZW1PVXV4ZTdWcWNmR3BpUU9tUFR4M2gzTXJZR2tzSVFZcnByVTJjNnlGOXRwaXRjdE13ZllWQ1ZOR0xoVWhWaHVNd1JyNFFz0gHkAUFVX3lxTE5ERzdTM19nLVJVZklSMDEwY1RYVDlLMlcwRkZWOUFRNXNPX2dKNGxIbkJkY1pKdjl6LUVJVFhqSEtCMU5OWG1xV1FzVXRtT3BwQTUxS09qU19HVDlqdFpqc25HQ1RYTjFyeDlLSzBabGJiRC1YbWRsZ2taUXZaczNzRFNfbUt2dmFDQ0lmeEdLeVR5aEFjX1laaXpQM0M2ZzhUYm5tQi1CLTk5bVpJQmlUS1lOeFFZellkX2JnakhnaW9KUDZwbU9COUNLajdJMkJXLW9rMWRmdDhUcUNkZTl4ek5SbA?oc=5",
+          "fecha": "2026-12-12T19:02:49.000Z"
+        },
+        {
+          "titulo": "Murió el actor Miguel Fontes a los 88 años",
+          "medio": "Cuestión Entrerriana",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOV21Ub09OTVl5ZEhNV0MxZkhaUzlKZmxZbWlmYlRBRkZhMmZuT0dmMURMdVQzbC11NFFtVnZyNXNaMFU3OGFRUXdYaU11UjFsZndrQ0ZtWVlnLVFIM0FWN1NSNGJYRXF0ZE9YY1F2NmhzT0ZnV3hXZGtNRkNVU1JWNzRDX0hQWVh3M29rNVZ5dXpmZmd4SHlSSWo0SW1YU1BjVmM4YjJnbXMxX0ppZXVIWVhOLW91WS02NWhYRw?oc=5",
+          "fecha": "2026-12-12T19:38:51.000Z"
+        },
+        {
+          "titulo": "Murió a los 88 años Miguel Fontes, el “Rey de los Enanos” que marcó a la noche porteña",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/teleshow/2026/12/12/murio-a-los-88-anos-miguel-fontes-el-rey-de-los-enanos-que-marco-a-la-noche-portena/",
+          "fecha": "2026-12-12T19:52:40.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:helio gallo",
       "nombre": "Helio Gallo",
@@ -92,6 +128,12 @@
           "medio": "HolaSalta Noticias",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYXNOVW9MQkRsMjlhazNZUTdvbERZenJpSlllME9wWnd0WjBkdEx3SUp1ZEtfWDJKMDRLWjhfSVVqanc5Y0VnWXVhdjNxNzEzUWR5RUY3bjM3UWQ2Qm5yeVNXZDFpbUZnakhYNVdudjZpVWNid21hb0NDNUs5NzhqbnVJTDcwSzgtb0pWN0p0ZU1wejJpUDlWNUthWnljYVBzLVJXc25xb0lqQQ?oc=5",
           "fecha": "2026-12-12T13:47:41.000Z"
+        },
+        {
+          "titulo": "Murió Carlos Pantera Rodríguez, el arquero bicampeón de América con Boca que hizo historia con sus buzos",
+          "medio": "La Gaceta",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeWRnVUN6bWdlSGVEZUdoOEtDQkVkZG5LVmpqajdIY285cG9CcjNPVzZSUFIyaDhnUGhNa1NVbUJJSEdoQ3VWcnRfYldZaC1IMzNpVWhBTnpRV3E1TV9rSzJFQlBWU2c2RWg2clgtaXc0MEd1UzdUUXIwekZBenVHaHQzS2ZhYUNRYUo3T2dlang1MGFNVk9LM2t5ZFFyWVo0NjIzRjd6ZDREN0ZiWkViRVBlcGtNSXFld2ZQdWVCNFdSQ1Y0RzlhVmxHU3lTeDl0Qm9yNFlnVQ?oc=5",
+          "fecha": "2026-12-12T14:05:10.000Z"
         }
       ]
     },
@@ -388,6 +430,12 @@
           "medio": "TN",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRHo2WDBjUGU0SzJnLXZyRmh4N2FVUWY1QXJhRVlPRFBheGZRZ1ZtUVdKWFBaVy0tU1dERm9rdDlOOGNjbVNyd1Nad2FyOVpLb2RBbHN5cDYxa2tqQ3A4UTBKeE1UQ0VyQ0J6U0FNRkNZM19rX2dFQUN5aEhqdEptMUtUU19oYWxPWnJrQjJPSDdoZGpEcnlYaWhIc19BQ1NlaVUweUM4NEZoU0N4UEtkWUJLcXNNa0lnVUhZS2o2WdIBvwFBVV95cUxPRHo2WDBjUGU0SzJnLXZyRmh4N2FVUWY1QXJhRVlPRFBheGZRZ1ZtUVdKWFBaVy0tU1dERm9rdDlOOGNjbVNyd1Nad2FyOVpLb2RBbHN5cDYxa2tqQ3A4UTBKeE1UQ0VyQ0J6U0FNRkNZM19rX2dFQUN5aEhqdEptMUtUU19oYWxPWnJrQjJPSDdoZGpEcnlYaWhIc19BQ1NlaVUweUM4NEZoU0N4UEtkWUJLcXNNa0lnVUhZS2o2WQ?oc=5",
           "fecha": "2026-12-12T18:04:29.000Z"
+        },
+        {
+          "titulo": "Murió Al Leong, el actor que se convirtió en un clásico villano del cine de acción de Hollywood",
+          "medio": "Diario Panorama",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQTZMVGdzblc2allzWFh4YS1vYU9mOXdrc2ZpVTNFeTY4TlB3ME5teTZJQUJzS2VBenZQVUlNdDlsaGJfU3lfcUlmeUlaVWxOQk92Q3FwNng4bzg0MHZhUjkwVlo1dS1IMnFzRExXd2ZLYllldm1TVEZFMHV0UVFfWmpvazBNTFRzU3lVOGpvZzVldWRqalcta1hXY3RvdHhlQzdmb3BiSnJmTVBWbnA0b081Y2lPVHNE?oc=5",
+          "fecha": "2026-12-12T19:25:50.000Z"
         }
       ]
     },
