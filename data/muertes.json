@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-12T22:44:31.831Z",
+  "actualizado": "2026-12-12T23:12:51.824Z",
   "personas": [
     {
       "id": "prensa:miguel fontes",
       "nombre": "Miguel Fontes",
-      "descripcion": "actor",
+      "descripcion": "histórico actor del cine argentino e ícono de la noche porteña",
       "nacimiento": null,
       "argentino": true,
       "pais": {
