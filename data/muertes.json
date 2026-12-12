@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T01:25:32.403Z",
+  "actualizado": "2026-12-12T01:54:00.316Z",
   "personas": [
     {
       "id": "prensa:carlos rodriguez",
@@ -32,7 +32,7 @@
     {
       "id": "prensa:pantera rodriguez",
       "nombre": "Pantera Rodríguez",
-      "descripcion": "arquero que reemplazó a Gatti en el Boca del 81",
+      "descripcion": "arquero del Boca campeón con Maradona",
       "nacimiento": null,
       "argentino": true,
       "pais": {
@@ -78,6 +78,12 @@
           "medio": "ESPN Argentina",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxON1FoWUdNY0MtdDdobFlWbXRza3RaQW1WOEV0MENjbXlzcEZZeWdOWEZpY2xEODdZdlZORjBEQTJsX3RIVzU0Y0NQSU5YX0xpN1ZVM0ZwTVhpV2wzVUJQSlV5M2tMSXNSUW15ZHdtd3VwcUNyZm5QbVg4SloxbVpOeldoUnVoZk5ROVpYZTVuV3NEUklmcWEwQnlhSU4wVEQtblMzTlZOVWVFemQ0UlBPMkZ2aHJRREh5a0R1ejg0VFA?oc=5",
           "fecha": "2026-12-12T01:04:00.000Z"
+        },
+        {
+          "titulo": "Luto en Boca: murió Pantera Rodríguez, histórico arquero que fue campeón con Maradona",
+          "medio": "Agencia Noticias Argentinas",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPakI5TEJSRjJYQlgyQWM2M0ZxY0I3cEJxZzAteU9fQWtleE5vdk15cDZWUUVzTTBDZ2lld2RSZk5ETzlNUk82WHlhM1ljVS05aHJrSW5vbWc2VnhxVGJXRjNkTEk1N0Q4VGFPalM2TkNDVEZUZmFSSzUtWnJhM2xZTTlZSllGdkNiQ0hUNzI5dS1rRWxRVGs0WHNSV0NDX3o5ZksycWoyelRzcDVVY0E3OGpMX08zSVpVa0s1ZFdUcnloWnBETkRfN1gwOVMzNDlfUkhIa0ZVYy1CVXduTU5XNnFabGdTZ9IB9AFBVV95cUxOaFd2QVQxZXJVVHdSQmZ6T0FyTGlRYVBvR3lWZWQxQWt2dWJzVE9yMWZmVkh0Z1JFWEVyTU1tdEtVWTQ2RUxDcURPUTdoN1JoVWpoeW5wVEdrZnlmaEhmcmptcV9tWDR2SlB3UHMyNllweXFnSnJGUUtidUt5d3JnRFJyclpXdmFGMU5McjJ6RldBNEM5MHhlRVgyenpNQTktX1dNQjlKQVI1Y081SldKaWl2aXIxdWNFQjFRY2paaHptcVFMMXdkR3N0VWtQN1JFT014ajRidkprNlV4c3lnVEVFWWs4UGloclk0dkVnUDlPdGlQ?oc=5",
+          "fecha": "2026-12-11T23:02:20.000Z"
         }
       ]
     },
@@ -348,7 +354,7 @@
     {
       "id": "Q57339",
       "nombre": "Don McLean",
-      "descripcion": "músico estadounidense",
+      "descripcion": "músico estadounidense (1945–2026)",
       "descripcionEn": "American musician (1945–2026)",
       "nacimiento": "1945-10-02",
       "argentino": false,
