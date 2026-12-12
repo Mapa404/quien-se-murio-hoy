@@ -1,6 +1,34 @@
 {
-  "actualizado": "2026-12-12T01:54:00.316Z",
+  "actualizado": "2026-12-12T02:22:20.736Z",
   "personas": [
+    {
+      "id": "prensa:carlos pantera rodriguez",
+      "nombre": "Carlos Pantera Rodríguez",
+      "descripcion": "histórico arquero que fue campeón con Maradona",
+      "nacimiento": null,
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-11",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-12T02:22:20.736Z",
+      "fuentes": [
+        {
+          "titulo": "Luto en Boca: murió Carlos Pantera Rodríguez, histórico arquero que fue campeón con Maradona",
+          "medio": "puntal.com.ar",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPckFOR0x2VnpfTFZ1b0tFS2c2QktyT3hiYzZSeVJtY1ktaHJ2TUc4RkN6T2dBd2NTSkgwNkhNTTlTMWhscVRKMkdacWdSeTY1MDh4YVpkWTlxMzZlaklFNGNJUTJYSEpzc0paSlJKM2FISldxRXZtNXFGc3ZSdm1FMU11MEtIU3ctY2F2eUhBQkFhaVRNNGpkb0JNT3pPWDFiTGttSXRkNHFwUVVPYm0xOTF1eW5kdjFpeE9UdWdxcEQxN3pOSkViaG53?oc=5",
+          "fecha": "2026-12-12T01:23:30.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:carlos rodriguez",
       "nombre": "Carlos Rodríguez",
@@ -32,7 +60,7 @@
     {
       "id": "prensa:pantera rodriguez",
       "nombre": "Pantera Rodríguez",
-      "descripcion": "arquero del Boca campeón con Maradona",
+      "descripcion": "histórico arquero que fue campeón con Maradona",
       "nacimiento": null,
       "argentino": true,
       "pais": {
