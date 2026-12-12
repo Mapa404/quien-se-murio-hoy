@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T18:00:46.112Z",
+  "actualizado": "2026-12-12T18:29:16.737Z",
   "personas": [
     {
       "id": "prensa:helio gallo",
@@ -326,10 +326,70 @@
       ]
     },
     {
+      "id": "Q1517888",
+      "nombre": "Al Leong",
+      "descripcion": "actor estadounidense",
+      "descripcionEn": "American actor and stuntman",
+      "nacimiento": "1952-09-30",
+      "argentino": false,
+      "pais": {
+        "nombre": "Estados Unidos",
+        "nombreEn": "United States",
+        "codigo": "us"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Al_Leong",
+      "muerte": "2026-12-10",
+      "edad": 74,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-12T18:29:16.737Z",
+      "fuentes": [
+        {
+          "titulo": "Murió a los 74 años Al Leong, uno de los recordados villanos de Duro de matar",
+          "medio": "TN",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQmtWREphckxjT1NydFp5VFpTRU1xdjF2T0dxVXVjV0M3bXdWd01aaG9sUmlfbkZYR2dhU0Y2em9fNW83am14cFpULUdiRFN1VGUwS096U2laY1V1VkZKOHZJSWt0NXhtQjNiSWQ1eWwyU3pzN3pIQlo0dlgwUWdjZ3FDM19NRURWS05jbDVacDhGR2ZNNktaU0xDS0xYNXRBdEJYbVZKUkpvQkHSAb8BQVVfeXFMT0R6NlgwY1BlNEsyZy12ckZoeDdhVVFmNUFyYUVZT0RQYXhmUWdWbVFXSlhQWlctLVNXREZva3Q5TjhjY21TcndTWndhcjlaS29kQWxzeXA2MWtrakNwOFEwSnhNVENFckNCelNBTUZDWTNfa19nRUFDeWhIanRKbTFLVFNfaGFsT1pya0IyT0g3aGRqRHJ5WGloSHNfQUNTZWlVMHlDODRGaFNDeFBLZFlCS3FzTWtJZ1VIWUtqNlk?oc=5",
+          "fecha": "2026-12-12T18:04:29.000Z"
+        },
+        {
+          "titulo": "Murió Al Leong, recordado villano de ‘Duro de Matar’ y ‘Arma mortal’",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONTdpWVBCUjRjUmRxN3BLc1JqZkxfTGpISDR0VVlxWVhEMHVKWEpIajN4QUc5M3l1dy1xNFV1RDFORnRFaXEwbHNKdXpBUHlEUnl2YlE0ZHFsaHdLZDlTcUVKb3Axdk5iZkJIYXhTLVNUdUVLM3BrYzhlNEFmaTZhZHROd0JWSUxHMTV3VkpYNURva3hiTXQxU0FSTC03dy1oM3NFbFZVYW8yNTRpT1YzT1ZxYkZ5UdIB0AFBVV95cUxONkpGVlFaWURBeFVFUlY1ZUpISEVHQmptaUNxaXUwT1gyWEpneHAxNFF4Qnp2eWtnRmpETWRzLVAtQjIyVHdFWnJkeXdKM01veUdyTlRianA5UHRTT2ZSNnJpZnZWcGprcEFWNzhEWXRHRUlJQVpVWjMwWVBBVnV0aXRiLWVvektFYmdQQlJHQklGVFZmOHBJVUJacmlMUEEwNTBUMmF1bDJNcDZBbF90QXdTNWdNeEl3MXI1VUtOdWl1aEpkSGZld29uS1JmZ0tX?oc=5",
+          "fecha": "2026-12-12T18:03:00.000Z"
+        },
+        {
+          "titulo": "Murió Al Leong, reconocido actor de “Duro de matar” y “Arma mortal”, a los 74 años - Diario El Norte",
+          "medio": "Diario El Norte - San Nicolás",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02bWZXNkdqYkVZUE9aMFRjMWR3VTZKMU51QWZkZG8tZW01QkNHejFCOTdpMUJqUThWT3RyXy1vSEt4Vm1GM0E0bzluMzN2OUJQckdhS3VyNEprdmdJVGJGYnluVzM4NktYOUxES1psbDl6YzB5WVJjTnludkI?oc=5",
+          "fecha": "2026-12-12T18:17:45.000Z"
+        },
+        {
+          "titulo": "Murió a los 74 años Al Leong, recordado actor de 'Duro de matar' y 'Arma mortal'",
+          "medio": "RPP Noticias",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU3M2TWYzdXVURjI4WlpsemtKcGJUa1djSWZoZXQydEQwblRSQVNwTTY1ckJLdEdKT190ZzIzLU1NUDBVVkJXNktmMmM5cnVJcGdIZU9yQUtsSVgwWGlDSTJiWVZKRGY0NWJZYWxJdFFMOGxOYV80T1Z5NG5odlNwU2hHOGpIeV9NZC1ib0o4V1loNUVtbDkwSUdDZE9pTlZCV1VUQlh6cEZYcHQ2X0dDRkcwQkREbnVH?oc=5",
+          "fecha": "2026-12-12T17:00:52.000Z"
+        },
+        {
+          "titulo": "Murió Al Leong, recordado villano de ‘Duro de Matar’ y ‘Arma mortal’",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/entretenimiento/2026/12/12/murio-al-leong-recordado-villano-de-duro-de-matar-y-arma-mortal/",
+          "fecha": "2026-12-12T18:03:55.000Z"
+        },
+        {
+          "titulo": "Murió Al Leong, uno de los recordados villanos de “Duro de matar”",
+          "medio": "TN",
+          "url": "https://tn.com.ar/show/hollywood/2026/12/12/murio-al-leong-uno-de-los-recordados-villanos-de-duro-de-matar/",
+          "fecha": "2026-12-12T18:04:29.000Z"
+        }
+      ]
+    },
+    {
       "id": "Q124608566",
       "nombre": "Ethel Caterham",
       "descripcion": "supercentenaria británica",
-      "descripcionEn": "English supercentenarian (1909-2026)",
+      "descripcionEn": "English supercentenarian (1909–2026)",
       "nacimiento": "1909-08-21",
       "argentino": false,
       "pais": {
