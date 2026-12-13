@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T19:32:46.373Z",
+  "actualizado": "2026-12-13T20:01:09.473Z",
   "personas": [
     {
       "id": "prensa:katia schulten",
@@ -11,10 +11,10 @@
       "foto": null,
       "wikipedia": null,
       "muerte": "2026-12-13",
-      "edad": null,
+      "edad": 29,
       "confirmado": false,
       "fuenteDatos": "prensa",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-13T19:04:16.628Z",
       "fuentes": [
         {
@@ -22,6 +22,12 @@
           "medio": "La 100",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeFFTdm8zYWUwS3g0bHFVX3lVcDc3ZlFCWWlBTWJEX3NjbU1WSzhsS0pXTHdSMmYtZTUtZXFhTmhFdDJQNzd1NHpxa2tULTNLOWtZQ1JzdzFCVGFZWVhZeW40bW8yTmhOal9aTktxdVYxbk1WT1BMdkZxcUhCbnJpM0ZIRmJZWWZydC1EaG5WaU5XZGw5aFFUR3lMdHVRa2ZCX09JMXgtTUs3S1BJZF8ycHhQY0VjMHpn?oc=5",
           "fecha": "2026-12-13T18:54:30.000Z"
+        },
+        {
+          "titulo": "Murió la médica Katia Schulten a los 29 años: estaba de vacaciones en Brasil",
+          "medio": "Radio Mitre",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNGR3SThraW54M2l5b095T2dRWlp3Z0JiOHdzOXl6OGlRUVJJcDUzOHZua3NwOXpUX0ZIOXBnNkZuUmdYMXdwWV95TEQ4R20xRTM5SG9vMVJ4dGhzQk5lNU0xLWkydHhSVzVfbENiSmpjbVVLNkhqSU1Wamo0dHlHUlF5bnVoN3huU0F0WWN6bFhjdTI3V200VDdpOEV0bVlsTHZDd0Q2c2tYZWZOTjFqOWY2ZkVNTDA?oc=5",
+          "fecha": "2026-12-13T19:55:28.000Z"
         }
       ]
     },
