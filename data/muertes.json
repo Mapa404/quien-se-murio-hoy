@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-13T18:35:54.584Z",
+  "actualizado": "2026-12-13T19:04:16.628Z",
   "personas": [
+    {
+      "id": "prensa:katia schulten",
+      "nombre": "Katia Schulten",
+      "descripcion": "médica",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-13",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-13T19:04:16.628Z",
+      "fuentes": [
+        {
+          "titulo": "Murió la médica Katia Schulten en medio de sus vacaciones en Brasil: tenía 29 años",
+          "medio": "La 100",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeFFTdm8zYWUwS3g0bHFVX3lVcDc3ZlFCWWlBTWJEX3NjbU1WSzhsS0pXTHdSMmYtZTUtZXFhTmhFdDJQNzd1NHpxa2tULTNLOWtZQ1JzdzFCVGFZWVhZeW40bW8yTmhOal9aTktxdVYxbk1WT1BMdkZxcUhCbnJpM0ZIRmJZWWZydC1EaG5WaU5XZGw5aFFUR3lMdHVRa2ZCX09JMXgtTUs3S1BJZF8ycHhQY0VjMHpn?oc=5",
+          "fecha": "2026-12-13T18:54:30.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:chantal danielle",
       "nombre": "Chantal Danielle",
