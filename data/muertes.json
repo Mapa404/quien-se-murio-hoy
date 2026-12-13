@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T20:57:54.201Z",
+  "actualizado": "2026-12-13T21:26:23.771Z",
   "personas": [
     {
       "id": "prensa:katia schulten",
@@ -44,7 +44,7 @@
       "edad": 31,
       "confirmado": false,
       "fuenteDatos": "prensa",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-13T13:23:47.902Z",
       "fuentes": [
         {
@@ -52,6 +52,18 @@
           "medio": "Minuto60",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeHFoNGRXOHJuR1hfd0NhRjBKVk1yZC1sel9XUUdJWk9Ba1NmVkF4bXBaSUNYb05MdTlkTm5PQUxFSk5XSzhOM01sblBobG9zQ0xoTTFRZlBOQ2NZYl9uam4weFZNRGJSQ2QxUFEtMXJBcTlGQ1I2SkpQYXptYVZkT3FZdW5paFctS2pYYVQwd3ZZVmRSOW95WGFiZkdfRktQanIxckRoS29tcVhnYW80?oc=5",
           "fecha": "2026-12-13T13:15:34.000Z"
+        },
+        {
+          "titulo": "Murió Chantal Danielle, estrella de OnlyFans y del cine para adultos",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdjJxY0xlNVQtazcwUzU3VWdxVnplOUxxQlJQQ0RlNDZoOXhsWE00Yy0zSmtRc0pPLWFYVmstdGdVeFNnX1Rsekg5cWhmTEhNeVNKUTJGcXBIeVFJR1RkejQzRWdvTnpKb2hldWhTQnZhWGstREVqQnEyWjNMNG41NldhYldXRXVGRnJxamRxT216QkUybWlNcnJ4YXZZUkVhY0xpdlpfb2Zpd1Y3MW95Mmt2TVV1cnRIeXA00gHWAUFVX3lxTE1ROUxQTV80Qk00RzdTXzZTbGwyOFJXN0Z2U1dBOXZYZlRtdFdGNGdMMTU3QV9FN3pjMHJYTHNFaWVnRjlreWR2Ulo4cVdLQ2dLSWN4SVBmTHE2X1NXV05UNERPZzAyX054alE2NmhFNk1qNjBRaWRid2JTbEhRMXFOZTExMjdONWdya3lGemFadXh1VUZ4djFYaDUtVFMtUE96UmJTbWJoUXZmME0tT3YtNldQTXRsVUYxTlZ4ZFFSVEhpeFRPX3duZDFkVTJoeTNOV1lCRUE?oc=5",
+          "fecha": "2026-12-13T21:05:00.000Z"
+        },
+        {
+          "titulo": "Murió Chantal Danielle, estrella de OnlyFans y del cine para adultos",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/entretenimiento/2026/12/13/murio-chantal-danielle-estrella-de-onlyfans-y-del-cine-para-adultos/",
+          "fecha": "2026-12-13T21:05:26.000Z"
         }
       ]
     },
@@ -94,6 +106,12 @@
           "medio": "Infobae",
           "url": "https://www.infobae.com/entretenimiento/2026/12/13/murio-deen-castronovo-baterista-de-journey-a-los-62-anos-tras-una-emergencia-medica-en-un-estadio-de-beisbol/",
           "fecha": "2026-12-13T20:52:17.000Z"
+        },
+        {
+          "titulo": "Murió Deen Castronovo, el histórico baterista de Journey que tocó con Ozzy Osbourne",
+          "medio": "Cadena 3 Argentina",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbmRQR2IwYTFGdEU2TWM0dFJucGRhZHVobGF3RGdpR1dGLVZTb1NGSkNBMlptbGlPZl9kZ2wtbVNTSFgwU05weFhIN0RUXzBmVVVaZTFLVGcyWmVPV2ZiZWJMQU9nYndyYjAyYnl6cTZObXVHVnNqRkE5VElrZWxPSkxxcXE2UncyTGNIakxjZjVqOEZEZS1RX0R3STQ0STcxSHVfQVdjcHVQWld3YnRHcExLSS1XWEtaZGU2V1N4QzZ2NE0ycXd4UzBmUHZBOHPSAdQBQVVfeXFMTzRfNzR4Q2VwU05pOW9iQTkxdHc3aXBlSkZBWmJmVG5JN2s1RlpJVzlWSzlGSzJNTWhvNGJGZ1hBd0FyTnR5UmJUbzBlRXRGS2VxUUFNNG9GMW5OUzJDX2FvUXZuZnlTczZKWVN2Q1M0LTBZMmkyRlJ1M0dWczhMb2ZTYjZHT09YbEVGSTk3S2JGZDlVMGRlQUg0aDYtV19DbWxtelZLOW5XeVloNmpvVUt3V0pFd2VOT3hoVXZtakJFYmtscFhfb1hFLXZiOHBHR05XTHc?oc=5",
+          "fecha": "2026-12-13T21:11:15.000Z"
         }
       ]
     },
