@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T16:42:19.322Z",
+  "actualizado": "2026-12-13T17:10:41.917Z",
   "personas": [
     {
       "id": "prensa:chantal danielle",
@@ -170,7 +170,7 @@
     {
       "id": "prensa:helio gallo",
       "nombre": "Helio Gallo",
-      "descripcion": "histórico pianista y referente indiscutido del jazz rosarino",
+      "descripcion": "histórico músico de jazz de Rosario",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
@@ -180,7 +180,7 @@
       "edad": null,
       "confirmado": false,
       "fuenteDatos": "prensa",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-12T16:07:00.845Z",
       "fuentes": [
         {
@@ -188,6 +188,12 @@
           "medio": "Rosario la Ciudad",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeHMwNmJyb1hDY19QNnZ3dWxXZE1XZGp5TDlnVVdSUGpSUXY3aDk0RTlJQlBQT19wUlNsdnV6MloxSEMzMnpOazh6WGEtNjhLNEcwTnZxWkNDSG1EOXhMZk1UdC1WMzBZOGVzcjRGWURQYWladVJPbExzTjVQenFVNmU5U1Vmb2lyTXJLZFR3VURyZ3JCa1R6eE03VnZadU5Vckk0N05OR19obS1VSnotVzB3?oc=5",
           "fecha": "2026-12-12T15:58:06.000Z"
+        },
+        {
+          "titulo": "Adiós a Helio Gallo, histórico músico de jazz de Rosario",
+          "medio": "Página|12",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa2I3MWhzQl9McFEyVjFCejRSVnNwa3h0YXc5MWtFa1ZQMEhteVdFSkFWMGVGRVo3WGFpbDZVUGg0VHozenNmMUZjb2hEZnNDdjJhT2NyNTJBUjRDOEs4NVZiN3hianFvTjZzejNqLXlRRV9PV2pCUEQwMTJUTTNQNjA4elBzZE95bVN2WVRidHc2YWh1V1RQdzFqWQ?oc=5",
+          "fecha": "2026-12-13T16:48:36.000Z"
         }
       ]
     },
