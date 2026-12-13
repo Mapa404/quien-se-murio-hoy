@@ -1,42 +1,6 @@
 {
-  "actualizado": "2026-12-13T13:23:47.902Z",
+  "actualizado": "2026-12-13T13:52:07.667Z",
   "personas": [
-    {
-      "id": "Q454088",
-      "nombre": "Lee Majors",
-      "descripcion": "actor estadounidense",
-      "descripcionEn": "American actor (born 1939)",
-      "nacimiento": "1939-04-23",
-      "argentino": false,
-      "pais": {
-        "nombre": "Estados Unidos",
-        "nombreEn": "United States",
-        "codigo": "us"
-      },
-      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Lee%20Majors%201972.JPG?width=480",
-      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Lee_Majors_1972.JPG",
-      "wikipedia": "https://es.wikipedia.org/wiki/Lee_Majors",
-      "muerte": "2026-12-13",
-      "edad": 87,
-      "confirmado": false,
-      "fuenteDatos": "wikipedia",
-      "publicable": false,
-      "detectado": "2026-12-13T13:23:47.902Z",
-      "fuentes": [
-        {
-          "titulo": "Murió Lee Majors, el actor de “El hombre de los seis millones de dólares”, a los 87 años",
-          "medio": "Infobae",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNODJGeHAtOE1pWlBSM1VmenlTTFhxWTJmSngtbVZlYXlxeWljYTN0b2lxWmlSZnJBX3FqSGdoLXI3ekhVdWRWd2E5a1k3MWZZMjF1dElWMDhkdlloc0pzOUVlbkdpMVUydWstSEhCU05ZaGxGb2pmTWhQZEl6S196dXVnX0hvVXVtaVZ1RV80ZVI2SzZZeGxJMzJXMGNzb2d2ZEhrb2xNbms1bmhlNGJ4T1lWaEVkbHZsZHdsTjJWVXlTSjBxR2lDNFlvVC1NRlFxaHfSAewBQVVfeXFMT0tVc0xQUDNPZlRMcW9iaXFYU1FsZzVFU1I0aXlxY0piNXZrTWZCQ2RMZzI0MUpQU3hmNWgxdUc0ZC12eUdUc1ZMd1ctcWdYX3ZWTHA2Xzd2dGl4VVdwMmZ2X2hmZWk3MFgtanN6TFIwbWV6YURsX191U0Y4ajk5anBoeEtHLWdPWlVOUDJKT0sycm5fVVpBYTRITDh1ck5WejNjYktDYVhJRkk3REJNZTNvc3NOM3NPc2NqQWRZVjRSZlowdlVyMldnY2RBMWpyZ0xJRG5PSjFXUjgwMXdjem12SEFIVVp4TUp3RWY?oc=5",
-          "fecha": "2026-12-13T13:01:00.000Z"
-        },
-        {
-          "titulo": "Murió Lee Majors, el actor de “El hombre de los seis millones de dólares”, a los 87 años",
-          "medio": "Infobae",
-          "url": "https://www.infobae.com/entretenimiento/2026/12/13/murio-lee-majors-el-actor-de-el-hombre-de-los-seis-millones-de-dolares-a-los-87-anos/",
-          "fecha": "2026-12-13T13:14:54.000Z"
-        }
-      ]
-    },
     {
       "id": "prensa:chantal danielle",
       "nombre": "Chantal Danielle",
@@ -58,6 +22,42 @@
           "medio": "Minuto60",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeHFoNGRXOHJuR1hfd0NhRjBKVk1yZC1sel9XUUdJWk9Ba1NmVkF4bXBaSUNYb05MdTlkTm5PQUxFSk5XSzhOM01sblBobG9zQ0xoTTFRZlBOQ2NZYl9uam4weFZNRGJSQ2QxUFEtMXJBcTlGQ1I2SkpQYXptYVZkT3FZdW5paFctS2pYYVQwd3ZZVmRSOW95WGFiZkdfRktQanIxckRoS29tcVhnYW80?oc=5",
           "fecha": "2026-12-13T13:15:34.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Q454088",
+      "nombre": "Lee Majors",
+      "descripcion": "actor estadounidense",
+      "descripcionEn": "American actor (born 1939)",
+      "nacimiento": "1939-04-23",
+      "argentino": false,
+      "pais": {
+        "nombre": "Estados Unidos",
+        "nombreEn": "United States",
+        "codigo": "us"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Lee%20Majors%201972.JPG?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Lee_Majors_1972.JPG",
+      "wikipedia": "https://es.wikipedia.org/wiki/Lee_Majors",
+      "muerte": "2026-12-12",
+      "edad": 87,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-13T13:23:47.902Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Lee Majors, el actor de “El hombre de los seis millones de dólares”, a los 87 años",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNODJGeHAtOE1pWlBSM1VmenlTTFhxWTJmSngtbVZlYXlxeWljYTN0b2lxWmlSZnJBX3FqSGdoLXI3ekhVdWRWd2E5a1k3MWZZMjF1dElWMDhkdlloc0pzOUVlbkdpMVUydWstSEhCU05ZaGxGb2pmTWhQZEl6S196dXVnX0hvVXVtaVZ1RV80ZVI2SzZZeGxJMzJXMGNzb2d2ZEhrb2xNbms1bmhlNGJ4T1lWaEVkbHZsZHdsTjJWVXlTSjBxR2lDNFlvVC1NRlFxaHfSAewBQVVfeXFMT0tVc0xQUDNPZlRMcW9iaXFYU1FsZzVFU1I0aXlxY0piNXZrTWZCQ2RMZzI0MUpQU3hmNWgxdUc0ZC12eUdUc1ZMd1ctcWdYX3ZWTHA2Xzd2dGl4VVdwMmZ2X2hmZWk3MFgtanN6TFIwbWV6YURsX191U0Y4ajk5anBoeEtHLWdPWlVOUDJKT0sycm5fVVpBYTRITDh1ck5WejNjYktDYVhJRkk3REJNZTNvc3NOM3NPc2NqQWRZVjRSZlowdlVyMldnY2RBMWpyZ0xJRG5PSjFXUjgwMXdjem12SEFIVVp4TUp3RWY?oc=5",
+          "fecha": "2026-12-13T13:01:00.000Z"
+        },
+        {
+          "titulo": "Murió Lee Majors, el actor de “El hombre de los seis millones de dólares”, a los 87 años",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/entretenimiento/2026/12/13/murio-lee-majors-el-actor-de-el-hombre-de-los-seis-millones-de-dolares-a-los-87-anos/",
+          "fecha": "2026-12-13T13:14:54.000Z"
         }
       ]
     },
