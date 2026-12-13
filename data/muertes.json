@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-13T22:51:28.261Z",
+  "actualizado": "2026-12-13T23:19:54.667Z",
   "personas": [
+    {
+      "id": "Q128529",
+      "nombre": "Paul Martin",
+      "descripcion": "21.º primer ministro de Canadá",
+      "descripcionEn": "prime minister of Canada from 2003 to 2006",
+      "nacimiento": "1938-08-28",
+      "argentino": false,
+      "pais": {
+        "nombre": "Canadá",
+        "nombreEn": "Canada",
+        "codigo": "ca"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Martin%20in%202006.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Paul_Martin_in_2006.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Paul_Martin_(pol%C3%ADtico)",
+      "muerte": "2026-12-13",
+      "edad": 88,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-13T23:19:54.667Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Paul Martin, el ex primer ministro de Canadá que eliminó el déficit federal e impulsó la creación del G20",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOcXhOaVdJRWlYLURyQ3ppUG5EbmJicWlBNzd1VUFBQ2l3TExhTk4zOXpiVC1WV2JXRTV4NFhNUm85cDNwcHBMX1hVZ3dEc3VGVHBuZnJZOVJDZ3h4dFFGdUREY3hGcUhDVHJBSW0yZEhUM2x2cHVxZjFZWUtCYnoxcm5lS2xzVWRtMm9FaFM5RXhxZWMtV2RkM0IxTkZSUEtqaUdSWmIxWXp0Nkp4eXJaVzdtMnpaZXRNYWR1MVhweG9hZkE4aFBtUExOcXpEOFJEQklfeW1XaVE5YV9oenNobHZVQW9TcHRqbWNOQ3FlcVAzQdIBjAJBVV95cUxObUNWRk95TmV4ZERNckZlVXhoNnhZTEdlWnBkR0VKUjU3NXl3Y1c2MGpFRXpuOTFEVktlVmxrZG1vTkxaWXF5dEFCcjBKdF9LalNoNG83MDU4U0p3UVVTVkdrM0JhMWlORjZNV1k0bEk4UlJCODFDQXVOeVJzLWZIRUhzY3VQMkNkS0h5UW5MZmVId2tYQVJGRF9BQnVVb01xQjI3d0FlTUVnU1NZVVZyWDRaQTRkMlZ0NGlra3NHeTJqdDU2SUJLelJKVzFOODdISmtDc0VfUndDanRIM29mcldPdEFTRFpkck5MeDVEOVF2STNJbzF0RE4yRnJGdVcwZ0x3SDB0RG50VG91?oc=5",
+          "fecha": "2026-12-13T22:58:00.000Z"
+        },
+        {
+          "titulo": "Murió Paul Martin, el ex primer ministro de Canadá que eliminó el déficit federal e impulsó la creación del G20",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/america/mundo/2026/12/13/murio-paul-martin-el-ex-primer-ministro-de-canada-que-elimino-el-deficit-federal-e-impulso-la-creacion-del-g20/",
+          "fecha": "2026-12-13T22:58:04.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:katia schulten",
       "nombre": "Katia Schulten",
@@ -64,6 +100,12 @@
           "medio": "Infobae",
           "url": "https://www.infobae.com/entretenimiento/2026/12/13/murio-chantal-danielle-estrella-de-onlyfans-y-del-cine-para-adultos/",
           "fecha": "2026-12-13T21:05:26.000Z"
+        },
+        {
+          "titulo": "Murió a los 31 años Chantal Danielle, reconocida estrella de OnlyFans y del cine para adultos",
+          "medio": "Contexto Tucumán",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMUtUUURwMTVtcjB6OWEzbTdiVlIzMzF3eV80cXlaaTJuN3lva2l1dVY4MDN3eFlZTzAyLWh4dllJUXJxbkV0M3dRUHQ2akxHNUVoakFfVjBDZGlsdDVrODVMTlJ3cHVsVHBpcGlFc3RVRndXTXBJTjd0OGFid2g4N21KbWlJYnVZazhnc1RNOGJsVXZvQXQtcnE3VGVXUHlFUzM3c19GZGNhT09FTzVqQS05SDNNWEJhb0VoRWZuWnNRZm85SThvYTRHQkMzU0N1bldQYWVVR3E?oc=5",
+          "fecha": "2026-12-13T23:05:00.000Z"
         }
       ]
     },
