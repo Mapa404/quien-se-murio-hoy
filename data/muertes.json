@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T19:04:16.628Z",
+  "actualizado": "2026-12-13T19:32:46.373Z",
   "personas": [
     {
       "id": "prensa:katia schulten",
@@ -46,6 +46,36 @@
           "medio": "Minuto60",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeHFoNGRXOHJuR1hfd0NhRjBKVk1yZC1sel9XUUdJWk9Ba1NmVkF4bXBaSUNYb05MdTlkTm5PQUxFSk5XSzhOM01sblBobG9zQ0xoTTFRZlBOQ2NZYl9uam4weFZNRGJSQ2QxUFEtMXJBcTlGQ1I2SkpQYXptYVZkT3FZdW5paFctS2pYYVQwd3ZZVmRSOW95WGFiZkdfRktQanIxckRoS29tcVhnYW80?oc=5",
           "fecha": "2026-12-13T13:15:34.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Q2523966",
+      "nombre": "Deen Castronovo",
+      "descripcion": "músico estadounidense",
+      "descripcionEn": "American drummer and singer",
+      "nacimiento": "1964-08-17",
+      "argentino": false,
+      "pais": {
+        "nombre": "Estados Unidos",
+        "nombreEn": "United States",
+        "codigo": "us"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Deen%20Castronovo%202018%20(cropped).png?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Deen_Castronovo_2018_(cropped).png",
+      "wikipedia": "https://es.wikipedia.org/wiki/Deen_Castronovo",
+      "muerte": "2026-12-12",
+      "edad": 62,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-13T19:32:46.373Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Deen Castronovo, histórico baterista de Journey",
+          "medio": "Ambito",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc2pmNkVBa2ZEcjY4TThKNTdJTVpyUnU3QjFpNVhpVERBc2NuZ3NoZVdMUzFaS1dVTU41OThZemVkRkgtMzJYVzZ1Rk5MY2tqZHV3ZVFXSTFfTDZHMUtDd1Y3X29JWU1hZEl3TWJwdjdKY3FjSkNVWUd2UF9zRHFLejY3VlAtR3p5YzAzaUVPek9zT1ZwbkJkMDhB0gGfAUFVX3lxTFBYRDlrR3J4T21GcHg1d05aTXc3VWJMcTVNVXJlZ2ROVnhmV0sxYndxcElHTmI4a2lwTmZ6Mmo4c2E0aWFkclpZVW5CS185V2tKMnBSZmJWNlpnb0lkRXl3bGVEdlRiUGt4aExJSl9xeUpiN1ZoYS1vQWp4WFllTW1OdkxEZEVTQUxzbmg4WWJPYUJmMWVHT3VBLVRUMUZaOA?oc=5",
+          "fecha": "2026-12-13T19:07:00.000Z"
         }
       ]
     },
