@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-14T00:16:35.314Z",
+  "actualizado": "2026-12-14T00:44:53.973Z",
   "personas": [
+    {
+      "id": "Q5961296",
+      "nombre": "L. E. Flaco",
+      "descripcion": "rapero argentino",
+      "descripcionEn": "",
+      "nacimiento": "1981",
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/L.E.Flaco-ZgzCiudad.JPG?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:L.E.Flaco-ZgzCiudad.JPG",
+      "wikipedia": "https://es.wikipedia.org/wiki/L._E._Flaco",
+      "muerte": "2026-12-13",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-14T00:44:53.973Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Víctor «El Flaco» Gastaldo, referente del básquet que dejó su huella en Río Turbio",
+          "medio": "patagonianexo",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQazc1T2ZwQ3o4UWt6QWdvVndFWE5FSk5RYWlnTzRuV1RBQldvWUx4QkdPbHZraF9ud2RJZ2RCb3Nla0dhYWNPdjg4NzdQdVRlY0duQWdaMnZRQlBUa3BWaXBwM3ctcjcxbzkyOVZRcUNCS01ydXZKUnpVNG1zT2thMlFRNGpOYV9JS2cwaXM2VWNOTndmaFUtN1B1VEV4ZlRvSjlfVk1tRFBDWWZ1NGcyMkxoTm5QZDJablJWNkJSRl9FUFk?oc=5",
+          "fecha": "2026-12-14T00:17:00.000Z"
+        }
+      ]
+    },
     {
       "id": "Q355265",
       "nombre": "Pasqual Maragall",
@@ -238,6 +268,12 @@
           "medio": "Cuestión Entrerriana",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWlJZRndIV3lsUzZBZEhEU29JTm1HZ0RpUHpUbEZ5SXpyeHRyYWJXVHlpaTVTWXB4djFVazZBZVB2XzBSZnEtUnhpMVdfOXJUanBxa1M4UWtsSnAteVQ4OFVULUpjZ2ctaGZTeHZCaWJQX1JDMjdvX2RBeFJMVlhiZ0xNYS1fc0Z6WG1FS1hsUGN4QQ?oc=5",
           "fecha": "2026-12-13T23:53:44.000Z"
+        },
+        {
+          "titulo": "A los 62 años, murió Deen Castronovo, histórico baterista y vocalista de la banda Journey",
+          "medio": "0264Noticias",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMXBrTFRHOHlHUTgtWlc0QTVLOXUzUXRPT0R2NTFXMm83VnBrakFnRHpIV3VuRWRwVG8yLW1VX3FGMFhkOXhWZld0RXQzUUQ3VFNteDBXMWFEQzVRT1dkd21WVHNuelFLYnVldmR6V0JTeVJSdzJEV3U2d3psRlZ3YUJUcEhHbXJueDZadWZ5eWY3eHZKYXlZNWJCNzZ5cUVyTmlJcFlvcjZOWHFfM3loMUJ1YktFVExuekk3NVJVVU5NMkg2WFpJa0lUbmVpZjBtU0JJWTEyY2YtSVducWRR0gHkAUFVX3lxTE1zVWYteUtHYXNnLVNDTExVeFFJMWRrdWJydk9iNE14TTF0aC1zQ1NRLVYtcEZRVmxJZkZVeFM0NkNWekdwV1pwTHNWU0JiTEVES1hwVFJmVmZDMWtYY1VRZUpWZHZncXg2a1FOZzJiYWttektNb3ItNG9XbVhjbVN0M1d5ejdTTVcwTUV6RTFoN0ktbXVZUFg4ZWloRVFSelFGaVlOdnpvU3ctYkk1cnN5WURQa3lfSUpDUDJJZURSdFNPNXpUSWtQVmJFLVdtUThYNkYwVXlZTkluVkFWSFVOT0htVg?oc=5",
+          "fecha": "2026-12-13T21:58:40.000Z"
         }
       ]
     },
