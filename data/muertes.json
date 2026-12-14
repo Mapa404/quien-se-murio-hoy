@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T04:32:20.590Z",
+  "actualizado": "2026-12-14T05:00:47.939Z",
   "personas": [
     {
       "id": "Q5961296",
@@ -214,6 +214,12 @@
           "medio": "Contexto Tucumán",
           "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMUtUUURwMTVtcjB6OWEzbTdiVlIzMzF3eV80cXlaaTJuN3lva2l1dVY4MDN3eFlZTzAyLWh4dllJUXJxbkV0M3dRUHQ2akxHNUVoakFfVjBDZGlsdDVrODVMTlJ3cHVsVHBpcGlFc3RVRndXTXBJTjd0OGFid2g4N21KbWlJYnVZazhnc1RNOGJsVXZvQXQtcnE3VGVXUHlFUzM3c19GZGNhT09FTzVqQS05SDNNWEJhb0VoRWZuWnNRZm85SThvYTRHQkMzU0N1bldQYWVVR3E?oc=5",
           "fecha": "2026-12-13T23:05:00.000Z"
+        },
+        {
+          "titulo": "Falleció Chantal Danielle, estrella de Only Fans y el cine para adultos, a los 31 años",
+          "medio": "Nexofin",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORXhlXzJXcjIwZzdIZjNFVi1qZmFfb2ZLLUVyNTNhQ09mMk1TNVQwdHZ0bDhrUEhrbnp0MFVkbHJLVzJIU2lyWEJmdHZ4RzY5NDVUZ000S05sMG9GM3BwTGFiRFZOZlpBcTVUVlFvOWJfZm9VQXNqck5Cc19LOWxPUzd5ekd5cFhCSkpIWmtrV3Z3MmRqaFBzMzJIYTROX0U0Z1hHdHNUOTExaEJfa3N6Z0toTVphVEQ2ekpMSWEzbG5ld3JT0gHKAUFVX3lxTE9wMDlhWVpYWWEtd1FzWHJLNU5qdklnMWRxUzdLY2dfNkZkVl9nVFJBUXFqVEZvQ3lJaWVwLW9QRjI2Q29WMGs0SWU2LUVSeXFzZ3U4QVh2d2NUaERLQVBZVnVjbzQwSThFRlFMVGJUMUVBNW5uZGhQQmtjQzVWdjdZQ1NzVnhIUTBpdk5WVGJSQzN4VTNtQXNQVzd6dnJUU2o0RWZDWWx2dVE2T3NNblFPZ3MwenZ1R0Y1bjZvWkVTVG14WXBkVGJFTXc?oc=5",
+          "fecha": "2026-12-14T01:04:06.000Z"
         }
       ]
     },
@@ -849,8 +855,8 @@
     },
     {
       "id": "Q124608566",
-      "nombre": "Ethel Caterham",
-      "descripcion": "supercentenaria británica",
+      "nombre": "Ethel May Collins",
+      "descripcion": "supercentenario inglesa (1909–2026)",
       "descripcionEn": "English supercentenarian (1909–2026)",
       "nacimiento": "1909-08-21",
       "argentino": false,
