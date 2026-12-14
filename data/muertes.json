@@ -1,6 +1,54 @@
 {
-  "actualizado": "2026-12-14T17:20:39.515Z",
+  "actualizado": "2026-12-14T17:49:05.732Z",
   "personas": [
+    {
+      "id": "Q18711084",
+      "nombre": "Néstor Perl",
+      "descripcion": "político argentino",
+      "descripcionEn": "Argentinian politician",
+      "nacimiento": "1942",
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/N%C3%A9stor%20Perl.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:N%C3%A9stor_Perl.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/N%C3%A9stor_Perl",
+      "muerte": "2026-12-14",
+      "edad": 86,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-14T17:49:05.732Z",
+      "fuentes": [
+        {
+          "titulo": "A los 86 años, murió Néstor Perl, exgobernador de Chubut",
+          "medio": "El Comodorense",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sZGkxUEh4dHJVeU83NGxGLWh1MnhIdW1QeWtBZk5uazlzR3BEQVdfUFhQZFpfbjktQm9lSjdrYmxIenF3M2lrSHJVWlZrRFVUbzZLQUFwb0h5bnJ4d2hsRHVvR2FyMHdxcFp6WkRNY0o?oc=5",
+          "fecha": "2026-12-14T17:41:10.000Z"
+        },
+        {
+          "titulo": "Murió Néstor Perl, exgobernador de Chubut, a los 86 años",
+          "medio": "ADNSUR",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdFdDTGdFMzI5elMzeTF3T1VZeWoyLVhPdEVkeEtHZ3IzblJtSkt1QUhVWER4a1ZjYjdkY3BJWnpnZDlhLWJuMFlQUUZ6TGNHUXhWdFJEVjJjMTNxVDVGQVc0a2U3OUU1NGVlNjVkRlFQcnVPVktnMTFHYzFyS0VFZGdnVjBTSk9JZVJqaVh4TlBtVi1mS2hXbUMwXzlVNGhfYUptZzNrYzgwNDdSQ2piX3Nlb0VXeURf?oc=5",
+          "fecha": "2026-12-14T17:48:01.000Z"
+        },
+        {
+          "titulo": "Murió Néstor Perl, ex gobernador de Chubut",
+          "medio": "Canal 12 Web",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1SeUJQVGtMV19UYUYyR2otdlhOY3V1REFnVkpKZ1JQMktGSGVaQVIxWURfeUZIUlQxTkdJaTFzSHJzUTVLUG9uWWRRc2loeDc0UVlsM0NsaVJzX2JTaDU0V2FHV20ta0wxRjJtdnJfYVgwa1E?oc=5",
+          "fecha": "2026-12-14T17:31:53.000Z"
+        },
+        {
+          "titulo": "Murió a los 86 años Néstor Perl, exgobernador de Chubut",
+          "medio": "abcdiario.com.ar",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMmZNbHBzWW1keC0xeHBHdFlUVFBTUllpUG5SQnRIaWVDbEZQQkxQWUctMWEzV0k4N3M4ZkpxNVFqTFVnNm9zZHVPRm4xWTNDdzRUa21uQXJhRVIyc3ZFcUZwSTFiZkdqVUdsMnVCRndrUU0tVy1aQ201NC1aV2cwcklNeEM0aWI2anFxQnhUSExUQkhoR1gw?oc=5",
+          "fecha": "2026-12-14T17:21:56.000Z"
+        }
+      ]
+    },
     {
       "id": "Q6173582",
       "nombre": "Ángel de Brito",
