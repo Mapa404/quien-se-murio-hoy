@@ -1,6 +1,78 @@
 {
-  "actualizado": "2026-12-13T23:48:13.958Z",
+  "actualizado": "2026-12-14T00:16:35.314Z",
   "personas": [
+    {
+      "id": "Q355265",
+      "nombre": "Pasqual Maragall",
+      "descripcion": "político español, expresidente de la Generalidad de Cataluña",
+      "descripcionEn": "Spanish politician",
+      "nacimiento": "1941-01-13",
+      "argentino": false,
+      "pais": {
+        "nombre": "España",
+        "nombreEn": "Spain",
+        "codigo": "es"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Pasqual%20Maragall%20-%20Fotografia%20oficial.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Pasqual_Maragall_-_Fotografia_oficial.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Pasqual_Maragall",
+      "muerte": "2026-12-13",
+      "edad": 85,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-14T00:16:35.314Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Pasqual Maragall, el ex alcalde de la Barcelona que organizó los Juegos Olímpicos de 1992 y transformó la ciudad",
+          "medio": "Clarin.com",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSU5XeFRjMGVTelgxRGJxSnRFS1VNZXBUdTdVMlFHWUpTSFQwX01wSWtLRnQyX0FPUnZILW5PZ3FFdDhienVfaXoybjR6Wjd2eXB2bnAwdkI1cElBci1uYnRQQmk0cnRLbFUyN3BSZWJrekdObEpZOEdnWnRyOFpxZWNnc2JadVFiR1Vxc0lGMUJMSjM0blU1cUF0YVJRVDMzVHdZTl9TSUZOMVMxaHhkby1ESWRqQjM5U2RQNGkxV01aTGRIV3o3eXR6UnI5TXd2LVlPVGN3?oc=5",
+          "fecha": "2026-12-13T23:48:42.000Z"
+        },
+        {
+          "titulo": "El FC Barcelona lamenta la muerte de Pasqual Maragall, un \"hombre clave en la transformación\" de la ciudad",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/america/agencias/2026/12/13/el-fc-barcelona-lamenta-la-muerte-de-pasqual-maragall-un-hombre-clave-en-la-transformacion-de-la-ciudad/",
+          "fecha": "2026-12-13T23:45:19.000Z"
+        }
+      ]
+    },
+    {
+      "id": "prensa:daniel persano",
+      "nombre": "Daniel Persano",
+      "descripcion": "dirigente de Don Bosco",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-13",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2026-12-14T00:16:35.314Z",
+      "fuentes": [
+        {
+          "titulo": "Falleció Daniel Persano, dirigente de Don Bosco",
+          "medio": "Rugby Champagne",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNGhBUHd1ZGkwckpxc1JxMzRVTGVhWkstbVpPZ0N5VDZGaHdtc1A0TmtMU1ktZU10NUtKTjNDWS1JLVlzQ0hYQzBjdWVSVEpWMF9IbWdvTEhqeW1XS0l0X0RjVWhlQXQ5Y3VOeXhfWDB1ZElkaS0xUV83Y2txdnVOWGtLTm56VzJVLWdYaEZn?oc=5",
+          "fecha": "2026-12-13T23:58:00.000Z"
+        },
+        {
+          "titulo": "Murió Daniel Persano, un reconocido referente de la comunidad de Bernal",
+          "medio": "Hecho en Quilmes",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObGwybVJMV2xpVjd1eTJOdWhoZUh5VDVVTWo1UzRSV3cxR1lKQndfMzRWTmJPVGl4WUJUeDNiVEh0UTA4dWxEZEdIRzhOeHpmY2dnamFSdHVja1hyRVpsNWl6U3YtQWNkR0wyaGdLOTVXeExvY3hMcUFGNmNjSUhYdnBqcTl5TDhUNkZMVTlJUnl4X1Z0U09rVjRYV0dIekRYVHVreVFmSU9wYktmRVE?oc=5",
+          "fecha": "2026-12-14T00:02:32.000Z"
+        },
+        {
+          "titulo": "Murió Daniel Persano, reconocido vecino de Bernal",
+          "medio": "La Noticia de Quilmes",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOTRIelJCNTNYc1F4YlN1YU9kVmZwZFdUUERweDRiUUZCQ3BncWd2YnJzYi1sdXhKWE52SlJxdlNRVjdhNDRjWnB1MzU4UzN4LTVjSWJ4SmlOdnpOM3JMVUZKTG9MLVZHOXFrTkNMY0plenpYcWVzU2JFVno0Z3VfM090c1FHdmY0SnFuUDlmd0NSdw?oc=5",
+          "fecha": "2026-12-13T23:48:32.000Z"
+        }
+      ]
+    },
     {
       "id": "Q128529",
       "nombre": "Paul Martin",
@@ -160,6 +232,12 @@
           "medio": "Diario El Sol Mendoza",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaFdLaFA0LVFkZDIxYnpMNEp5SHhNcnFzNnlmRTFiSlVzdzFseVF5eUtNeklxS0o1bTVKNkxfM3hfRmVZZGExakZvU1pGR2tJeFZDTWlfUFprZTJSdGZoSHlXMWJ3QW02SU9SUDlQbVdXN3h0ZVZYRzlHcmhzcTE2TE11YURWbU1L?oc=5",
           "fecha": "2026-12-13T22:18:00.000Z"
+        },
+        {
+          "titulo": "Murió Deen Castronovo, histórico baterista de Journey",
+          "medio": "Cuestión Entrerriana",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWlJZRndIV3lsUzZBZEhEU29JTm1HZ0RpUHpUbEZ5SXpyeHRyYWJXVHlpaTVTWXB4djFVazZBZVB2XzBSZnEtUnhpMVdfOXJUanBxa1M4UWtsSnAteVQ4OFVULUpjZ2ctaGZTeHZCaWJQX1JDMjdvX2RBeFJMVlhiZ0xNYS1fc0Z6WG1FS1hsUGN4QQ?oc=5",
+          "fecha": "2026-12-13T23:53:44.000Z"
         }
       ]
     },
@@ -338,6 +416,12 @@
           "medio": "El Ciudadano",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZjFFa2YtR0ZGemFvV1MxaG9uLW51NnhfTUJ6WGhPUWxldmJULVgwSFJuYjM3ZzNBM1IxM0FDV3k5OHRvdmNlMnJMLUNMeTR2WnVYMGpnZnVHSzF1cENGbkZSYUh6ZVhra1M3TjJ2Y1lFSFYxV1h6VXppcUREWUg1X0tMWnpzZFM3aldZQlVMQzJ1Q2ZFT0h5TzBDM2QtM05GNnFOUjlOUWtkLTUzcGfSAbMBQVVfeXFMTWt0VXFfeDZNb1VGU0xCV0NtaUFNbXBkY2wtTTdiTmozMjkyM1NsMEVFQS1pTVE1Um5PSmFwcnhPQlBTYU1qLVpIR2FhY29tNmw4V1EtN1BRMjU1YldJNmRId3AzUjN3b2ZSUTRQZWlQMTdoWTg2SkttQU5ubTFmdUxwNlRBZlNOVEUteXZrSjFlRUpaaVA4QXVITEpzVk9PM0c3UDBycERsSjBSQXpJNDZVb1k?oc=5",
           "fecha": "2026-12-13T21:37:28.000Z"
+        },
+        {
+          "titulo": "Murió Helio Gallo, un gran referente del jazz vernáculo",
+          "medio": "Diario Digital Conclusión",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOb3JmMU04ZjRYUzA0LTQ3bmg5YXk1OHFILURzWjBFUjBBWC1sYldST2FiR2JWdjlhbXFaalRiallUYVAyVEtWM2FCa3E0MUNIWENzbWU0VVFoS2U4TFkzaEVTbGsybmdmS1kzekY3UFN1eXdfaTNPR3VObXY5LThWMDB0T1dxY0o5Ti1tR1VkV2hBNzF5Z0dwU0szNUFNZ29DLWlZQjZoN2hZZVlZbTNqS19KQzh2V1REX0lKOVd2NTVNUQ?oc=5",
+          "fecha": "2026-12-14T00:07:51.000Z"
         }
       ]
     },
