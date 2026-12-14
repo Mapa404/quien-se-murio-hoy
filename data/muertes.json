@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T01:13:16.726Z",
+  "actualizado": "2026-12-14T01:41:37.547Z",
   "personas": [
     {
       "id": "Q5961296",
@@ -358,14 +358,10 @@
     {
       "id": "prensa:miguel fontes",
       "nombre": "Miguel Fontes",
-      "descripcion": "histórico actor del cine argentino e ícono de la noche porteña",
+      "descripcion": "histórico actor de cine",
       "nacimiento": null,
-      "argentino": true,
-      "pais": {
-        "nombre": "Argentina",
-        "nombreEn": "Argentina",
-        "codigo": "ar"
-      },
+      "argentino": false,
+      "pais": null,
       "foto": null,
       "wikipedia": null,
       "muerte": "2026-12-12",
