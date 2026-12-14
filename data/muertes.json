@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-14T10:14:10.271Z",
+  "actualizado": "2026-12-14T10:42:33.541Z",
   "personas": [
+    {
+      "id": "Q6173582",
+      "nombre": "Ángel de Brito",
+      "descripcion": "presentador argentino",
+      "descripcionEn": "Argentine journalist",
+      "nacimiento": "1976-07-01",
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/%C3%81ngel_de_Brito",
+      "muerte": "2026-12-14",
+      "edad": 50,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-14T10:42:33.541Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Ángel Brito: fue a ver un partido de fútbol con una amiga y un rayo lo alcanzó de lleno tras refugiarse bajo un árbol",
+          "medio": "La 100",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQ09ib1dySHd5cVZkTFF1eVZtSEd2M2d2M09oaGYxcnBtSF9OVW9rMXo1Wk5XSmRKQmlQNElFSTE4V0NGQTFTY25YeDRHbjFCUWdPWTZOVnNUbnFRN3RoY3ZISWtybHNLRExFZE9rd1o4NFhsZE8wQ2psQ0swYTJNN0ZWdHlhNjhtZFBnZkZPMUlqb1VKblY4UkQ4dlpPbDZNb09MLUdpRmxiMHM5bm5oMWIySEpMQkdISzJiUWZDLU0xbXcyemNmMVBxVFNXOE1GcVBHMEY3bmVrRUU1dGxqQm51cUhNNDZaTlVGT2VMbkt6ZEZrTXc?oc=5",
+          "fecha": "2026-12-14T10:08:43.000Z"
+        }
+      ]
+    },
     {
       "id": "Q5961296",
       "nombre": "L. E. Flaco",
@@ -244,6 +274,18 @@
           "medio": "Infobae",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdjJxY0xlNVQtazcwUzU3VWdxVnplOUxxQlJQQ0RlNDZoOXhsWE00Yy0zSmtRc0pPLWFYVmstdGdVeFNnX1Rsekg5cWhmTEhNeVNKUTJGcXBIeVFJR1RkejQzRWdvTnpKb2hldWhTQnZhWGstREVqQnEyWjNMNG41NldhYldXRXVGRnJxamRxT216QkUybWlNcnJ4YXZZUkVhY0xpdlpfb2Zpd1Y3MW95Mmt2TVV1cnRIeXA0?oc=5",
           "fecha": "2026-12-13T21:05:00.000Z"
+        },
+        {
+          "titulo": "Murió a los 31 años Chantal Danielle, la actriz de cine para adultos",
+          "medio": "TN",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRFk1WFpOX0NpVmhyZHRURkMwMTRmYzdXOS04dU1VRFlLRG82SmVqbEtfYjFtNGx1aDdKYlg2NXdrNHIyZEhfUGxOaUo5SnhnYmJvZUdSN1dCRElLcFZsNTQyYTRONnkyNEdXYjR5ZVdqakZtODY4NkdBcHFST1hnM3BoNEEzX1hqVkZ2bnNiMk5aUkgzNHlIMXp6dGJxdnhjYTBtVGFucGdIZTVONkF5bkRn0gHGAUFVX3lxTFBmYXFsX2FzMTNVT08yZ3lMNGVYRWxlNUJFUHZfeTcybjhqSjZLZTBMUnl2eW4zV0ZHT0p5Yk5NNFFLa2Z0ekVNcDhTa2piMHFwaEk5eEkwSjF1c2JfdXExX0NlbmZwb2xIQUNMcW1ncTJWY0ZEekhId0MxTnBoLWFPekRGcXF4Q3dZYWxHRUZKdEFpelQ0cTRiQnRYWlB6NHJaeTVTUjg5OFhDckdRWXJVQXF1ZEhkSi14ZUtrY3loWmFkZ1Bzdw?oc=5",
+          "fecha": "2026-12-14T10:14:01.000Z"
+        },
+        {
+          "titulo": "Murió a los 31 años Chantal Danielle, la actriz de cine para adultos",
+          "medio": "TN",
+          "url": "https://tn.com.ar/show/hollywood/2026/12/14/murio-a-los-31-anos-chantal-danielle-la-actriz-de-cine-para-adultos/",
+          "fecha": "2026-12-14T10:14:01.000Z"
         }
       ]
     },
