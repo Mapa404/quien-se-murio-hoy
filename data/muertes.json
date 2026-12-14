@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-14T19:42:38.174Z",
+  "actualizado": "2026-12-14T20:11:01.223Z",
   "personas": [
+    {
+      "id": "Q1797414",
+      "nombre": "Raoni Metuktire",
+      "descripcion": "Kayapo chief (1932 - 2026)",
+      "descripcionEn": "Kayapo chief (1932 - 2026)",
+      "nacimiento": "1932",
+      "argentino": false,
+      "pais": {
+        "nombre": "Brasil",
+        "nombreEn": "Brazil",
+        "codigo": "br"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Cacique%20Raoni%20(2013).jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Cacique_Raoni_(2013).jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Raoni_Metuktire",
+      "muerte": "2026-12-14",
+      "edad": null,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-14T20:11:01.223Z",
+      "fuentes": [
+        {
+          "titulo": "Murió el cacique Raoni Metuktire, histórico líder indígena de Brasil",
+          "medio": "Cuestión Entrerriana",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcktXOTIyeEtWVl9xVC1KU3ZEMlpRRVg0OGhncjZPV2I4ZnQ4Q3lPU0pJai1rdkFIbUV2WHdTdFBWY1RaT0RJdWd2OHNPeTVIYXJydldlLTFzZ3lXX0FfM1A5N3lfcERsM2JCZS00Sl9MMzk2YnFjcFotVnBDUnZwdlJiR3gwbWJ5RjdQMzF4ZHNZVTNuTkdxdWNCN3A2al9TeFdSOU1B?oc=5",
+          "fecha": "2026-12-14T19:58:56.000Z"
+        }
+      ]
+    },
     {
       "id": "Q18711084",
       "nombre": "Néstor Perl",
