@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T08:57:23.344Z",
+  "actualizado": "2026-12-15T09:25:46.521Z",
   "personas": [
     {
       "id": "prensa:facundo alarcon",
@@ -574,8 +574,8 @@
     {
       "id": "Q454088",
       "nombre": "Lee Majors",
-      "descripcion": "actor estadounidense (1939–2026)",
-      "descripcionEn": "American actor (1939–2026)",
+      "descripcion": "actor y cantante estadounidense",
+      "descripcionEn": "American actor and singer (1939–2026)",
       "nacimiento": "1939-04-23",
       "argentino": false,
       "pais": {
