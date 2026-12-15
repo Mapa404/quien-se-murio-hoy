@@ -1,6 +1,60 @@
 {
-  "actualizado": "2026-12-15T15:35:37.411Z",
+  "actualizado": "2026-12-15T16:04:09.046Z",
   "personas": [
+    {
+      "id": "prensa:mario juan gonzalez",
+      "nombre": "Mario Juan González",
+      "descripcion": "histórico dirigente de La Riojana y referente del cooperativismo",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-15",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-15T16:04:09.046Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Mario Juan González, histórico dirigente de La Riojana y referente del cooperativismo",
+          "medio": "Nueva Rioja",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOEdlZVp3dHRjZTVnVzV4azliQTJqRUdhZElfYWpBUnhIclFNMkdyN254U1RxeF9IODVjdEs2QmhBaUVPTzM1RXNWLVlXZlpIWlpOeHBsMXZyWnM4M2prYXhINWVhZ3k1N1hJblpWNnNqWHRRYU81ZlJyTlJjUDNhdjhKTlllcndhSThHMHFzWlJ5cXd6WHRqWEROMy0xSklfc3ZGblNsREdHS2lHaEVuUWdhZmN2d2VkeTNLSVQwSGtFdk5NTUtsQtIBwgFBVV95cUxNVjdzbF9aNTRhV0d2MHN3QnNnVHk2elpfQ2JXWVBMbmZtTGs4S0wzRHpCb0VpdVRoRjdsUnBQVVBRQkxuTEV5Mi1UQmhiS3M5TGZOYktyaFduTVFoSkFOeFBsMFVyWjA3WjBFYWIyenhXNjhXcl9mR0dYaWlyc3RvRUZwYlNxZXR6NUJwNDJhSURmNzhEQVN1OUVrT3BXcE9fRW1ZY2lYcDd5VmxtdFUyYlRFYld0b0sxQzc4ZnJRN3Y2Zw?oc=5",
+          "fecha": "2026-12-15T13:54:28.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Q8343300",
+      "nombre": "Cecilia Hidalgo Tapia",
+      "descripcion": "bioquímica chilena",
+      "descripcionEn": "Chilean biochemist",
+      "nacimiento": "1941-06-10",
+      "argentino": false,
+      "pais": {
+        "nombre": "Chile",
+        "nombreEn": "Chile",
+        "codigo": "cl"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Hidalgo%2C%20Cecilia%20-FILSA%202015%2010%2023%20fRF06.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Hidalgo%2C_Cecilia_-FILSA_2015_10_23_fRF06.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Cecilia_Hidalgo_Tapia",
+      "muerte": "2026-12-15",
+      "edad": 85,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-15T16:04:09.046Z",
+      "fuentes": [
+        {
+          "titulo": "Falleció la querida docente Cecilia Tapia y el IES del Atuel e IPA suspenden actividades por duelo",
+          "medio": "Diario San Rafael",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQlJ5YmlBQm1qZXpCTUVEd3lBWGF4NXBaQ3YzUFRPWC0tR3R5V2JtMGdnbzF2Y1pHRVR2bTR5bzRkbWo3MC1PdWVLclVfaXZmYkptSjF0d2ZMWGNmZlBmMGh6SUlmOG45UDZpSnQ4OURBS0RSRnRZOVZfNVhwMEUycnFGTlZJM01FbUt4ZVhTYmFLRWtoMjFpTDdpWE4yWEY4d1F4Z0t0Sm1uSzFkTmhNTnVNLTZOb2JiSEZNVDJhd2Y?oc=5",
+          "fecha": "2026-12-15T15:20:00.000Z"
+        }
+      ]
+    },
     {
       "id": "Q28091150",
       "nombre": "Iván Sosa",
@@ -214,6 +268,12 @@
           "medio": "Cadena 3 Argentina",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaVY2MkdEdW1wZ2JPRmN6QkluLVAtSVFvVVEyRU9WNHhySkJkZnFWV09weUxXeldINThaQVgyQ1lNWEVsdTVGbERmS1hITmhhNlhzQk1sX2N2dHNPOEhCZUxDSUNKY2ZNMXFWWTNzZGpmbU1jckhmNmJSYjNSQnhZSTVLR2RydkhPVnMwdTFCcFBPY0RSTk5wVjFabXNOWEpRaUJUcE43ZkI5WmswZHRCLTRsYjlialh1Q1JlVkFTUUhPY1RJS2cyM0tpZ9IB0AFBVV95cUxQa0hkQVdLbktPWkJUSXZzc2JaTDY1YlNXRkhSWXdUV25oc2RMZ1ozVjltTnhQUmJvZ2dfVHJYd2RSeWE2WUtUTkdjdXVCM052REJuOGdYeXZZYmIzb1pmUERMeURpZ09FZENTbkxUSmVjSkZvMFp6cTFFOGt0b0NYaXI0MU51UkNxLXYzUmQyS0Y0ek05UUhyZ01YN2tQZC1XaXk1RnlfQmdrc0JwQUFKZXJGX1NDelNfQV9vYTNoR1Y1V3FuWWd3WmFNTE5RYjRy?oc=5",
           "fecha": "2026-12-15T14:34:15.000Z"
+        },
+        {
+          "titulo": "Murió Raoni Metuktire, histórico líder indígena de Brasil",
+          "medio": "Diario El Norte",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcGdhMmRZYk12azE0LUFPLXYzNVpVSTZkUDhiVk9fdi0yZ0x1OGI4U1VZZG1Rd1FfeXY3RUFocUI2V0wxVjJILUt0WnhTX1RIVDhGVUl4Nm1Fbzg2czlDZkdCdjZFNjkzSmloQkk3RkJSTW9rN2QxOU5ZdnpsWWI3cXdzclNTNzROUVdfTUNsVQ?oc=5",
+          "fecha": "2026-12-15T15:02:29.000Z"
         }
       ]
     },
