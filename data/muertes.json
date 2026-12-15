@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-15T00:26:26.099Z",
+  "actualizado": "2026-12-15T00:54:45.606Z",
   "personas": [
+    {
+      "id": "prensa:bianca almeida",
+      "nombre": "Bianca Almeida",
+      "descripcion": "cantante",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-14",
+      "edad": 25,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-15T00:54:45.606Z",
+      "fuentes": [
+        {
+          "titulo": "¡Murió a los 25 años! Hallan sin vida a la cantante Bianca Almeida en su casa",
+          "medio": "Minuto30",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNVhySWNOcTZldTFWLU9oOXpxZURYOVVJN3lNUEJweWpRVks5NGEyZFJ3cHRSSkRVWURFQzBDYTFOcWp6azhaMXo3NXZpVjZhY3dXZGh4bTZyY1VDbHl2ZE90cnBFRkRzNC1QS2FNNHVmaDJXQllHeWd3MFdjQmRuc1R5Tmw3MDFTOUZfZ1FuaGM5VTBBbjViT1J2U0RXZzhWTkI1OG90UkpUWnFv?oc=5",
+          "fecha": "2026-12-15T00:42:30.000Z"
+        }
+      ]
+    },
     {
       "id": "Q4144225",
       "nombre": "Wilder Cartagena",
@@ -70,6 +94,12 @@
           "medio": "El Espectador",
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZFNvOHhWVU9rcUlwV1JFODl4UlpIYjROQWVJOU9ma1JVYVQ5aW5tSDROVFZiaXAtN1VRcHdHLWx3TlRJVG5SSzFTbXFIaC1LYnZUTHUtczR6enc5UWN6VEJPeHBucmFuUnA3aWpuS2RLU3dEdFV5NXl5azVCZG5jc0ZZeFVwR0RqcFFSXzd5QjJpWTNjYjlKRkVvODFSeTNfZjdnRExOdGVtTmdBRm1TbHBqTlptSV8xb1RkYWNTNGwxdUZ2TWNNZlRlaXZlNGJy0gHkAUFVX3lxTE5wRVJCY09QVE1PMWg1eGpCVFlaUEdjaHFOUnZkTndKc2RPeTRBWGR5aDctNjIzcksxWnQ5OFJfbk1qZ1lzSXJ0TEpGd2xqbU93MVN1V096ckZ3NDNZU0RETUpTV2h0WExWMERuemdZWk9WSFQzLS1lVDFHMG9qaWpJTlVPaDJuSlhpRVN4UXU0S2Q2dVpZaUpBZmtUeEhCZFA4bzlVZVZHM01FX2hDWFplUkVtTG1aaDk5RV80a2hlT2FYT0ZjWUx0cnRkblJtLWFYeVNFdkUzRHFldHptWERWM0FyMg?oc=5",
           "fecha": "2026-12-14T23:39:55.000Z"
+        },
+        {
+          "titulo": "Murió a los 94 años Raoni Metuktire, el líder indígena brasileño que dedicó su vida a defender la Amazonía - Diario El Norte",
+          "medio": "Diario El Norte - San Nicolás",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWWVnOUNadGViQU5mcnVyc0lxS1U1d0RpMmdiY0M2ZFRidnpXRUVGRmhnWUkxeDBFN2o5Ml93RzBIR3R6WkVhOUdlci02WExfc1N6OEF3SDhrTkZBV3NDZHJqQ1NlU1BTTjZoMTJmMmJnbFU0M0JXMEZuQlgtMlpZMTJHWGo5cHpjS0toMmxubHhYd1N6enRLbGIyN3Q2dGJ2NXpBZlUwZ0tDNXdKNUxyQjBQSUFYdy1jdXJCM1lYZ3hBcWk0Mm4td0l6M0ljaUdH?oc=5",
+          "fecha": "2026-12-15T00:25:42.000Z"
         }
       ]
     },
