@@ -26,18 +26,30 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node scripts/actualizar.mjs
-      - name: Guardar cambios
+      # Los datos viven en la rama "datos" para que cada actualización no genere un deploy en Vercel
+      # (el plan gratuito permite 100 por día y hasta los cancelados cuentan).
+      - name: Traer los datos actuales
         run: |
-          git config user.name "quien-se-murio-hoy[bot]"
-          git config user.email "actions@users.noreply.github.com"
+          if git fetch origin datos; then
+            git show origin/datos:data/muertes.json > data/muertes.json
+          fi
+      - run: node scripts/actualizar.mjs
+      - name: Guardar cambios en la rama datos
+        run: |
+          git config --global user.name "quien-se-murio-hoy[bot]"
+          git config --global user.email "actions@users.noreply.github.com"
+          git worktree add /tmp/datos -B datos origin/datos
+          cp data/muertes.json /tmp/datos/data/muertes.json
+          cd /tmp/datos
           git add data/muertes.json
           if ! git diff --cached --quiet; then
             git commit -m "Actualizar datos $(TZ=America/Argentina/Buenos_Aires date '+%Y-%m-%d %H:%M')"
-            git pull --rebase origin main && git push
+            git pull --rebase origin datos && git push origin datos
           fi
       - name: Programar la próxima corrida (en ~30 minutos)
         if: always()

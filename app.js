@@ -124,7 +124,9 @@ document.addEventListener('idioma', () => { pintarTextos(); pintarAvisos(); if (
 // ---------- Avisos del navegador (con la pestaña abierta) ----------
 // La página vuelve a leer los datos cada 5 minutos; si aparece alguien nuevo, avisa.
 const CADA = 5 * 60 * 1000;
-const DATOS_GITHUB = 'https://raw.githubusercontent.com/Mapa404/quien-se-murio-hoy/main/data/muertes.json';
+// Los datos viven en la rama "datos" (separada de main para no generar deploys en Vercel).
+const DATOS_GITHUB = 'https://raw.githubusercontent.com/Mapa404/quien-se-murio-hoy/datos/data/muertes.json';
+const DATOS_GITHUB_VIEJO = 'https://raw.githubusercontent.com/Mapa404/quien-se-murio-hoy/main/data/muertes.json';
 const leer = (k, def) => { try { return JSON.parse(localStorage.getItem(k)) ?? def; } catch { return def; } };
 const guardar = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
 const btnAvisos = $('#avisos');
@@ -190,8 +192,9 @@ function irAFicha() {
 function cargar() {
   // Los datos se leen directo del repo de GitHub (se actualizan cada media hora sin tener que
   // republicar la web); si GitHub no responde, se usa la copia publicada en Vercel.
-  return fetch(`${DATOS_GITHUB}?v=${Date.now()}`)
-    .then((r) => (r.ok ? r.json() : Promise.reject()))
+  const pedir = (url) => fetch(`${url}?v=${Date.now()}`).then((r) => (r.ok ? r.json() : Promise.reject()));
+  return pedir(DATOS_GITHUB)
+    .catch(() => pedir(DATOS_GITHUB_VIEJO))
     .catch(() => fetch(`data/muertes.json?v=${Date.now()}`).then((r) => r.json()))
     .then((d) => {
       personas = d.personas || [];
