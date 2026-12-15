@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-15T00:54:45.606Z",
+  "actualizado": "2026-12-15T01:23:07.218Z",
   "personas": [
+    {
+      "id": "prensa:facundo alarcon",
+      "nombre": "Facundo Alarcón",
+      "descripcion": "escritor y músico",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-14",
+      "edad": 38,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-15T01:23:07.218Z",
+      "fuentes": [
+        {
+          "titulo": "A los 38 años falleció Facundo Alarcón, escritor y músico, «de alma siempre generosa»",
+          "medio": "Diario El Libertador de Corrientes",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONm1UM2xPMWZtRnFoY1dIRE9yRFlLZjZ5Z1JtLU02ZXR0OUVLaTc4SU55ZXI5aUdIcjF2NDBxeEtYdUtzSWg2YzFtQzdLTWk0Y0ZnVndOSllUV0lrT3FxOVEwVXAtSGFodzZKWXVCSnJZVGtYaHgtYWZteWFUeDVHV3pyTy1HT3ljU1Q3dnk3cy1rQ1FUMzJhVHlHMGJXRlNnX3RuSGlRTzlBSy11bGtwaFhIeEJLZm5aeFBrbw?oc=5",
+          "fecha": "2026-12-15T01:06:41.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:bianca almeida",
       "nombre": "Bianca Almeida",
@@ -194,7 +218,7 @@
       "edad": 50,
       "confirmado": false,
       "fuenteDatos": "wikipedia",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-14T10:42:33.541Z",
       "fuentes": [
         {
@@ -202,6 +226,12 @@
           "medio": "La 100",
           "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQ09ib1dySHd5cVZkTFF1eVZtSEd2M2d2M09oaGYxcnBtSF9OVW9rMXo1Wk5XSmRKQmlQNElFSTE4V0NGQTFTY25YeDRHbjFCUWdPWTZOVnNUbnFRN3RoY3ZISWtybHNLRExFZE9rd1o4NFhsZE8wQ2psQ0swYTJNN0ZWdHlhNjhtZFBnZkZPMUlqb1VKblY4UkQ4dlpPbDZNb09MLUdpRmxiMHM5bm5oMWIySEpMQkdISzJiUWZDLU0xbXcyemNmMVBxVFNXOE1GcVBHMEY3bmVrRUU1dGxqQm51cUhNNDZaTlVGT2VMbkt6ZEZrTXc?oc=5",
           "fecha": "2026-12-14T10:08:43.000Z"
+        },
+        {
+          "titulo": "Dolor en La Cocha por el último adiós a Ángel Brito: el conmovedor posteo sobre el fútbol que había escrito antes de morir alcanzado por un rayo",
+          "medio": "Contexto Tucumán",
+          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQWE92Q2JEaGRDYlhRZnhQVF9MdjJJY0tGWDFfOVVxdkw0QWZqd0NCUWhsS2l6NWU2b2IyUk9MVlMxaDdKYjBZYlR2d0RQNHZxY3QzQVgzZnFGeW9SSDNzVmR4YlhoMmhpaUw1Q2xVeW9GelBWT0hoYWVFa1lGN1BOMndmQ1JYWldQczFweUZDUFJvZVY4dTFHazdRbExfMDFQM25PVWZHanNtbjdPbndLdlRPLWRSTTdWV1VxMzdWcHNfQ2c5SUNaMjB3U3JFRWd5bURxYjJ4azc2emozdDRoVEpGcGl5amRoVk9HUGxyRmlaWTN4U1hVMjUxSkdDQWdIbHBLQ3ROSnF5Q056eFhXWWRIMGVYaDBJTUxvMw?oc=5",
+          "fecha": "2026-12-15T00:41:00.000Z"
         }
       ]
     },
@@ -538,7 +568,7 @@
     {
       "id": "Q454088",
       "nombre": "Lee Majors",
-      "descripcion": "actor estadounidense",
+      "descripcion": "actor estadounidense (1939–2026)",
       "descripcionEn": "American actor (1939–2026)",
       "nacimiento": "1939-04-23",
       "argentino": false,
