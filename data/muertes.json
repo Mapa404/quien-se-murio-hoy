@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T17:29:39.243Z",
+  "actualizado": "2026-12-15T17:58:21.645Z",
   "personas": [
     {
       "id": "prensa:mario juan gonzalez",
@@ -557,7 +557,7 @@
       "foto": null,
       "wikipedia": null,
       "muerte": "2026-12-13",
-      "edad": 29,
+      "edad": null,
       "confirmado": false,
       "fuenteDatos": "prensa",
       "publicable": true,
@@ -574,6 +574,12 @@
           "medio": "Radio Mitre",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNGR3SThraW54M2l5b095T2dRWlp3Z0JiOHdzOXl6OGlRUVJJcDUzOHZua3NwOXpUX0ZIOXBnNkZuUmdYMXdwWV95TEQ4R20xRTM5SG9vMVJ4dGhzQk5lNU0xLWkydHhSVzVfbENiSmpjbVVLNkhqSU1Wamo0dHlHUlF5bnVoN3huU0F0WWN6bFhjdTI3V200VDdpOEV0bVlsTHZDd0Q2c2tYZWZOTjFqOWY2ZkVNTDA?oc=5",
           "fecha": "2026-12-13T19:55:28.000Z"
+        },
+        {
+          "titulo": "Se supo de qué murió la médica Katia Schulten mientras estaba de vacaciones en Brasil",
+          "medio": "Radio Mitre",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVWxsTzhYWl9pekdkc3Npa1k0MzdndlRqOFNCZFdPaTlfOC1EcUI2TUQ1Ym44aWZlajZCcHZSTmNrc3B0aDFCRjNLWnE1TUhoQWRBMWZvNFItV2JGWTFSVGM1UnFSd3p3NlJsUmROSjhBUTM4U1ptTnM2b2MtaHNzdzd1WTh2c3dPQ3RSa042TmFaNHZ4NThFYnRhV3FzM0lRMVY5VXctbWF6eWNuQ0N6cDRRRGtzYjRDRV90VXpxM0RycWJT?oc=5",
+          "fecha": "2026-12-15T17:46:15.000Z"
         }
       ]
     },
