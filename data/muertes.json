@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T17:58:21.645Z",
+  "actualizado": "2026-12-15T18:26:48.192Z",
   "personas": [
     {
       "id": "prensa:mario juan gonzalez",
@@ -14,7 +14,7 @@
       "edad": null,
       "confirmado": false,
       "fuenteDatos": "prensa",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-15T16:04:09.046Z",
       "fuentes": [
         {
@@ -22,6 +22,12 @@
           "medio": "Nueva Rioja",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOEdlZVp3dHRjZTVnVzV4azliQTJqRUdhZElfYWpBUnhIclFNMkdyN254U1RxeF9IODVjdEs2QmhBaUVPTzM1RXNWLVlXZlpIWlpOeHBsMXZyWnM4M2prYXhINWVhZ3k1N1hJblpWNnNqWHRRYU81ZlJyTlJjUDNhdjhKTlllcndhSThHMHFzWlJ5cXd6WHRqWEROMy0xSklfc3ZGblNsREdHS2lHaEVuUWdhZmN2d2VkeTNLSVQwSGtFdk5NTUtsQtIBwgFBVV95cUxNVjdzbF9aNTRhV0d2MHN3QnNnVHk2elpfQ2JXWVBMbmZtTGs4S0wzRHpCb0VpdVRoRjdsUnBQVVBRQkxuTEV5Mi1UQmhiS3M5TGZOYktyaFduTVFoSkFOeFBsMFVyWjA3WjBFYWIyenhXNjhXcl9mR0dYaWlyc3RvRUZwYlNxZXR6NUJwNDJhSURmNzhEQVN1OUVrT3BXcE9fRW1ZY2lYcDd5VmxtdFUyYlRFYld0b0sxQzc4ZnJRN3Y2Zw?oc=5",
           "fecha": "2026-12-15T13:54:28.000Z"
+        },
+        {
+          "titulo": "Murió Mario Juan González, referente del cooperativismo y de fuerte compromiso social",
+          "medio": "Diario El Independiente",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52VGdra0YyVTh6MWdpU1hyMDNYdUUycWxkYUdpNlctVkx1WGxORjRFQ2VtUVdVQzkwQkpDMEh3V2FDNVVoNHc0c2lFY3I0aVJxSXB5VnBkRVJTaTNRaWZDWXd3RmlIQQ?oc=5",
+          "fecha": "2026-12-15T18:19:03.000Z"
         }
       ]
     },
