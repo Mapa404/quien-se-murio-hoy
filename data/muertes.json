@@ -1,6 +1,48 @@
 {
-  "actualizado": "2026-12-15T10:51:01.488Z",
+  "actualizado": "2026-12-15T11:19:26.099Z",
   "personas": [
+    {
+      "id": "Q28091150",
+      "nombre": "Iván Sosa",
+      "descripcion": "Ciclista de ruta colombiano",
+      "descripcionEn": "Colombian cyclist",
+      "nacimiento": "1997-10-31",
+      "argentino": false,
+      "pais": {
+        "nombre": "Colombia",
+        "nombreEn": "Colombia",
+        "codigo": "co"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Iv%C3%A1n%20Ramiro%20Sosa.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Iv%C3%A1n_Ramiro_Sosa.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Iv%C3%A1n_Ramiro_Sosa",
+      "muerte": "2026-12-15",
+      "edad": 29,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-15T11:19:26.099Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Ramiro Sosa, el nene baleado en la cabeza en una plaza de San Fernando",
+          "medio": "Ambito",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaExNY00yZl9iN3otVDJWcWdrZ0RHY2lCUEttVUpIZGh4N0pjeFhYS3ljQTZWMUU2WjRIMmlXcnlNQ2FDR0NiWXJxMXBIbDMtWXBEMFV5UUFEcE5pSEpGNk9xd0dDZWhQRWdTZ3Y1WWVZcHNWZkhVTGFhWm8yY2d4Wmx1bUZuSGlyS0I1THlTc2NrNFhwUlRQUlo0WHdyQUNMNVRPNHJn0gGrAUFVX3lxTFBJNzhyVmJRb0c4dVFMaUhrNklIN3o4TE0zazNHOE05X3h5VVc0WFcyeHZYcnJFdjVrdTN4Tk8zQlg5ekpTd1JyYVBnNzVYRWZjS3NDczctM0l5T0trZ2JicE40WDdLOW1zdzFhSm5tSm5HaHE4OG16Mkg0YnlNaWt4U0U0blJlaXZxdzlHZldGRnI1akpNT05lODBIRHowQ2NjQ29CX2xyUlJYMA?oc=5",
+          "fecha": "2026-12-15T11:01:24.000Z"
+        },
+        {
+          "titulo": "Murió Ramiro Sosa, el nene baleado en San Fernando",
+          "medio": "Corrientes Hoy",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZ000NjdzODFIWkJQZF9QanVXOEY5TzBZeS1qN2lvNTFkNGJWLWRFTVJVNWM5SExIbE1fNERyNmFxLXc0Vjh5alNNUTE4TS1CeUxRZHRXeEM0bWlINFJqS0hjMTNNakltV3FfRHFkcWx5Qk1WNFpPdFVTckdrZGpDMlNRb2VQYkpUTENLQWdRUzRkUDRVVEFsS0J3?oc=5",
+          "fecha": "2026-12-15T11:17:26.000Z"
+        },
+        {
+          "titulo": "Murió Ramiro Sosa, el nene baleado en la cabeza en una plaza de San Fernando",
+          "medio": "Ámbito",
+          "url": "https://www.ambito.com/informacion-general/murio-ramiro-el-nene-baleado-una-plaza-san-fernando-n6355934",
+          "fecha": "2026-12-15T11:01:24.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:facundo alarcon",
       "nombre": "Facundo Alarcón",
