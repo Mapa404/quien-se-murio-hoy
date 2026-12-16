@@ -1,6 +1,60 @@
 {
-  "actualizado": "2026-12-16T20:05:03.728Z",
+  "actualizado": "2026-12-16T20:33:37.996Z",
   "personas": [
+    {
+      "id": "Q5752225",
+      "nombre": "Carlos de la Fuente",
+      "descripcion": "político mexicano",
+      "descripcionEn": "",
+      "nacimiento": "1974-09-07",
+      "argentino": false,
+      "pais": {
+        "nombre": "México",
+        "nombreEn": "Mexico",
+        "codigo": "mx"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Carlos%20de%20la%20Fuente.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Carlos_de_la_Fuente.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Carlos_de_la_Fuente_Flores",
+      "muerte": "2026-12-16",
+      "edad": 52,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-16T20:33:37.996Z",
+      "fuentes": [
+        {
+          "titulo": "Falleció Carlos De La Fuente, ex presidente del Club Belgrano",
+          "medio": "La Arena",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPS0NLVno3bzZSaWlZa0REV29rQ0ZLaURWb0RKVmcyNnJCd2Rfc1FUX3RNSWU3dk9rSTRENlZ3OWxBMmIyR3VwbUhiNjFvLWtVQWw4SU9YVjVrVHJVSmhRekREVGU4dm9ENGF6WDEzV3dGM0xZUGtnYjBDeHlSVG9iTXBlUjFDT3FsdUJTSjdZSHNmQldMSjRhVDJ4OXRqWU9BU2d6bWRUNXlwdTNGZFM0?oc=5",
+          "fecha": "2026-12-16T20:28:34.000Z"
+        }
+      ]
+    },
+    {
+      "id": "prensa:kazuhisa kondo",
+      "nombre": "Kazuhisa Kondo",
+      "descripcion": "dibujante que llevó el Gundam más bélico al manga",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-16",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-16T20:33:37.996Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Kazuhisa Kondo, el dibujante que llevó el Gundam más bélico al manga",
+          "medio": "neutralgame.com.mx",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9EbktnNGo1eS1fLVV5RzRtSW90Q3p3eFlfcXc0cm8wc3hHaGFTb3d2SGl0MlNiSUpnOTNhSnU2TmJZMzFWcmY0YzMzYkZaakJtM1pIdXFXNGZXbUhCTlMxdEo4bnBCREtpWFNkOVhYdzByb3c?oc=5",
+          "fecha": "2026-12-16T20:32:11.000Z"
+        }
+      ]
+    },
     {
       "id": "Q654690",
       "nombre": "Franco Jara",
