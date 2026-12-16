@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T14:52:20.313Z",
+  "actualizado": "2026-12-16T15:20:43.738Z",
   "personas": [
     {
       "id": "prensa:mario j gonzalez",
@@ -32,7 +32,7 @@
     {
       "id": "prensa:daniel rossi",
       "nombre": "Daniel Rossi",
-      "descripcion": "modelo que conquistó a Madonna en los 90",
+      "descripcion": "modelo argentino que brilló en los 90",
       "nacimiento": null,
       "argentino": true,
       "pais": {
@@ -102,7 +102,7 @@
     {
       "id": "prensa:orestes lucero",
       "nombre": "Orestes Lucero",
-      "descripcion": "reconocido periodista y publicista cordobés",
+      "descripcion": "histórico comunicador y publicista en Córdoba",
       "nacimiento": null,
       "argentino": true,
       "pais": {
