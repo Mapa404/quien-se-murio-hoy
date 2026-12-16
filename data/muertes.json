@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-16T00:08:54.977Z",
+  "actualizado": "2026-12-16T00:37:17.688Z",
   "personas": [
+    {
+      "id": "Q296505",
+      "nombre": "Rob Lowe",
+      "descripcion": "actor estadounidense",
+      "descripcionEn": "American actor (born 1964)",
+      "nacimiento": "1964-03-17",
+      "argentino": false,
+      "pais": {
+        "nombre": "Estados Unidos",
+        "nombreEn": "United States",
+        "codigo": "us"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Rob%20Lowe%202012%20Shankbone%202.JPG?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Rob_Lowe_2012_Shankbone_2.JPG",
+      "wikipedia": "https://es.wikipedia.org/wiki/Rob_Lowe",
+      "muerte": "2026-12-15",
+      "edad": 62,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-16T00:37:17.688Z",
+      "fuentes": [
+        {
+          "titulo": "Fiona murió a los 13 años: el actor Rob Lowe rompe el silencio sobre la tragedia que golpeó a su familia con la muerte de su sobrina",
+          "medio": "www.chismecito.mx",
+          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNQk9fTFg0WGlPc2JMTFhnV0JoU3lvZ2ZoZnJrcDFvOTZuU00zS2VzWlA1Qm1BZGt1dXk5Z1NhRjJfUi12anF4LTctbmhKNlNjT0FRVU8ycDNSdVJqMy1zZTVDOVVjREJYWmp6eGZMV3pQenYtNkZ2Uy1HTDB0MW5wdGFFX3lrTUxwbUhnbHNXNjNUX2xTQmtuMGhYTGoyaGJwLTlOME8tLV9OMElmVlVGZVdHRk1YZmJ2Zk9jN3lLX1Z0NFYwektxTVQ5MUtKLS0taGxTc3VuS05kckhwc3NvRXdSVms4a05rbHN6TGluUmh1R2pBZTVTZ2xwOVRZVTQ2N0R1a29kT1A3WGdqUGhpT2JSQlM?oc=5",
+          "fecha": "2026-12-16T00:17:32.000Z"
+        }
+      ]
+    },
     {
       "id": "Q81335112",
       "nombre": "Ahmad Caver",
