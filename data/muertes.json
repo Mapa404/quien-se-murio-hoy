@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T15:49:11.699Z",
+  "actualizado": "2026-12-16T16:17:30.605Z",
   "personas": [
     {
       "id": "prensa:mario j gonzalez",
@@ -212,7 +212,7 @@
       "edad": 32,
       "confirmado": false,
       "fuenteDatos": "wikipedia",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-16T11:04:45.037Z",
       "fuentes": [
         {
@@ -220,6 +220,12 @@
           "medio": "La 100",
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTmpEM3NNWXVlUS1temxucFRxZzZTS3QzUXpYMnZ4WVE3YVpDVm11Sy1BNV9GNGRNbFZRSzFCYUh2a3o5Z1hndERDMndraWstWEN4NVNOOWdRWHllemxuZVhqU0kzdkZxeGF1RDRFR1A4MVhzTXlrN0RxajFraWttVHJTZktMdms3M3ZUTTdyN01Cc0NJM0oyTDJuZ2xnT1N5SE1pY21fVnB0SC0xMHpKV0NkTTk5d3BNQmlPdzRnOHdLeFhhNlpiR0lJSWdnSFVHTGZnLVNsUWNuRjY4ZVp1Vmk2MA?oc=5",
           "fecha": "2026-12-16T10:41:07.000Z"
+        },
+        {
+          "titulo": "Murió Lucas Piris: viajaba por la ruta y chocó de lleno contra otro camión",
+          "medio": "A24.com",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON1ZicWlkcUpaU2MxVzl3MnZBcVFSNWhMZ0FmbUtsLXlWRlJFcmNYMHBvR0trN2ZPeXl2ZS1EXzRpa000LWM3ZmhmREYtYmNHb1NEMUNzZFItelNuekg1TktySFZSWndmZGk3MXhnby02S2NYaExfT05BclFCMlNBSFRtWFlhSGVzSWlPZ3B4R2xDdGItMXR1bDl2S2k2aHJJc0Vhc201RjNpd9IBrwFBVV95cUxNbEMzVHdCZ3dvNlAxVm9IX2UwZDJuMXo0dHNlUlZSLVBkZkdhR1FINTJkSjFiLWN4alprQXBDWVgtUVZfUWJXVkQ4U3dEd0J2TDBwakdoNFdoR3dKdzJHT3lkTFA2ZDI2TnQyTl9yckdPeVJzY3I1c0FzTm9mRkNDbjJSX2UtMVlUR3BjdG5XTU16aWpfbXRCYVhIeVpOSUdFa1ZDd3BERzJCQVZyZFRF?oc=5",
+          "fecha": "2026-12-16T13:38:12.000Z"
         }
       ]
     },
