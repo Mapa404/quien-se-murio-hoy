@@ -1,6 +1,122 @@
 {
-  "actualizado": "2026-12-16T12:01:38.173Z",
+  "actualizado": "2026-12-16T12:30:05.325Z",
   "personas": [
+    {
+      "id": "prensa:daniel rossi",
+      "nombre": "Daniel Rossi",
+      "descripcion": "modelo argentino que fue pareja de Madonna",
+      "nacimiento": null,
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-16",
+      "edad": 55,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2026-12-16T12:30:05.325Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Daniel Rossi, el modelo argentino que fue pareja de Madonna: tenía 55 años",
+          "medio": "Ciudad Magazine",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOR1JTX2VZaFowWGlUVzBvZng3S3owWktQa1BiQ2E0US1GQ0lUSTlYMEM2MFp2cWp5SGJwMEt1NmJ0N0N3and3M0tfRWpIY3NGVUpHamhiV0prX2VCekpSWEl0YlNjeFBNRHpsX2pCUGRNU19JWGNDTjFRall0SlAyWkhSS3oyQ2F6Y2FReERHc1pqSnlZNTB6Tlk0TUctX3VfZUctREtXdDRtalNGckh4clNhTVJRZndWbDR6SXJzM0EwRV9xWk1QbtIB3AFBVV95cUxPY2wyOXdkdl9BYmplSy05OEQ3em1KZmlod1padDM3dzZtQ2tWSWlxRk9ybDVZenlxMWVEdUlBSWFMM2RDSm1KLUFGa3UtN05ocVNUNlpXMlFMSWdPOEVDd0FSNUMwVHBwLW4zNHVlUjlUZEJMbXVnbmFyRkFWdzhZSDViSmN0c3MtNVBnWklybHFORTltMHVIUGtpRzRLY09DQlpwOUlRZzQxLXBVOUN0dVpxcHUzQnpUNWJNdmNqcXlXbl9VbVg0ZDJvUkhDdWtOQmRBSlJBWGdKc0tv?oc=5",
+          "fecha": "2026-12-16T11:47:41.000Z"
+        },
+        {
+          "titulo": "Murió Daniel Rossi a los 55 años, el icónico modelo argentino de los ‘90 que fue pareja de Madonna",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVEdGeDRpaHNEV0RGREI5MGVMaG5Hczl4MXdwZHdRQTg4VlI5NzltTHBURmlRUk0zUjVNWURZOFU4cnBsc1Zfd25vZktzNFRlRmMycmNYY041aWZKb3hidl9QRDRTazBiTnNsemxFeEtINXd6X0FZeEtjTEtnUEx4RWFFblBwUllwMDVDSktMZXJ4NDZNTXBDaGxaSk1XT0JvTjZicnVHRWNpQXRZMVlEaEZoem1aUlRLVi1tdnVSRHRqTXBDWktMSFFZT2FBV2JsWVlhOXk4ZXnSAfMBQVVfeXFMUHVlellYdDgzazB5N2xZV29GZGplLUpZUFZ5Ymw5bHJ3UUlwdXUwRUs5dnd6bmRmcTZPVEt5MDJCVE5fQzZtWG1kVzRnR1dGTHpuaWxPYkYtbjVnQ3RtQ1RaeG1UekpYeWpRYzNDYXVzdTVBbkpKbGRTSXVwel9jSWVqS2ZOLWhfaDVwTkpuMlRWMnRfMTVjNmVOYUJiNURNcE43aTNac3NYaXgyUE5vdFhCOXZVNGlBUHFGMnFIcl8tZTZrSWo1aWEtUGRYc01JUnduYlZWRy1nUDJXR2tSR3FDbUphZkR5bFRpMjdhdXVMZGY0?oc=5",
+          "fecha": "2026-12-16T11:00:00.000Z"
+        },
+        {
+          "titulo": "Murió a los 55 años Daniel Rossi, el icónico modelo argentino que estuvo en pareja con Madonna",
+          "medio": "TN",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRVRXYjFfYXQydVR3VmlUTWJBQTdZSEh2UEZrSE5UTGdhQmN6b2RvSEZTcno1bkozQjh4d005dXFoWDFDX25qSDJhSXBKTUowYVZrUUVyOENHVFFnV2tHVTNrZXExSUo5VTRiN0haVmVZZzBaNnFmTzJ0YWZEbWNXTE4xSkc1WG1LOUw1VUNDcDFtSlRxODducE9xTnUxOFlCc3VNM2sxVkJOOFB4Vk43WGd6Rk1EbG1UUmN6Q2tIQTI2TGlIaUZ4UGF3ekozRXV1U2fSAeYBQVVfeXFMTTVEaGJoQzVSOFFkLWxVOTBKRlZTMjVyZXdGcWlEQzRmbFl6M0l6Wks2M3EzN2Z1c3ZEWjdvdVJ4N3R2YVBGczMwOXprRVNOOEpSMzlyeWxqZXMySEhGSHA2UlBOaWVHNmNNanBKMnV1aXl1ZXplME85Q3IzU1FFTTk2RzZjUFJ3dlN6WkcwV3pYVDdld3AzcW9tNF9lZ0RrR2RjczlIYUVDaVZDVGpqQjhsQkFlSzNCU09XWWxsUXNIUHVUbnk0SFdFYVNBX3pJU3p2NWYwYTNBaDd6OGNqdkNveHVScEE?oc=5",
+          "fecha": "2026-12-16T12:07:44.000Z"
+        },
+        {
+          "titulo": "Murió Daniel Rossi, el modelo argentino que fue pareja de Madonna",
+          "medio": "Crónica",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObkN5RVVvNDVsaGlnNEc4MF9fOVhsMThEQzMzNFVnU0VqLWNwOWlyc2pZZHItOWpKR0lTNS1ZcHJJVk45bHY2aF93QTU2Y2ZRcHE1UWU2MEUxc1dSZVhnaFhqZlE5QUxDbHVFbmprdWwzX2pvb0FXTk5qUUZVLS1sMVkxZGFMem9sNXlkLTdjNW44aWhTcWp2YmREVVlZcHRZQ3c40gGoAUFVX3lxTFBZLXRSVll4NWZybU5MWTNBRjY0TGpOMnNHQ3lGelRObTh5SGNjbUhZdkFwVXctaFRienVUeGxHaHFSZV9raHl3U3l1TjNNdGQ4THc1YjMtemNsMlRFd1Z5TGtYRTIyQzQ4LWtmd0d5c3FuTWhVLUlKZjJlTE9PaE1SSFV4cTBUeEc4ZENHa1VQMGlUVk1HY3pkSkhPNmxwTG43QW9WdDNqbg?oc=5",
+          "fecha": "2026-12-16T11:10:31.000Z"
+        },
+        {
+          "titulo": "Murió a los 55 años Daniel Rossi, el icónico modelo argentino que estuvo en pareja con Madonna",
+          "medio": "TN",
+          "url": "https://tn.com.ar/show/famosos/2026/12/16/murio-a-los-55-anos-daniel-rossi-el-iconico-modelo-argentino-que-estuvo-en-pareja-con-madonna/",
+          "fecha": "2026-12-16T12:07:44.000Z"
+        }
+      ]
+    },
+    {
+      "id": "prensa:orestes lucero",
+      "nombre": "Orestes Lucero",
+      "descripcion": "reconocido periodista y publicista cordobés",
+      "nacimiento": null,
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-16",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2026-12-16T12:30:05.325Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Orestes Lucero, referente histórico de la publicidad y los medios de comunicación de Córdoba",
+          "medio": "Perfil",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQODYtTEo5dnp1NHFHNHBtcXRuR3FSUlNRWU9kUXdsWGROWW0yZGdBaENULVQ3aVpQZERvM0dsR244Y3lYWG51bUZQZk1rSmtMTEh6b1VVOGdLSlBuaHlDUjdRQjdsTGFtSzI0ZXlxOEt4YkpWMW1ON01mYS03a1ljeWRLVHRtTzQtR3FtRkt6ZHdUX0F2dlhQNDQ4Wi1ucG9hTlBfRHpUQ1hwdDNnWm1OSGU2RVV1cEY3Yi1aS21RMDlWdlNrQjFwRFFsbFB2eEJ6RndlZjdWX3U?oc=5",
+          "fecha": "2026-12-16T12:00:00.000Z"
+        },
+        {
+          "titulo": "Falleció Orestes Lucero, reconocido publicista, comunicador y referente de los medios de Córdoba",
+          "medio": "Cba24n",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQWjRfb0tiS21laFRmT1ZsYV80VUhzRlY5VzZlOF81VFlVeXJweUZ6cFQyYnFnX1l6X3VZWm1MZFdDQ3N0MV9RSjBtQk5MUGtlenEzY2ZfT2piNGVqcmtoS1lkbjlEUmNYeUItTjVkLUxlYUlBLVBEUjlGYVdzb3czN3pFSXR2Z1YzY3p5LXk2ajBUNW1nVmk3VTVZYTU3MGROYVk1MzFpU1pld21WYl84Vi1xMUJFY0VBQjhvN2hnMGxyLWJBa1dEejE2TnplZDhrWm1NX3VRamxvRjNDRk1mSnVoczZ4T3pKR1Ywbw?oc=5",
+          "fecha": "2026-12-16T11:27:45.000Z"
+        },
+        {
+          "titulo": "Murió Orestes Lucero: dolor en la comunicación cordobesa por la partida del publicista y exdirector de Radio Nacional",
+          "medio": "La Voz del Interior",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOV05MT2ZOeWUxeFZWSjlKVzhSMF9TV1otMTJTVWczeEk3cnlidkRyT0FZOTNoQTRmVjRsQTBZXzVLVk5iU1hOdGVETmp2aWRoaHQzeTBXSnFrb21RSE5BdUU3aDRhLXh2d25KYkRfNjRuNEowY2YzVTJlYk8yc2hSbmc4SXhOZmZnZGIyRXJxRE1qclJRRG9tUlJ6RHlxMFlZRjRCUllJRDlWWWsxbUMwY3FET1JiX0U5SDRBeHlFSGxDMVBzeUdXYmNHdDEyNXFVQ3NhVWpDS0dGOUwwWmpB?oc=5",
+          "fecha": "2026-12-16T11:58:11.000Z"
+        },
+        {
+          "titulo": "Adiós a Orestes Lucero, el publicista que hizo de la comunicación una forma de vida",
+          "medio": "Punto a Punto",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb01pYzlfeVRURnBjckswUXlENzlScl83MjBRLVFicVRBRnViSWpYZ2lDeEswZGJWalV5UGQ3UUUwWDFTa2NFOUo2S3Q0MXF0elVmdXZpODNIdldQZjAyOVYyTkRzTzhrb1o5b0RWSGVHRDVpR180T2pJcGVGeEowaTNvb08yMnBwczlJb1p4MU90b3c4b19JdFlya2NjbEZwOTZnbU1yVGpBaWp4NzlN?oc=5",
+          "fecha": "2026-12-16T11:47:53.000Z"
+        },
+        {
+          "titulo": "Murió Orestes Lucero, reconocido periodista y publicista cordobés",
+          "medio": "Cadena 3 Argentina",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRlVVaDZSdy03RUVVdHNhQlFqMUx3TzVMT1ZvcDNXLXFRV3J2UlpwSFYtaThtSGRyMHo4Rllia2ZPWngtUnRSUzdkNEtaVzBMX25fRVUyRWhHeEwtRDJVZ1RxMGlNYV9ENEd4U1NWWWZsSTRValNZVkdmUWpaY0oxbnBtMmJ4Q05QT2pwemtXYk9tNjhadU5yM0ViUHRMSkk2Rmc4ZDdXYTlWNTFsVEp0ZkJR?oc=5",
+          "fecha": "2026-12-16T12:13:30.000Z"
+        },
+        {
+          "titulo": "Murió Orestes Lucero, una figura histórica de la comunicación cordobesa y parte de la familia de Canal C",
+          "medio": "Canal C",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSXFJR2ZyaEpTYzQ2Nk0tdHcwTnRnT21VcmhmTTRYR1ZCYlhtRGxubjNGQ00ySGhKTjJLZVRjQ2xKZEc5MlNhRkk4M2JQcTFhTElZMXNwVGppWUhZR1M3eV9XV1JUdHZwNzV2WlNxMjllekFpQUtQSTU0VzJSeElxSThSa1hnek9rWDhLbVlGT3Q0VGpwVERXOHRMRzhxQVl0RWdEMHBCTzltajcyemZHTlJJdlhhMXFXVDI0cnZkUWxjQkxn?oc=5",
+          "fecha": "2026-12-16T11:21:34.000Z"
+        },
+        {
+          "titulo": "Adiós a Orestes Lucero, el publicista que hizo de la comunicación una forma de vida",
+          "medio": "Perfil",
+          "url": "https://www.perfil.com/cordoba/adios-a-orestes-lucero-el-publicista-que-hizo-de-la-comunicacion-una-forma-de-vida-aQxqj1H2pupe",
+          "fecha": "2026-12-16T11:51:44.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:robert walser",
       "nombre": "Robert Walser",
