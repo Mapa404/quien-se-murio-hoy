@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T21:59:21.607Z",
+  "actualizado": "2026-12-16T22:27:57.895Z",
   "personas": [
     {
       "id": "Q5904511",
@@ -18,9 +18,9 @@
       "wikipedia": "https://es.wikipedia.org/wiki/Hugo_Hiriart",
       "muerte": "2026-12-16",
       "edad": 84,
-      "confirmado": false,
+      "confirmado": true,
       "fuenteDatos": "wikipedia",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-16T21:02:11.525Z",
       "fuentes": [
         {
