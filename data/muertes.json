@@ -1,6 +1,60 @@
 {
-  "actualizado": "2026-12-15T23:40:24.733Z",
+  "actualizado": "2026-12-16T00:08:54.977Z",
   "personas": [
+    {
+      "id": "Q81335112",
+      "nombre": "Ahmad Caver",
+      "descripcion": "baloncestista estadounidense",
+      "descripcionEn": "American basketball player (born 1996)",
+      "nacimiento": "1995-09-25",
+      "argentino": false,
+      "pais": {
+        "nombre": "Estados Unidos",
+        "nombreEn": "United States",
+        "codigo": "us"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Ahmad%20Caver.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Ahmad_Caver.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Ahmad_Caver",
+      "muerte": "2026-12-15",
+      "edad": 31,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-16T00:08:54.977Z",
+      "fuentes": [
+        {
+          "titulo": "Murió \"El Caver\" Daniel Rossi, el sarmientense que fue novio de Madonna",
+          "medio": "Diario UNO Arrecifes",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRTdMc0JRSldXU1p5cEJxeHJ0UTd2d21IMUhHVHFqNnl3V1dYRmg5Mjc5UThsOWhZQktjaXAyTkNFVHpzN0ZXSGxrdm53QW9GMUN3alRvSzh2enhnZDlkMXRyN2RoZDc2NGdZVE9pT1dFWUJuQTM3V3hyMTMzeFV5c3lJeVdVS1REZUtNSVNJX2llOHVEajlmdVhR?oc=5",
+          "fecha": "2026-12-15T23:48:43.000Z"
+        }
+      ]
+    },
+    {
+      "id": "prensa:chantall danielle",
+      "nombre": "Chantall Danielle",
+      "descripcion": "popular actriz de cine para adultos",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-15",
+      "edad": 31,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-16T00:08:54.977Z",
+      "fuentes": [
+        {
+          "titulo": "Murió a los 31 años Chantall Danielle, la popular actriz de cine para adultos: su último posteo",
+          "medio": "Diario UNO",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc1RBM29LRXd0SGNWNTJMY05wMGhMbGdoQ3FDSkk0Z3gxYW1WMUxaN0liWXN2azZwRXpMd3lma3hWSFA4bV9OcWhhZWJRckw3eExVZUo0LURiSGxLYzg3OENDQVFVM1IycFJSVlVMZ0cydlZGczhtWk9YSlRqQjRkc3plMUNHNVRXdDdFU2JpQ3NvZkh2b05aTE1PVmI5X1Zkdy1odnVOMDJ4MXdJUjBLRUZYcG85VjI0RlJhSEFtTVk2UkpvSWfSAcsBQVVfeXFMTWlIVE0xS1MtazFYWnBSS1h2S0wxSjFsMXc5eTRfMDlMYW85QnBYMGIzUWIxQ21yUzVobTR2Z3RCTDJQVllEZnU4OXd2RlFMeWR3TlFQUjNYbmJiZXdBUWp6SGpCWng5S3hVSGVWNl82MFFmTUdLQXBLWkV4ZmVfd0kzWC1KQ21KTEI2blVMbzJLZXQ2YldNaEpsNzhhSm5fTWh0Ym1hRHZONDJJVlM2ZHFTN0xyU1JkbGVIenJ3RlBiYjV6VVRGelNIMDA?oc=5",
+          "fecha": "2026-12-15T23:13:00.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:mario juan gonzalez",
       "nombre": "Mario Juan González",
