@@ -1,10 +1,38 @@
 {
-  "actualizado": "2026-12-16T14:23:52.014Z",
+  "actualizado": "2026-12-16T14:52:20.313Z",
   "personas": [
+    {
+      "id": "prensa:mario j gonzalez",
+      "nombre": "Mario J. González",
+      "descripcion": "querido dirigente de Bodega La Riojana por 40 años",
+      "nacimiento": null,
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-16",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-16T14:52:20.313Z",
+      "fuentes": [
+        {
+          "titulo": "Llora el vino argentino: falleció Mario J. González, querido dirigente de Bodega La Riojana por 40 años",
+          "medio": "enolife.com.ar",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcjJndFBweUJGQnhsbHROaDFkRE9aM0p5d0VPbEFMeERpQ192Q2FwTHhWcllhQTN1QThmSkpHUUR5cFZxN2ZUYmxkczZmMHRZMmszQ0pPN1EzMzQwa3JEUGV2WEtfcHo5ZVZhb2ZYckJNbHR2bmRQRXh1ZUFMSmpqTC1uYlBCRU5SNVEtQVpoUGhta292RjV5RUk2MHJEOGRzS2MxLU9GQThjNXhWWGtzWnVHZ1BJc1FteC1NVGx3R3IyZUJjMkE?oc=5",
+          "fecha": "2026-12-16T14:36:47.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:daniel rossi",
       "nombre": "Daniel Rossi",
-      "descripcion": "modelo argentino que salió con Madonna",
+      "descripcion": "modelo que conquistó a Madonna en los 90",
       "nacimiento": null,
       "argentino": true,
       "pais": {
@@ -252,6 +280,12 @@
           "medio": "MinutoYA",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNkxpTWNSZ1VvemVUQkhpWlY2aUtQa0lIbkVuaFVYTkwzOUxXSEZKaGh1SURMN0VtX21OUjEzY0dqTUU0M2ZoTlFnMDJoUDctXzJSMXhFVVJDM2hYMGNuQ010dW1DcjVnLThvUnVCaDJGV25vdU5LX3JvWXhybWd5ZVNjZTdPbVlqSU0wdlBQd1p6UHNWYXUxVDQ3cU5SWlJYQi1kZ01SN0VLWFpyTXRCOHJySGd3OEt0d3pLYzYySQ?oc=5",
           "fecha": "2026-12-16T12:38:27.000Z"
+        },
+        {
+          "titulo": "Murió Daniel “El Caver” Rossi, el exmodelo argentino que alcanzó fama internacional",
+          "medio": "HolaSalta Noticias",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU21XWlMzRXZITDhLTzVZdmd4My1KR1RyYktORmpUY2JLU0h1aVphR1JZRUVpNGR0a280am9fYTQyUUZJYVBMcXM4UEg4SHplTzNfdVlYWUYxNmVDWXoyMGc4Wk1KNWcwWlBlNmdPWm5PY21VWG8yWGI1MVF3MjhOMVI2clZCRi0xclY1MThxZi0zM0Fqc2tXdlNyQk91WjA3OC0wOTJmVzg5dFFL?oc=5",
+          "fecha": "2026-12-16T14:38:32.000Z"
         }
       ]
     },
