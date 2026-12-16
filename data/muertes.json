@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-16T00:37:17.688Z",
+  "actualizado": "2026-12-16T01:05:50.693Z",
   "personas": [
+    {
+      "id": "prensa:tracy marander",
+      "nombre": "Tracy Marander",
+      "descripcion": "fotógrafa y expareja de Kurt Cobain",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-15",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-16T01:05:50.693Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Tracy Marander, fotógrafa y expareja de Kurt Cobain",
+          "medio": "Radio Mitre",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdWstNVcyUlZTVnlYSnlXOVFmR2YzelNFMmVucHJkLUVxMjR0dUc2ejczZFBwUUFDMGVKb2NsWEVGemxqVXpwbVN1VS1IRU1rUVZRZnZ4MDN6bkE1TjVMdlA4TFByZTVMT3pHbW8zdVk2aU1qNkR4MkV1NmxhSlNnampkTExiWmlIbTBnZWQyaVlDamVteWpzU0owR0kwUUtBYnVSZjF5cw?oc=5",
+          "fecha": "2026-12-16T01:03:45.000Z"
+        }
+      ]
+    },
     {
       "id": "Q296505",
       "nombre": "Rob Lowe",
