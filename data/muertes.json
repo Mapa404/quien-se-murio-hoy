@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-16T11:33:11.615Z",
+  "actualizado": "2026-12-16T12:01:38.173Z",
   "personas": [
+    {
+      "id": "prensa:robert walser",
+      "nombre": "Robert Walser",
+      "descripcion": "escritor que inspiró a Kafka con su gran obra ‘Jakob von Gunten’",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-16",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-16T12:01:38.173Z",
+      "fuentes": [
+        {
+          "titulo": "Se cumplen 70 años de la muerte de Robert Walser, el escritor que inspiró a Kafka con su gran obra ‘Jakob von Gunten’: una oda a la insignificancia",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/espana/cultura/2026/12/16/se-cumplen-70-anos-de-la-muerte-de-robert-walser-el-escritor-que-inspiro-a-kafka-con-su-gran-obra-jakob-von-gunten-una-oda-a-la-insignificancia/",
+          "fecha": "2026-12-16T11:45:23.000Z"
+        }
+      ]
+    },
     {
       "id": "Q26246862",
       "nombre": "Lucas Vera Piris",
@@ -28,6 +52,120 @@
           "medio": "La 100",
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTmpEM3NNWXVlUS1temxucFRxZzZTS3QzUXpYMnZ4WVE3YVpDVm11Sy1BNV9GNGRNbFZRSzFCYUh2a3o5Z1hndERDMndraWstWEN4NVNOOWdRWHllemxuZVhqU0kzdkZxeGF1RDRFR1A4MVhzTXlrN0RxajFraWttVHJTZktMdms3M3ZUTTdyN01Cc0NJM0oyTDJuZ2xnT1N5SE1pY21fVnB0SC0xMHpKV0NkTTk5d3BNQmlPdzRnOHdLeFhhNlpiR0lJSWdnSFVHTGZnLVNsUWNuRjY4ZVp1Vmk2MA?oc=5",
           "fecha": "2026-12-16T10:41:07.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Q81335112",
+      "nombre": "Ahmad Caver",
+      "descripcion": "baloncestista estadounidense",
+      "descripcionEn": "American basketball player (born 1996)",
+      "nacimiento": "1995-09-25",
+      "argentino": false,
+      "pais": {
+        "nombre": "Estados Unidos",
+        "nombreEn": "United States",
+        "codigo": "us"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Ahmad%20Caver.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Ahmad_Caver.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Ahmad_Caver",
+      "muerte": "2026-12-16",
+      "edad": 31,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-16T00:08:54.977Z",
+      "fuentes": [
+        {
+          "titulo": "Murió \"El Caver\" Daniel Rossi, el sarmientense que fue novio de Madonna",
+          "medio": "Diario UNO Arrecifes",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRTdMc0JRSldXU1p5cEJxeHJ0UTd2d21IMUhHVHFqNnl3V1dYRmg5Mjc5UThsOWhZQktjaXAyTkNFVHpzN0ZXSGxrdm53QW9GMUN3alRvSzh2enhnZDlkMXRyN2RoZDc2NGdZVE9pT1dFWUJuQTM3V3hyMTMzeFV5c3lJeVdVS1REZUtNSVNJX2llOHVEajlmdVhR?oc=5",
+          "fecha": "2026-12-15T23:48:43.000Z"
+        },
+        {
+          "titulo": "De qué murió Daniel \"El Caver\" Rossi, el exmodelo argentino que tuvo una relación con Madonna",
+          "medio": "MinutoUno",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPM0dMN29LeVhaMVY0R1NfRVBtb3FHLVlCWGNYdzRtUEJxTVdaWWdnR0hkN29wUFJoUzZYTXZoVTNZODdZTHZabm41SE9SRWVBTGlzSTlKMGRaM05NUnNMOVlZUzJBU1VheUFQc2pIV1Q1aGtCQWRaMjRqNGlJZkNKQlhaMW8xQzJTdkx6dmxtVXVnamdZZEQ3ejgxdmV2eVFjVzJMTFZpUDl4cng5VnBIMnhmZjJBOC0yTlpKVVFsWHEwX3BSQ21xelc3UGFMN0nSAc8BQVVfeXFMTzNHTDdvS3lYWjFWNEdTX0VQbW9xRy1ZQlhjWHc0bVBCcU1XWllnZ0dIZDdvcFBSaFM2WE12aFUzWTg3WUx2Wm5uNUhPUkVlQUxpc0k5SjBkWjNOTVJzTDlZWVMyQVNVYXlBUHNqSFdUNWhrQkFkWjI0ajRpSWZDSkJYWjFvMUMyU3ZMenZsbVV1Z2pnWWREN3o4MXZldnlRY1cyTExWaVA5eHJ4OVZwSDJ4ZmYyQTgtMk5aSlVRbFhxMF9wUkNtcXpXN1BhTDdJ?oc=5",
+          "fecha": "2026-12-16T11:35:00.000Z"
+        },
+        {
+          "titulo": "Murió Daniel \"El Caver\" Rossi, exmodelo argentino que tuvo una relación sentimental con Madonna",
+          "medio": "MinutoUno",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOamZOTkZSSVFvMEl2QlkwWGt3RmhsUUpZTVMtRFNjeWMwMEpBX2tHNTNjMGlUWGVadDBMY1hyWkJiMXZVUUZpVWtEbVI2dUItYTZjRlNhUUhqbXc3UjBuclczdE55Z1ZHUGpPbGV4Q2xSem1Tb1FtWjNyMUNqX2hjbEszc3pUU3BsbjZzdlF1dGZURWZqR0NNbGM4UEVRUDRZVlE5Tmg5dnZKcXF1SDdPVXpxQUllV0tTOFpkb29nTzQ5XzhjVWJjdjlrVUUwVXJRWmfSAdIBQVVfeXFMTmpmTk5GUklRbzBJdkJZMFhrd0ZobFFKWU1TLURTY3ljMDBKQV9rRzUzYzBpVFhlWnQwTGNYclpCYjF2VVFGaVVrRG1SNnVCLWE2Y0ZTYVFIam13N1IwbnJXM3ROeWdWR1BqT2xleENsUnptU29RbVozcjFDal9oY2xLM3N6VFNwbG42c3ZRdXRmVEVmakdDTWxjOFBFUVA0WVZROU5oOXZ2SnFxdUg3T1V6cUFJZVdLUzhaZG9vZ080OV84Y1ViY3Y5a1VFMFVyUVpn?oc=5",
+          "fecha": "2026-12-16T11:10:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Q28091150",
+      "nombre": "Iván Sosa",
+      "descripcion": "Ciclista de ruta colombiano",
+      "descripcionEn": "Colombian cyclist",
+      "nacimiento": "1997-10-31",
+      "argentino": false,
+      "pais": {
+        "nombre": "Colombia",
+        "nombreEn": "Colombia",
+        "codigo": "co"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Iv%C3%A1n%20Ramiro%20Sosa.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Iv%C3%A1n_Ramiro_Sosa.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Iv%C3%A1n_Ramiro_Sosa",
+      "muerte": "2026-12-16",
+      "edad": 29,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-15T11:19:26.099Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Ramiro Sosa, el nene baleado en la cabeza en una plaza de San Fernando",
+          "medio": "Ambito",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaExNY00yZl9iN3otVDJWcWdrZ0RHY2lCUEttVUpIZGh4N0pjeFhYS3ljQTZWMUU2WjRIMmlXcnlNQ2FDR0NiWXJxMXBIbDMtWXBEMFV5UUFEcE5pSEpGNk9xd0dDZWhQRWdTZ3Y1WWVZcHNWZkhVTGFhWm8yY2d4Wmx1bUZuSGlyS0I1THlTc2NrNFhwUlRQUlo0WHdyQUNMNVRPNHJn0gGrAUFVX3lxTFBJNzhyVmJRb0c4dVFMaUhrNklIN3o4TE0zazNHOE05X3h5VVc0WFcyeHZYcnJFdjVrdTN4Tk8zQlg5ekpTd1JyYVBnNzVYRWZjS3NDczctM0l5T0trZ2JicE40WDdLOW1zdzFhSm5tSm5HaHE4OG16Mkg0YnlNaWt4U0U0blJlaXZxdzlHZldGRnI1akpNT05lODBIRHowQ2NjQ29CX2xyUlJYMA?oc=5",
+          "fecha": "2026-12-15T11:01:24.000Z"
+        },
+        {
+          "titulo": "Murió Ramiro Sosa, el nene baleado en San Fernando",
+          "medio": "Corrientes Hoy",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZ000NjdzODFIWkJQZF9QanVXOEY5TzBZeS1qN2lvNTFkNGJWLWRFTVJVNWM5SExIbE1fNERyNmFxLXc0Vjh5alNNUTE4TS1CeUxRZHRXeEM0bWlINFJqS0hjMTNNakltV3FfRHFkcWx5Qk1WNFpPdFVTckdrZGpDMlNRb2VQYkpUTENLQWdRUzRkUDRVVEFsS0J3?oc=5",
+          "fecha": "2026-12-15T11:17:26.000Z"
+        },
+        {
+          "titulo": "Murió Ramiro Sosa, el nene baleado en la cabeza en una plaza de San Fernando",
+          "medio": "Ámbito",
+          "url": "https://www.ambito.com/informacion-general/murio-ramiro-el-nene-baleado-una-plaza-san-fernando-n6355934",
+          "fecha": "2026-12-15T11:01:24.000Z"
+        },
+        {
+          "titulo": "Murió Ramiro Sosa, el nene baleado en San Fernando",
+          "medio": "Agencia Noticias Argentinas",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPd0MtSmZ2Z3BxYmFkM1F6VWdtVkl0MEZ1dDFzOXJhLVVyQjBFUXhDdkdQLWJMOEczN19hcVB5ZmVBLXNrWHJIeGZQem1wUWZFUEZwSzV3NGtfSktXaWNkZzNCYldlSzhGSHJHSlcxTW9uOTlJeDQwbjd4WHBFcWVza3kxODJOTEo5MjNHemhxaEtSQVNaRlFzSXRsZEVmdXA5UXhUT20xYzV1aXZQRkVmdGhwTXhoN2fSAcYBQVVfeXFMUHNjMS1aZ3BDNTQyTVZ5YkF0bGd4Q0JEN2d1S2VHQWRtVVliZXFmNHFMMk1VRDhGWFBhdF9xUWFadjdOeG84aFMtalQtQzE4bkJpLUp3SHBheGNmQkdYWmRiOWJLVFNtNkJXTlRmVWh5T3NaWkhHSW9NR3paeDBOSjZzaHFCZ2hYMEJHUVFPWkNKa3hldkhMa1N5ZDM5S1RDeVdPWTNtS0dBS1REYk9YZDFxUmtlRFp6SjNfV09veGVNNE5VbXFB?oc=5",
+          "fecha": "2026-12-15T11:12:54.000Z"
+        },
+        {
+          "titulo": "Murió Ramiro Sosa, el niño baleado mientras jugaba en una plaza",
+          "medio": "Diario La Capital de Mar del Plata",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU0J5LXhSSUthMHFEWmtNSVJuZmFZVklpa00tR1ctbnBNdDlnRGVIZktDc2hGLTZTelhHd0lwdFZxakNqUkk1OWV0WEhwSmdFblFGVVdVa05ITVFkZGNWQ2ViVW8wVlNCUTFfT2dzaFQ1MkliZXR1MDBvaGdxWFBEN3REX195SEJtMkZTSmgyRTdINVViY2ln?oc=5",
+          "fecha": "2026-12-15T11:25:22.000Z"
+        },
+        {
+          "titulo": "Murió Ramiro Sosa, el nene baleado mientras jugaba en San Fernando",
+          "medio": "La Tecla Mar del Plata",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZkZRcTFEUENEWWc4dHVUaDNEV3dLMlN4VURLNFo0N3BWNDc4U2UzN0pfeUNKazhVV3phc08yel9YZExCdm9xb005X3FRTldDTkJuNUtJMml1bTJtRTluLWo0YkszamlnSml2S2ZBclhNeF83XzhYOG42dHZybVhUTHNiNmZ4bGNla2taN2kyenJpY3pVTFlsV1pHSm1BdWNsY3lWN2VRYkhxclpmZVE?oc=5",
+          "fecha": "2026-12-15T11:34:07.000Z"
+        },
+        {
+          "titulo": "Falleció Ramiro Sosa, el niño de 10 años baleado en San Fernando mientras jugaba",
+          "medio": "Cadena 3 Argentina",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZWk0Rkh4Tzh0a2w0dEd3VXNPMDlxVFktSi1aOHFHeFdQYVBwLUNYVmgwSTJ1ZDlvMEhaWjZzekpOUUhoaHQ5RnlNc19GeXlJVTJqOEt2VzFzd2U2SFkzck1ySW14QThPXzI5NXA3UnhPQVYtQVRUN2NMQzVNWVVIeGFIaW9KeTl0NlNVMEtXaTNPOGJLeVowQmlLUzZoSHdBYnRDV0lHNkloOGVzV29VY0NGNFNJdzBfeGo2MUdqX0p5SXZ3RGfSAcsBQVVfeXFMUE9XZm1qRDlSNjlqLThha2NnTXc3SzR6dzkwam5YUTdYVU9VcEc0RHlRd05OMmxwcklFbWxnZTdlaGdIb05uN2hyTmJUTkdwWjk2LVV4SDhJSnAyNkFPc0NWNUpUM09oYy1UbUUzYlctUTh2OFVDbGtKanJyUEZ4Z0Fha3ItOS02dUo1SEZ6UGd6ckZSY0Y4N2xQX1Nld1B3NjNNU1JwSVBGUFM2Y0NoMXBCZ2JxS1I1anplUXk1VUNFLVYzZG1vdW43Wjg?oc=5",
+          "fecha": "2026-12-15T11:35:09.000Z"
+        },
+        {
+          "titulo": "Murió Ramiro Sosa, el nene baleado en San Fernando",
+          "medio": "Agencia Noticias Argentinas",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPd0MtSmZ2Z3BxYmFkM1F6VWdtVkl0MEZ1dDFzOXJhLVVyQjBFUXhDdkdQLWJMOEczN19hcVB5ZmVBLXNrWHJIeGZQem1wUWZFUEZwSzV3NGtfSktXaWNkZzNCYldlSzhGSHJHSlcxTW9uOTlJeDQwbjd4WHBFcWVza3kxODJOTEo5MjNHemhxaEtSQVNaRlFzSXRsZEVmdXA5UXhUT20xYzV1aXZQRkVmdGhwTXhoN2c?oc=5",
+          "fecha": "2026-12-15T11:12:54.000Z"
         }
       ]
     },
@@ -82,36 +220,6 @@
           "medio": "www.chismecito.mx",
           "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNQk9fTFg0WGlPc2JMTFhnV0JoU3lvZ2ZoZnJrcDFvOTZuU00zS2VzWlA1Qm1BZGt1dXk5Z1NhRjJfUi12anF4LTctbmhKNlNjT0FRVU8ycDNSdVJqMy1zZTVDOVVjREJYWmp6eGZMV3pQenYtNkZ2Uy1HTDB0MW5wdGFFX3lrTUxwbUhnbHNXNjNUX2xTQmtuMGhYTGoyaGJwLTlOME8tLV9OMElmVlVGZVdHRk1YZmJ2Zk9jN3lLX1Z0NFYwektxTVQ5MUtKLS0taGxTc3VuS05kckhwc3NvRXdSVms4a05rbHN6TGluUmh1R2pBZTVTZ2xwOVRZVTQ2N0R1a29kT1A3WGdqUGhpT2JSQlM?oc=5",
           "fecha": "2026-12-16T00:17:32.000Z"
-        }
-      ]
-    },
-    {
-      "id": "Q81335112",
-      "nombre": "Ahmad Caver",
-      "descripcion": "baloncestista estadounidense",
-      "descripcionEn": "American basketball player (born 1996)",
-      "nacimiento": "1995-09-25",
-      "argentino": false,
-      "pais": {
-        "nombre": "Estados Unidos",
-        "nombreEn": "United States",
-        "codigo": "us"
-      },
-      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Ahmad%20Caver.jpg?width=480",
-      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Ahmad_Caver.jpg",
-      "wikipedia": "https://es.wikipedia.org/wiki/Ahmad_Caver",
-      "muerte": "2026-12-15",
-      "edad": 31,
-      "confirmado": false,
-      "fuenteDatos": "wikipedia",
-      "publicable": false,
-      "detectado": "2026-12-16T00:08:54.977Z",
-      "fuentes": [
-        {
-          "titulo": "Murió \"El Caver\" Daniel Rossi, el sarmientense que fue novio de Madonna",
-          "medio": "Diario UNO Arrecifes",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRTdMc0JRSldXU1p5cEJxeHJ0UTd2d21IMUhHVHFqNnl3V1dYRmg5Mjc5UThsOWhZQktjaXAyTkNFVHpzN0ZXSGxrdm53QW9GMUN3alRvSzh2enhnZDlkMXRyN2RoZDc2NGdZVE9pT1dFWUJuQTM3V3hyMTMzeFV5c3lJeVdVS1REZUtNSVNJX2llOHVEajlmdVhR?oc=5",
-          "fecha": "2026-12-15T23:48:43.000Z"
         }
       ]
     },
@@ -202,78 +310,6 @@
           "medio": "Diario San Rafael",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQlJ5YmlBQm1qZXpCTUVEd3lBWGF4NXBaQ3YzUFRPWC0tR3R5V2JtMGdnbzF2Y1pHRVR2bTR5bzRkbWo3MC1PdWVLclVfaXZmYkptSjF0d2ZMWGNmZlBmMGh6SUlmOG45UDZpSnQ4OURBS0RSRnRZOVZfNVhwMEUycnFGTlZJM01FbUt4ZVhTYmFLRWtoMjFpTDdpWE4yWEY4d1F4Z0t0Sm1uSzFkTmhNTnVNLTZOb2JiSEZNVDJhd2Y?oc=5",
           "fecha": "2026-12-15T15:20:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "Q28091150",
-      "nombre": "Iván Sosa",
-      "descripcion": "Ciclista de ruta colombiano",
-      "descripcionEn": "Colombian cyclist",
-      "nacimiento": "1997-10-31",
-      "argentino": false,
-      "pais": {
-        "nombre": "Colombia",
-        "nombreEn": "Colombia",
-        "codigo": "co"
-      },
-      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Iv%C3%A1n%20Ramiro%20Sosa.jpg?width=480",
-      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Iv%C3%A1n_Ramiro_Sosa.jpg",
-      "wikipedia": "https://es.wikipedia.org/wiki/Iv%C3%A1n_Ramiro_Sosa",
-      "muerte": "2026-12-15",
-      "edad": 29,
-      "confirmado": false,
-      "fuenteDatos": "wikipedia",
-      "publicable": true,
-      "detectado": "2026-12-15T11:19:26.099Z",
-      "fuentes": [
-        {
-          "titulo": "Murió Ramiro Sosa, el nene baleado en la cabeza en una plaza de San Fernando",
-          "medio": "Ambito",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaExNY00yZl9iN3otVDJWcWdrZ0RHY2lCUEttVUpIZGh4N0pjeFhYS3ljQTZWMUU2WjRIMmlXcnlNQ2FDR0NiWXJxMXBIbDMtWXBEMFV5UUFEcE5pSEpGNk9xd0dDZWhQRWdTZ3Y1WWVZcHNWZkhVTGFhWm8yY2d4Wmx1bUZuSGlyS0I1THlTc2NrNFhwUlRQUlo0WHdyQUNMNVRPNHJn0gGrAUFVX3lxTFBJNzhyVmJRb0c4dVFMaUhrNklIN3o4TE0zazNHOE05X3h5VVc0WFcyeHZYcnJFdjVrdTN4Tk8zQlg5ekpTd1JyYVBnNzVYRWZjS3NDczctM0l5T0trZ2JicE40WDdLOW1zdzFhSm5tSm5HaHE4OG16Mkg0YnlNaWt4U0U0blJlaXZxdzlHZldGRnI1akpNT05lODBIRHowQ2NjQ29CX2xyUlJYMA?oc=5",
-          "fecha": "2026-12-15T11:01:24.000Z"
-        },
-        {
-          "titulo": "Murió Ramiro Sosa, el nene baleado en San Fernando",
-          "medio": "Corrientes Hoy",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZ000NjdzODFIWkJQZF9QanVXOEY5TzBZeS1qN2lvNTFkNGJWLWRFTVJVNWM5SExIbE1fNERyNmFxLXc0Vjh5alNNUTE4TS1CeUxRZHRXeEM0bWlINFJqS0hjMTNNakltV3FfRHFkcWx5Qk1WNFpPdFVTckdrZGpDMlNRb2VQYkpUTENLQWdRUzRkUDRVVEFsS0J3?oc=5",
-          "fecha": "2026-12-15T11:17:26.000Z"
-        },
-        {
-          "titulo": "Murió Ramiro Sosa, el nene baleado en la cabeza en una plaza de San Fernando",
-          "medio": "Ámbito",
-          "url": "https://www.ambito.com/informacion-general/murio-ramiro-el-nene-baleado-una-plaza-san-fernando-n6355934",
-          "fecha": "2026-12-15T11:01:24.000Z"
-        },
-        {
-          "titulo": "Murió Ramiro Sosa, el nene baleado en San Fernando",
-          "medio": "Agencia Noticias Argentinas",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPd0MtSmZ2Z3BxYmFkM1F6VWdtVkl0MEZ1dDFzOXJhLVVyQjBFUXhDdkdQLWJMOEczN19hcVB5ZmVBLXNrWHJIeGZQem1wUWZFUEZwSzV3NGtfSktXaWNkZzNCYldlSzhGSHJHSlcxTW9uOTlJeDQwbjd4WHBFcWVza3kxODJOTEo5MjNHemhxaEtSQVNaRlFzSXRsZEVmdXA5UXhUT20xYzV1aXZQRkVmdGhwTXhoN2fSAcYBQVVfeXFMUHNjMS1aZ3BDNTQyTVZ5YkF0bGd4Q0JEN2d1S2VHQWRtVVliZXFmNHFMMk1VRDhGWFBhdF9xUWFadjdOeG84aFMtalQtQzE4bkJpLUp3SHBheGNmQkdYWmRiOWJLVFNtNkJXTlRmVWh5T3NaWkhHSW9NR3paeDBOSjZzaHFCZ2hYMEJHUVFPWkNKa3hldkhMa1N5ZDM5S1RDeVdPWTNtS0dBS1REYk9YZDFxUmtlRFp6SjNfV09veGVNNE5VbXFB?oc=5",
-          "fecha": "2026-12-15T11:12:54.000Z"
-        },
-        {
-          "titulo": "Murió Ramiro Sosa, el niño baleado mientras jugaba en una plaza",
-          "medio": "Diario La Capital de Mar del Plata",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU0J5LXhSSUthMHFEWmtNSVJuZmFZVklpa00tR1ctbnBNdDlnRGVIZktDc2hGLTZTelhHd0lwdFZxakNqUkk1OWV0WEhwSmdFblFGVVdVa05ITVFkZGNWQ2ViVW8wVlNCUTFfT2dzaFQ1MkliZXR1MDBvaGdxWFBEN3REX195SEJtMkZTSmgyRTdINVViY2ln?oc=5",
-          "fecha": "2026-12-15T11:25:22.000Z"
-        },
-        {
-          "titulo": "Murió Ramiro Sosa, el nene baleado mientras jugaba en San Fernando",
-          "medio": "La Tecla Mar del Plata",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZkZRcTFEUENEWWc4dHVUaDNEV3dLMlN4VURLNFo0N3BWNDc4U2UzN0pfeUNKazhVV3phc08yel9YZExCdm9xb005X3FRTldDTkJuNUtJMml1bTJtRTluLWo0YkszamlnSml2S2ZBclhNeF83XzhYOG42dHZybVhUTHNiNmZ4bGNla2taN2kyenJpY3pVTFlsV1pHSm1BdWNsY3lWN2VRYkhxclpmZVE?oc=5",
-          "fecha": "2026-12-15T11:34:07.000Z"
-        },
-        {
-          "titulo": "Falleció Ramiro Sosa, el niño de 10 años baleado en San Fernando mientras jugaba",
-          "medio": "Cadena 3 Argentina",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZWk0Rkh4Tzh0a2w0dEd3VXNPMDlxVFktSi1aOHFHeFdQYVBwLUNYVmgwSTJ1ZDlvMEhaWjZzekpOUUhoaHQ5RnlNc19GeXlJVTJqOEt2VzFzd2U2SFkzck1ySW14QThPXzI5NXA3UnhPQVYtQVRUN2NMQzVNWVVIeGFIaW9KeTl0NlNVMEtXaTNPOGJLeVowQmlLUzZoSHdBYnRDV0lHNkloOGVzV29VY0NGNFNJdzBfeGo2MUdqX0p5SXZ3RGfSAcsBQVVfeXFMUE9XZm1qRDlSNjlqLThha2NnTXc3SzR6dzkwam5YUTdYVU9VcEc0RHlRd05OMmxwcklFbWxnZTdlaGdIb05uN2hyTmJUTkdwWjk2LVV4SDhJSnAyNkFPc0NWNUpUM09oYy1UbUUzYlctUTh2OFVDbGtKanJyUEZ4Z0Fha3ItOS02dUo1SEZ6UGd6ckZSY0Y4N2xQX1Nld1B3NjNNU1JwSVBGUFM2Y0NoMXBCZ2JxS1I1anplUXk1VUNFLVYzZG1vdW43Wjg?oc=5",
-          "fecha": "2026-12-15T11:35:09.000Z"
-        },
-        {
-          "titulo": "Murió Ramiro Sosa, el nene baleado en San Fernando",
-          "medio": "Agencia Noticias Argentinas",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPd0MtSmZ2Z3BxYmFkM1F6VWdtVkl0MEZ1dDFzOXJhLVVyQjBFUXhDdkdQLWJMOEczN19hcVB5ZmVBLXNrWHJIeGZQem1wUWZFUEZwSzV3NGtfSktXaWNkZzNCYldlSzhGSHJHSlcxTW9uOTlJeDQwbjd4WHBFcWVza3kxODJOTEo5MjNHemhxaEtSQVNaRlFzSXRsZEVmdXA5UXhUT20xYzV1aXZQRkVmdGhwTXhoN2c?oc=5",
-          "fecha": "2026-12-15T11:12:54.000Z"
         }
       ]
     },
