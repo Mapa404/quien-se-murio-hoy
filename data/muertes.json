@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-16T22:56:35.715Z",
+  "actualizado": "2026-12-16T23:25:01.272Z",
   "personas": [
+    {
+      "id": "Q6109932",
+      "nombre": "Roberto Plate",
+      "descripcion": "pintor argentino",
+      "descripcionEn": "Argentinian painter (born 1940)",
+      "nacimiento": "1940-09-09",
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Roberto%20Plate%20(2).jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Roberto_Plate_(2).jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Roberto_Plate",
+      "muerte": "2026-12-16",
+      "edad": 86,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-16T23:25:01.272Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Roberto Plate, el pintor y escenógrafo que integró la vanguardia del Di Tella y luego forjó su universo creativo desde el exilio en París",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/cultura/2026/12/16/murio-roberto-plate-el-pintor-y-escenografo-que-integro-la-vanguardia-del-di-tella-y-luego-forjo-su-universo-creativo-desde-el-exilio-en-paris/",
+          "fecha": "2026-12-16T23:22:04.000Z"
+        }
+      ]
+    },
     {
       "id": "Q5904511",
       "nombre": "Hugo Hiriart",
