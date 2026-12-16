@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T17:42:40.675Z",
+  "actualizado": "2026-12-16T18:11:08.833Z",
   "personas": [
     {
       "id": "prensa:mario j gonzalez",
@@ -32,7 +32,7 @@
     {
       "id": "prensa:daniel rossi",
       "nombre": "Daniel Rossi",
-      "descripcion": "modelo argentino que brilló en los 90",
+      "descripcion": "modelo que conquistó a Madonna en los 90",
       "nacimiento": null,
       "argentino": true,
       "pais": {
