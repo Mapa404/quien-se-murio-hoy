@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-16T10:36:03.928Z",
+  "actualizado": "2026-12-16T11:04:45.037Z",
   "personas": [
+    {
+      "id": "Q26246862",
+      "nombre": "Lucas Vera Piris",
+      "descripcion": "futbolista argentino",
+      "descripcionEn": "association football player",
+      "nacimiento": "1994-01-02",
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Lucas_Vera_Piris",
+      "muerte": "2026-12-16",
+      "edad": 32,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-16T11:04:45.037Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Lucas Piris: viajaba por la ruta nacional 33, chocó de lleno contra otro camión y se desató una tragedia",
+          "medio": "La 100",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTmpEM3NNWXVlUS1temxucFRxZzZTS3QzUXpYMnZ4WVE3YVpDVm11Sy1BNV9GNGRNbFZRSzFCYUh2a3o5Z1hndERDMndraWstWEN4NVNOOWdRWHllemxuZVhqU0kzdkZxeGF1RDRFR1A4MVhzTXlrN0RxajFraWttVHJTZktMdms3M3ZUTTdyN01Cc0NJM0oyTDJuZ2xnT1N5SE1pY21fVnB0SC0xMHpKV0NkTTk5d3BNQmlPdzRnOHdLeFhhNlpiR0lJSWdnSFVHTGZnLVNsUWNuRjY4ZVp1Vmk2MA?oc=5",
+          "fecha": "2026-12-16T10:41:07.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:tracy marander",
       "nombre": "Tracy Marander",
@@ -706,7 +736,7 @@
     {
       "id": "prensa:chantal danielle",
       "nombre": "Chantal Danielle",
-      "descripcion": "actriz de contenido para adultos",
+      "descripcion": "actriz de cine para adultos y creadora de contenido",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
