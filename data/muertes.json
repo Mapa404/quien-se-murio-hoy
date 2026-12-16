@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-16T19:07:58.512Z",
+  "actualizado": "2026-12-16T19:36:26.890Z",
   "personas": [
+    {
+      "id": "Q654690",
+      "nombre": "Franco Jara",
+      "descripcion": "futbolista argentino",
+      "descripcionEn": "Argentine footballer",
+      "nacimiento": "1988-07-15",
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Franco%20Jara%20(cropped).jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Franco_Jara_(cropped).jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Franco_Jara",
+      "muerte": "2026-12-16",
+      "edad": 38,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-16T19:36:26.890Z",
+      "fuentes": [
+        {
+          "titulo": "¿Cómo murió Franco Jara? La explosiva declaración de un imputado",
+          "medio": "Diario de Cuyo",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQnRPWDl0cGZUTmxWUUp2MWlhUHdWNFFnR0ZzWF9SOFF4RWs0YnBWcnQ3VmM1TVVaMl8yVUJ6TjlNaUx4RE5fV3JvbjVxVW1MZjlqTnJQdVVVTEN3eWlWRUxnb1pIelFwSnZlZUtvdTduTGNpMmphUzlOY2ZROFVqLTN4djVLN0lhOGxfWThqcW1tZGN0YThBUEloTHJGVEc3OUZSaHdYbTl0UVJLYVJCag?oc=5",
+          "fecha": "2026-12-16T16:15:00.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:mario j gonzalez",
       "nombre": "Mario J. González",
@@ -970,7 +1000,7 @@
     {
       "id": "prensa:chantal danielle",
       "nombre": "Chantal Danielle",
-      "descripcion": "reconocida actriz de cine para adultos y creadora de OnlyFans",
+      "descripcion": "reconocida actriz de cine para adultos",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
