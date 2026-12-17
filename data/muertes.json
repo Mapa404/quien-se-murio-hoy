@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T02:15:50.339Z",
+  "actualizado": "2026-12-17T02:44:15.383Z",
   "personas": [
     {
       "id": "prensa:jose hernandez",
@@ -1018,8 +1018,8 @@
     {
       "id": "Q355265",
       "nombre": "Pasqual Maragall",
-      "descripcion": "político español, expresidente de la Generalidad de Cataluña",
-      "descripcionEn": "Spanish politician (1941–2026)",
+      "descripcion": "político español",
+      "descripcionEn": "Catalan-Spainish politician (1941–2026)",
       "nacimiento": "1941-01-13",
       "argentino": false,
       "pais": {
@@ -1072,6 +1072,12 @@
           "medio": "Infobae",
           "url": "https://www.infobae.com/america/agencias/2026/12/14/amp-el-fc-barcelona-lamenta-la-muerte-de-pasqual-maragall-un-hombre-clave-en-la-transformacion-de-la-ciudad/",
           "fecha": "2026-12-14T09:46:17.000Z"
+        },
+        {
+          "titulo": "Barcelona apagó las luces de Navidad por la muerte de Pasqual Maragall, el exalcalde que murió a los 85 años",
+          "medio": "Radio Mitre",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYmVqOG1oTTZwd05tY0hONW1qemh2MXA1cnZRUnh6eFM4el85cDkxaFdtMHhUSWdVV2VUVTZSdTQ3NDhxZ0IzbDdselItNzdYRlF5Y283VnM5WkVQZEpYTzZKUkFOc2w4REd4dTMxNkZPaHF4LWNiWTVmZ0ZGNlM4UW9BS1QzSmJCRjdPN1N5VzZhSFBKc25fWHo0ZnJHQTFSUHlZcnJWRkEtRi1HNHg3OXJaOVVCUTZMeG5YLTFQdWY1bm5IeEFkLTZfQzNRRy1uWktJTW45djV0anlqTzAyM3NxN2ZGb1h5Qm5Fb2pSaw?oc=5",
+          "fecha": "2026-12-15T03:02:26.000Z"
         }
       ]
     },
