@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T16:31:03.496Z",
+  "actualizado": "2026-12-17T16:59:26.604Z",
   "personas": [
     {
       "id": "prensa:amelie trisson",
@@ -52,6 +52,12 @@
           "medio": "Diario El Norte - San Nicolás",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ01EdzRlR1kzRFhhLV9GSlNiTFp1aUJodTgyUlpmUnYzdUxxM29DUVJlNmlSWTdPSnNWS3FqcHREOTNBRm9DaUZvWEU1Y29xUzJNRTN1amlvSFRhb293Z2U4UFhKSFk0XzZvODFINkJDckd2MTZOdGxxRWhiaURwanVBQXBQRnBCWEhHVXpDU2hWcmdxZ0hFajhfQnc4ZUdRc3pF?oc=5",
           "fecha": "2026-12-17T14:28:32.000Z"
+        },
+        {
+          "titulo": "Conmoción en el fisicoculturismo: murió a los 30 años la destacada atleta francesa Amélie Trisson",
+          "medio": "Es Nota",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUlA5OS04RHI4Mi1URkxmQWJKTEVnWEYtVXk2RkZzdmx3WmZqckZQYk9Wd3JwaTY5ZXVpaVk0S3c1Mnd1M3h2STgwNHhoS3hqRy0wdk5yX3RON25OVG1TLVM0RUQxd0JETWdzM1ZuRDZFNTlBQVFVRmdPcExSQkk5VExQNkdIZngxM3NFNHVKLTR5UkRzVE9mN0JQSHJXb1dJUXJsdUFCMS1QWGxvMlB0dXpsZzN0Vzh4TlgxZ2k3WUZSRVNTWHF5ZnFvTWZweEpGeVdZYW50ZEFzV0Q5QUpLSGxfZFZZMVJ4aWRwT2twd2N0YUE?oc=5",
+          "fecha": "2026-12-17T15:20:42.000Z"
         }
       ]
     },
@@ -346,7 +352,7 @@
     {
       "id": "prensa:daniel rossi",
       "nombre": "Daniel Rossi",
-      "descripcion": "modelo argentino reconocido por haber sido pareja de Madonna",
+      "descripcion": "modelo argentino de los años 90",
       "nacimiento": null,
       "argentino": true,
       "pais": {
@@ -357,7 +363,7 @@
       "foto": null,
       "wikipedia": null,
       "muerte": "2026-12-16",
-      "edad": null,
+      "edad": 55,
       "confirmado": false,
       "fuenteDatos": "prensa",
       "publicable": true,
