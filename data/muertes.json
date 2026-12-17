@@ -1,6 +1,48 @@
 {
-  "actualizado": "2026-12-17T12:43:27.800Z",
+  "actualizado": "2026-12-17T13:11:52.363Z",
   "personas": [
+    {
+      "id": "prensa:amelie trisson",
+      "nombre": "Amélie Trisson",
+      "descripcion": "atleta francesa que brillaba en el fisicoculturismo",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-17",
+      "edad": 30,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2026-12-17T13:11:52.363Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Amélie Trisson, la reconocida fisicoculturista francesa que brilló en Europa: tenía 30 años",
+          "medio": "Radio Mitre",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdlVNX3RJSXlDT2pFUjliYnM2WW9xSjA4OG93SmJfWHVIR2FPbHpMalNNQ19US25IdGo1bF9yY1ZHd21kaHU2Smh1UzZ0cW9zMEhnUm50SFJzRXc4d05IU1RFTFJ3eWJHUFloRk83YUtDa3lsUWpvcHdnV2F4cUlNVkVjcEczYXVhaGZXcWNkd0pqZW8wOTc2VHFSdHdObzkta095NlNIdjlBWktTdVc2OUh5VnJpNDlZOTdDT2p0QktkNlR2dmpMZmRvVFR1NmRUdXR5YVR3?oc=5",
+          "fecha": "2026-12-17T11:07:04.000Z"
+        },
+        {
+          "titulo": "Murió a los 30 años Amélie Trisson, la atleta francesa que brillaba en el fisicoculturismo",
+          "medio": "TN",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdzc0b3FJNG12WDZfLTkzLUFnMnJPQ3N6QmEtWjdKYy1uVGlMNnRhUWY5QXFXQjVrbWdOX2tXWVo1YVo5ZEdFVXh0UU9tQURhWVY3VnpTS1JFZE1LaFYyLWtKTV8tWlQzRmN2dnNJTTVnamNlREhIdm1WZkpUQWlVNVFsZUxxOVNoZmNrLVR1YTFPYlpUS0lSaHY0SUpKR2JVTG4teV80dm1lNWN2Xzl1T1BJUEdxYzNYc0huVG92Z1dsbjlfOFBUTHRHOVB5QzRDV19jcW42bGFPZ9IB7gFBVV95cUxNa0RDZk82cFQyY3lvcmxnQzNHWnZnRURZdU9iT2pMLWwzRWRmT2laaVo0cVJDU0o3a0I5djFCVHBFUVl0QUt4RFJJSDF6U0VLQmt0RFpxOGl1UHJJZkpINHBncXBrMEI2T2JCMExxZDRJLTgtNHp1VjlMMElvaTlBOW1fN2NyQkxYUGg4SU5DUVNFTnlYcUloaHFTVFJMZVZsQlNSRVJIWDNJTjVJNGpTdHFIM2NUdG15N2gxTGEzNFF2dU5xVExHckI3QVNQOHlOSHNWZXVFOVBsUHdjZWJHOER0QWtFUkRsS1I4QnlR?oc=5",
+          "fecha": "2026-12-17T12:53:15.000Z"
+        },
+        {
+          "titulo": "Murió a los 30 años Amélie Trisson, la fisicoculturista francesa que fue campeona de Europa",
+          "medio": "El Litoral",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPTGxVc1dnVk9paFpka1NXMFE4bG1jTVFrR1ZSSnJpS0p3VmFnVWxrT0NlT0dVXzV0N3VodWRnZldzVUlfUmdyTERybTlBNU9kdXFUdnNuUTFqMWo0QldoTnoxLTd4U3NtNmw0WklCV2hqWml3cmpxdzRMMGJrcllVWDBXcWpSbzNOeTk0NnA5QmJwMjM2TTNZSGZfMVJEUDhvV1o5MjQ0ZmNGWjFZSmh6cXpvemVPNGJ4MDZJc2tZTURjMHExbVJWbmduR29BWXRzemtZXzlaUkxCMmtWSG0yRFdDUzFVdkNSRWVoZzBudE5TS3FTTnpFaktaV2ZFQQ?oc=5",
+          "fecha": "2026-12-17T12:36:33.000Z"
+        },
+        {
+          "titulo": "Murió a los 30 años Amélie Trisson, la atleta francesa que brillaba en el fisicoculturismo",
+          "medio": "TN",
+          "url": "https://tn.com.ar/deportes/polideportivo/2026/12/17/murio-a-los-30-anos-amelie-trisson-la-atleta-francesa-que-brillaba-en-el-fisicoculturismo/",
+          "fecha": "2026-12-17T12:53:15.000Z"
+        }
+      ]
+    },
     {
       "id": "Q6301100",
       "nombre": "Juan Valdez",
@@ -16,7 +58,7 @@
       "edad": null,
       "confirmado": false,
       "fuenteDatos": "wikipedia",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-17T12:14:59.826Z",
       "fuentes": [
         {
@@ -24,6 +66,12 @@
           "medio": "Radio Rafaela",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQelJhcVZldXhXNW9WemRTSGg5b3V6S0pKWDdmLUlKenpucTdGbk1qc21vTzdoRVVZNUt2eUJaN3NZMktmOVY4OUZDOV9hQXY2RU8wRjhYRFdQQURZZVptVkVZUWNjcmN4WnVjNGpPZVhMaHVweFdZNzdRMk9OR01CMGNKdUl1TmhtbENOZDlCNVY1ckhvRWNMVGZsNThEbElNWUdfRUpQNkRBZS1hOXpoSFZ2TDlFUjRncTQtMk5wWUJoQ3BDbGc?oc=5",
           "fecha": "2026-12-17T11:52:27.000Z"
+        },
+        {
+          "titulo": "Murió Juan Valdéz, el femicida de Rosalía Jara",
+          "medio": "Telefe",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbEdublhtNnNVanZJWmN4U3hUTmZ6NXN2OTBLejJMaXRXTDBzTndvWTFPVlJaM0JnOUE1UkVEMl9jRzhUXzUtcGhGNlFlYW41S3N1a1Q4cU1aUGdiSGVkMlVnVDFKeDREVHh3cmpPVUhGemN6VFpjSEpKY0JLa3dKblFxeFpoSVZweWFSTEZjMHYxOTRwMVEtVGN3?oc=5",
+          "fecha": "2026-12-17T12:54:06.000Z"
         }
       ]
     },
@@ -84,6 +132,12 @@
           "medio": "La Nación",
           "url": "https://www.lanacion.com.ar/cultura/murio-roberto-plate-el-artista-que-hizo-del-espacio-una-poetica-de-la-libertad-nid17122026/",
           "fecha": "2026-12-17T12:37:55.000Z"
+        },
+        {
+          "titulo": "Murió Roberto Plate, figura de la vanguardia del Instituto Di Tella",
+          "medio": "El Diario de Carlos Paz",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdkdRaWNjNXp4TWxnV01hQ3kxZFhCcWN4U0tOT3VLY3JadUhqRWc4MWVQVjV0b1d5cjVVd2ZUaDhPbFctbFB5V242ZndmRXBlTExrazk0TTN0V3YtLUdFbUUwb1prUGRScWdjY3h5TXVQYlFwWjNMekhaY05CcXpTTkt0eTA0Nmp4bUdQankxYnZFNGU5MVdySWZFMTA1MktxX0V6VWdRUnRuZjZ2VjJDUzNMY0VvSEYyNm5pWmxmYllkd08yWWc1RnRFNWl5c002WFE?oc=5",
+          "fecha": "2026-12-17T03:57:46.000Z"
         }
       ]
     },
