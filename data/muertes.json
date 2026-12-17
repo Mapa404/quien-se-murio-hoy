@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T16:02:35.376Z",
+  "actualizado": "2026-12-17T16:31:03.496Z",
   "personas": [
     {
       "id": "prensa:amelie trisson",
@@ -346,7 +346,7 @@
     {
       "id": "prensa:daniel rossi",
       "nombre": "Daniel Rossi",
-      "descripcion": "modelo argentino de los años 90",
+      "descripcion": "modelo argentino reconocido por haber sido pareja de Madonna",
       "nacimiento": null,
       "argentino": true,
       "pais": {
@@ -357,7 +357,7 @@
       "foto": null,
       "wikipedia": null,
       "muerte": "2026-12-16",
-      "edad": 55,
+      "edad": null,
       "confirmado": false,
       "fuenteDatos": "prensa",
       "publicable": true,
