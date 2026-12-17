@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T01:47:18.783Z",
+  "actualizado": "2026-12-17T02:15:50.339Z",
   "personas": [
     {
       "id": "prensa:jose hernandez",
@@ -550,6 +550,36 @@
           "medio": "Agencia Noticias Argentinas",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPd0MtSmZ2Z3BxYmFkM1F6VWdtVkl0MEZ1dDFzOXJhLVVyQjBFUXhDdkdQLWJMOEczN19hcVB5ZmVBLXNrWHJIeGZQem1wUWZFUEZwSzV3NGtfSktXaWNkZzNCYldlSzhGSHJHSlcxTW9uOTlJeDQwbjd4WHBFcWVza3kxODJOTEo5MjNHemhxaEtSQVNaRlFzSXRsZEVmdXA5UXhUT20xYzV1aXZQRkVmdGhwTXhoN2c?oc=5",
           "fecha": "2026-12-15T11:12:54.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Q13445962",
+      "nombre": "Noel Antonio Londoño Buitrago",
+      "descripcion": "sacerdote católico colombiano",
+      "descripcionEn": "Colombian roman catholic bishop",
+      "nacimiento": "1949-08-06",
+      "argentino": false,
+      "pais": {
+        "nombre": "Colombia",
+        "nombreEn": "Colombia",
+        "codigo": "co"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Noel_Antonio_Londo%C3%B1o_Buitrago",
+      "muerte": "2026-12-15",
+      "edad": 77,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-17T02:15:50.339Z",
+      "fuentes": [
+        {
+          "titulo": "Murió monseñor Noel Londoño, el obispo de Jericó",
+          "medio": "Revista Semana",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZXUwaGFFWXJCbmVnN2JQTTh6V1FTbUpkYWIxMmpmSFBuWjJiWGwzMzQ1M0dtRWZCVnhzTkVSaWdBXzNtNE1zZXZBTzVCTXJRb2toeUI0R1Zyb1JlZGV4SE5KSk1FV2JtbUtPRnk2NGtKcm9rejYzOXBRNUpMd0VRM1Q4SUF4TWZDaTJGZGFGUmtleUtEeFRqcXNoVnFyV3BtdGEyOUZR?oc=5",
+          "fecha": "2026-12-15T21:34:32.000Z"
         }
       ]
     },
