@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T19:22:13.786Z",
+  "actualizado": "2026-12-17T19:50:50.180Z",
   "personas": [
     {
       "id": "prensa:judite sousa",
@@ -279,8 +279,8 @@
         "nombreEn": "Mexico",
         "codigo": "mx"
       },
-      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Hugo%20Hiriart.jpg?width=480",
-      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Hugo_Hiriart.jpg",
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Hugo%20Hiriart%20(cropped).jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Hugo_Hiriart_(cropped).jpg",
       "wikipedia": "https://es.wikipedia.org/wiki/Hugo_Hiriart",
       "muerte": "2026-12-16",
       "edad": 84,
