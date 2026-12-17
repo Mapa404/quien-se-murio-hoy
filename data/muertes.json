@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T10:49:24.815Z",
+  "actualizado": "2026-12-17T11:17:48.299Z",
   "personas": [
     {
       "id": "prensa:murio daniel rossi",
@@ -248,7 +248,7 @@
     {
       "id": "prensa:daniel rossi",
       "nombre": "Daniel Rossi",
-      "descripcion": "modelo argentino de los 90",
+      "descripcion": "modelo argentino de los años 90",
       "nacimiento": null,
       "argentino": true,
       "pais": {
