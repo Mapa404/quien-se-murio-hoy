@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-17T18:53:22.078Z",
+  "actualizado": "2026-12-17T19:22:13.786Z",
   "personas": [
+    {
+      "id": "prensa:judite sousa",
+      "nombre": "Judite Sousa",
+      "descripcion": "periodista que marcó una época en la televisión portuguesa",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-17",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-17T19:22:13.786Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Judite Sousa, la periodista que marcó una época en la televisión portuguesa",
+          "medio": "Agencia NOVA",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBndlRScHA0dlVaM2hwdEdEVGl6bWdaUzNHaDZzaUo1enJja09YWllfbmRyaUVxdmNhWnV4RXZDRnBSdDFfajJBNU1OLWtScVZvbGw5d2ZGZHRYbzJEMWIzdngxV0RCODcydmVKUnAwUFRTX2t0dVFEQ0MxMjMzU2c?oc=5",
+          "fecha": "2026-12-17T18:50:28.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:amelie trisson",
       "nombre": "Amélie Trisson",
@@ -102,6 +126,12 @@
           "medio": "A24.com",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLVVRaay1xbjlzVVJmeDdUcE9DbFNDNDllZDFrR0VZTzBzTTlNdGhYN3VYM05oU0hmdTFXRkl3Vjl1VnRaZTR5SWs0Snk4eEZLdVYxYlRaaU9RV05QblYtcmI1X3RRNEJq0gFuQVVfeXFMTmlpeUtmV2Z2TXpkTllrWXFqZkVOTkZMWFFUenVlalBnbXBGQnFLRk5abDFUWmZSMkxfaTBndFZRbFNfclNSSFhEakN2OHVCcUlhVGlaMXFVdE5MSmpYSE9QbWpVRjB2T3EwYjZJWUE?oc=5",
           "fecha": "2026-12-17T17:43:42.000Z"
+        },
+        {
+          "titulo": "Murió Juan Valdéz, el femicida de Rosalía Jara",
+          "medio": "Telefe",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ09GVTNhaV85cWN6dXVqRjJ5czVzZTRlWmk0X0VRVVR0UlZaeUV1ZVlpSGQzZGNreXgzY093dDRhQ3JuNzhGVVlsSlJMUWR6dmRUTDUwRldiSGZnS0Q1T3U0WVd6bF9lYm5GN0RQYTh1X3EtQi1CTFRaZkFrQmtocGlCWkFXVXgyeGpCUjJkTDRoRFJ2TkRTbkpiaEhJQ1dQSmN2Uk9QcW0?oc=5",
+          "fecha": "2026-12-17T12:54:06.000Z"
         }
       ]
     },
