@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T00:22:02.364Z",
+  "actualizado": "2026-12-17T00:50:26.500Z",
   "personas": [
     {
       "id": "prensa:jose hernandez",
@@ -170,7 +170,7 @@
       "edad": 38,
       "confirmado": false,
       "fuenteDatos": "wikipedia",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-16T19:36:26.890Z",
       "fuentes": [
         {
@@ -178,6 +178,12 @@
           "medio": "Diario de Cuyo",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQnRPWDl0cGZUTmxWUUp2MWlhUHdWNFFnR0ZzWF9SOFF4RWs0YnBWcnQ3VmM1TVVaMl8yVUJ6TjlNaUx4RE5fV3JvbjVxVW1MZjlqTnJQdVVVTEN3eWlWRUxnb1pIelFwSnZlZUtvdTduTGNpMmphUzlOY2ZROFVqLTN4djVLN0lhOGxfWThqcW1tZGN0YThBUEloTHJGVEc3OUZSaHdYbTl0UVJLYVJCag?oc=5",
           "fecha": "2026-12-16T16:15:00.000Z"
+        },
+        {
+          "titulo": "La muerte de Franco Jara en una comisaría de San Juan: dos policías apuntaron contra sus compañeros por las agresiones",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/sociedad/policiales/2026/12/17/la-muerte-de-franco-jara-en-una-comisaria-de-san-juan-dos-policias-apuntaron-contra-sus-companeros-por-las-agresiones/",
+          "fecha": "2026-12-17T00:26:07.000Z"
         }
       ]
     },
@@ -785,7 +791,7 @@
       "fotoCredito": "https://commons.wikimedia.org/wiki/File:Cacique_Raoni_(2013).jpg",
       "wikipedia": "https://es.wikipedia.org/wiki/Raoni_Metuktire",
       "muerte": "2026-12-14",
-      "edad": 94,
+      "edad": null,
       "confirmado": true,
       "fuenteDatos": "wikipedia",
       "publicable": true,
