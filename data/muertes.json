@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T13:11:52.363Z",
+  "actualizado": "2026-12-17T13:40:21.249Z",
   "personas": [
     {
       "id": "prensa:amelie trisson",
@@ -96,6 +96,42 @@
           "medio": "Diario El Día de La Plata",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbUVvNUhNYlM4bndIR1Q1dC1WeHcxLWw0MXg4dmprUnp1ZWlDb2oyWjRwRlpVNDRUVHZ1YmdvUjQwUVhlakxNX2lsZ25NUEJNLVp1WXVTcU12Y0NmSmtudkhlby1helNmcDZYcU9FenllRy1LeHlPMnZDYTZibG5Fa0psbmJYb0F3dGlWNGdiVm5hSUZveXJJR0dvV3RSUkx4VHdGSlYtbW1fbnc0NmZ5b1J2Umc4OUdfRFF3M01sRmUwVWZYdWpTTg?oc=5",
           "fecha": "2026-12-17T05:32:33.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Q5752225",
+      "nombre": "Carlos de la Fuente",
+      "descripcion": "político mexicano",
+      "descripcionEn": "",
+      "nacimiento": "1974-09-07",
+      "argentino": false,
+      "pais": {
+        "nombre": "México",
+        "nombreEn": "Mexico",
+        "codigo": "mx"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Carlos%20de%20la%20Fuente.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Carlos_de_la_Fuente.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Carlos_de_la_Fuente_Flores",
+      "muerte": "2026-12-17",
+      "edad": 52,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-16T20:33:37.996Z",
+      "fuentes": [
+        {
+          "titulo": "Falleció Carlos De La Fuente, ex presidente del Club Belgrano",
+          "medio": "La Arena",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPS0NLVno3bzZSaWlZa0REV29rQ0ZLaURWb0RKVmcyNnJCd2Rfc1FUX3RNSWU3dk9rSTRENlZ3OWxBMmIyR3VwbUhiNjFvLWtVQWw4SU9YVjVrVHJVSmhRekREVGU4dm9ENGF6WDEzV3dGM0xZUGtnYjBDeHlSVG9iTXBlUjFDT3FsdUJTSjdZSHNmQldMSjRhVDJ4OXRqWU9BU2d6bWRUNXlwdTNGZFM0?oc=5",
+          "fecha": "2026-12-16T20:28:34.000Z"
+        },
+        {
+          "titulo": "Murió Carlos De La Fuente, expresidente de Belgrano de Santa Rosa",
+          "medio": "Impacto Castex",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWnVDQ0ZUSnhTeHk1VTZLYmVEMkxUd0J6cXlCdzFSdmRLcUpNNzFZaUlSeUNsY2NJSl80dERBV09oRlZUMWlPY3NSYUN5VmViMFNBNUY3aHk5RmtBVXJGVlFtVjNOV0pyMC1hUFBQZDROdzFIQ0Rrdm03RjlxYmdXekNHR2dDMGhvaDd0LWlmMEdzWUFMdnpxYzFtMEE3bnhHQmQtZzZKQWN5a2hp?oc=5",
+          "fecha": "2026-12-17T12:00:03.000Z"
         }
       ]
     },
@@ -240,42 +276,6 @@
           "medio": "Letralia, Tierra de Letras",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wcm1EWC1tSmtodjcxNG5RbHZNOFBKdTRleF9MWHNLMmc1a2dZalAtSlEwVVk4T3VnSUtQM2tKdHNpaktEc0o5Rjh3bVpUZm9hQ3BoZWdZSjI2My1MOG8xVUpnZ1lsNWpJdDlPNg?oc=5",
           "fecha": "2026-12-16T22:31:08.000Z"
-        }
-      ]
-    },
-    {
-      "id": "Q5752225",
-      "nombre": "Carlos de la Fuente",
-      "descripcion": "político mexicano",
-      "descripcionEn": "",
-      "nacimiento": "1974-09-07",
-      "argentino": false,
-      "pais": {
-        "nombre": "México",
-        "nombreEn": "Mexico",
-        "codigo": "mx"
-      },
-      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Carlos%20de%20la%20Fuente.jpg?width=480",
-      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Carlos_de_la_Fuente.jpg",
-      "wikipedia": "https://es.wikipedia.org/wiki/Carlos_de_la_Fuente_Flores",
-      "muerte": "2026-12-16",
-      "edad": 52,
-      "confirmado": false,
-      "fuenteDatos": "wikipedia",
-      "publicable": true,
-      "detectado": "2026-12-16T20:33:37.996Z",
-      "fuentes": [
-        {
-          "titulo": "Falleció Carlos De La Fuente, ex presidente del Club Belgrano",
-          "medio": "La Arena",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPS0NLVno3bzZSaWlZa0REV29rQ0ZLaURWb0RKVmcyNnJCd2Rfc1FUX3RNSWU3dk9rSTRENlZ3OWxBMmIyR3VwbUhiNjFvLWtVQWw4SU9YVjVrVHJVSmhRekREVGU4dm9ENGF6WDEzV3dGM0xZUGtnYjBDeHlSVG9iTXBlUjFDT3FsdUJTSjdZSHNmQldMSjRhVDJ4OXRqWU9BU2d6bWRUNXlwdTNGZFM0?oc=5",
-          "fecha": "2026-12-16T20:28:34.000Z"
-        },
-        {
-          "titulo": "Murió Carlos De La Fuente, expresidente de Belgrano de Santa Rosa",
-          "medio": "Impacto Castex",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWnVDQ0ZUSnhTeHk1VTZLYmVEMkxUd0J6cXlCdzFSdmRLcUpNNzFZaUlSeUNsY2NJSl80dERBV09oRlZUMWlPY3NSYUN5VmViMFNBNUY3aHk5RmtBVXJGVlFtVjNOV0pyMC1hUFBQZDROdzFIQ0Rrdm03RjlxYmdXekNHR2dDMGhvaDd0LWlmMEdzWUFMdnpxYzFtMEE3bnhHQmQtZzZKQWN5a2hp?oc=5",
-          "fecha": "2026-12-17T12:00:03.000Z"
         }
       ]
     },
