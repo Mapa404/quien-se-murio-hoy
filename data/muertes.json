@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T20:47:58.449Z",
+  "actualizado": "2026-12-17T21:16:21.896Z",
   "personas": [
     {
       "id": "prensa:judite sousa",
@@ -204,6 +204,12 @@
           "medio": "La Nación",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZGZNTHdtVlFIZWlGUW1aQkNkMW9WM0Q5QVdWaWt0b1Vaem5FMThELUlXYzJ1ZndFNzVSdnFxMzVwZlQ1MER2aW9hQkR1d1F0QXpfck41N2ZNTzlrenlqZHZDRmstemlwUHBSWlBva3BVUVdvbU9ZSVJnek1LVVJrVm1hcmNEazJwY0lWeFlEd0EyRlFsb2Z4N1RnakFxb1FWVXRWUVAwcmhETW9nQjkteno1QlZiWlJHM0FNZkdaRTRmeXk0dWc?oc=5",
           "fecha": "2026-12-17T12:37:00.000Z"
+        },
+        {
+          "titulo": "Murió Roberto Plate, el artista que hizo del espacio una poética de la libertad",
+          "medio": "Universidad Torcuato Di Tella",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMUFHWFpyWTJ6MU1zNWFxal80SDAxa2VUbEN4VUc3UmlaZTloZWRsRmNQYW9Fdm84MFZfa1RtWGJlWGotRmZSS093MFZHYlgzRWdxQk1ObHI1M1VNZTRYZVBiTW83dWxyRnZqcUpZemh1UWl2cGpTdlhUTEhOMjl4cWVn?oc=5",
+          "fecha": "2026-12-17T18:19:12.000Z"
         }
       ]
     },
@@ -276,6 +282,18 @@
           "medio": "Agencia Noticias Argentinas",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTXpnMW9yMENUaVZENV9ZZWxEazRxNk1mRl9YdTF5cVZFb2pNNjZxMy14MC1MR2NkR0dwV2ZfSUJFb2VUemlNTDJrdFhiVVpnaXZFQ0I5U2l1MjdxWGp0OUtaVmVEU1BvQ1NIcHBPR1F6bS0xWVBwTjNROWw0dE5hTDBEZ2FrS2pvcEgzZnl2UEoyRFhzdWswQk1GSGxqeWpzcWNNeEpHU0twTG53TTVpc1d4TkVsdHhlcHI2alhxQzhXVjRCZUpKQjN1cnZNaVUtVTE2ODdB0gHkAUFVX3lxTE80QzQ5R0pRMWdHWnVJX1lSOC1JUVFORldSYlhkZWhjMzJBU2IzZzEzNllHSmNMVlZ3QXFmc0hoS3lkc0V4MF9EaEdRUGhxTV9Cd24tMVVQNlE2eUV6LXRzZkdMU3RCM2hyMkZib3lneExRNFVhamNhcU15c0Z3ZS1kREpUSERiSjM2d04zNjNORnRmdFZhZzhWOFE5WUNTODk2bHBEbXI3YXBBeWJmaEszWl96SXJjQm53ZzRIcHQtRDE4OXNRODZyd0xEZEhac3MyY0VTczJwNll5LXNva2x0cnBJbQ?oc=5",
           "fecha": "2026-12-17T20:26:14.000Z"
+        },
+        {
+          "titulo": "Murió Michael Durrell, actor de Beverly Hills, 90210 - Diario El Norte",
+          "medio": "Diario El Norte - San Nicolás",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOR0l1NUFIWi1sV0VJS1ZEaC1CR1dmaVhUVDVRbkhHV0F1WmZRcXRacWZqMXJaUGRkQ1c0a2toMXA2eV84c1JQY202WDluOF9hQXhQTDczSkNvY0dTcGMyOGtIbGlyb3p6Rnk1cHlyenVzNmhvbzVxSW0waFMyX00zdGtSM2d6Mm8?oc=5",
+          "fecha": "2026-12-17T21:05:28.000Z"
+        },
+        {
+          "titulo": "Falleció Michael Durrell, recordado actor de 'Beverly Hills, 90210', a los 87 años",
+          "medio": "Cadena 3 Argentina",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNX2hqcS1xOG91RlFWcm9BbXB2dl93TTlLRGVSV0lZei1RQng4RUtBMjFpX0NjUnVGV19zY0FuOU54eEZvSzZRRU5EUGVxQ3Jyb0VsUUVWYmluQUVRV3FZUk5wcUlzaTB5TmxOSThrTEVWUXJmVlM2RkkzQy03ZXBoaW9nUHo2dmIyOGxPM3dFaGtoVExPeXpNb082TzdZT3NPRVNLalktUTQ1aEdFQnJtNFJGR21aMlZIdXdiZVI2cTZtQlAyQ0lRRtIBzgFBVV95cUxPdjZDR2NUa1BQenk1RmdtQzZuMHJtWjZNcU12by01SGdVQWZZU0NWNExUSV9pLTdVT042S21MTEY4Y2JuMERZNmZ2a25vSmtuNXNzTDBTSlpKRFRteWJEYzlmaTZPQ0ZiQWJJR25KWGFpYjRmVUxXRGVhYnB4ZGJFaVhCVzN0My1hb1hvRk50Tk1nS1VqSnJYVzQ5OElvMFpJMTFNQ21SdER0Q1hCb25MVmRweE9QTEJHM2RRc01ZczAzanA1M0NxMHJqM29KQQ?oc=5",
+          "fecha": "2026-12-17T20:50:50.000Z"
         }
       ]
     },
