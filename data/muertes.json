@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T15:34:03.591Z",
+  "actualizado": "2026-12-17T16:02:35.376Z",
   "personas": [
     {
       "id": "prensa:amelie trisson",
@@ -112,6 +112,54 @@
       ]
     },
     {
+      "id": "Q6109932",
+      "nombre": "Roberto Plate",
+      "descripcion": "pintor argentino",
+      "descripcionEn": "Argentinian painter (born 1940)",
+      "nacimiento": "1940-09-09",
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Roberto%20Plate%20(2).jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Roberto_Plate_(2).jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Roberto_Plate",
+      "muerte": "2026-12-17",
+      "edad": 86,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-16T23:25:01.272Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Roberto Plate, el pintor y escenógrafo que integró la vanguardia del Di Tella y luego forjó su universo creativo desde el exilio en París",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/cultura/2026/12/16/murio-roberto-plate-el-pintor-y-escenografo-que-integro-la-vanguardia-del-di-tella-y-luego-forjo-su-universo-creativo-desde-el-exilio-en-paris/",
+          "fecha": "2026-12-16T23:22:04.000Z"
+        },
+        {
+          "titulo": "Murió Roberto Plate, el pintor y escenógrafo que integró la vanguardia del Di Tella y luego forjó su universo creativo desde el exilio en París",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOcm9SMmpyTXVtTmFoSTl0a1lhS0xvLUNPbDFwVXo5am50cS1nM1FiVlFtR2JiZ2lKUlpGeWZUdllCRENsdnJGcl9xZDh3bkZ2RFBIMEM0aVV4UTVRXzRBS2J0RW9jUkcwOW1LVzhNcE5hbnNzMzJ3YjhHOHZSVXRkOFBJaEFiMkt1NFlLdGRfYlplZUFHZUFraU1RN0VZejd6aXFoeDh0aHZ5N1Z4VG0wVFFoWG9KaVROd1p4LVp5TGpaZGVQcklEaEtfRG80VFZyb2dDUFFBS0g3VjRtbmJyT29CNGtGaFQxQXh1T3JoaXl1Y0F2eVc4WVVscDk5SV9aTDRZMUtET29YbFlrMF9LLWZhOVrSAa8CQVVfeXFMTW1VX0VVbVoyR1BQd092V2ttNmMxZlVjdnRzbTVSc3ZMcFNqeF9ERUVCbF9zMjJIbF9XczVQUl9LNWN2X0xsYXpKRjAwcXUzNWJVdGtUV0N1dS1iRWpWNGtNZFpacWprcVhtYnhaYmVhaEpNREs4eW1reUpkeUI2cVlsdldYUW00YjV5LVk2cTJlNmhyX1Qydzg5QUx4ZExHYm92bDIxR1A4MGlWZkp3bEZsQmdvSUxuRjNTRU1hdW0tb0VpR1dWY0NEU0NSYkVSemh4anJXNkNrQXZ4a3pmQXI0Tm4ySmF0Zy1PRS1Yb0tSYkVlYmdHdlpMR3JFVHdnSTg3RGViazNoZVJQUkxZT0RVM3NKRXk0N1oxTS01MVEtQzBteDQyQld6WVpJemNZ?oc=5",
+          "fecha": "2026-12-16T23:22:00.000Z"
+        },
+        {
+          "titulo": "Murió Roberto Plate, figura de la vanguardia del Instituto Di Tella",
+          "medio": "El Diario de Carlos Paz",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdkdRaWNjNXp4TWxnV01hQ3kxZFhCcWN4U0tOT3VLY3JadUhqRWc4MWVQVjV0b1d5cjVVd2ZUaDhPbFctbFB5V242ZndmRXBlTExrazk0TTN0V3YtLUdFbUUwb1prUGRScWdjY3h5TXVQYlFwWjNMekhaY05CcXpTTkt0eTA0Nmp4bUdQankxYnZFNGU5MVdySWZFMTA1MktxX0V6VWdRUnRuZjZ2VjJDUzNMY0VvSEYyNm5pWmxmYllkd08yWWc1RnRFNWl5c002WFE?oc=5",
+          "fecha": "2026-12-17T03:57:46.000Z"
+        },
+        {
+          "titulo": "Murió Roberto Plate, el artista que hizo del espacio una poética de la libertad",
+          "medio": "La Nación",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZGZNTHdtVlFIZWlGUW1aQkNkMW9WM0Q5QVdWaWt0b1Vaem5FMThELUlXYzJ1ZndFNzVSdnFxMzVwZlQ1MER2aW9hQkR1d1F0QXpfck41N2ZNTzlrenlqZHZDRmstemlwUHBSWlBva3BVUVdvbU9ZSVJnek1LVVJrVm1hcmNEazJwY0lWeFlEd0EyRlFsb2Z4N1RnakFxb1FWVXRWUVAwcmhETW9nQjkteno1QlZiWlJHM0FNZkdaRTRmeXk0dWc?oc=5",
+          "fecha": "2026-12-17T12:37:00.000Z"
+        }
+      ]
+    },
+    {
       "id": "Q5752225",
       "nombre": "Carlos de la Fuente",
       "descripcion": "político mexicano",
@@ -148,48 +196,6 @@
       ]
     },
     {
-      "id": "prensa:roberto plate",
-      "nombre": "Roberto Plate",
-      "descripcion": "artista que hizo del espacio una poética de la libertad",
-      "nacimiento": null,
-      "argentino": false,
-      "pais": null,
-      "foto": null,
-      "wikipedia": null,
-      "muerte": "2026-12-16",
-      "edad": null,
-      "confirmado": false,
-      "fuenteDatos": "prensa",
-      "publicable": true,
-      "detectado": "2026-12-17T12:43:27.800Z",
-      "fuentes": [
-        {
-          "titulo": "Murió Roberto Plate, el artista que hizo del espacio una poética de la libertad",
-          "medio": "La Nación",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZGZNTHdtVlFIZWlGUW1aQkNkMW9WM0Q5QVdWaWt0b1Vaem5FMThELUlXYzJ1ZndFNzVSdnFxMzVwZlQ1MER2aW9hQkR1d1F0QXpfck41N2ZNTzlrenlqZHZDRmstemlwUHBSWlBva3BVUVdvbU9ZSVJnek1LVVJrVm1hcmNEazJwY0lWeFlEd0EyRlFsb2Z4N1RnakFxb1FWVXRWUVAwcmhETW9nQjkteno1QlZiWlJHM0FNZkdaRTRmeXk0dWc?oc=5",
-          "fecha": "2026-12-17T12:37:00.000Z"
-        },
-        {
-          "titulo": "Murió Roberto Plate, el pintor y escenógrafo que integró la vanguardia del Di Tella y luego forjó su universo creativo desde el exilio en París",
-          "medio": "Infobae",
-          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOcm9SMmpyTXVtTmFoSTl0a1lhS0xvLUNPbDFwVXo5am50cS1nM1FiVlFtR2JiZ2lKUlpGeWZUdllCRENsdnJGcl9xZDh3bkZ2RFBIMEM0aVV4UTVRXzRBS2J0RW9jUkcwOW1LVzhNcE5hbnNzMzJ3YjhHOHZSVXRkOFBJaEFiMkt1NFlLdGRfYlplZUFHZUFraU1RN0VZejd6aXFoeDh0aHZ5N1Z4VG0wVFFoWG9KaVROd1p4LVp5TGpaZGVQcklEaEtfRG80VFZyb2dDUFFBS0g3VjRtbmJyT29CNGtGaFQxQXh1T3JoaXl1Y0F2eVc4WVVscDk5SV9aTDRZMUtET29YbFlrMF9LLWZhOVrSAa8CQVVfeXFMTW1VX0VVbVoyR1BQd092V2ttNmMxZlVjdnRzbTVSc3ZMcFNqeF9ERUVCbF9zMjJIbF9XczVQUl9LNWN2X0xsYXpKRjAwcXUzNWJVdGtUV0N1dS1iRWpWNGtNZFpacWprcVhtYnhaYmVhaEpNREs4eW1reUpkeUI2cVlsdldYUW00YjV5LVk2cTJlNmhyX1Qydzg5QUx4ZExHYm92bDIxR1A4MGlWZkp3bEZsQmdvSUxuRjNTRU1hdW0tb0VpR1dWY0NEU0NSYkVSemh4anJXNkNrQXZ4a3pmQXI0Tm4ySmF0Zy1PRS1Yb0tSYkVlYmdHdlpMR3JFVHdnSTg3RGViazNoZVJQUkxZT0RVM3NKRXk0N1oxTS01MVEtQzBteDQyQld6WVpJemNZ?oc=5",
-          "fecha": "2026-12-16T23:22:00.000Z"
-        },
-        {
-          "titulo": "Murió Roberto Plate, el artista que hizo del espacio una poética de la libertad",
-          "medio": "La Nación",
-          "url": "https://www.lanacion.com.ar/cultura/murio-roberto-plate-el-artista-que-hizo-del-espacio-una-poetica-de-la-libertad-nid17122026/",
-          "fecha": "2026-12-17T12:37:55.000Z"
-        },
-        {
-          "titulo": "Murió Roberto Plate, figura de la vanguardia del Instituto Di Tella",
-          "medio": "El Diario de Carlos Paz",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdkdRaWNjNXp4TWxnV01hQ3kxZFhCcWN4U0tOT3VLY3JadUhqRWc4MWVQVjV0b1d5cjVVd2ZUaDhPbFctbFB5V242ZndmRXBlTExrazk0TTN0V3YtLUdFbUUwb1prUGRScWdjY3h5TXVQYlFwWjNMekhaY05CcXpTTkt0eTA0Nmp4bUdQankxYnZFNGU5MVdySWZFMTA1MktxX0V6VWdRUnRuZjZ2VjJDUzNMY0VvSEYyNm5pWmxmYllkd08yWWc1RnRFNWl5c002WFE?oc=5",
-          "fecha": "2026-12-17T03:57:46.000Z"
-        }
-      ]
-    },
-    {
       "id": "prensa:jose hernandez",
       "nombre": "José Hernández",
       "descripcion": "cantante de Los Calis",
@@ -210,48 +216,6 @@
           "medio": "Impacto Castex",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVzUwYmRwZ1F2NkpYM3BVdC0yUEIydVRBYzFtem1MTlM2ZVIzQmF1bklpVUswdUNZSFlLRjJfX1JkMU5sTjJXNlR0alBYOTR6b2lyZldBVjFMaDhpNjFVdi1JYjJDMmg2ZmFFODhtcDQzbXo5UUd6bHNGLWE2UGg1cVdZUGFubHhkY1pYQVpNcm5CQ3ZHTFJpS1dEZm4wUUR4c1FaV3ZIUQ?oc=5",
           "fecha": "2026-12-16T23:30:09.000Z"
-        }
-      ]
-    },
-    {
-      "id": "Q6109932",
-      "nombre": "Roberto Plate",
-      "descripcion": "pintor argentino",
-      "descripcionEn": "Argentinian painter (born 1940)",
-      "nacimiento": "1940-09-09",
-      "argentino": true,
-      "pais": {
-        "nombre": "Argentina",
-        "nombreEn": "Argentina",
-        "codigo": "ar"
-      },
-      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Roberto%20Plate%20(2).jpg?width=480",
-      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Roberto_Plate_(2).jpg",
-      "wikipedia": "https://es.wikipedia.org/wiki/Roberto_Plate",
-      "muerte": "2026-12-16",
-      "edad": 86,
-      "confirmado": false,
-      "fuenteDatos": "wikipedia",
-      "publicable": true,
-      "detectado": "2026-12-16T23:25:01.272Z",
-      "fuentes": [
-        {
-          "titulo": "Murió Roberto Plate, el pintor y escenógrafo que integró la vanguardia del Di Tella y luego forjó su universo creativo desde el exilio en París",
-          "medio": "Infobae",
-          "url": "https://www.infobae.com/cultura/2026/12/16/murio-roberto-plate-el-pintor-y-escenografo-que-integro-la-vanguardia-del-di-tella-y-luego-forjo-su-universo-creativo-desde-el-exilio-en-paris/",
-          "fecha": "2026-12-16T23:22:04.000Z"
-        },
-        {
-          "titulo": "Murió Roberto Plate, el pintor y escenógrafo que integró la vanguardia del Di Tella y luego forjó su universo creativo desde el exilio en París",
-          "medio": "Infobae",
-          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOcm9SMmpyTXVtTmFoSTl0a1lhS0xvLUNPbDFwVXo5am50cS1nM1FiVlFtR2JiZ2lKUlpGeWZUdllCRENsdnJGcl9xZDh3bkZ2RFBIMEM0aVV4UTVRXzRBS2J0RW9jUkcwOW1LVzhNcE5hbnNzMzJ3YjhHOHZSVXRkOFBJaEFiMkt1NFlLdGRfYlplZUFHZUFraU1RN0VZejd6aXFoeDh0aHZ5N1Z4VG0wVFFoWG9KaVROd1p4LVp5TGpaZGVQcklEaEtfRG80VFZyb2dDUFFBS0g3VjRtbmJyT29CNGtGaFQxQXh1T3JoaXl1Y0F2eVc4WVVscDk5SV9aTDRZMUtET29YbFlrMF9LLWZhOVrSAa8CQVVfeXFMTW1VX0VVbVoyR1BQd092V2ttNmMxZlVjdnRzbTVSc3ZMcFNqeF9ERUVCbF9zMjJIbF9XczVQUl9LNWN2X0xsYXpKRjAwcXUzNWJVdGtUV0N1dS1iRWpWNGtNZFpacWprcVhtYnhaYmVhaEpNREs4eW1reUpkeUI2cVlsdldYUW00YjV5LVk2cTJlNmhyX1Qydzg5QUx4ZExHYm92bDIxR1A4MGlWZkp3bEZsQmdvSUxuRjNTRU1hdW0tb0VpR1dWY0NEU0NSYkVSemh4anJXNkNrQXZ4a3pmQXI0Tm4ySmF0Zy1PRS1Yb0tSYkVlYmdHdlpMR3JFVHdnSTg3RGViazNoZVJQUkxZT0RVM3NKRXk0N1oxTS01MVEtQzBteDQyQld6WVpJemNZ?oc=5",
-          "fecha": "2026-12-16T23:22:00.000Z"
-        },
-        {
-          "titulo": "Murió Roberto Plate, figura de la vanguardia del Instituto Di Tella",
-          "medio": "El Diario de Carlos Paz",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdkdRaWNjNXp4TWxnV01hQ3kxZFhCcWN4U0tOT3VLY3JadUhqRWc4MWVQVjV0b1d5cjVVd2ZUaDhPbFctbFB5V242ZndmRXBlTExrazk0TTN0V3YtLUdFbUUwb1prUGRScWdjY3h5TXVQYlFwWjNMekhaY05CcXpTTkt0eTA0Nmp4bUdQankxYnZFNGU5MVdySWZFMTA1MktxX0V6VWdRUnRuZjZ2VjJDUzNMY0VvSEYyNm5pWmxmYllkd08yWWc1RnRFNWl5c002WFE?oc=5",
-          "fecha": "2026-12-17T03:57:46.000Z"
         }
       ]
     },
