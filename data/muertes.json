@@ -1,6 +1,32 @@
 {
-  "actualizado": "2026-12-17T11:46:23.577Z",
+  "actualizado": "2026-12-17T12:14:59.826Z",
   "personas": [
+    {
+      "id": "Q6301100",
+      "nombre": "Juan Valdez",
+      "descripcion": "Governor of Spanish Texas",
+      "descripcionEn": "Governor of Spanish Texas",
+      "nacimiento": "1650",
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Juan_Valdez_(gobernador)",
+      "muerte": "2026-12-17",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-17T12:14:59.826Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Juan Valdez, el femicida de Rosalía Jara que cumplía una condena a prisión perpetua",
+          "medio": "Radio Rafaela",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQelJhcVZldXhXNW9WemRTSGg5b3V6S0pKWDdmLUlKenpucTdGbk1qc21vTzdoRVVZNUt2eUJaN3NZMktmOVY4OUZDOV9hQXY2RU8wRjhYRFdQQURZZVptVkVZUWNjcmN4WnVjNGpPZVhMaHVweFdZNzdRMk9OR01CMGNKdUl1TmhtbENOZDlCNVY1ckhvRWNMVGZsNThEbElNWUdfRUpQNkRBZS1hOXpoSFZ2TDlFUjRncTQtMk5wWUJoQ3BDbGc?oc=5",
+          "fecha": "2026-12-17T11:52:27.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:murio daniel rossi",
       "nombre": "Murió Daniel Rossi",
@@ -146,7 +172,7 @@
       "edad": 52,
       "confirmado": false,
       "fuenteDatos": "wikipedia",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-16T20:33:37.996Z",
       "fuentes": [
         {
@@ -154,6 +180,12 @@
           "medio": "La Arena",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPS0NLVno3bzZSaWlZa0REV29rQ0ZLaURWb0RKVmcyNnJCd2Rfc1FUX3RNSWU3dk9rSTRENlZ3OWxBMmIyR3VwbUhiNjFvLWtVQWw4SU9YVjVrVHJVSmhRekREVGU4dm9ENGF6WDEzV3dGM0xZUGtnYjBDeHlSVG9iTXBlUjFDT3FsdUJTSjdZSHNmQldMSjRhVDJ4OXRqWU9BU2d6bWRUNXlwdTNGZFM0?oc=5",
           "fecha": "2026-12-16T20:28:34.000Z"
+        },
+        {
+          "titulo": "Murió Carlos De La Fuente, expresidente de Belgrano de Santa Rosa",
+          "medio": "Impacto Castex",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWnVDQ0ZUSnhTeHk1VTZLYmVEMkxUd0J6cXlCdzFSdmRLcUpNNzFZaUlSeUNsY2NJSl80dERBV09oRlZUMWlPY3NSYUN5VmViMFNBNUY3aHk5RmtBVXJGVlFtVjNOV0pyMC1hUFBQZDROdzFIQ0Rrdm03RjlxYmdXekNHR2dDMGhvaDd0LWlmMEdzWUFMdnpxYzFtMEE3bnhHQmQtZzZKQWN5a2hp?oc=5",
+          "fecha": "2026-12-17T12:00:03.000Z"
         }
       ]
     },
