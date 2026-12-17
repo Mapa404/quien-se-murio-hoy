@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T19:50:50.180Z",
+  "actualizado": "2026-12-17T20:19:21.376Z",
   "personas": [
     {
       "id": "prensa:judite sousa",
@@ -240,6 +240,36 @@
           "medio": "Impacto Castex",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWnVDQ0ZUSnhTeHk1VTZLYmVEMkxUd0J6cXlCdzFSdmRLcUpNNzFZaUlSeUNsY2NJSl80dERBV09oRlZUMWlPY3NSYUN5VmViMFNBNUY3aHk5RmtBVXJGVlFtVjNOV0pyMC1hUFBQZDROdzFIQ0Rrdm03RjlxYmdXekNHR2dDMGhvaDd0LWlmMEdzWUFMdnpxYzFtMEE3bnhHQmQtZzZKQWN5a2hp?oc=5",
           "fecha": "2026-12-17T12:00:03.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Q3312357",
+      "nombre": "Michael Durrell",
+      "descripcion": "actor estadounidense",
+      "descripcionEn": "American actor",
+      "nacimiento": "1939-10-06",
+      "argentino": false,
+      "pais": {
+        "nombre": "Estados Unidos",
+        "nombreEn": "United States",
+        "codigo": "us"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Michael_Durrell",
+      "muerte": "2026-12-16",
+      "edad": 87,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-17T20:19:21.376Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Michael Durrell, estrella de “Beverly Hills, 90210”, a los 87 años",
+          "medio": "Yahoo en Español Vida y Estilo",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd2RobGdFaDlaRXFDY0ExWWZKU0c4bnBpTTU3M0tFVXNLZ3FGdndJN1BwZElaSnZVVTdMaEpBbHVpWk94XzJhUGVDVy1jczEwcVZHVlNVaUlBQTBSa052RWV0aDBTNlhmZUFyY3FKamFPemg2YWdpdDIxblo3OUV5QWVxV0ZubHNrWDZYNFVwYzNqa1NtZVF6enlB?oc=5",
+          "fecha": "2026-12-17T19:28:32.000Z"
         }
       ]
     },
