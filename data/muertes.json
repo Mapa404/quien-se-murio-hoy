@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-17T05:35:23.912Z",
+  "actualizado": "2026-12-17T06:03:48.952Z",
   "personas": [
+    {
+      "id": "prensa:murio daniel rossi",
+      "nombre": "Murió Daniel Rossi",
+      "descripcion": "modelo que fue novio de Madonna",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-17",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-17T06:03:48.952Z",
+      "fuentes": [
+        {
+          "titulo": "Adiós a un ícono: Murió Daniel Rossi, el modelo que fue novio de Madonna",
+          "medio": "Diario El Día de La Plata",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbUVvNUhNYlM4bndIR1Q1dC1WeHcxLWw0MXg4dmprUnp1ZWlDb2oyWjRwRlpVNDRUVHZ1YmdvUjQwUVhlakxNX2lsZ25NUEJNLVp1WXVTcU12Y0NmSmtudkhlby1helNmcDZYcU9FenllRy1LeHlPMnZDYTZibG5Fa0psbmJYb0F3dGlWNGdiVm5hSUZveXJJR0dvV3RSUkx4VHdGSlYtbW1fbnc0NmZ5b1J2Umc4OUdfRFF3M01sRmUwVWZYdWpTTg?oc=5",
+          "fecha": "2026-12-17T05:32:33.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:jose hernandez",
       "nombre": "José Hernández",
@@ -44,7 +68,7 @@
       "edad": 86,
       "confirmado": false,
       "fuenteDatos": "wikipedia",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-16T23:25:01.272Z",
       "fuentes": [
         {
@@ -58,6 +82,12 @@
           "medio": "Infobae",
           "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOcm9SMmpyTXVtTmFoSTl0a1lhS0xvLUNPbDFwVXo5am50cS1nM1FiVlFtR2JiZ2lKUlpGeWZUdllCRENsdnJGcl9xZDh3bkZ2RFBIMEM0aVV4UTVRXzRBS2J0RW9jUkcwOW1LVzhNcE5hbnNzMzJ3YjhHOHZSVXRkOFBJaEFiMkt1NFlLdGRfYlplZUFHZUFraU1RN0VZejd6aXFoeDh0aHZ5N1Z4VG0wVFFoWG9KaVROd1p4LVp5TGpaZGVQcklEaEtfRG80VFZyb2dDUFFBS0g3VjRtbmJyT29CNGtGaFQxQXh1T3JoaXl1Y0F2eVc4WVVscDk5SV9aTDRZMUtET29YbFlrMF9LLWZhOVrSAa8CQVVfeXFMTW1VX0VVbVoyR1BQd092V2ttNmMxZlVjdnRzbTVSc3ZMcFNqeF9ERUVCbF9zMjJIbF9XczVQUl9LNWN2X0xsYXpKRjAwcXUzNWJVdGtUV0N1dS1iRWpWNGtNZFpacWprcVhtYnhaYmVhaEpNREs4eW1reUpkeUI2cVlsdldYUW00YjV5LVk2cTJlNmhyX1Qydzg5QUx4ZExHYm92bDIxR1A4MGlWZkp3bEZsQmdvSUxuRjNTRU1hdW0tb0VpR1dWY0NEU0NSYkVSemh4anJXNkNrQXZ4a3pmQXI0Tm4ySmF0Zy1PRS1Yb0tSYkVlYmdHdlpMR3JFVHdnSTg3RGViazNoZVJQUkxZT0RVM3NKRXk0N1oxTS01MVEtQzBteDQyQld6WVpJemNZ?oc=5",
           "fecha": "2026-12-16T23:22:00.000Z"
+        },
+        {
+          "titulo": "Murió Roberto Plate, figura de la vanguardia del Instituto Di Tella",
+          "medio": "El Diario de Carlos Paz",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdkdRaWNjNXp4TWxnV01hQ3kxZFhCcWN4U0tOT3VLY3JadUhqRWc4MWVQVjV0b1d5cjVVd2ZUaDhPbFctbFB5V242ZndmRXBlTExrazk0TTN0V3YtLUdFbUUwb1prUGRScWdjY3h5TXVQYlFwWjNMekhaY05CcXpTTkt0eTA0Nmp4bUdQankxYnZFNGU5MVdySWZFMTA1MktxX0V6VWdRUnRuZjZ2VjJDUzNMY0VvSEYyNm5pWmxmYllkd08yWWc1RnRFNWl5c002WFE?oc=5",
+          "fecha": "2026-12-17T03:57:46.000Z"
         }
       ]
     },
