@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-18T17:17:46.606Z",
+  "actualizado": "2026-12-18T17:46:17.775Z",
   "personas": [
+    {
+      "id": "prensa:nestor lopez",
+      "nombre": "Néstor López",
+      "descripcion": "reconocido periodista deportivo y profesor de Deportea",
+      "nacimiento": null,
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-18",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2026-12-18T17:46:17.775Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Néstor López, reconocido periodista deportivo y profesor de Deportea: su trayectoria y legado",
+          "medio": "La Voz del Interior",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZ1VqcVh4ZmFJa3FHLThyUXhLVUwzd05KUThiQ1MtRnlZLVpwcXJYdTJXU1BubV9YZXExU1dhMktlRUpEb2N3U2poMlZ2V2Z4ZEJVSkNVMk8wdHZVNzdGNWhMYS1JTEVqUXJ5c0ZNTmdFZW0wN2xRalJybm0teFlHYTRWODd3cVJOMmplZTBjdEdNWFJSdkx4d2FSZ3A4TW9iYWpyeHNRYTIzNVdxVnB5WW9uYkJteFduTGJ3NnNzWXIyRm1oemRteU9Sd19WQUFJY2hFb1J2eWFfLUk?oc=5",
+          "fecha": "2026-12-18T17:25:28.000Z"
+        },
+        {
+          "titulo": "Luto en el periodismo deportivo argentino: murió Néstor López, referente de los medios y la docencia en Deportea",
+          "medio": "Canal26",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUG1raVlNaGM2R2xtYjZWbzFFTHJhM2tKT2s3Q21iNUNiY1pWQUZpNXZvWmRjRURVQmlyZGxNUHRUdmMtYThZOW54REdvOW9EZVNoSmZDLVpTTkw0QVd2QXZrSncxLUNYUVBtbmUxc2w2emlWamVYQWhXRmpRZVRBVGVTSlV1dG44d2JOSVBuUmhielFLOGw1VG5zMDdjejNBdktBUjhDcThSUkNYajdmSWM0UC1Ta093RENSQWJLZ3poVV9iRFlVeEE2VVJxSkhlcndfS1VZR3VhZEtmMUY4RVZIalZVd2dhOFE?oc=5",
+          "fecha": "2026-12-18T15:54:04.000Z"
+        },
+        {
+          "titulo": "Tristeza en el periodismo: murió Néstor López, entrañable periodista, docente y escritor",
+          "medio": "El Destape",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOFlPdkVUM2R3YmE3Q1oyTFBtcC1EOE5DTkwzeFNreElDRHVlTHRZc2VIWjZUTDQweVo2NFdndW84VzB4ZEtzeV9TbXVHcFV3VjB4dXdLSW9OQUVtSFY0aF9fd3JPZW1NM25EQTlMUmh1Y09Ta0MteTVNRnpSVjctaTFkTnNkMDZpR3QtWlR2SlFHVzByMDh0V0RsS19vdTJwOWtRYmpyUncyb0d5Umo4am92THI1aE1mVDV1bkRQUy1feXlmQmNqbEFRTF9ZeGZyZHBRWlN2SEdtbE9NXzlJadIB9AFBVV95cUxPNGU5cDZoLTRFR2JHVFFCak5uS1FDT1FNU1VVY2w2a1RTQWNTMEhQSG5IbFpjUmUyRWoycWVQaE5VSjRXZDJ0bGwzT2VXMWFHUFpocVJRdU5oSmpEaUJUdVVrdDB2cEdybDVyMmNWTmt0OFp4djFxSGdJcjZzc010UlotXzE5bGRhNDNodlRaUldtU2pWd3NCbjFINmhyNjJiU2FGZXlOR0JVaGdCR3c3TkUtaVJMRTlJSUNaakp5SVc0cS1NNzJGZm5fXzk3ZzYwa1VweVFZU2FpMENNeWlYbUQtbEhyQlkyU2l1SUFZNk53OFds?oc=5",
+          "fecha": "2026-12-18T17:11:19.000Z"
+        }
+      ]
+    },
     {
       "id": "Q23656636",
       "nombre": "Julián Figue",
