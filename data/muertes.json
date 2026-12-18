@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-18T00:36:41.433Z",
+  "actualizado": "2026-12-18T01:05:15.468Z",
   "personas": [
+    {
+      "id": "Q289490",
+      "nombre": "Keila Costa",
+      "descripcion": "atleta brasileña",
+      "descripcionEn": "Brazilian athletics competitor (born 1983)",
+      "nacimiento": "1983-02-06",
+      "argentino": false,
+      "pais": {
+        "nombre": "Brasil",
+        "nombreEn": "Brazil",
+        "codigo": "br"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Osaka07%20Keila%20Costa.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Osaka07_Keila_Costa.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Keila_Costa",
+      "muerte": "2026-12-17",
+      "edad": 43,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-18T01:05:15.468Z",
+      "fuentes": [
+        {
+          "titulo": "“Vuela alto, mi Key”: la familia le dio el último adiós a Keila Da Costa, la joven misionera que falleció en Brasil durante un temporal",
+          "medio": "MisionesOnline",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1FzX202OUx3UmpsUnpKcmVLeWtXSjZkMkwzR1V0c1RERzBjeDY0UU1Sd1FPLVBlQUxNMTRxYktUYlhKT3RqNlM1QTNkQmNGVWRqa1JtTnNNNFdHRm14LXF3U3hlcnhvaG8tV3hNWDdPUkRyUHkzRXljaHhCY1d2Wng4N3F6UkQ2eThGUlJsSkhqeFE?oc=5",
+          "fecha": "2026-12-18T00:39:01.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:judite sousa",
       "nombre": "Judite Sousa",
