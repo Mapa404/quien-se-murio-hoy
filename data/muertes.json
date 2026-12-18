@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-18T09:12:12.094Z",
+  "actualizado": "2026-12-18T09:40:50.356Z",
   "personas": [
+    {
+      "id": "Q23656636",
+      "nombre": "Julián Figue",
+      "descripcion": "futbolista colombiano",
+      "descripcionEn": "association football player",
+      "nacimiento": "1993-01-29",
+      "argentino": false,
+      "pais": {
+        "nombre": "Colombia",
+        "nombreEn": "Colombia",
+        "codigo": "co"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Juli%C3%A1n_Figueroa",
+      "muerte": "2026-12-18",
+      "edad": 33,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-18T09:40:50.356Z",
+      "fuentes": [
+        {
+          "titulo": "Imelda Tuñón dice que a su hijo no le dejaron bienes tras la muerte de Julián Figueroa: “No tiene ni un sombrero”",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/mexico/2026/12/18/imelda-tunon-dice-que-a-su-hijo-no-le-dejaron-bienes-tras-la-muerte-de-julian-figueroa-no-tiene-ni-un-sombrero/",
+          "fecha": "2026-12-18T09:22:42.000Z"
+        }
+      ]
+    },
     {
       "id": "Q289490",
       "nombre": "Keila Costa",
