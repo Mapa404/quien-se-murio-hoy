@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T02:31:21.611Z",
+  "actualizado": "2026-12-18T02:59:43.855Z",
   "personas": [
     {
       "id": "Q289490",
@@ -276,6 +276,12 @@
           "medio": "Radio Bicentenario",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdUVJeFNMd1NUSUFYWDEtdnVvY2FVQnVrSjMzVFd6dHJqcEl0b0I0cllrOTczcG5VRkJxeHVoSU5rVm9aUlpXM28xMUVuMjVJdlQ1TUpvR1pZVjlOY2NMZlNrbVA3VDYzcjBFd2ZmQzI5ZVU5UnhraXUyNU92ZzNJVDZwVE9hdVdvSmFHNV9DTXVDdk93dVplWHhieVpWQzVDMkpFcWtya1U2cUdzY2duQTh2M3RwZEhTdUxUUEJyUkN4Z0k?oc=5",
           "fecha": "2026-12-17T22:28:42.000Z"
+        },
+        {
+          "titulo": "Murió Michael Durrell, el papá de Donna en “Beverly Hills, 90210”",
+          "medio": "El Argentino Diario",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQzJWQlRWRjlYWlhMVFRCV01LQTRYT2RDNlE3LWZDRW1WdTFQZ0hGUkVYbkNLTEJzT0IydUNqVi13TmY2WTQ0c2JNb19sdGY0OTFRSUtZNmZzd001clFSTFJnN2xaUExIcTFlTWR3VnBicUFRXy1MTy0yLW9vMzlObEpDWnM4bWp1RkJpTFlTRkt6dWd5Si02V0RlOGdFNlY3OVAyQ0R6UVVJd1dMNFMzVHFaRQ?oc=5",
+          "fecha": "2026-12-17T21:26:17.000Z"
         }
       ]
     },
@@ -490,7 +496,7 @@
     {
       "id": "prensa:daniel rossi",
       "nombre": "Daniel Rossi",
-      "descripcion": "modelo argentino reconocido por haber sido pareja de Madonna",
+      "descripcion": "modelo argentino de los años 90",
       "nacimiento": null,
       "argentino": true,
       "pais": {
@@ -501,7 +507,7 @@
       "foto": null,
       "wikipedia": null,
       "muerte": "2026-12-16",
-      "edad": null,
+      "edad": 55,
       "confirmado": false,
       "fuenteDatos": "prensa",
       "publicable": true,
