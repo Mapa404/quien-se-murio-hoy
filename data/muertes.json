@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T18:14:42.148Z",
+  "actualizado": "2026-12-18T18:43:09.182Z",
   "personas": [
     {
       "id": "prensa:nestor lopez",
@@ -401,7 +401,7 @@
       "id": "Q6109932",
       "nombre": "Roberto Plate",
       "descripcion": "pintor argentino",
-      "descripcionEn": "Argentinian painter (born 1940)",
+      "descripcionEn": "Argentinian painter (1940–2026)",
       "nacimiento": "1940-09-09",
       "argentino": true,
       "pais": {
@@ -490,6 +490,12 @@
           "medio": "Letralia, Tierra de Letras",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wcm1EWC1tSmtodjcxNG5RbHZNOFBKdTRleF9MWHNLMmc1a2dZalAtSlEwVVk4T3VnSUtQM2tKdHNpaktEc0o5Rjh3bVpUZm9hQ3BoZWdZSjI2My1MOG8xVUpnZ1lsNWpJdDlPNg?oc=5",
           "fecha": "2026-12-16T22:31:08.000Z"
+        },
+        {
+          "titulo": "¿De qué murió Hugo Hiriart, escritor, dramaturgo y ganador del Premio Ariel, a los 84 años?",
+          "medio": "Reporte Indigo",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVllLRURmWFRWelM4dWl5cTBQemZUYlNCZnZCRVdndXE1SnZWSDRDcUl2cFVVWkRNVFJwQVR2ZmVKVU1LbmhFZnpINVNIeUgwam9lZGlzdzFtNG42M0dlYnd0dHpCUzRpdlBtT0ZJOWJ5eVBxWFJGZHBTTHRSREYwckl0RzFMVVJnc2pHeWRud1RyWUlnM05DaHlkNmFQeHct?oc=5",
+          "fecha": "2026-12-16T20:35:51.000Z"
         }
       ]
     },
