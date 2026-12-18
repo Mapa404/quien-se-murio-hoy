@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-18T17:46:17.775Z",
+  "actualizado": "2026-12-18T18:14:42.148Z",
   "personas": [
     {
       "id": "prensa:nestor lopez",
       "nombre": "Néstor López",
-      "descripcion": "reconocido periodista deportivo y profesor de Deportea",
+      "descripcion": "reconocido periodista deportivo",
       "nacimiento": null,
       "argentino": true,
       "pais": {
@@ -38,6 +38,12 @@
           "medio": "El Destape",
           "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOFlPdkVUM2R3YmE3Q1oyTFBtcC1EOE5DTkwzeFNreElDRHVlTHRZc2VIWjZUTDQweVo2NFdndW84VzB4ZEtzeV9TbXVHcFV3VjB4dXdLSW9OQUVtSFY0aF9fd3JPZW1NM25EQTlMUmh1Y09Ta0MteTVNRnpSVjctaTFkTnNkMDZpR3QtWlR2SlFHVzByMDh0V0RsS19vdTJwOWtRYmpyUncyb0d5Umo4am92THI1aE1mVDV1bkRQUy1feXlmQmNqbEFRTF9ZeGZyZHBRWlN2SEdtbE9NXzlJadIB9AFBVV95cUxPNGU5cDZoLTRFR2JHVFFCak5uS1FDT1FNU1VVY2w2a1RTQWNTMEhQSG5IbFpjUmUyRWoycWVQaE5VSjRXZDJ0bGwzT2VXMWFHUFpocVJRdU5oSmpEaUJUdVVrdDB2cEdybDVyMmNWTmt0OFp4djFxSGdJcjZzc010UlotXzE5bGRhNDNodlRaUldtU2pWd3NCbjFINmhyNjJiU2FGZXlOR0JVaGdCR3c3TkUtaVJMRTlJSUNaakp5SVc0cS1NNzJGZm5fXzk3ZzYwa1VweVFZU2FpMENNeWlYbUQtbEhyQlkyU2l1SUFZNk53OFds?oc=5",
           "fecha": "2026-12-18T17:11:19.000Z"
+        },
+        {
+          "titulo": "Murió Néstor López, reconocido periodista deportivo, escritor y docente de Deportea",
+          "medio": "Elonce.com",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY1BTa0VkTFJKMzRWLXBScVFUa3l3TGRiMm1FUHlDcVVZSHdiSEo0VHhhV21XdnRveGttNHRXOUxpUEpvSFN1RkV1SmhCNHB1anNFU3EtaFdpVmxCTjBGanlKTnUxRmNRMDhSbFFIRTZ2dGxUTzdCV2xmZHI1anBIcEVRczdDTTYtajNVSGV2YlNZdjVBaVpIc0g5Ni1DZmxwSzQxY1M1ck5TaE4zRmZTWW9jbjhvaDhf0gGyAUFVX3lxTFB4emhQNEVEZ1hEZUkzbEIyRjdGUmxzSEZyTWdlU0NscHVRZGxiT2pJYTV6bjZYdnVDT1NqSmRzelFSZkx0UmVWc0ZoaS1qTHo0eGJMZlRVN1pQNTd1d2FYal9TZDhfc0lQZnFUTlJVajREVE53ZjZVTFU2NW9IWjdZMGJpa3pOY2FQbVZyU0pOYzdyMGtDbDZPWGEwSzN1V0dMTElQSDZFSUc4QkhWZkNGS0E?oc=5",
+          "fecha": "2026-12-18T17:55:20.000Z"
         }
       ]
     },
