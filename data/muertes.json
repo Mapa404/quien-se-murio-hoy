@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T21:06:02.792Z",
+  "actualizado": "2026-12-18T21:34:32.962Z",
   "personas": [
     {
       "id": "prensa:espana daniela sotelo",
@@ -39,7 +39,7 @@
       "foto": null,
       "wikipedia": null,
       "muerte": "2026-12-18",
-      "edad": null,
+      "edad": 58,
       "confirmado": false,
       "fuenteDatos": "prensa",
       "publicable": true,
