@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-18T19:40:15.839Z",
+  "actualizado": "2026-12-18T20:37:33.379Z",
   "personas": [
+    {
+      "id": "prensa:espana daniela sotelo",
+      "nombre": "España Daniela Sotelo",
+      "descripcion": "histórica basquetbolista del \"Fobal\" de Burzaco",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-18",
+      "edad": 49,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-18T20:37:33.379Z",
+      "fuentes": [
+        {
+          "titulo": "A los 49 años falleció en España Daniela Sotelo, histórica basquetbolista del \"Fobal\" de Burzaco",
+          "medio": "El Diario Sur",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQU0JDNThJZE1GSW1wWkZxbTlCb1pJcndlNTlJYzJXWVdpT0xrMFNUOEVqNlI0aHAwUW9mSVZPMy1SYzI4ellxaFNfYmZ6aEIwcWRGOUprN281TW5PZnlJQ0I4RFBCa2o5LUhZaVY5eTJSQzIxbFFBZXVQYy1pSWgxQ3lTV1hISWF5MEYwQU5kdVFPVW5LQlFrT2FOaC10b3kxLUhRUWZOZ194anJ3OEhuMTB4UlJBczJfbzAxZTZEOFhUaVgwSzlNQjFsbw?oc=5",
+          "fecha": "2026-12-18T19:06:12.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:nestor lopez",
       "nombre": "Néstor López",
@@ -50,6 +74,24 @@
           "medio": "Minutouno",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbE9BUFJZVkpBcDhjNTM5d21KX1hkblFBTmZOcGJxY2l5QzEyOXBKZG9QNkVuWGhoYm5GckVoYzQ1VU9MdjRUbWo1RU82NlNPSFo0MjQ5dlM5X2VKYkZ3Q2hMS3pFdVltNFFGYWJQeG1GVGdUSFNCeFBqaXVmTWRzcE1aWFl3OGl4bl9kNk11VEpHVDdEQkhfQWt4eE9Td285UUpoVEZ3Ym9LcVJLUUUtdWxFbjFNVFZjd0lPTmMtNkR2djDSAcMBQVVfeXFMUGxPQVBSWVZKQXA4YzUzOXdtSl9YZG5RQU5mTnBicWNpeUMxMjlwSmRvUDZFblhoaGJuRnJFaGM0NVVPTHY0VG1qNUVPNjZTT0haNDI0OXZTOV9lSmJGd0NoTEt6RXVZbTRRRmFiUHhtRlRnVEhTQnhQaml1Zk1kc3BNWlhZdzhpeG5fZDZNdVRKR1Q3REJIX0FreHhPU3dvOVFKaFRGd2JvS3FSS1FFLXVsRW4xTVRWY3dJT05jLTZEdnYw?oc=5",
           "fecha": "2026-12-18T18:56:29.000Z"
+        },
+        {
+          "titulo": "Murió Néstor López, una vida dedicada al periodismo deportivo y a la enseñanza del oficio",
+          "medio": "Clarin.com",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaVA3TEg4amVUYVh6cG5BT0dlaU9jTkRSdFpiTTl0ZHRBcnF6TVZWWWg4ekU5S3Q2b2dXMWd3UFVBdkc3ZklEb0lqTHVWVGJBR3BRXzBTa3lKOFVvd1NrazNNQzJ5eFJVTGVWRVlJckpNVFRXLVI4M3FlRGllV3NMUkR6TE1NaHpzaU54c1RtN2tMbWV2VEUxVGI0NjVCQUhEUnVuakdsMnVtQnQ5ZGt0OXRaV29Ccml1dWlxUA?oc=5",
+          "fecha": "2026-12-18T19:50:54.000Z"
+        },
+        {
+          "titulo": "Murió Néstor López, referente del periodismo deportivo y la docencia",
+          "medio": "Ecos Diarios Necochea",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQS0E0SEdPQVZWbTltVUUwUWtWQ01sQlpSY3dfSjBZSGg0amNSZ1MzVTVramN4YXU5RS1mR0dPby1HbTJ3Nnc2bEpJYnFvS0RCMFpfWkhVc2dTMENucmthWjcyQllrWTZ2OHNQYmZBRkk5QjdySEV4bUxCSVlOMW1MNS00TEh4TFB2UzRUN1ZpTllHREk?oc=5",
+          "fecha": "2026-12-18T20:09:05.000Z"
+        },
+        {
+          "titulo": "Dolor en el periodismo deportivo: murió Néstor López, ex editor de Deportes, docente y escritor",
+          "medio": "C5N",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVGEzdzhvd1pzNWJwRFM2U3Vwa18wdFl6VUtRYkRsMDRGZy1KektCYUI3VWNieHh0UTd3M2pfMjd3Y2dnM1JrZi1uSkxfR2NOZ0pzQk1WQXRyLUU2UXktTm52Zlk0ME9FdmZkbU5uVEhTTVhpbkNyS216NHFQdU5lZ0M1R3NtNE94U21LZFpBT1ZEMFEwS1dxT1FabjFfa09HUklUR21ZSkd4SjEwM25VMndTRDdMa0JReHNucFlEdzjSAcYBQVVfeXFMT1JtS2h3Vnp3czkzZ1J2WVMwUzc3bmRyVFAwR1dOalVKZXZHX0dpQ1ZjQy02M1Q5RU9KWlRFZ1VJLXFQdW1OMk9lMS1iMWJXbEpGdVJzeGpjZF91SDNPQlowWnp4NW1USTlEOGVnR3ZHbEk3c1owb29jaHdic2k5cFVOTWhnWVlMay1ZLUIzX0dmUk1MUG9wTHZxNHJ3SkNiR1FIcDZzSTFXMWZJVERKVV84RzBzeThmWUZrdWlBbzNwZGhGN1hn?oc=5",
+          "fecha": "2026-12-18T19:34:00.000Z"
         }
       ]
     },
