@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T22:14:42.090Z",
+  "actualizado": "2026-12-19T22:43:19.040Z",
   "personas": [
     {
       "id": "Q125792751",
@@ -106,6 +106,36 @@
           "medio": "TN",
           "url": "https://tn.com.ar/show/famosos/2026/12/19/murio-a-los-91-anos-luis-landriscina-gran-narrador-y-referente-del-humor-argentino/",
           "fecha": "2026-12-19T17:14:20.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Q257427",
+      "nombre": "Márta Mészáros",
+      "descripcion": "Cineasta húngara",
+      "descripcionEn": "Hungarian screenwriter and film director (1931–2026)",
+      "nacimiento": "1931-09-19",
+      "argentino": false,
+      "pais": {
+        "nombre": "Hungría",
+        "nombreEn": "Hungary",
+        "codigo": "hu"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/M%C3%A9sz%C3%A1ros%20M%C3%A1rta.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:M%C3%A9sz%C3%A1ros_M%C3%A1rta.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/M%C3%A1rta_M%C3%A9sz%C3%A1ros",
+      "muerte": "2026-12-18",
+      "edad": 95,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-19T22:43:19.040Z",
+      "fuentes": [
+        {
+          "titulo": "Falleció a los 95 años la cineasta Márta Mészáros, primera mujer en ganar el Oso de Oro",
+          "medio": "El Dia.com.do",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZHZpX1BienhPLXVFWEpscTVnWGRCRXBCMDVTdUxfRFItaVVVT1JBbEhTVkFEYnJyaGR5ODVONzBjTjRkNUtMUEZYdzM3bEliem1zaXp4Z21Od3BYbFNxZjg2TFM1Vk9tUDNJSDRLSmtxUGhMOV81VDNPNlJZSmJsVzZmZEp2ZGZGdkl2VWpRWE5WY0w1czlTTEhZbXJWS3czdkdnU1dTcGNUSVhS?oc=5",
+          "fecha": "2026-12-19T22:18:09.000Z"
         }
       ]
     },
