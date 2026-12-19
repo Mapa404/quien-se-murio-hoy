@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T03:44:52.480Z",
+  "actualizado": "2026-12-19T04:13:20.557Z",
   "personas": [
     {
       "id": "prensa:jose mendoza arredondo",
@@ -668,7 +668,7 @@
     {
       "id": "prensa:daniel rossi",
       "nombre": "Daniel Rossi",
-      "descripcion": "modelo argentino de los años 90",
+      "descripcion": "modelo argentino que estuvo en pareja con Madonna",
       "nacimiento": null,
       "argentino": true,
       "pais": {
