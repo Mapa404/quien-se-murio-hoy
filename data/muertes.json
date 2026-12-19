@@ -1,6 +1,76 @@
 {
-  "actualizado": "2026-12-19T17:59:14.062Z",
+  "actualizado": "2026-12-19T18:27:35.977Z",
   "personas": [
+    {
+      "id": "prensa:luis landriscina",
+      "nombre": "Luis Landriscina",
+      "descripcion": "poeta del humor y héroe de la literatura oral argentina",
+      "nacimiento": null,
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-19",
+      "edad": 91,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2026-12-19T18:27:35.977Z",
+      "fuentes": [
+        {
+          "titulo": "Murió a los 91 años Luis Landriscina, referente del humor argentino",
+          "medio": "TN",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZ1Y4YldtUEkxZWh0QUJad3VXYTZQeWNQbHBPdGpBVWZOR2hoSHJXZnpaTG5nT041aUpjZWVKbkJaS3VlWVc4clhtX0lMVVBpMUlfNnEzSThPeXBoc2RmUFM5Z3J3WmpIbldMYkFoWTVGQVNfZlFoSzliN1RScGlSUnVHRDFVWllPbjdFSVNKSkNwNXFPcTc5bmJUM0prd1cyTzgyNTZ3X2hUMHYwQlRQVHNHNHNjTjd5MGIyQUZvc0pXVmvSAdcBQVVfeXFMTnE5Mm5Ma09SR0lhMktkSW5tRWxWYjZBMGxra01MUENfTG5YUWxnSEFub1ZiMk5vU0hQcHVRN3EycDQzRFZKR2V5VGM2dE9PYTVJVjJwNmhfclNueXdlZFVIaVlWS1NIRzdVOV81QWpndDJQb1c5XzA1ek84MlEtc1phRHhURlJmaGN0VDl2Sjg0cUdacW1zbDZBbEZKWDFNTFJPOE1jd3oyVjU0ZHgzdlBCSEd4WFhNSU1yRkN6anV6Mmo5cGgybGdkcjFEQWZHSDBhbHRoOWM?oc=5",
+          "fecha": "2026-12-19T17:14:20.000Z"
+        },
+        {
+          "titulo": "Murió Luis Landriscina, pionero del humor: hoy cumplía 91 años",
+          "medio": "Clarin.com",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUVphSTlkMDNwZTNvdExYZU9MMVZYTmtSVWNCQkVMZVBNZHQ1MEtTRGM1ODBuSUZYTldBQ0NxTHJUeXFHcm5BQ3VBeENmaDR4SUZBYzNGVkhGcVNPMjdkZmNuaEREeGF6WjJ5cVNRTHVQbXh6X09TUGJ3QVVmZjRkN0I4NDdHdWItX1kwQ1RDVFVtNHhLUnJXUkhka2hKWnk4akt6NHBXMTF2bzdPTklv0gG0AUFVX3lxTE9teTQ5eE5PRnE5d3BuTkFuREZVZGtMQWNRUWd4YlhYTkZuR1A2b2Z3NldKU09RNzY5eWNZb0dwSzVMMU5yRzJscGV6WWdKV1F5OC0wR3J5aTBDbHhNM1F3TlFBZnVTQmhhR2xFenNjcEdoYmpEekswVGltTzkwMTF4VjRZY1VYRy1PTjU0WUczdDQzV3ZHZlRSZlU5WEE5MVA4dElvVlVRT2V3YlUtN0E1ZWZRLQ?oc=5",
+          "fecha": "2026-12-19T17:35:14.000Z"
+        },
+        {
+          "titulo": "Murió Luis Landriscina, el gran narrador oral de la Argentina",
+          "medio": "La Nación",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNThBY3RLNkx1LVE0VmtocTh0UXdINnAxTXVSenN0MThEVHdOMUJaTy1vNWNOV1I4N0x0QzN6THZvNDVMU0VJdjFfclEteEhfSTYyWWdsZzE5SS11R2ZlMXl3VUVKSnZxUnQ0WVdtWUhuVlE4NWNkY1cwUFNOQkJkX2Y0QXhWNlBkTk9IdXJKbkJRd3Bwd3F1QlBQSVRidDNkWExWZ1ZpNzNVOEpfWkltSl8tOTRpb2NWMmY1RUFmd3BTeXM?oc=5",
+          "fecha": "2026-12-19T17:29:00.000Z"
+        },
+        {
+          "titulo": "Murió Luis Landriscina",
+          "medio": "Diario Norte",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVVmhFX1hRbS1QSjBpcXExT1JlQzR1ZDNoNi10eHRvZnpaa1NYS010Ui1ES1UwZDkwdEp0OFlJVmFGQzF0LWRiMkdLZmRPR0huLWI4SGxlNlYwTWVrRVEwZW10OER6dTVn?oc=5",
+          "fecha": "2026-12-19T17:29:03.000Z"
+        },
+        {
+          "titulo": "Murió Luis Landriscina, ícono del humor argentino, el día en que cumplía 91 años",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOelM4bmRIcndvaF94MFk3Z1piQ1ROSGZNQkJiV2VDWnNSWmVrZUwwYmZhT1YxcmQ5SlNRTjYzQXZMTV9OMHFfdFppUkQ2RmlGYjVsNi1pdXpxZERiTmp2MUhuaUNJTUpZMEp0bmVPSTZiZWdpb00tR1E2TXdDdDAzVmNuVGstakhGbGdUd3VVOWRITjlzcWs2MktBbkZaRUp4RFRPTVgwNUdTTWZydWxJaXRNc0ZXc0FraURlVUt3UkM?oc=5",
+          "fecha": "2026-12-19T17:52:00.000Z"
+        },
+        {
+          "titulo": "De qué murió Luis Landriscina: qué le pasó al histórico referente del humor argentino que falleció a los 91 años",
+          "medio": "Canal26",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNYlZJUzZTMGY4MURFaDZxUUdRT05OcWRDMDUtQnF6UjIyME9tSHhTVFNDdGpkZ1M4dUU4cTBJNkFDNnYwXzFmakJqZ0pMbGw4V05VOGRqMG5HSVNVNnJCcEZFSUxTU3c2QnJZd2RsbHNwQUVxUURXLTVRMERkdEpHQ1BTV3dnazlDMGZ0c3h0eG90Qy1ONmpmNEpBaGtpWTZTa3dHbWRKWmxWdUQ3VjJnejBxVU9IaGpjRmhGSDN3b1FabDRJRVZVbU1tMXp3UWRsX3YzY2xCRkpKZlN1OTJEX2s4RlBSMG9SXzVkRlNDbml6UQ?oc=5",
+          "fecha": "2026-12-19T17:41:48.000Z"
+        },
+        {
+          "titulo": "Murió Luis Landriscina en el día de su cumpleaños: humorista emblemático argentino",
+          "medio": "Lmneuquen.com",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQ0tFU2VGb3hMeWFoVFFyemdLZVdqdlhGMFVVTWZON0JuOGRYdThVYk9ybWtVRFA5S2VRRk1La0JaWS0wYXF6b3R6MlVJb3lEVkIyQ2pGZlhMOEpvb1pLMFpfckNqWkVtci1xTlpfY2tjX3lQRlQxREQ1czAxUXRERXg3VWtTTXdxSThPaEtIcDVPMmNvNDVQb1h4cTJWOF96WWlYcnpXajZXbVg4QzJRTGpJRW5YSC1qRHVEUnpYNFZHb1RrUVg0ZHB0bzdidTV2bkN1VmxB0gHbAUFVX3lxTE13NmhfRVVTY3c3Z09PdzliR0d4aXd2bjJCRDg5emR3aUhsSUhXNHVwLVBfSjBFZl9DOGV2cDJSRVZ4WWNGWUV3emZoOUd4MWVyT3c2NGxiZ0tBbnpDNUF6ZnRoay1JbUVadVl1bi1KTGNTRWE4eGZmWFRHR2x2OG5rWVNPMHlKWXFpTkYycmhoT1pHdHpqT1RxekJvdVdfbXdXdGl5UExQc0FYd3pTcnZvTFJtOHVxTElGQ2ViMXU2ai1HR1B5U1YzTnI5ZzhOMXdVS1FUT3E5dnhrWQ?oc=5",
+          "fecha": "2026-12-19T17:28:00.000Z"
+        },
+        {
+          "titulo": "De qué murió el humorista Luis Landriscina, a los 91 años",
+          "medio": "El Cronista",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNi1GQTlVZFNNVERCRWhVTnh6T1YyYkRaenBHbUZDcmRfNXFrWnBEVGs0SEhkdmNKVTZhRkxxejFneEdya1ZSUl9Ga092ZmlRVXQxcUVmZGNGa25OZXh5bmhkakk5ZEtNZVltS2Z4d2k3Qk1zMmFMMVZXUUFVQWdJOXU3Z01icURDd3dQWndMSDB6SUVhZElhUkViM2o4MHVOY0JSMkpSU1FhZEFUdG9xY0I5Yy03N2NVa2NYLW1HT3Y4Zlo3dENFcF92UdIB5gFBVV95cUxQRkVtTlowbzA5c21FZExBVUxhZHJOYmh0Wkp5Yk9jNk05Tl94UF9MYWRfUmJvUm83M20wdElPMEJNSDFhenhWUFhQbkhCOGlNbUFSVWFyNE9JRXpUWGl2TkpnQ0J0cHA0WU9xeWlQd2x3RlVyb3c0MVhTZEFyX1pwdDAtQ3VKT2t3aUdabzFTSEdEMTE0ekpuc1pqdE5kNEdwbFU0M3NLQU14QnkyYXpnS2p1YmdUcFdMb3FMOFhsQWJIaG1sLUgxVXByQ2dkMFBNLXp5a01QYnhOVGtuU0JOSzdzTk11Zw?oc=5",
+          "fecha": "2026-12-19T17:48:59.000Z"
+        }
+      ]
+    },
     {
       "id": "Q125792751",
       "nombre": "Néstor López Rodríguez",
