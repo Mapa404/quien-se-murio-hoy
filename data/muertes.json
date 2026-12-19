@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-19T17:30:46.254Z",
+  "actualizado": "2026-12-19T17:59:14.062Z",
   "personas": [
+    {
+      "id": "Q125792751",
+      "nombre": "Néstor López Rodríguez",
+      "descripcion": "médico y político venezolano",
+      "descripcionEn": "Venezuelan physician",
+      "nacimiento": "1938-07-04",
+      "argentino": false,
+      "pais": {
+        "nombre": "Venezuela",
+        "nombreEn": "Venezuela",
+        "codigo": "ve"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/N%C3%A9stor_L%C3%B3pez_Rodr%C3%ADguez",
+      "muerte": "2026-12-19",
+      "edad": 88,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-19T17:59:14.062Z",
+      "fuentes": [
+        {
+          "titulo": "Luto en el periodismo deportivo argentino: murió Néstor López, referente de los medios y la docencia en Deportea",
+          "medio": "Canal26",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUG1raVlNaGM2R2xtYjZWbzFFTHJhM2tKT2s3Q21iNUNiY1pWQUZpNXZvWmRjRURVQmlyZGxNUHRUdmMtYThZOW54REdvOW9EZVNoSmZDLVpTTkw0QVd2QXZrSncxLUNYUVBtbmUxc2w2emlWamVYQWhXRmpRZVRBVGVTSlV1dG44d2JOSVBuUmhielFLOGw1VG5zMDdjejNBdktBUjhDcThSUkNYajdmSWM0UC1Ta093RENSQWJLZ3poVV9iRFlVeEE2VVJxSkhlcndfS1VZR3VhZEtmMUY4RVZIalZVd2dhOFE?oc=5",
+          "fecha": "2026-12-19T14:01:48.000Z"
+        },
+        {
+          "titulo": "Dolor en el periodismo deportivo por la muerte de Néstor López",
+          "medio": "Diario Huarpe",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbHZZRGRpOUQ0TUtLRDAtRkRYbHUzX09IcHcxSXNIYUhCbEFQT2VOcVRhYXRPRC15RlhqOW1KY3Y4VGt2dVY2U0VlZFZtOTZ6RVpfb3Z3X2ZrQUJBbzVxaUUzbmZIZ0dZU2x5RWNQNGg0bGN4dDdhZ0N3U1RHVWtndTZNRFRrUV80ZjA1TmpUbEhqTXJJTzZfanBzN2JMMU9TNzFpS29SbVUxeG84cGdzYg?oc=5",
+          "fecha": "2026-12-19T15:57:55.000Z"
+        }
+      ]
+    },
     {
       "id": "Q5487389",
       "nombre": "Luis Landriscina",
@@ -124,76 +160,6 @@
           "medio": "El Diario Sur",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQU0JDNThJZE1GSW1wWkZxbTlCb1pJcndlNTlJYzJXWVdpT0xrMFNUOEVqNlI0aHAwUW9mSVZPMy1SYzI4ellxaFNfYmZ6aEIwcWRGOUprN281TW5PZnlJQ0I4RFBCa2o5LUhZaVY5eTJSQzIxbFFBZXVQYy1pSWgxQ3lTV1hISWF5MEYwQU5kdVFPVW5LQlFrT2FOaC10b3kxLUhRUWZOZ194anJ3OEhuMTB4UlJBczJfbzAxZTZEOFhUaVgwSzlNQjFsbw?oc=5",
           "fecha": "2026-12-18T19:06:12.000Z"
-        }
-      ]
-    },
-    {
-      "id": "prensa:nestor lopez",
-      "nombre": "Néstor López",
-      "descripcion": "periodista deportivo que dejó una huella imborrable",
-      "nacimiento": null,
-      "argentino": true,
-      "pais": {
-        "nombre": "Argentina",
-        "nombreEn": "Argentina",
-        "codigo": "ar"
-      },
-      "foto": null,
-      "wikipedia": null,
-      "muerte": "2026-12-18",
-      "edad": null,
-      "confirmado": false,
-      "fuenteDatos": "prensa",
-      "publicable": true,
-      "detectado": "2026-12-18T17:46:17.775Z",
-      "fuentes": [
-        {
-          "titulo": "Murió Néstor López, reconocido periodista deportivo y profesor de Deportea: su trayectoria y legado",
-          "medio": "La Voz del Interior",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZ1VqcVh4ZmFJa3FHLThyUXhLVUwzd05KUThiQ1MtRnlZLVpwcXJYdTJXU1BubV9YZXExU1dhMktlRUpEb2N3U2poMlZ2V2Z4ZEJVSkNVMk8wdHZVNzdGNWhMYS1JTEVqUXJ5c0ZNTmdFZW0wN2xRalJybm0teFlHYTRWODd3cVJOMmplZTBjdEdNWFJSdkx4d2FSZ3A4TW9iYWpyeHNRYTIzNVdxVnB5WW9uYkJteFduTGJ3NnNzWXIyRm1oemRteU9Sd19WQUFJY2hFb1J2eWFfLUk?oc=5",
-          "fecha": "2026-12-18T17:25:28.000Z"
-        },
-        {
-          "titulo": "Luto en el periodismo deportivo argentino: murió Néstor López, referente de los medios y la docencia en Deportea",
-          "medio": "Canal26",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUG1raVlNaGM2R2xtYjZWbzFFTHJhM2tKT2s3Q21iNUNiY1pWQUZpNXZvWmRjRURVQmlyZGxNUHRUdmMtYThZOW54REdvOW9EZVNoSmZDLVpTTkw0QVd2QXZrSncxLUNYUVBtbmUxc2w2emlWamVYQWhXRmpRZVRBVGVTSlV1dG44d2JOSVBuUmhielFLOGw1VG5zMDdjejNBdktBUjhDcThSUkNYajdmSWM0UC1Ta093RENSQWJLZ3poVV9iRFlVeEE2VVJxSkhlcndfS1VZR3VhZEtmMUY4RVZIalZVd2dhOFE?oc=5",
-          "fecha": "2026-12-18T15:54:04.000Z"
-        },
-        {
-          "titulo": "Tristeza en el periodismo: murió Néstor López, entrañable periodista, docente y escritor",
-          "medio": "El Destape",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOFlPdkVUM2R3YmE3Q1oyTFBtcC1EOE5DTkwzeFNreElDRHVlTHRZc2VIWjZUTDQweVo2NFdndW84VzB4ZEtzeV9TbXVHcFV3VjB4dXdLSW9OQUVtSFY0aF9fd3JPZW1NM25EQTlMUmh1Y09Ta0MteTVNRnpSVjctaTFkTnNkMDZpR3QtWlR2SlFHVzByMDh0V0RsS19vdTJwOWtRYmpyUncyb0d5Umo4am92THI1aE1mVDV1bkRQUy1feXlmQmNqbEFRTF9ZeGZyZHBRWlN2SEdtbE9NXzlJadIB9AFBVV95cUxPNGU5cDZoLTRFR2JHVFFCak5uS1FDT1FNU1VVY2w2a1RTQWNTMEhQSG5IbFpjUmUyRWoycWVQaE5VSjRXZDJ0bGwzT2VXMWFHUFpocVJRdU5oSmpEaUJUdVVrdDB2cEdybDVyMmNWTmt0OFp4djFxSGdJcjZzc010UlotXzE5bGRhNDNodlRaUldtU2pWd3NCbjFINmhyNjJiU2FGZXlOR0JVaGdCR3c3TkUtaVJMRTlJSUNaakp5SVc0cS1NNzJGZm5fXzk3ZzYwa1VweVFZU2FpMENNeWlYbUQtbEhyQlkyU2l1SUFZNk53OFds?oc=5",
-          "fecha": "2026-12-18T17:11:19.000Z"
-        },
-        {
-          "titulo": "Murió Néstor López, reconocido periodista deportivo, escritor y docente de Deportea",
-          "medio": "Elonce.com",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY1BTa0VkTFJKMzRWLXBScVFUa3l3TGRiMm1FUHlDcVVZSHdiSEo0VHhhV21XdnRveGttNHRXOUxpUEpvSFN1RkV1SmhCNHB1anNFU3EtaFdpVmxCTjBGanlKTnUxRmNRMDhSbFFIRTZ2dGxUTzdCV2xmZHI1anBIcEVRczdDTTYtajNVSGV2YlNZdjVBaVpIc0g5Ni1DZmxwSzQxY1M1ck5TaE4zRmZTWW9jbjhvaDhf0gGyAUFVX3lxTFB4emhQNEVEZ1hEZUkzbEIyRjdGUmxzSEZyTWdlU0NscHVRZGxiT2pJYTV6bjZYdnVDT1NqSmRzelFSZkx0UmVWc0ZoaS1qTHo0eGJMZlRVN1pQNTd1d2FYal9TZDhfc0lQZnFUTlJVajREVE53ZjZVTFU2NW9IWjdZMGJpa3pOY2FQbVZyU0pOYzdyMGtDbDZPWGEwSzN1V0dMTElQSDZFSUc4QkhWZkNGS0E?oc=5",
-          "fecha": "2026-12-18T17:55:20.000Z"
-        },
-        {
-          "titulo": "Murió Néstor López, periodista deportivo que dejó una huella imborrable en los medios",
-          "medio": "Minutouno",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbE9BUFJZVkpBcDhjNTM5d21KX1hkblFBTmZOcGJxY2l5QzEyOXBKZG9QNkVuWGhoYm5GckVoYzQ1VU9MdjRUbWo1RU82NlNPSFo0MjQ5dlM5X2VKYkZ3Q2hMS3pFdVltNFFGYWJQeG1GVGdUSFNCeFBqaXVmTWRzcE1aWFl3OGl4bl9kNk11VEpHVDdEQkhfQWt4eE9Td285UUpoVEZ3Ym9LcVJLUUUtdWxFbjFNVFZjd0lPTmMtNkR2djDSAcMBQVVfeXFMUGxPQVBSWVZKQXA4YzUzOXdtSl9YZG5RQU5mTnBicWNpeUMxMjlwSmRvUDZFblhoaGJuRnJFaGM0NVVPTHY0VG1qNUVPNjZTT0haNDI0OXZTOV9lSmJGd0NoTEt6RXVZbTRRRmFiUHhtRlRnVEhTQnhQaml1Zk1kc3BNWlhZdzhpeG5fZDZNdVRKR1Q3REJIX0FreHhPU3dvOVFKaFRGd2JvS3FSS1FFLXVsRW4xTVRWY3dJT05jLTZEdnYw?oc=5",
-          "fecha": "2026-12-18T18:56:29.000Z"
-        },
-        {
-          "titulo": "Murió Néstor López, una vida dedicada al periodismo deportivo y a la enseñanza del oficio",
-          "medio": "Clarin.com",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaVA3TEg4amVUYVh6cG5BT0dlaU9jTkRSdFpiTTl0ZHRBcnF6TVZWWWg4ekU5S3Q2b2dXMWd3UFVBdkc3ZklEb0lqTHVWVGJBR3BRXzBTa3lKOFVvd1NrazNNQzJ5eFJVTGVWRVlJckpNVFRXLVI4M3FlRGllV3NMUkR6TE1NaHpzaU54c1RtN2tMbWV2VEUxVGI0NjVCQUhEUnVuakdsMnVtQnQ5ZGt0OXRaV29Ccml1dWlxUA?oc=5",
-          "fecha": "2026-12-18T19:50:54.000Z"
-        },
-        {
-          "titulo": "Murió Néstor López, referente del periodismo deportivo y la docencia",
-          "medio": "Ecos Diarios Necochea",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQS0E0SEdPQVZWbTltVUUwUWtWQ01sQlpSY3dfSjBZSGg0amNSZ1MzVTVramN4YXU5RS1mR0dPby1HbTJ3Nnc2bEpJYnFvS0RCMFpfWkhVc2dTMENucmthWjcyQllrWTZ2OHNQYmZBRkk5QjdySEV4bUxCSVlOMW1MNS00TEh4TFB2UzRUN1ZpTllHREk?oc=5",
-          "fecha": "2026-12-18T20:09:05.000Z"
-        },
-        {
-          "titulo": "Dolor en el periodismo deportivo: murió Néstor López, ex editor de Deportes, docente y escritor",
-          "medio": "C5N",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVGEzdzhvd1pzNWJwRFM2U3Vwa18wdFl6VUtRYkRsMDRGZy1KektCYUI3VWNieHh0UTd3M2pfMjd3Y2dnM1JrZi1uSkxfR2NOZ0pzQk1WQXRyLUU2UXktTm52Zlk0ME9FdmZkbU5uVEhTTVhpbkNyS216NHFQdU5lZ0M1R3NtNE94U21LZFpBT1ZEMFEwS1dxT1FabjFfa09HUklUR21ZSkd4SjEwM25VMndTRDdMa0JReHNucFlEdzjSAcYBQVVfeXFMT1JtS2h3Vnp3czkzZ1J2WVMwUzc3bmRyVFAwR1dOalVKZXZHX0dpQ1ZjQy02M1Q5RU9KWlRFZ1VJLXFQdW1OMk9lMS1iMWJXbEpGdVJzeGpjZF91SDNPQlowWnp4NW1USTlEOGVnR3ZHbEk3c1owb29jaHdic2k5cFVOTWhnWVlMay1ZLUIzX0dmUk1MUG9wTHZxNHJ3SkNiR1FIcDZzSTFXMWZJVERKVV84RzBzeThmWUZrdWlBbzNwZGhGN1hn?oc=5",
-          "fecha": "2026-12-18T19:34:00.000Z"
         }
       ]
     },
