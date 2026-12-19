@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T13:14:16.774Z",
+  "actualizado": "2026-12-19T13:42:42.523Z",
   "personas": [
     {
       "id": "prensa:jose mendoza arredondo",
@@ -60,12 +60,8 @@
       "nombre": "Néstor López",
       "descripcion": "reconocido periodista deportivo",
       "nacimiento": null,
-      "argentino": true,
-      "pais": {
-        "nombre": "Argentina",
-        "nombreEn": "Argentina",
-        "codigo": "ar"
-      },
+      "argentino": false,
+      "pais": null,
       "foto": null,
       "wikipedia": null,
       "muerte": "2026-12-18",
