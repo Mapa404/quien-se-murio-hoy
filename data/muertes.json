@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T15:36:31.142Z",
+  "actualizado": "2026-12-19T16:04:51.854Z",
   "personas": [
     {
       "id": "prensa:jose mendoza arredondo",
@@ -60,8 +60,12 @@
       "nombre": "Néstor López",
       "descripcion": "reconocido periodista deportivo",
       "nacimiento": null,
-      "argentino": false,
-      "pais": null,
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
       "foto": null,
       "wikipedia": null,
       "muerte": "2026-12-18",
@@ -528,6 +532,12 @@
           "medio": "Clarin.com",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU0dlWEpWNWxkaE4weWZ6M3JzWC1sRnBuSDI3RWpTbHRWekVST1VuUTRsYmdIVkFETDJjY19OMVgwbHZPbGpZWGhXdnJXUXVkb19jVy1IM1BZbXlHX2lEUEN4UERBSmM3WXpucmllQ0I5WUlpLVpSV1N0Vm1tSF9RXzBlN2ZZQWFKcy1yT2x2Q1RGSVdUSjBvWGdXa29OUTlZbW5EMV9DcV9MQlNnVE5qS0FwUjExRWFt?oc=5",
           "fecha": "2026-12-17T22:11:07.000Z"
+        },
+        {
+          "titulo": "Murió Roberto Plate, el artista argentino que marcó un antes y un después en el arte de los años 60",
+          "medio": "Radio Mitre",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRjN1T2QwLVZiWTF0OFBoS05XMEZVWVByMWpQX0REZVU2UUljbXhmZk1PMDZaZi00UW1ScE5ibXBHTFdEQjlqMkQtYmlPSmVzOUpoTmhDVE15bzloSGMyUi1iYlJhSWlBd2wwTnc0Ym5McWtTaWNLOWlJVHgzM19LcXd5bEpwaEpkWUxrdGQ1TldoR2ljQjRNVi1HXzdWZ21pOTJtUV95azJpT3pUTnJwVEdDVWsycFpyV1k4OHhQZzc5MHFTZXlGalJsTDMzRWFYblp1alJObUlYZw?oc=5",
+          "fecha": "2026-12-19T15:43:41.000Z"
         }
       ]
     },
