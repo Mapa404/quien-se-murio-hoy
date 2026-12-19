@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T09:55:23.342Z",
+  "actualizado": "2026-12-19T10:23:47.113Z",
   "personas": [
     {
       "id": "prensa:jose mendoza arredondo",
@@ -69,7 +69,7 @@
       "foto": null,
       "wikipedia": null,
       "muerte": "2026-12-18",
-      "edad": null,
+      "edad": 58,
       "confirmado": false,
       "fuenteDatos": "prensa",
       "publicable": true,
