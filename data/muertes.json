@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T19:52:51.426Z",
+  "actualizado": "2026-12-19T20:21:11.729Z",
   "personas": [
     {
       "id": "Q125792751",
@@ -54,7 +54,7 @@
       "wikipedia": "https://es.wikipedia.org/wiki/Luis_Landriscina",
       "muerte": "2026-12-19",
       "edad": 91,
-      "confirmado": false,
+      "confirmado": true,
       "fuenteDatos": "wikipedia",
       "publicable": true,
       "detectado": "2026-12-19T17:30:46.254Z",
