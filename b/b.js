@@ -1,6 +1,8 @@
 // Versión B (estilo diario). Usa los mismos datos que la versión A.
 const TZ = 'America/Argentina/Buenos_Aires';
-const DATOS_GITHUB = 'https://raw.githubusercontent.com/Mapa404/quien-se-murio-hoy/main/data/muertes.json';
+// Los datos viven en la rama "datos" (separada de main para no generar deploys en Vercel), igual que en la versión A.
+const DATOS_GITHUB = 'https://raw.githubusercontent.com/Mapa404/quien-se-murio-hoy/datos/data/muertes.json';
+const DATOS_GITHUB_VIEJO = 'https://raw.githubusercontent.com/Mapa404/quien-se-murio-hoy/main/data/muertes.json';
 const CADA = 5 * 60 * 1000;
 
 const $ = (s) => document.querySelector(s);
@@ -226,8 +228,9 @@ function irAFicha() {
 
 // ---------- datos ----------
 function cargar() {
-  return fetch(`${DATOS_GITHUB}?v=${Date.now()}`)
-    .then((r) => (r.ok ? r.json() : Promise.reject()))
+  const pedir = (url) => fetch(`${url}?v=${Date.now()}`).then((r) => (r.ok ? r.json() : Promise.reject()));
+  return pedir(DATOS_GITHUB)
+    .catch(() => pedir(DATOS_GITHUB_VIEJO))
     .catch(() => fetch(`/data/muertes.json?v=${Date.now()}`).then((r) => r.json()))
     .then((d) => {
       personas = d.personas || [];
