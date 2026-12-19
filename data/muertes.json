@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T23:57:01.695Z",
+  "actualizado": "2026-12-19T00:25:32.957Z",
   "personas": [
     {
       "id": "prensa:espana daniela sotelo",
@@ -28,7 +28,7 @@
     {
       "id": "prensa:nestor lopez",
       "nombre": "Néstor López",
-      "descripcion": "histórico periodista deportivo",
+      "descripcion": "reconocido periodista deportivo",
       "nacimiento": null,
       "argentino": true,
       "pais": {
