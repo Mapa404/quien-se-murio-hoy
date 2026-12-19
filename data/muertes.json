@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-19T23:11:49.010Z",
+  "actualizado": "2026-12-19T23:40:14.950Z",
   "personas": [
+    {
+      "id": "Q5798154",
+      "nombre": "Daniel Betancourth",
+      "descripcion": "cantautor ecuatoriano",
+      "descripcionEn": "Ecuadorian singer and songwriter",
+      "nacimiento": "1986-11-16",
+      "argentino": false,
+      "pais": {
+        "nombre": "Ecuador",
+        "nombreEn": "Ecuador",
+        "codigo": "ec"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Daniel_Betancourth",
+      "muerte": "2026-12-19",
+      "edad": 40,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-19T23:40:14.950Z",
+      "fuentes": [
+        {
+          "titulo": "Daniel Betancourth falleció a los 46 años en Guayaquil",
+          "medio": "Ecuavisa",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV0NUekNraHN0N3ZLTEl1ME5yX3dXNFc2YkxyaEpuYVVYdFJpejBlZ0J2NkRJT1ZVOFZBMVVCUHJYR2lvZWtXQ2MtbFZyQlBoWXhRbWUzN1psbTRCMURmd1lvLU9WVjVlRmQtTjRyQ05UUnp4VE5MVERpek8wLUtSOTJ5VlZndlZ5NkVGYTJoT2poZ9IBlwFBVV95cUxQcWpVMmVWdmlyQnlqQmVGakdrMVRJUjQyazJ5MFJuNHUteU0zYUxVaHZ3Zm9vS0dHejV4MnphSjNBdU81cXhHMlVZNnNfSDVjSlh1UGF3WGlQdUxUVmNoUGI2dGhZdlhpTXFZS3FmU3liaV9UVlc2a1FpQlN0NTM0QWVBM3NLYVJUQ2NZSDJjWW1pOU1zQ0xv?oc=5",
+          "fecha": "2026-12-19T23:10:00.000Z"
+        },
+        {
+          "titulo": "Daniel Betancourt falleció a los 46 años: esto se conoce sobre el cantante",
+          "medio": "Diario La Hora",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQzlnck9TSVRZSDl5ZVpHdnlTTTdtS243dEtaRVg3a1FkYlJIeFE4UjVCSlZuYi1LRE1sTG1KazVsYVVUbnNWaDdqVDRMZTJIY0UwZi1rOXJvNXl1bExXUTgwdUhEeGs5OXVZeVg3LW5ULUhQVHN6T3kzYy1DVTdRcS1CVVRmcEQybnVHeXdiSjBzcmE0bU9WWjlQV1loeERtMm16R1pSdmVmeVJVV1AwX2VUOA?oc=5",
+          "fecha": "2026-12-19T23:24:28.000Z"
+        }
+      ]
+    },
     {
       "id": "Q125792751",
       "nombre": "Néstor López Rodríguez",
@@ -166,6 +202,12 @@
           "medio": "Infobae",
           "url": "https://www.infobae.com/peru/2026/12/19/fallecio-el-medico-jose-mendoza-arredondo-pareja-de-carla-garcia-desde-hace-casi-diez-anos/",
           "fecha": "2026-12-19T01:16:32.000Z"
+        },
+        {
+          "titulo": "Carla García y el pedido de ayuda que hizo antes de confirmarse la muerte de su pareja José Mendoza Arredondo",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/peru/2026/12/19/carla-garcia-y-el-pedido-de-ayuda-que-hizo-antes-de-confirmarse-la-muerte-de-su-pareja-jose-mendoza-arredondo/",
+          "fecha": "2026-12-19T23:31:49.000Z"
         }
       ]
     },
