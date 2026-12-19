@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-19T00:53:55.241Z",
+  "actualizado": "2026-12-19T01:22:19.581Z",
   "personas": [
+    {
+      "id": "prensa:jose mendoza arredondo",
+      "nombre": "José Mendoza Arredondo",
+      "descripcion": "médico",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-18",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-19T01:22:19.581Z",
+      "fuentes": [
+        {
+          "titulo": "Falleció el médico José Mendoza Arredondo, pareja de Carla García desde hace casi diez años",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSHoyaE90SVVQSmlXZUkySkVONXhzalhsamFsSUJMWVFNOFVZSmtKeWpwdzkwaVkyTDNsRWtyYVA1NDVCeVpucG1CNjd4UWg0REhVbGhvUFRZQmVaQWNNbDNSbEdMOHlRa3pJYzlTcGtCR25CdnJZalNmY2hLR2dEMEhWVnZLOHhfSjNudzNLMVJ2TFBtSWU4UUM5MHZYLUNlM3lReUhYV1dIbU9LYW1xMGhhaVpQZXBSQjliSTV4RDNuaUROcjE3VHBJQdIB5gFBVV95cUxPa25Zb2xYaTljTlpUU3RVcks1elVoTXNDY2RPckdUVjhteVZlMDFXZ2JnZFgyNFdHVEstd0NpcHBMQV96TVpfbzRfZzlHNDNUMFp2ZUV6VjRNRDVVZEl2V2JydU1uWGNadF9HN3hpTHRQeU9LeXVwTzlLVDh5dmxNY0xVWWd0S1pDeVZCaEhBZlZ3RFRoYk5UR25FM0Z1WjVibHkyUnY5MDNTUUF6NE43NHY3TW5MVEhLdEV1WFdsbGhRMU5ObGhEaHBMSkxId1dENjJNUUNsTTMwcU9mUTFheDNOak1IZw?oc=5",
+          "fecha": "2026-12-19T01:20:00.000Z"
+        },
+        {
+          "titulo": "Falleció el médico José Mendoza Arredondo, pareja de Carla García desde hace casi diez años",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/peru/2026/12/19/fallecio-el-medico-jose-mendoza-arredondo-pareja-de-carla-garcia-desde-hace-casi-diez-anos/",
+          "fecha": "2026-12-19T01:16:32.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:espana daniela sotelo",
       "nombre": "España Daniela Sotelo",
