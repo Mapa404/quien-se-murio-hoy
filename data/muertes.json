@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T18:56:02.371Z",
+  "actualizado": "2026-12-19T19:24:29.226Z",
   "personas": [
     {
       "id": "Q125792751",
@@ -712,7 +712,7 @@
     {
       "id": "prensa:daniel rossi",
       "nombre": "Daniel Rossi",
-      "descripcion": "modelo argentino que estuvo en pareja con Madonna",
+      "descripcion": "modelo argentino que brilló en los 90 y conquistó a Madonna",
       "nacimiento": null,
       "argentino": true,
       "pais": {
@@ -723,7 +723,7 @@
       "foto": null,
       "wikipedia": null,
       "muerte": "2026-12-16",
-      "edad": 55,
+      "edad": null,
       "confirmado": false,
       "fuenteDatos": "prensa",
       "publicable": true,
