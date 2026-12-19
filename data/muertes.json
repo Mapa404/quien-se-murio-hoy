@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T16:04:51.854Z",
+  "actualizado": "2026-12-19T16:33:21.505Z",
   "personas": [
     {
       "id": "prensa:jose mendoza arredondo",
@@ -58,7 +58,7 @@
     {
       "id": "prensa:nestor lopez",
       "nombre": "Néstor López",
-      "descripcion": "reconocido periodista deportivo",
+      "descripcion": "periodista deportivo que dejó una huella imborrable",
       "nacimiento": null,
       "argentino": true,
       "pais": {
