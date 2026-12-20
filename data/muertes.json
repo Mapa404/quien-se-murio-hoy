@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T21:04:13.599Z",
+  "actualizado": "2026-12-20T21:32:43.869Z",
   "personas": [
     {
       "id": "Q973862",
@@ -28,76 +28,6 @@
           "medio": "BHInfo",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUDZfellyWkxla1dvQkdKQUtudks2RkJsYjJKVGY1Y0JYTERZVlVsUmlSTmMwWDN1SHpJZEh5SUM2dkk0aWR6Y0wyZ2w5VnpjekNoQ1JZLWVnS1BTMllxWUkxRlh0bkd5UUMzUzduS2tnalQxOWg2UktxLTV2UXB5NUVuSW9HLVJXenVFREpkMjhQNDlVZnVHTWRHQjJOR1ktSEIzS1o0NFdwY1JYcTEyRm92UW8?oc=5",
           "fecha": "2026-12-20T20:11:30.000Z"
-        }
-      ]
-    },
-    {
-      "id": "prensa:raul padovani",
-      "nombre": "Raúl Padovani",
-      "descripcion": "ídolo de “Música en libertad”",
-      "nacimiento": null,
-      "argentino": true,
-      "pais": {
-        "nombre": "Argentina",
-        "nombreEn": "Argentina",
-        "codigo": "ar"
-      },
-      "foto": null,
-      "wikipedia": null,
-      "muerte": "2026-12-20",
-      "edad": 76,
-      "confirmado": false,
-      "fuenteDatos": "prensa",
-      "publicable": true,
-      "detectado": "2026-12-20T19:10:13.575Z",
-      "fuentes": [
-        {
-          "titulo": "Murió el cantante Raúl Padovani",
-          "medio": "Infobae",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbzJvYW5HTUZHTWFzMWVRN3JvMzRVS3VZdlFJbG5xUV9wTnUyNFhsN2VmY3ZiaUhYQnVyMDBZZTFCWDV3UzJJTWNxalBjNUhYM05kQ1hHdUZZdlFsTWNfYlJGTG8xelNyTi0xVWdaTUU5aG1lTmtWLWJtRjFmZXpKRXNR0gGcAUFVX3lxTFBEN1JLRWN0U1ppbmFmUmtuaTdvcy1vQlVkMDdZNkN2UEZiV3AtNWR5ZHJWWkhLc244SG1YTEZrM3MtTXB3a0VLREtjR1lDZTQwc183WlZQS0ZYaGZIQ0JMNzFWcVpLRkpMZ29EcWo3ZU5qWUhFNzJ4NEdOSUFTdVhvM1ZXQkFYaEhwSGdXRXVfQW9HdjFxVzkyZlpTaw?oc=5",
-          "fecha": "2026-12-20T18:09:00.000Z"
-        },
-        {
-          "titulo": "Murió Raúl Padovani, el cantante de “Una noche excepcional” y figura de Música en libertad",
-          "medio": "InfoVeloz.com",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOS1ZemhLajh3M25FTTdXbXZ1WjZkZVpqN0FqVUN4VUdia0xVdy1LQUdrTWE3RXJUZXkwcWlRQWVyZGNiN3VwSldhZk93cHBvM0RwS3FxV2NseC1HamdlczN3c2dFTHhBY1lTVFUtV2tUNllkeUpxZjh2aVFVQlBoeE02eE81OS12aU1qb0E4QmtBLWxKWTJ2bmsxd3RQY3UxUnJNdXJvUlZDM0RjTFBSSXFTX3ZVVl9WUjZnY1lQTnZuMzg?oc=5",
-          "fecha": "2026-12-20T18:44:04.000Z"
-        },
-        {
-          "titulo": "Murió Raúl Padovani, cantante y actor reconocido por «Música en Libertad», a los 77 años",
-          "medio": "Radiofonica 100.7",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQclpqR01YVHNqWGduQzRBVDk2NWFIQ002QmJ0a3FOWDhJcVdPMXNXeTZqbkU0Ty1TUUQ4SGZsYXhVYXBfbmtOMzd0YXhXb282dWlpaHZUZXNPREVBaWR6OWFkSHZSam5pc2Rxa0JPQkh0bnlwM0VjNjl3b3pfZDRsQUZ2ZUdCUTduV3VBYnVGZnlUOVM5dUxIb2dkemwtRXRCMnpqby1zTDBydVFVV3c?oc=5",
-          "fecha": "2026-12-20T19:08:35.000Z"
-        },
-        {
-          "titulo": "Murió el cantante Raúl Padovani, ídolo de “Música en libertad”",
-          "medio": "Infobae",
-          "url": "https://www.infobae.com/teleshow/2026/12/20/murio-el-cantante-raul-padovani/",
-          "fecha": "2026-12-20T18:51:17.000Z"
-        },
-        {
-          "titulo": "Murió Raúl Padovani, el cantante y actor que se hizo famoso con “Música en libertad”",
-          "medio": "TN",
-          "url": "https://tn.com.ar/show/famosos/2026/12/20/murio-raul-padovani-el-cantante-y-actor-que-se-hizo-famoso-con-musica-en-libertad/",
-          "fecha": "2026-12-20T18:30:12.000Z"
-        },
-        {
-          "titulo": "Murió Raúl Padovani, cantante de “Una noche excepcional” y figura de Música en libertad",
-          "medio": "0223.com.ar",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZHpKWDEtekFYeTJneGgzVE1QeEdOX2NnbkZ4QXNIY0pzNVhMamtsSDd5QWw0ZkF6b1N6c0pmSVhFS3NzZlhZMVlBREVCNkdoMWJiUENpbDE3bDFteVhhX01PRUo0LUFOejA0dDU4VG5aSlpNUE9ua1V5QUNVWEVfcGN3NS15a0tNYkJCY2tFWU1HamRPcVlzd3IwM3Fla0xOS19uNWhZMExud3dvVktDR1NOWGpFM2dWTWpZUHdfN3BzMHFLVXVMVm9GVQ?oc=5",
-          "fecha": "2026-12-20T19:19:00.000Z"
-        },
-        {
-          "titulo": "Murió Raúl Padovani, uno de los jóvenes identificados con la música de principios de los '70",
-          "medio": "La Nueva Mañana",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSFdKaGhoc1BCem05Q01KUDVDX2ZlSHJXZlJNWWdRbkN2emlITThselJzRjBBajlhckd2cGg4ZU5KMWhoWnkxTkVFNTJJLWJaRE9oNGwtUnhEaWhtLTkwNGprTG1qaEFzZ1NSejM2Nnp0VXhHUVc1NUVFNzEzTWs2MFA0UnB0Z1JiRVd5eHZvY2FwblZpRkpucDRKckJWcVhYakxQOF9BZkhZWWZGRkNpd05oaVM1X3hSVzVnbTFn0gG2AUFVX3lxTFByOFhVTEJLMFpEOTliazg5VEdOc3l6OFVCWFpXU0I1TUdrd2RUTXlBcjl4U2g3VmpGNlBJMWhpZVlkVDdRNVlsZUdKZFB1Xzc5RUNTa0F6dXJoek5lZjB4anloVm9WVmtEODFKNk5pOXFFUXZ4M3N4eTdBZ1U3OFBoblkyNXJDQXBKbG9SNno0YWdUd1FOb2Z4S0VsMXpnM29nT3k2MW9fWmZTdmd2YlNzQVJ3X3ln?oc=5",
-          "fecha": "2026-12-20T18:59:00.000Z"
-        },
-        {
-          "titulo": "Murió Raúl Padovani, el cantante y actor que se hizo famoso con \"Música en libertad\"",
-          "medio": "MinutoUno",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY0VEVGVXVGppQW45bWEyYTNMWUZ3eVpTTzdDSTlqS3R3d2stSG4tQmUybUIxZkxhOXEzZ01yd1Faa2dHQVc5bnlaVXo1Z3NFRlFiT1BwNW15bmVvN0pWQVIyS3VIeVkwa3dvSEtlRXgxNGQzbXUtV2VXamFRYlpkNi10R0phZzFxaXRHb1pxQ3lRTXpqdlR1SXl1c2pZblB1ZjlSVG9ndDNkRFNCdG5oX19IR1I3V1RVMWdsUXVsb9IBvwFBVV95cUxOY0VEVGVXVGppQW45bWEyYTNMWUZ3eVpTTzdDSTlqS3R3d2stSG4tQmUybUIxZkxhOXEzZ01yd1Faa2dHQVc5bnlaVXo1Z3NFRlFiT1BwNW15bmVvN0pWQVIyS3VIeVkwa3dvSEtlRXgxNGQzbXUtV2VXamFRYlpkNi10R0phZzFxaXRHb1pxQ3lRTXpqdlR1SXl1c2pZblB1ZjlSVG9ndDNkRFNCdG5oX19IR1I3V1RVMWdsUXVsbw?oc=5",
-          "fecha": "2026-12-20T19:33:00.000Z"
         }
       ]
     },
@@ -140,9 +70,9 @@
     {
       "id": "Q28024119",
       "nombre": "Raúl Padovani",
-      "descripcion": "cantante",
-      "descripcionEn": "singer",
-      "nacimiento": null,
+      "descripcion": "cantante y actor argentino",
+      "descripcionEn": "Argentine actor and singer",
+      "nacimiento": "1949-05-03",
       "argentino": true,
       "pais": {
         "nombre": "Argentina",
@@ -153,8 +83,8 @@
       "fotoCredito": null,
       "wikipedia": "https://es.wikipedia.org/wiki/Ra%C3%BAl_Padovani",
       "muerte": "2026-12-20",
-      "edad": null,
-      "confirmado": false,
+      "edad": 77,
+      "confirmado": true,
       "fuenteDatos": "wikipedia",
       "publicable": true,
       "detectado": "2026-12-20T18:13:05.229Z",
@@ -176,6 +106,36 @@
           "medio": "TN",
           "url": "https://tn.com.ar/show/famosos/2026/12/20/murio-raul-padovani-el-cantante-y-actor-que-se-hizo-famoso-con-musica-en-libertad/",
           "fecha": "2026-12-20T18:30:12.000Z"
+        },
+        {
+          "titulo": "Murió Raúl Padovani, el cantante que alcanzó la fama en los años 70 con Música en libertad",
+          "medio": "Ciudad Magazine",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQ0VQVk5wUzd1Smw5alkyYmRXN0VfUnFhdjVqNWQ3c3RmYnI2dDNSeHg0dmEzLV9LUjZWTjFaZVRMSkNmNGdVNGxPR3pUc2p5RFlXVDVOQWpjdWp4bGN3OWxhVjRUSTQ4WFJUSDkzX2xURGVqQmd1dzVFcC1na3IycEtveVhLb1pNeTlXc3F6cExjTjZseFJKc25ITUNiVzRqck05X2Jlb01STE5ZRUdIYjBmZEc3NWN6V3NMOG1YSlgyT21TUWxPa0QyVExvTlJUSXdzVU5RSdIB6wFBVV95cUxPbGxIWUNYVzNEZE1zdmF6Skc0djBYUjZBZklEUktUUmFfU0Z1U25NeFdCS0RLa2pFcEVMUDRYbVM3LVdzQ3pJMTRCN2xqeXZuRFE1UnlUdTFrOUNqY21IX3FyNy0zUkg2X0tidVRNVDEwaWRaVksxVEpGeVdxMEdwcXliV29LQ095bnB5NW5rLXlBUTNnOHoweHFFbllMZWtjY0hENzFpSnc2akFfeUg5cU9JdURBWnhuZ1JJZkpCNlB5X3VEUVc0LXZTRmNiTURKb0FreTc3ME5VcEVtUUFJTnN0ZVV0OEs3bHRF?oc=5",
+          "fecha": "2026-12-20T20:06:28.000Z"
+        },
+        {
+          "titulo": "Murió a los 76 años Raúl Padovani, el cantante de \"Una noche excepcional\" y figura de \"Música en libertad\"",
+          "medio": "Perfil",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYkJ1d1paeXNIeVhjckRpakdfSmVadjFxUFo3U21PN090Q1VoelRKb29fd1Zfemhyay1KUVczU3hMUGdsYU0tYlBfTFdBZXhTdy1uSDNSNlBVa2dsMDBkQXRqU2QwRFBOX19Gbk94TDQxTFVDZV95V2YzalVkeE9tRHVuTmJzZ2ViZ1pCajVqbFdJUjZXMzA1YUhNUy1MbktMbHlaU2dnbC1zWTM3TTFkVkxBS19qM3BaMUFhWWRXS0hzelJDYVF4OUx1bEZrekwyR1BvenM0U2FUMEJZQUxIR1NuanA?oc=5",
+          "fecha": "2026-12-20T20:07:37.000Z"
+        },
+        {
+          "titulo": "Murió Raúl Padovani, figura del pop juvenil de los 70",
+          "medio": "Diario El Día de La Plata",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaVhSeUxLMWhERW5NcFBfakg4V1hfODBJYXdmbFBkU0Z1b3ZqdFFkb2tZVDVySXNUamtfZW5OeEZfaVR4ZE5KWWZaT1liTVozeUdaU051NDJ2VF9neHhmY01Ud194X0N5NGJiYXdxaFEzZ0tmY2liZzVVbUpxY2hiMU5GaE1zc1k0NEhJQ3ZwZ241SlhfQnk4SWVoaEp2bEZrRE5acEw4SW9GZ1R3MXFJdw?oc=5",
+          "fecha": "2026-12-20T19:41:44.000Z"
+        },
+        {
+          "titulo": "Murió Raúl Padovani, el cantante de “Estoy hecho un demonio” e ícono de Música en libertad",
+          "medio": "La Nación",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZkxtdU9BcHY2ZER1TTZTUFMyZXlOUGRRYjY1YVNVbWhxZV9lbDMyNFNyam5WTnNMZzY2OG1DNFRlbTdNZHBCQjJNVzZKeGdsUGlvZE5hWHIwVUhTeDIyV05tWUtRb05LNHZkSVRMMW13Tzh2d0t2a0tIdmhSSkE5cExQcGltemlpNGg4SHQ2T3plQk1kOV9TWnVlTkxOQllSUlVyZTV2QVRUdmx5UzFZTmYzUm90d3BXRmhpYWNvYnpjblg2aDNsT1BMZXlEeGp0T29WRzNKWUpTWEZrZVNaVmdB?oc=5",
+          "fecha": "2026-12-20T19:47:00.000Z"
+        },
+        {
+          "titulo": "Murió Raúl Padovani, el cantante y actor que se hizo famoso con \"Música en libertad\"",
+          "medio": "MinutoUno",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY0VEVGVXVGppQW45bWEyYTNMWUZ3eVpTTzdDSTlqS3R3d2stSG4tQmUybUIxZkxhOXEzZ01yd1Faa2dHQVc5bnlaVXo1Z3NFRlFiT1BwNW15bmVvN0pWQVIyS3VIeVkwa3dvSEtlRXgxNGQzbXUtV2VXamFRYlpkNi10R0phZzFxaXRHb1pxQ3lRTXpqdlR1SXl1c2pZblB1ZjlSVG9ndDNkRFNCdG5oX19IR1I3V1RVMWdsUXVsb9IBvwFBVV95cUxOY0VEVGVXVGppQW45bWEyYTNMWUZ3eVpTTzdDSTlqS3R3d2stSG4tQmUybUIxZkxhOXEzZ01yd1Faa2dHQVc5bnlaVXo1Z3NFRlFiT1BwNW15bmVvN0pWQVIyS3VIeVkwa3dvSEtlRXgxNGQzbXUtV2VXamFRYlpkNi10R0phZzFxaXRHb1pxQ3lRTXpqdlR1SXl1c2pZblB1ZjlSVG9ndDNkRFNCdG5oX19IR1I3V1RVMWdsUXVsbw?oc=5",
+          "fecha": "2026-12-20T19:33:00.000Z"
         }
       ]
     },
@@ -260,6 +220,12 @@
           "medio": "MinutoUno",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSWYxeVJ2aFNoVTRZM21lR1N5OVBMRU1semdENkRURy1hOE9nbzlIVXUxRGp0M1o4UUcteUxmUkxieGlGdG53UzBBRkh6Y0pYY2xqSE9MVjVOQkRWSjZXdzBVSktaVHZQeW1lbmxsaGNqc2piWTJwWXVCYmltTmJORV9mak5QX3kxaHBhU2VnNE1NWTJkYUt3Ry10eGtfaTF4QzM5V2hmaGNoR0c0ekxobGY3UjNJZ9IBtgFBVV95cUxNSWYxeVJ2aFNoVTRZM21lR1N5OVBMRU1semdENkRURy1hOE9nbzlIVXUxRGp0M1o4UUcteUxmUkxieGlGdG53UzBBRkh6Y0pYY2xqSE9MVjVOQkRWSjZXdzBVSktaVHZQeW1lbmxsaGNqc2piWTJwWXVCYmltTmJORV9mak5QX3kxaHBhU2VnNE1NWTJkYUt3Ry10eGtfaTF4QzM5V2hmaGNoR0c0ekxobGY3UjNJZw?oc=5",
           "fecha": "2026-12-20T20:19:00.000Z"
+        },
+        {
+          "titulo": "Murió a los 46 años Daniel Betancourth, coach de \"La Voz\" y de Sebastián Yatra",
+          "medio": "www.sotoinfolibertad.com.ar",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSlN5OUhvQVJXZ3FXbkRVSE92blpxazhGMGs5SlJpQmtPanZyUURaNlI4cWRFRXhqNWVYWWt1QXVZM3JDV3Nla2lna0p5Qmk3VzFmMnl0YVRNSkZKNk93YkFxUlJJdXNyQXIwMlp0Y2RZVUR5dXFrWHB6ZDhzdG1aRVV3YzUzb3F5dXp1b21Senk3NFgwRmxleG5aUUJ1aWdsQ01sODh3a29NaDRaZkZFdzNObklLV00zdDBtUmJ6VmhFZ2dpd1ItSUtTeWw?oc=5",
+          "fecha": "2026-12-20T21:13:46.000Z"
         }
       ]
     },
