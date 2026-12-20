@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T22:01:10.889Z",
+  "actualizado": "2026-12-20T22:29:32.355Z",
   "personas": [
     {
       "id": "Q973862",
@@ -20,7 +20,7 @@
       "edad": 53,
       "confirmado": false,
       "fuenteDatos": "wikipedia",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-20T20:35:27.771Z",
       "fuentes": [
         {
@@ -28,6 +28,12 @@
           "medio": "BHInfo",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUDZfellyWkxla1dvQkdKQUtudks2RkJsYjJKVGY1Y0JYTERZVlVsUmlSTmMwWDN1SHpJZEh5SUM2dkk0aWR6Y0wyZ2w5VnpjekNoQ1JZLWVnS1BTMllxWUkxRlh0bkd5UUMzUzduS2tnalQxOWg2UktxLTV2UXB5NUVuSW9HLVJXenVFREpkMjhQNDlVZnVHTWRHQjJOR1ktSEIzS1o0NFdwY1JYcTEyRm92UW8?oc=5",
           "fecha": "2026-12-20T20:11:30.000Z"
+        },
+        {
+          "titulo": "Falleció Paulino Martínez, expresidente y colaborador del Club Olimpo",
+          "medio": "Ecos Diarios Necochea",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMGhWNXd2VHRwMHJxTkJUM014dDNXTi0xYU1zZ1N6LUhUS2hjRWFFQk9PVXdHWk9WVkptbWtpdThEUURVZ0RTT2gtN2FyZXA4bXdKS3pwM0pmYV93LVBBMXZIUnNTS3BSeHJibUpiQU1SVWlJTFgtcTN3WWZ2OUxYWnVidUJGcHpsSkJ5TnZPT0dQU0tw?oc=5",
+          "fecha": "2026-12-20T21:40:34.000Z"
         }
       ]
     },
