@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T19:10:13.575Z",
+  "actualizado": "2026-12-20T19:38:39.930Z",
   "personas": [
     {
       "id": "prensa:raul padovani",
@@ -11,7 +11,7 @@
       "foto": null,
       "wikipedia": null,
       "muerte": "2026-12-20",
-      "edad": 77,
+      "edad": null,
       "confirmado": false,
       "fuenteDatos": "prensa",
       "publicable": true,
@@ -46,6 +46,24 @@
           "medio": "TN",
           "url": "https://tn.com.ar/show/famosos/2026/12/20/murio-raul-padovani-el-cantante-y-actor-que-se-hizo-famoso-con-musica-en-libertad/",
           "fecha": "2026-12-20T18:30:12.000Z"
+        },
+        {
+          "titulo": "Murió Raúl Padovani, cantante de “Una noche excepcional” y figura de Música en libertad",
+          "medio": "0223.com.ar",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZHpKWDEtekFYeTJneGgzVE1QeEdOX2NnbkZ4QXNIY0pzNVhMamtsSDd5QWw0ZkF6b1N6c0pmSVhFS3NzZlhZMVlBREVCNkdoMWJiUENpbDE3bDFteVhhX01PRUo0LUFOejA0dDU4VG5aSlpNUE9ua1V5QUNVWEVfcGN3NS15a0tNYkJCY2tFWU1HamRPcVlzd3IwM3Fla0xOS19uNWhZMExud3dvVktDR1NOWGpFM2dWTWpZUHdfN3BzMHFLVXVMVm9GVQ?oc=5",
+          "fecha": "2026-12-20T19:19:00.000Z"
+        },
+        {
+          "titulo": "Murió Raúl Padovani, uno de los jóvenes identificados con la música de principios de los '70",
+          "medio": "La Nueva Mañana",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSFdKaGhoc1BCem05Q01KUDVDX2ZlSHJXZlJNWWdRbkN2emlITThselJzRjBBajlhckd2cGg4ZU5KMWhoWnkxTkVFNTJJLWJaRE9oNGwtUnhEaWhtLTkwNGprTG1qaEFzZ1NSejM2Nnp0VXhHUVc1NUVFNzEzTWs2MFA0UnB0Z1JiRVd5eHZvY2FwblZpRkpucDRKckJWcVhYakxQOF9BZkhZWWZGRkNpd05oaVM1X3hSVzVnbTFn0gG2AUFVX3lxTFByOFhVTEJLMFpEOTliazg5VEdOc3l6OFVCWFpXU0I1TUdrd2RUTXlBcjl4U2g3VmpGNlBJMWhpZVlkVDdRNVlsZUdKZFB1Xzc5RUNTa0F6dXJoek5lZjB4anloVm9WVmtEODFKNk5pOXFFUXZ4M3N4eTdBZ1U3OFBoblkyNXJDQXBKbG9SNno0YWdUd1FOb2Z4S0VsMXpnM29nT3k2MW9fWmZTdmd2YlNzQVJ3X3ln?oc=5",
+          "fecha": "2026-12-20T18:59:00.000Z"
+        },
+        {
+          "titulo": "Murió Raúl Padovani, el cantante y actor que se hizo famoso con \"Música en libertad\"",
+          "medio": "MinutoUno",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY0VEVGVXVGppQW45bWEyYTNMWUZ3eVpTTzdDSTlqS3R3d2stSG4tQmUybUIxZkxhOXEzZ01yd1Faa2dHQVc5bnlaVXo1Z3NFRlFiT1BwNW15bmVvN0pWQVIyS3VIeVkwa3dvSEtlRXgxNGQzbXUtV2VXamFRYlpkNi10R0phZzFxaXRHb1pxQ3lRTXpqdlR1SXl1c2pZblB1ZjlSVG9ndDNkRFNCdG5oX19IR1I3V1RVMWdsUXVsb9IBvwFBVV95cUxOY0VEVGVXVGppQW45bWEyYTNMWUZ3eVpTTzdDSTlqS3R3d2stSG4tQmUybUIxZkxhOXEzZ01yd1Faa2dHQVc5bnlaVXo1Z3NFRlFiT1BwNW15bmVvN0pWQVIyS3VIeVkwa3dvSEtlRXgxNGQzbXUtV2VXamFRYlpkNi10R0phZzFxaXRHb1pxQ3lRTXpqdlR1SXl1c2pZblB1ZjlSVG9ndDNkRFNCdG5oX19IR1I3V1RVMWdsUXVsbw?oc=5",
+          "fecha": "2026-12-20T19:33:00.000Z"
         }
       ]
     },
@@ -75,6 +93,12 @@
           "titulo": "Falleció a los 83 años Eneida De León, exministra de Vivienda y Ordenamiento Territorial - Teledoce.com",
           "medio": "Teledoce.com",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUmo4d2xSZ2oyUXpiTWdGN2NpNUpJM251RXBuWUljS2dFWHpYU3RfbGhxNEJHU2JJZHM1ZEJacXhDalplbGFKS0YxNENkS2kyNF8wRE9qUGp5UHM5cXUxSUUtMWVXcnhlejRybXVKbHg2NTdIcUxrVU9XSzJCZG41RHk0Z1lfdnBrTzQ4bkhUM21zVkRndWNWQ3NqdnJMMHQ1QlJrRUl4ZGpIUWZ0ZlBCcDgwSWJzajhlcm9fekZEeVZERFhrb1c5MG5oU2VCZE3SAdQBQVVfeXFMUG40eUtZM1VrMnphNnRfZ0pza0dPR2xWRXI3YnRkcUZoRlNLMnptYXJReHNHVGRDUDN1bTVrSGg3Ry12Y1JyUmctS3NkMEFQamNwdC1PZVczSTBzUTZkR1NBN1lkSXNRRjZWSWtXVlhNUDhFSzc3VEUzTXFfNFluTTA3UC1vOGd1QVRGaFRIcXhJZWRvRUFoQ2FFeG1HdThVTVVXVEJKXzZTMU5DM0ZtMTBFb1lZVDVicXJ4djVrRDZ5Wm1SMEJJZllROEVQSFlvcVNzanU?oc=5",
+          "fecha": "2026-12-20T17:00:13.000Z"
+        },
+        {
+          "titulo": "Falleció a los 83 años Eneida De León, exministra de Vivienda y Ordenamiento Territorial - Teledoce.com",
+          "medio": "Teledoce.com",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbjR5S1kzVWsyemE2dF9nSnNrR09HbFZFcjdidGRxRmhGU0syem1hclF4c0dUZENQM3VtNWtIaDdHLXZjUnJSZy1Lc2QwQVBqY3B0LU9lVzNJMHNRNmRHU0E3WWRJc1FGNlZJa1dWWE1QOEVLNzdURTNNcV80WW5NMDdQLW84Z3VBVEZoVEhxeEllZG9FQWhDYUV4bUd1OFVNVVdUQkpfNlMxTkMzRm0xMEVvWVlUNWJxcnh2NWtENnlabVIwQklmWVE4RVBIWW9xU3NqddIB1AFBVV95cUxQbjR5S1kzVWsyemE2dF9nSnNrR09HbFZFcjdidGRxRmhGU0syem1hclF4c0dUZENQM3VtNWtIaDdHLXZjUnJSZy1Lc2QwQVBqY3B0LU9lVzNJMHNRNmRHU0E3WWRJc1FGNlZJa1dWWE1QOEVLNzdURTNNcV80WW5NMDdQLW84Z3VBVEZoVEhxeEllZG9FQWhDYUV4bUd1OFVNVVdUQkpfNlMxTkMzRm0xMEVvWVlUNWJxcnh2NWtENnlabVIwQklmWVE4RVBIWW9xU3NqdQ?oc=5",
           "fecha": "2026-12-20T17:00:13.000Z"
         }
       ]
