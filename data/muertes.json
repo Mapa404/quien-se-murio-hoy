@@ -1,6 +1,54 @@
 {
-  "actualizado": "2026-12-20T18:41:35.176Z",
+  "actualizado": "2026-12-20T19:10:13.575Z",
   "personas": [
+    {
+      "id": "prensa:raul padovani",
+      "nombre": "Raúl Padovani",
+      "descripcion": "ídolo de “Música en libertad”",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-20",
+      "edad": 77,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2026-12-20T19:10:13.575Z",
+      "fuentes": [
+        {
+          "titulo": "Murió el cantante Raúl Padovani",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbzJvYW5HTUZHTWFzMWVRN3JvMzRVS3VZdlFJbG5xUV9wTnUyNFhsN2VmY3ZiaUhYQnVyMDBZZTFCWDV3UzJJTWNxalBjNUhYM05kQ1hHdUZZdlFsTWNfYlJGTG8xelNyTi0xVWdaTUU5aG1lTmtWLWJtRjFmZXpKRXNR0gGcAUFVX3lxTFBEN1JLRWN0U1ppbmFmUmtuaTdvcy1vQlVkMDdZNkN2UEZiV3AtNWR5ZHJWWkhLc244SG1YTEZrM3MtTXB3a0VLREtjR1lDZTQwc183WlZQS0ZYaGZIQ0JMNzFWcVpLRkpMZ29EcWo3ZU5qWUhFNzJ4NEdOSUFTdVhvM1ZXQkFYaEhwSGdXRXVfQW9HdjFxVzkyZlpTaw?oc=5",
+          "fecha": "2026-12-20T18:09:00.000Z"
+        },
+        {
+          "titulo": "Murió Raúl Padovani, el cantante de “Una noche excepcional” y figura de Música en libertad",
+          "medio": "InfoVeloz.com",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOS1ZemhLajh3M25FTTdXbXZ1WjZkZVpqN0FqVUN4VUdia0xVdy1LQUdrTWE3RXJUZXkwcWlRQWVyZGNiN3VwSldhZk93cHBvM0RwS3FxV2NseC1HamdlczN3c2dFTHhBY1lTVFUtV2tUNllkeUpxZjh2aVFVQlBoeE02eE81OS12aU1qb0E4QmtBLWxKWTJ2bmsxd3RQY3UxUnJNdXJvUlZDM0RjTFBSSXFTX3ZVVl9WUjZnY1lQTnZuMzg?oc=5",
+          "fecha": "2026-12-20T18:44:04.000Z"
+        },
+        {
+          "titulo": "Murió Raúl Padovani, cantante y actor reconocido por «Música en Libertad», a los 77 años",
+          "medio": "Radiofonica 100.7",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQclpqR01YVHNqWGduQzRBVDk2NWFIQ002QmJ0a3FOWDhJcVdPMXNXeTZqbkU0Ty1TUUQ4SGZsYXhVYXBfbmtOMzd0YXhXb282dWlpaHZUZXNPREVBaWR6OWFkSHZSam5pc2Rxa0JPQkh0bnlwM0VjNjl3b3pfZDRsQUZ2ZUdCUTduV3VBYnVGZnlUOVM5dUxIb2dkemwtRXRCMnpqby1zTDBydVFVV3c?oc=5",
+          "fecha": "2026-12-20T19:08:35.000Z"
+        },
+        {
+          "titulo": "Murió el cantante Raúl Padovani, ídolo de “Música en libertad”",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/teleshow/2026/12/20/murio-el-cantante-raul-padovani/",
+          "fecha": "2026-12-20T18:51:17.000Z"
+        },
+        {
+          "titulo": "Murió Raúl Padovani, el cantante y actor que se hizo famoso con “Música en libertad”",
+          "medio": "TN",
+          "url": "https://tn.com.ar/show/famosos/2026/12/20/murio-raul-padovani-el-cantante-y-actor-que-se-hizo-famoso-con-musica-en-libertad/",
+          "fecha": "2026-12-20T18:30:12.000Z"
+        }
+      ]
+    },
     {
       "id": "Q19509575",
       "nombre": "Eneida de León",
