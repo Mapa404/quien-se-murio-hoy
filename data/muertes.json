@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-20T02:02:19.749Z",
+  "actualizado": "2026-12-20T02:30:43.440Z",
   "personas": [
+    {
+      "id": "prensa:lucho salsa",
+      "nombre": "Lucho Salsa",
+      "descripcion": "músico y productor que ayudó a levantar la cumbia en el Chaco",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-19",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2026-12-20T02:30:43.440Z",
+      "fuentes": [
+        {
+          "titulo": "Falleció Lucho Salsa, un referente de la música tropical chaqueña",
+          "medio": "Diario Norte",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbDQwXzAxSjUydExQQVhQNDI2WVF5bFp2U085bkxqS2RsdjkzWTNNbVVual9zUTlLTU5XcmdIS3lyTzc4dUd6U09iUnBFcHJjZGUzWm16TjY1RklEUGp6UzFqa2trSTVIZ2UyTjdwT0ZnRnZBd1FHbVhlVWE4NExvVFVYMDdabzFrZVRyVDVMcjBYVVkyOGhQbFhFLVZfVG03?oc=5",
+          "fecha": "2026-12-20T01:41:01.000Z"
+        },
+        {
+          "titulo": "Adiós a Lucho Salsa, el músico y productor que ayudó a levantar la cumbia en el Chaco",
+          "medio": "www.noticiero9.com.ar",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMTlSZ1Q0YWcwbGJtbXM0LXdTTm1hbTRfTWl5R1d6ZjNDakJVMVZjSG9XZWFOdTYzMFhnbDF3b01VcExFWWh4VGNiQXJlRXFIWFhxSm1xbHpqM1IwQzI5WTVCVHlucnR4VTd1bDlhSWx3d1puanNtNDY0WjE4eU90MjJKLTcyZzllY0dPV0J5anFMaXRub1lpcENJUm5oLXBnVGd3eE1BZzZGZW9raGhycHpMaDg5RUhVTGVOdA?oc=5",
+          "fecha": "2026-12-20T02:17:51.000Z"
+        }
+      ]
+    },
     {
       "id": "Q5798154",
       "nombre": "Daniel Betancourth",
