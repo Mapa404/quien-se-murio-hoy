@@ -1,6 +1,66 @@
 {
-  "actualizado": "2026-12-20T17:44:37.689Z",
+  "actualizado": "2026-12-20T18:13:05.229Z",
   "personas": [
+    {
+      "id": "Q19509575",
+      "nombre": "Eneida de León",
+      "descripcion": "Arquitecta y política uruguaya",
+      "descripcionEn": "Uruguayan politician and architect",
+      "nacimiento": "1943-01-01",
+      "argentino": false,
+      "pais": {
+        "nombre": "Uruguay",
+        "nombreEn": "Uruguay",
+        "codigo": "uy"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Eneida_de_Le%C3%B3n",
+      "muerte": "2026-12-20",
+      "edad": 83,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-20T18:13:05.229Z",
+      "fuentes": [
+        {
+          "titulo": "Falleció a los 83 años Eneida De León, exministra de Vivienda y Ordenamiento Territorial - Teledoce.com",
+          "medio": "Teledoce.com",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUmo4d2xSZ2oyUXpiTWdGN2NpNUpJM251RXBuWUljS2dFWHpYU3RfbGhxNEJHU2JJZHM1ZEJacXhDalplbGFKS0YxNENkS2kyNF8wRE9qUGp5UHM5cXUxSUUtMWVXcnhlejRybXVKbHg2NTdIcUxrVU9XSzJCZG41RHk0Z1lfdnBrTzQ4bkhUM21zVkRndWNWQ3NqdnJMMHQ1QlJrRUl4ZGpIUWZ0ZlBCcDgwSWJzajhlcm9fekZEeVZERFhrb1c5MG5oU2VCZE3SAdQBQVVfeXFMUG40eUtZM1VrMnphNnRfZ0pza0dPR2xWRXI3YnRkcUZoRlNLMnptYXJReHNHVGRDUDN1bTVrSGg3Ry12Y1JyUmctS3NkMEFQamNwdC1PZVczSTBzUTZkR1NBN1lkSXNRRjZWSWtXVlhNUDhFSzc3VEUzTXFfNFluTTA3UC1vOGd1QVRGaFRIcXhJZWRvRUFoQ2FFeG1HdThVTVVXVEJKXzZTMU5DM0ZtMTBFb1lZVDVicXJ4djVrRDZ5Wm1SMEJJZllROEVQSFlvcVNzanU?oc=5",
+          "fecha": "2026-12-20T17:00:13.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Q28024119",
+      "nombre": "Raúl Padovani",
+      "descripcion": "cantante",
+      "descripcionEn": "singer",
+      "nacimiento": null,
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Ra%C3%BAl_Padovani",
+      "muerte": "2026-12-20",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-20T18:13:05.229Z",
+      "fuentes": [
+        {
+          "titulo": "Murió el cantante Raúl Padovani",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/teleshow/2026/12/20/murio-el-cantante-raul-padovani/",
+          "fecha": "2026-12-20T18:09:13.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:lucho salsa",
       "nombre": "Lucho Salsa",
@@ -70,6 +130,12 @@
           "medio": "El Telégrafo (por eliminar)",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMzBLUjFkMFY0WEw0M29zUXdSRnlFXzIzUU43NlZaa0ZlcllqYUEtMzliTEM0djRkY1dKcnhzR2Y3VWE1QVF1OVdQaWlFQWRuNlRuUEpERVI5c1FMQldHNGdNOXh6b1lHX29IcHNneXNHbUNkMklpTUxTT3JoOS10aGRHYV9tSGFJUFR4QUFHTE9MYl91ZEcwY1lKc012cE80dzZNT3JLckhNcll1dXlKbmJDYk9yZVkyUUdweFZaZmVJdHFDNm9sNHI1VQ?oc=5",
           "fecha": "2026-12-19T23:34:46.000Z"
+        },
+        {
+          "titulo": "Daniel Betancourth murió a los 46 años tras última actuación",
+          "medio": "Pulso Diario San Luis",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWmRUX0dWRVJrVXBvQWYxVHB3cndhWi1xcWhIdG8zNzFlc3hXRjIteFlyVWFLVE4zcWxYMV8xY3JBX3VmQnhCbjBLcXBtMWhIcHlmNzd1V3JSTHdneWJvX3NqSmFtcVdIUjZYS29DQkVYbFFzTTYtclJGZkU5MEt2V0g5VTlxdE9mVEJpbkRFYkJobkFGR2JtZFF1UDYtc2PSAaQBQVVfeXFMUFJWQjVtS2dlbTBPVWtXZDNVQ21jZGJPTUVndUZ5LTdFQm1IbGxiX1BscS1XVlpLR1pXWDZsdnBSZEx5SE51bnFoNDZpTVkxYWNKZWc0OE5GeWpYTG9SbGtZZEkxbktOeU5VWHVvekNsRmZRODQxamZIN0hqV2lSMkR2c21LU3JyTUtaNmppMS0wcUhSZUVxN19UTGtIMkN6Q0c4dVo?oc=5",
+          "fecha": "2026-12-20T15:53:00.000Z"
         }
       ]
     },
