@@ -1,17 +1,21 @@
 {
-  "actualizado": "2026-12-20T19:38:39.930Z",
+  "actualizado": "2026-12-20T20:07:01.782Z",
   "personas": [
     {
       "id": "prensa:raul padovani",
       "nombre": "Raúl Padovani",
       "descripcion": "ídolo de “Música en libertad”",
       "nacimiento": null,
-      "argentino": false,
-      "pais": null,
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
       "foto": null,
       "wikipedia": null,
       "muerte": "2026-12-20",
-      "edad": null,
+      "edad": 76,
       "confirmado": false,
       "fuenteDatos": "prensa",
       "publicable": true,
