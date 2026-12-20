@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-20T20:07:01.782Z",
+  "actualizado": "2026-12-20T20:35:27.771Z",
   "personas": [
+    {
+      "id": "Q973862",
+      "nombre": "Paulino Martínez Soria",
+      "descripcion": "futbolista español",
+      "descripcionEn": "Spanish footballer",
+      "nacimiento": "1973-08-14",
+      "argentino": false,
+      "pais": {
+        "nombre": "España",
+        "nombreEn": "Spain",
+        "codigo": "es"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Paulino_Mart%C3%ADnez",
+      "muerte": "2026-12-20",
+      "edad": 53,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-20T20:35:27.771Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Paulino Martínez, expresidente y colaborador del club Olimpo",
+          "medio": "BHInfo",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUDZfellyWkxla1dvQkdKQUtudks2RkJsYjJKVGY1Y0JYTERZVlVsUmlSTmMwWDN1SHpJZEh5SUM2dkk0aWR6Y0wyZ2w5VnpjekNoQ1JZLWVnS1BTMllxWUkxRlh0bkd5UUMzUzduS2tnalQxOWg2UktxLTV2UXB5NUVuSW9HLVJXenVFREpkMjhQNDlVZnVHTWRHQjJOR1ktSEIzS1o0NFdwY1JYcTEyRm92UW8?oc=5",
+          "fecha": "2026-12-20T20:11:30.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:raul padovani",
       "nombre": "Raúl Padovani",
@@ -224,6 +254,12 @@
           "medio": "Pulso Diario San Luis",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWmRUX0dWRVJrVXBvQWYxVHB3cndhWi1xcWhIdG8zNzFlc3hXRjIteFlyVWFLVE4zcWxYMV8xY3JBX3VmQnhCbjBLcXBtMWhIcHlmNzd1V3JSTHdneWJvX3NqSmFtcVdIUjZYS29DQkVYbFFzTTYtclJGZkU5MEt2V0g5VTlxdE9mVEJpbkRFYkJobkFGR2JtZFF1UDYtc2PSAaQBQVVfeXFMUFJWQjVtS2dlbTBPVWtXZDNVQ21jZGJPTUVndUZ5LTdFQm1IbGxiX1BscS1XVlpLR1pXWDZsdnBSZEx5SE51bnFoNDZpTVkxYWNKZWc0OE5GeWpYTG9SbGtZZEkxbktOeU5VWHVvekNsRmZRODQxamZIN0hqV2lSMkR2c21LU3JyTUtaNmppMS0wcUhSZUVxN19UTGtIMkN6Q0c4dVo?oc=5",
           "fecha": "2026-12-20T15:53:00.000Z"
+        },
+        {
+          "titulo": "Murió a los 46 años Daniel Betancourth, coach de \"La Voz\" y de Sebastián Yatra",
+          "medio": "MinutoUno",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSWYxeVJ2aFNoVTRZM21lR1N5OVBMRU1semdENkRURy1hOE9nbzlIVXUxRGp0M1o4UUcteUxmUkxieGlGdG53UzBBRkh6Y0pYY2xqSE9MVjVOQkRWSjZXdzBVSktaVHZQeW1lbmxsaGNqc2piWTJwWXVCYmltTmJORV9mak5QX3kxaHBhU2VnNE1NWTJkYUt3Ry10eGtfaTF4QzM5V2hmaGNoR0c0ekxobGY3UjNJZ9IBtgFBVV95cUxNSWYxeVJ2aFNoVTRZM21lR1N5OVBMRU1semdENkRURy1hOE9nbzlIVXUxRGp0M1o4UUcteUxmUkxieGlGdG53UzBBRkh6Y0pYY2xqSE9MVjVOQkRWSjZXdzBVSktaVHZQeW1lbmxsaGNqc2piWTJwWXVCYmltTmJORV9mak5QX3kxaHBhU2VnNE1NWTJkYUt3Ry10eGtfaTF4QzM5V2hmaGNoR0c0ekxobGY3UjNJZw?oc=5",
+          "fecha": "2026-12-20T20:19:00.000Z"
         }
       ]
     },
