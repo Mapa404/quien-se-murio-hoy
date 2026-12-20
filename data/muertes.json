@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T15:22:13.462Z",
+  "actualizado": "2026-12-20T15:50:39.976Z",
   "personas": [
     {
       "id": "prensa:lucho salsa",
@@ -48,7 +48,7 @@
       "wikipedia": "https://es.wikipedia.org/wiki/Daniel_Betancourth",
       "muerte": "2026-12-19",
       "edad": 40,
-      "confirmado": false,
+      "confirmado": true,
       "fuenteDatos": "wikipedia",
       "publicable": true,
       "detectado": "2026-12-19T23:40:14.950Z",
