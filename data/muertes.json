@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T04:11:08.596Z",
+  "actualizado": "2026-12-21T04:39:40.803Z",
   "personas": [
     {
       "id": "Q312077",
@@ -20,7 +20,7 @@
       "edad": 86,
       "confirmado": false,
       "fuenteDatos": "wikipedia",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-21T03:14:12.331Z",
       "fuentes": [
         {
@@ -34,6 +34,18 @@
           "medio": "TN",
           "url": "https://tn.com.ar/show/hollywood/2026/12/20/murio-lance-henriksen-el-actor-de-culto-que-james-cameron-sono-como-terminator-y-brillo-en-aliens-y-millennium/",
           "fecha": "2026-12-21T02:52:58.000Z"
+        },
+        {
+          "titulo": "De qué murió Lance Henriksen, el actor que brilló en Aliens y Millennium",
+          "medio": "Ciudad Magazine",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa0MxMmQ5MzZvSy1HWjZaaUFiQ1ZwUW10cmI2d19QOElVUUdVMk9rVUFKb256MG1WcDlRRXRvQzc2ZGUyRzFBQVRGeGNkYnYxX1VMb291SXh0ZDdhMC1TekRVd2J5blpEY0c5MDBMV0dQV2hVb05lS18wSkxhOHVrWThpbkdTdmFIcVlVVk93SHp5OG5MZERFbHNOcjVETFk5RlprbF9qN1JHcS00aXZBS3FQU2hTd9IBygFBVV95cUxNdy1zYmZzZWJocVh3QmJHR3Q3bldJeGl3dzNQZUFYLTBFN0V1UTlNTnhKX2RLSWFMakRwaXNnX3YzdkZlLTdQcnVGUFpXck13RnlWcnJrQjhYTlZiXzFycWVzNTZ2ZEEwX0xITC0tVmFncDAtQzVOOWRhRFhuNVQwa1h1WDhHbzNHV3hRanNpRzFVWGtVRHFzbUxUeUZ6NTZSUWcxZDJqZUZhVy1jdXBKZ2J4ek5TRXpPUGN1VWtzb2I0eXc1VUN3dFhn?oc=5",
+          "fecha": "2026-12-21T04:08:05.000Z"
+        },
+        {
+          "titulo": "Murió Lance Henriksen, el actor de Alien y Millennium",
+          "medio": "El Chubut",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeXp4Z2t0YnBnckZKR0pQbGxWa3lHMTd3aDI0alJ0dHVURndPRzRMeXVtcl9CcVRCWUc5UGdfR1lGNklnNXFETzBWdE5qVGE5VXRfVUY3eE40TXFkaEs1cW5CSjBMQzI5OTdzZE43ZGNvQW9JRURMaWRQQXlzUklBSmIyRU9JWHkzaWtyU0VuMUpvY05qb3NCb19hb00tZE53ZkVWUW1nanZjOWRGbV9NeEs4R1YyQQ?oc=5",
+          "fecha": "2026-12-21T04:11:24.000Z"
         }
       ]
     },
