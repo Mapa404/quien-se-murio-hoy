@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-21T18:00:04.024Z",
+  "actualizado": "2026-12-21T18:28:35.378Z",
   "personas": [
+    {
+      "id": "prensa:raul marin",
+      "nombre": "Raúl Marín",
+      "descripcion": "locutor que reabrió Radio Nacional Mendoza a la democracia",
+      "nacimiento": null,
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-21",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2026-12-21T18:28:35.378Z",
+      "fuentes": [
+        {
+          "titulo": "Dolor en Mendoza: murió Raúl Marín, histórica voz de la radio y la Vendimia",
+          "medio": "Sitio Andino",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQak12TkNvcTFydURub3drbUZZa05GNE5Iek5mSU1NNk1CZ01xX1BXZV9WanY3U09HUk94TjRpWkhqZlJGUUFIUWFkbkFycFlOSXQ4aWpTYWJCTEE1UWpIcHV3eTl3cTRfbnI1Z1c4UVY0T3RXdE1FZUV3ekFmV0xvUy0yV2ZvaVJiZW1YbTlJN2VydVFHVXN6c1pNNW1LNHhpcnJrQjZEbFA2V1dUaWlzekNPTG1FNTDSAbwBQVVfeXFMTjhkbUR4QmFZSk5vZTBadm5WQXo0YTVDOUtwNjdISEFQcmdkcFhRWnFaY3I5TWFtYzM3OTU2bUpZcEN1ZjZvT3N1Tk5WT3FKdFQ3QnZZaUZDRHNoZEprMUwzOV9aN05UTVJUeGpWR3RpV3pkVXR4NDBHRGlCVmp4SXVMWVNLUmdGczkzdUVyX3RSTEN0bHRGZlZJTG5yQVdzVzAzMlNtSDY5Y3FoQThXUDhmc01rZ2FObXI3aFA?oc=5",
+          "fecha": "2026-12-21T17:48:00.000Z"
+        },
+        {
+          "titulo": "Dolor en el periodismo mendocino: murió Raúl Marín, una voz histórica de la radio y la Vendimia",
+          "medio": "Los Andes",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZThZSjItbkZWOHZDeUctTWpKUlVKeF9uYk5Ddm1xYjF4NEEwRkltRERqa2RFUm1yOTh1MEJWSURDUGNuQmhCX292Y0xrMUpWQXRHOEFEZEdLQTU2aXhJLUJqSzJaZ0NhN21PNVhYQnJTQjdzbjNlOXJseFNxLU9lRVJvdGJ2MkN5NUlnaGpmaVVjdzhTUHRJVWJtU19sYURBTWRjc05lRFBZcllwYWZ5ZmhnOGVta2xuSE9LblpSaU14RURYVEhGbFBiYzF0QQ?oc=5",
+          "fecha": "2026-12-21T17:59:00.000Z"
+        },
+        {
+          "titulo": "Murió Raúl Marín, el locutor que reabrió Radio Nacional Mendoza a la democracia",
+          "medio": "Mendoza Today",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaXJEcjdfQ0dwQnQ4NHc5cS1QcjNJc1g5Q2lRcHZfZHVXZjdLUEdEenN1dzlnejY2c21vS1RTTGVsa2JmZkFwS0lUVXp5ZUlrVG1MM1Buai1tanpmOG5mSU5mRVFyMTExd0dhUVROYU1JVUhidTZGS2ladGktelpQSEFZSkNHcTBxeXMxelYwTzJkQ3FmdC1YekpDUzZ0RUhHMUprNXUxU1VHMVo4MzRMSnFLcEI4dFXSAbABQVVfeXFMTS05N2huMU9zOUtxUk9OY2llX0owclN2S0MwVGc2dG1USzhjdkF2ckNqMnRzeU5ucnc1NEhfVnREM2llUGVHS296Y3FhV0dHUTFDOGJFeG95eUs2LVgwc0N4aUVVNlJveE8tWDZycEZDYXFWWDd3MHYzRUl4M2w4OHZ2eV9GeFRJNFhKSVJXU1hYQ0xfYnMxSllmN3V3U1dIUXVqTkUzangwZmE0M0ZzOTY?oc=5",
+          "fecha": "2026-12-21T17:40:06.000Z"
+        }
+      ]
+    },
     {
       "id": "Q1712051",
       "nombre": "Julian Robertson",
