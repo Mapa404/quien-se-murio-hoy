@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-21T17:31:30.587Z",
+  "actualizado": "2026-12-21T18:00:04.024Z",
   "personas": [
+    {
+      "id": "Q1712051",
+      "nombre": "Julian Robertson",
+      "descripcion": "badmintonista británico",
+      "descripcionEn": "badminton player",
+      "nacimiento": "1969-10-09",
+      "argentino": false,
+      "pais": {
+        "nombre": "Reino Unido",
+        "nombreEn": "United Kingdom",
+        "codigo": "gb"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Julian_Robertson",
+      "muerte": "2026-12-21",
+      "edad": 57,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-21T18:00:04.024Z",
+      "fuentes": [
+        {
+          "titulo": "Alex Palou dice adiós a su ingeniero en Ganassi, Julian Robertson, por jubilación",
+          "medio": "Motorsport.com España",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMTNNV1lvc1pTTUtsZW16TWJOTHJ3M2xuN2JNYXdzMHp6eW90bUFuMEVSNTdZMUNHUDNPM3NMWTc1NThTWFBWelNWX3VOZ0RrSTZTVmRqN0RjTXJTakFkeGtFZzAwTVZlQm0zb1RWRGdoa2VvMFNQZ2ZCQ3ZMR2ZYWFZXVF9HSXhVbnBhNk5EWkY1b3l6cGx5a0N2OHNuY21oZ1d5eFE0N1dDbnBVdkpBaA?oc=5",
+          "fecha": "2026-12-21T16:40:15.000Z"
+        }
+      ]
+    },
     {
       "id": "Q80590181",
       "nombre": "Juan Pablo Baylac",
