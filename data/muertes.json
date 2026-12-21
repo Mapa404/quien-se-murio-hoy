@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T16:34:28.467Z",
+  "actualizado": "2026-12-21T17:03:01.181Z",
   "personas": [
     {
       "id": "Q80590181",
@@ -193,8 +193,8 @@
         "nombreEn": "Uruguay",
         "codigo": "uy"
       },
-      "foto": null,
-      "fotoCredito": null,
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Realojo%20del%20barrio%20La%20Quinta%20-%20img6894.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Realojo_del_barrio_La_Quinta_-_img6894.jpg",
       "wikipedia": "https://es.wikipedia.org/wiki/Eneida_de_Le%C3%B3n",
       "muerte": "2026-12-20",
       "edad": 83,
