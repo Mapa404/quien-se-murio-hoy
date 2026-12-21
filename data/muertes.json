@@ -1,6 +1,48 @@
 {
-  "actualizado": "2026-12-21T11:19:12.109Z",
+  "actualizado": "2026-12-21T11:48:06.882Z",
   "personas": [
+    {
+      "id": "Q80590181",
+      "nombre": "Juan Pablo Baylac",
+      "descripcion": "político argentino",
+      "descripcionEn": "Abogado y Político Argentino",
+      "nacimiento": "1950-01-24",
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Juan%20Pablo%20Baylac.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Juan_Pablo_Baylac.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Juan_Pablo_Baylac",
+      "muerte": "2026-12-21",
+      "edad": 76,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-21T11:48:06.882Z",
+      "fuentes": [
+        {
+          "titulo": "Murió el bahiense Juan Pablo Baylac, exvocero presidencial",
+          "medio": "La Nueva Provincia",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRTlxYW93STRrNzE1bklrT1lCRlBjRklZMFBFOFIxSVJlMElsc1VPaGdCUGp4Wm1lakFEYUlqVnVsTGppZkdCSGV0WnI2M2F1OUtwOHp3Q3o4NGtwUUhVZkxSb2RSZVR2eVJjdENBTkI2cHJObWVRZjVxX3U3elVQRENOS01CUFoxZklRNFJSVG5CYW1mVHNneWN1NUt6ajBvWHF2dTBKdw?oc=5",
+          "fecha": "2026-12-21T11:45:19.000Z"
+        },
+        {
+          "titulo": "Falleció Juan Pablo Baylac, histórico dirigente de la UCR de Bahía Blanca",
+          "medio": "BHInfo",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZU9wMmJEWUFNODYxNVVfcXpWVVNCUlg2ZkMwMmhyd2tKbzdJc2xLbzROcWpXZE9KR0F3ekxjMXFLaXRJdHlZU0tQVWR0V3hUeHV4U1JxT0JITHZEOFVuS3VacDZtTDZ5UmhORC1xSDNNVkt3QUZRa2t2UVVmb0JfUjFEbkdZamY2dy1pdl9veG56ZXRpT21oQ1pQYmU2SzdySTAyTE5BQ0pQX1RrQ3FsYUZKa2pEQXY0bHhlMVln?oc=5",
+          "fecha": "2026-12-21T11:46:45.000Z"
+        },
+        {
+          "titulo": "Murió Juan Pablo Baylac, histórico dirigente radical y exvocero presidencial",
+          "medio": "La Brújula 24",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMHp1OHNod3RGa24tRlRocmpQeU9BNncxR3o0Q01hY0ppSV96VE5Vb0VOZWNvZzhyYkVzT1JISUMwaGxiZElCbWFUVUpCSEZ1U1pHTG9rdVgtLXBnZm5lNDNuM0MyWXVaN09PRjI0dkNKUUMxc2tfMHJtT1RFdG5hZmlzRjJxbHFqdGxIclpieVJ1dkRTOE55OXlQQXpZYUtNby1WLXRiQ1FISmx1YmppSU9sMW5UNFYzbHhIalY2dDBabTFqU05FYw?oc=5",
+          "fecha": "2026-12-21T11:30:41.000Z"
+        }
+      ]
+    },
     {
       "id": "Q465632",
       "nombre": "Frankie Valli",
