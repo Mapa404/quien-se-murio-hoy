@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T13:14:22.268Z",
+  "actualizado": "2026-12-21T13:42:58.749Z",
   "personas": [
     {
       "id": "Q80590181",
@@ -18,7 +18,7 @@
       "wikipedia": "https://es.wikipedia.org/wiki/Juan_Pablo_Baylac",
       "muerte": "2026-12-21",
       "edad": 76,
-      "confirmado": false,
+      "confirmado": true,
       "fuenteDatos": "wikipedia",
       "publicable": true,
       "detectado": "2026-12-21T11:48:06.882Z",
