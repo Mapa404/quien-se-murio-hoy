@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-21T09:53:37.917Z",
+  "actualizado": "2026-12-21T10:22:02.785Z",
   "personas": [
+    {
+      "id": "Q465632",
+      "nombre": "Frankie Valli",
+      "descripcion": "cantante estadounidense",
+      "descripcionEn": "American singer and actor (1934–2026)",
+      "nacimiento": "1934-05-03",
+      "argentino": false,
+      "pais": {
+        "nombre": "Estados Unidos",
+        "nombreEn": "United States",
+        "codigo": "us"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Frankie%20Valli%20Liverpool%2003.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Frankie_Valli_Liverpool_03.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Frankie_Valli",
+      "muerte": "2026-12-20",
+      "edad": 92,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-21T10:22:02.785Z",
+      "fuentes": [
+        {
+          "titulo": "Murió a los 92 años el legendario cantante estadounidense Frankie Valli",
+          "medio": "LaPatilla.com",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdXk0MzlycFl0TmJpMXlVNm1qUmF1b2hlWUJUOXRLYmJLalltYkRPT3V5VlhFOHBFaWRPUWg1OG1NVFlqdEJMeEVtLUgxTDdfX2lXbXN3M3l1Sld0UFpyRUtnLWU0WUp1eDlaTGtGSlJwWWpEOURLZTdKd1BnUS04SWZTd0ZuUXp1eFF5TDlQUkszeUVYRV8ySFZ3akM1X1VIbklCNjhDbFI?oc=5",
+          "fecha": "2026-12-21T10:12:32.000Z"
+        },
+        {
+          "titulo": "Frankie Valli falleció a los 92 años",
+          "medio": "subjetiva.com.ar",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBazdrVTljdkJYWnJEcjBsTkFkc3dMOHc4My1zQXRFTEw3a0JOVWwtZFZEd21yTWVaVDZCamNqMWVZMU5YZnpRU21hVEt5ei1yTjNiQlB6elJfQU54MGFOWkdKeDBJcS0wcEtHeTk2UQ?oc=5",
+          "fecha": "2026-12-21T10:16:40.000Z"
+        }
+      ]
+    },
     {
       "id": "Q973862",
       "nombre": "Paulino Martínez Soria",
@@ -479,7 +515,7 @@
       "id": "Q312077",
       "nombre": "Lance Henriksen",
       "descripcion": "actor estadounidense",
-      "descripcionEn": "American actor",
+      "descripcionEn": "American actor (1940–2026)",
       "nacimiento": "1940-05-05",
       "argentino": false,
       "pais": {
@@ -526,6 +562,24 @@
           "medio": "Cinéfilos",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaFRCUml2OEVzMXVmelhtdmdxeUMwT2tlUUtqaUlfd1ZRclZtak80NGY2VGhtaGM0TlFqbUc1dHA4Njh5eW1BRTFPRXg5NTM4cDhfS3hPQW1MQmdNaVpSTnRZRzY5d1FBVDdJN2RxQ0ZDR3I0U1M5b2dqZ2c5MVRMdUNtelYwR21QbjY1eFM5dElnd0psT3c?oc=5",
           "fecha": "2026-12-21T03:46:02.000Z"
+        },
+        {
+          "titulo": "Murió Lance Henriksen, el actor que casi fue Terminator y dejó su marca en la ciencia ficción",
+          "medio": "Del Sur Diario",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSnJNVjlNblFjeG9wU20zQ2NWbVQ3NHpyNmkzQzQ2Q3M0bEVvTWZ6Q3EwZDhpcGFGLUcxRFY2azhBWDVDZzltTTVzMV9qODlGTHJQOWU1a2hUVTA0S19xanBMYzNrRS14cldNakxRU3BaUVgtR1FzNVVlS2tSS0RYMTN4RzVudTZRV2UyaHdtTy1SeThmbXRJRWVHZFljRHpwZTZkYjByWHpodlppY1htZTBGV3daVTh5QUR4d0toeU9mWWl0dFRqbHln?oc=5",
+          "fecha": "2026-12-21T10:04:40.000Z"
+        },
+        {
+          "titulo": "Murió Lance Henriksen, el inolvidable androide Bishop de \"Aliens\", a los 86 años",
+          "medio": "Diario Panorama",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWVJ1S0gySl8yZVBHRzFpT0pOa0RTbWZEUHVTQkRpNUQ1cnRMVl9EeGlBZVNNVE5vN2xpWVR2V2QtTUQtQkZOV0N2WXhFRHg2UmJWdE5seHUxX201MDJLQ1h5TkNnWUxFTy1PcUVHaE1fU3M4V0J5NTZqVWRBR1E2R0FIeTI3dTYzQkdTM3Z3Z0JjRHVvZnZKblpiNnUxYXotU3V4LTZWaGhHRm5PVG5z?oc=5",
+          "fecha": "2026-12-21T10:01:05.000Z"
+        },
+        {
+          "titulo": "Murió Lance Henriksen, ícono de la ciencia ficción y el terror",
+          "medio": "TeleSol Diario",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY240R2ZZdWhkMExJY1U3c19sbGhHd0lvSWpNSm1nQjM1WG1DSW90aHZOYWdOeGVlSzhaazktQVBodXlYNnpUMUpLS3lfaU9JWnJ2aVl6cnY3OVZhbnBlSFUtSHBORlJkYkI0dWNRSlA0cWMyN0dlbUpRcFpiYWNwcV9OSEkteFhTX0JwWVJYcDA3UVZvZm00RUFNWVdsRlJpckVmM3ZUZw?oc=5",
+          "fecha": "2026-12-21T10:04:10.000Z"
         }
       ]
     },
