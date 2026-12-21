@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-21T02:45:46.840Z",
+  "actualizado": "2026-12-21T03:14:12.331Z",
   "personas": [
+    {
+      "id": "Q312077",
+      "nombre": "Lance Henriksen",
+      "descripcion": "actor estadounidense",
+      "descripcionEn": "American actor",
+      "nacimiento": "1940-05-05",
+      "argentino": false,
+      "pais": {
+        "nombre": "Estados Unidos",
+        "nombreEn": "United States",
+        "codigo": "us"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Lance%20Henriksen%20cropped.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Lance_Henriksen_cropped.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Lance_Henriksen",
+      "muerte": "2026-12-20",
+      "edad": 86,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-21T03:14:12.331Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Lance Henriksen, el actor de culto que James Cameron soñó como Terminator y brilló en “Aliens” y “Millennium”",
+          "medio": "TN",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORElVZWprbUNaODNKb0FQM19CaHpaOFBlSUNrQjdvd19mN0RrUmRWSVpPYnBUbGt0Q0JKZlZXOVF2b3p4YTRlbEFFT19fejV1a3JfRlo5WnppRWVySkRrc2xZUmo2c0FRTVlKUzU0bElqRkhzOVBrMHhsdkwyM2NBRjJabF9DTHVEblZnUnlxZHdjcFVSTDhuY0kzQkVqSlIzRnl1NDQxRUpMVFd0dVJvZ3ZpcFAyN1J1bTFuZWdCM2M4VWlKeERDeVphejh2emhWT1I0dTJsVDJ1MGt1UDExYmJ2d2tNc1FqRGRR0gH_AUFVX3lxTFBMdVp3WjBCVnNTbVhMaktqWjU2RjVKQk1yNVR6aXBDZjNrdXhvampuN2VpM1o0czd2ZWJBZ2pCSzhzLUdYVHhlWVNOZTJUTmRXZGhNSG1tNUo2SGszUkpUbUE3dzRSZjRxX0pSZzhmUVdqN3NjMDBUYmNoNGlacFlTREpkdTNBd1NkMGFwZ19xczBTbVF3a0hjSGFPWU5iMmZYTXd4azRFTWZiZjZacXBNTU8wdDR6SHo5NGRHYmZpV0VUOVZnSkpIWXkwYXZESjkwT3VMRloydVNXNEZtWnI0RGxPUnFQSEczVmNOd1A5MTdTZGRlX1JkRG0tcmFkYw?oc=5",
+          "fecha": "2026-12-21T02:52:00.000Z"
+        },
+        {
+          "titulo": "Murió Lance Henriksen, el actor de culto que James Cameron soñó como Terminator y brilló en “Aliens” y “Millennium”",
+          "medio": "TN",
+          "url": "https://tn.com.ar/show/hollywood/2026/12/20/murio-lance-henriksen-el-actor-de-culto-que-james-cameron-sono-como-terminator-y-brillo-en-aliens-y-millennium/",
+          "fecha": "2026-12-21T02:52:58.000Z"
+        }
+      ]
+    },
     {
       "id": "Q973862",
       "nombre": "Paulino Martínez Soria",
