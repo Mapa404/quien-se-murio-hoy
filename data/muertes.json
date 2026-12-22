@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T08:16:47.225Z",
+  "actualizado": "2026-12-22T08:45:34.088Z",
   "personas": [
     {
       "id": "prensa:raul marin",
@@ -209,8 +209,8 @@
         "nombreEn": "United States",
         "codigo": "us"
       },
-      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Frankie%20Valli%20Liverpool%2003.jpg?width=480",
-      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Frankie_Valli_Liverpool_03.jpg",
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Frankie%20Valli%20(2022).jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Frankie_Valli_(2022).jpg",
       "wikipedia": "https://es.wikipedia.org/wiki/Frankie_Valli",
       "muerte": "2026-12-20",
       "edad": 92,
