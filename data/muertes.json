@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T17:19:50.350Z",
+  "actualizado": "2026-12-22T17:48:36.370Z",
   "personas": [
     {
       "id": "Q26924469",
@@ -18,7 +18,7 @@
       "wikipedia": "https://es.wikipedia.org/wiki/Alberto_Poletti",
       "muerte": "2026-12-22",
       "edad": 80,
-      "confirmado": false,
+      "confirmado": true,
       "fuenteDatos": "wikipedia",
       "publicable": true,
       "detectado": "2026-12-22T15:24:56.951Z",
@@ -46,6 +46,12 @@
           "medio": "Radio La Plata",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa2s4OWZWallZa0dlMFZINmF6T3daSExxcVZYZXFOdFVtdThZVmVOREllVl83bi1GWl9hVFNiVXdxQXliOTMzYnMyUFBhZFMybzN4OXVJMEtkSXA5QVN2Rng3YlE4RmNESEN4aXh4LU92aDJjdzRMUkxjMzl5RjFSZmJDMWNOd3Y1eGJVT1Y0bzVydw?oc=5",
           "fecha": "2026-12-22T16:53:01.000Z"
+        },
+        {
+          "titulo": "Murió Alberto Poletti, el arquero del Estudiantes campeón del mundo que hizo historia en Old Trafford",
+          "medio": "Clarín",
+          "url": "https://www.clarin.com/deportes/murio-alberto-poletti-arquero-estudiantes-campeon-mundo-hizo-historia-old-trafford_0_LhXleTMmbL.html",
+          "fecha": "2026-12-22T17:13:08.000Z"
         }
       ]
     },
