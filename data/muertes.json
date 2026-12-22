@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T01:08:28.690Z",
+  "actualizado": "2026-12-22T01:36:56.788Z",
   "personas": [
     {
       "id": "prensa:raul marin",
@@ -194,7 +194,7 @@
     {
       "id": "Q465632",
       "nombre": "Frankie Valli",
-      "descripcion": "cantante estadounidense",
+      "descripcion": "cantante y actor estadounidense (1934–2026)",
       "descripcionEn": "American singer and actor (1934–2026)",
       "nacimiento": "1934-05-03",
       "argentino": false,
@@ -740,7 +740,7 @@
     {
       "id": "Q312077",
       "nombre": "Lance Henriksen",
-      "descripcion": "actor estadounidense",
+      "descripcion": "actor estadounidense (1940–2026)",
       "descripcionEn": "American actor (1940–2026)",
       "nacimiento": "1940-05-05",
       "argentino": false,
