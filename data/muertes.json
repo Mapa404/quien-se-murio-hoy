@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-22T14:56:26.511Z",
+  "actualizado": "2026-12-22T15:24:56.951Z",
   "personas": [
+    {
+      "id": "Q26924469",
+      "nombre": "Alberto José Poletti",
+      "descripcion": "futbolista argentino",
+      "descripcionEn": "Argentine footballer",
+      "nacimiento": "1946-07-21",
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Alberto%20Poletti-EstudiantesLP.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Alberto_Poletti-EstudiantesLP.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Alberto_Poletti",
+      "muerte": "2026-12-22",
+      "edad": 80,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-22T15:24:56.951Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Alberto Poletti, una gloria de Estudiantes",
+          "medio": "Diario El Día de La Plata",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONjFkcks4bF93ZzlwMENhcW9DSlRuSlgzZE9RX01DRmt5SEtJNTU3Q3lfVThmUm1qMnozLXhtMHVodGRTWmFvcFNaX3Z0YU03S2hPS0M0Mi10dkgzbndrOWR2WC03OGNtYkJHVUtUb2taQ04ybDBGLVBOVWpreDduUThRODJ4V0pObkxtbnJ1N0w2dVo3Sl8yTWphTGJ6cFE?oc=5",
+          "fecha": "2026-12-22T15:02:23.000Z"
+        }
+      ]
+    },
     {
       "id": "Q111351966",
       "nombre": "Luis Cuello",
@@ -830,7 +860,7 @@
     {
       "id": "Q312077",
       "nombre": "Lance Henriksen",
-      "descripcion": "actor estadounidense (1940–2026)",
+      "descripcion": "actor estadounidense",
       "descripcionEn": "American actor (1940–2026)",
       "nacimiento": "1940-05-05",
       "argentino": false,
