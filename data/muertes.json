@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-22T14:27:57.971Z",
+  "actualizado": "2026-12-22T14:56:26.511Z",
   "personas": [
+    {
+      "id": "Q111351966",
+      "nombre": "Luis Cuello",
+      "descripcion": "político chileno",
+      "descripcionEn": "Chilean lawyer",
+      "nacimiento": "1977-01-24",
+      "argentino": false,
+      "pais": {
+        "nombre": "Chile",
+        "nombreEn": "Chile",
+        "codigo": "cl"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Luis%20Cuello%20Pe%C3%B1a%20y%20Lillo.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Luis_Cuello_Pe%C3%B1a_y_Lillo.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Luis_Cuello",
+      "muerte": "2026-12-22",
+      "edad": 49,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-22T14:56:26.511Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Luis Cuello, el \"concejal trosko\" que sobrevivió a la dictadura y representó a la izquierda en el Pal...",
+          "medio": "Rosario3",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPc3VmR2Y1UmNnTkx3SS1QY1dObmpHR1JqdVhEdlViTjVDUmliYXp3bVZWcGcyTElvZVYwSTFQRzdrcnEwVEwtSUdXUTFoOUs0c0pMQTBoQlN3M2FsclU5THN0aV9rTHlLenZkQXVGd1Nyd0JoZlp6VWdvUlplZnFjcUo4c0dyVGttU3Y3MERXWGIzTUNUT3gzTVNLSThUU01nS0xfNHRSQy0tdnJnd0hhWFFXdGotdzduT2ZpMGF2Mmg3YUhlUk01MXZjVTQ5YlEyMFZhYVI0dER6WVoxVU93RnJnMjktMWxNTVBmY3VxdmczTkpOS1pfM1l2MF8tVmwwY0ZYa3lHdWZkMFnSAYsCQVVfeXFMT3N1ZkdmNVJjZ05Md0ktUGNXTm5qR0dSanVYRHZVYk41Q1JpYmF6d21WVnBnMkxJb2VWMEkxUEc3a3JxMFRMLUlHV1ExaDlLNHNKTEEwaEJTdzNhbHJVOUxzdGlfa0x5S3p2ZEF1RndTcndCaGZaelVnb1JaZWZxY3FKOHNHclRrbVN2NzBEV1hiM01DVE94M01TS0k4VFNNZ0tMXzR0UkMtLXZyZ3dIYVhRV3RqLXc3bk9maTBhdjJoN2FIZVJNNTF2Y1U0OWJRMjBWYWFSNHREellaMVVPd0ZyZzI5LTFsTU1QZmN1cXZnM05KTktaXzNZdjBfLVZsMGNGWGt5R3VmZDBZ?oc=5",
+          "fecha": "2026-12-22T14:38:00.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:julio sosa",
       "nombre": "Julio Sosa",
