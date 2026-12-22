@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-22T18:17:23.133Z",
+  "actualizado": "2026-12-22T18:45:51.735Z",
   "personas": [
+    {
+      "id": "prensa:flaco poletti",
+      "nombre": "Flaco Poletti",
+      "descripcion": "arquero de Estudiantes campeón del mundo en 1968",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-22",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2026-12-22T18:45:51.735Z",
+      "fuentes": [
+        {
+          "titulo": "Murió el Flaco Poletti, leyenda del arco de Estudiantes",
+          "medio": "Olé",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTDJ6YXZTMlBfZGpZMC04VDlrNkdlSGxBYUhaUXhMWFF5SF9wZ3BDay1qc0lNMzlUWEs0QXpZX0lTaEdjZjVJQ1ROSnZCSmlVU013cW1EZGR4VmdSZVh1QUtmMUNsdF9PWWc0UkhiNmJxRXJFRnVrd2lkR0kwZVF5X3RoejN0blhfT1JkYWpSbU9scUk5REhFQTVxWWY1ZHZ1c202bVFwRFhPZ3lNMDlnbDVSN3d0dmNnY3NEMTVzYkh0cGJYdFF5Mm1xd0ExNTVYN3VCRnQ2ZnppSC15LVh4dXFBSmF6cXNJb09DTHM1aUloN0d5V0g40gH8AUFVX3lxTFBDQ25XeERPRXFKWTE0VVljQXdPNENmYWtqMk1kY2R3VmpmMFpjM2RjRGloOHhEZ2FFbTU1NnRfVTdMelNHdDJncjFjTS16UjhLT091dGZhQ0M2U2hOekszS2tuTjFsdnZHeTdIbHV4OHZnbXFRY29GLTVCMm9vX0U3MWVPQmpfdkUyWE1FcEhzdzVtUzUyME5WQlpKYkNNMFJLTHJvVkI2b0pkMEMzWnc1WjJSSnlwRUxGWlpvcU9lVjlwNGx1WGxOQ3JkZlpkTjdUQ0R4V0ZDOWJmaTFWVEtuU2YtSENBazdpQkl2eXpCekVGeE92Q0d1ZGVQMA?oc=5",
+          "fecha": "2026-12-22T18:21:30.000Z"
+        },
+        {
+          "titulo": "Murió el Flaco Poletti, el arquero de Estudiantes campeón del mundo en 1968: tenía 80 años",
+          "medio": "ADNSUR",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNR1dOd0U0SFZEMlBnNF9Cb2dLelNkcXZlaHdEd3c5dkNRSFRHcE1wRmxsWXBwRGpuTHJUbi1hVElBXzFmWGhwblpPWDFzRVdzVElvbEc0WHpPdEM5bWVSVm5NWGNwMzlPVjJEdlpiX2hTLXRXTTIweEZXVzZvMDduX09TN012Rzk4NmlfRW9yMU1PeTdlT2liTE44a3JyaExZNE9YbWtmSFNCc0lsQThHbWdxZTNnalpfUzlQM0hmcDFYdjlVbjlVTzctRENmNjVCbGJVME5sRXFyYnRqUkw4WVowaWJKbVE?oc=5",
+          "fecha": "2026-12-22T18:40:52.000Z"
+        }
+      ]
+    },
     {
       "id": "Q26924469",
       "nombre": "Alberto José Poletti",
@@ -58,6 +88,18 @@
           "medio": "Diario El Norte - San Nicolás",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOThaNWtQNTlXTXo3dUtSYWRjMnB1Wk4tU2wwQkIwVzF1NXBRbEVIRnU3ekNsZTViV2p0a2xMMDZFRTRmQWhlQkVRZWVSYm9ma3FQd21QbUdDWUFPT2pRZ3JGMGZMekRSUEFkQjNFdDZkbWJMS0NnVGhfZnFHQUg0WXBtSmdlZW1wMzh0b0FFVXVaN2tHSEw2LUlwR0k5NHpuZWZFZXNqLUpsUUgwWGhZVlF0OHcwUmp5d2FXUG9ud1c?oc=5",
           "fecha": "2026-12-22T17:50:18.000Z"
+        },
+        {
+          "titulo": "Murió Alberto Poletti: el arquero del Estudiantes campeón de la Intercontinental en 1968 murió a los 80 años",
+          "medio": "La Nación",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPN1ZpeXRlRlpIb2RpZUZEc2EtTVlPcThHcVBOVjVvX1hyVFJwWURHQU9HMi1SeTVZNk5EZC12MHZvZmtTX1JnVFJzZjZkTFFvTjh1MDRLVHFoSEUtZnNMTUF2QWZ4VWJCZmdQVHZnc05QeTVnQzltQUNUdXVHUDYzRmJGbkY2WWdnZnJsS0JKZ3luTFMzenJoOEwwd0I0VldWSXNXa2s3aWg2M25Xa0VseEJBSXZPdGlGYm90bzhadUZqTDdzblUtajZYb1ZHOGwxQ0c1X2dOQjlmQVozSEFVc3hYZXRwb2syZ3FwMTlJSWkwdHhNNWNpWUlSVHBlcGNkUnVOdk0xc0Q?oc=5",
+          "fecha": "2026-12-22T18:36:00.000Z"
+        },
+        {
+          "titulo": "Murió a los 80 años Alberto Poletti, leyenda de Estudiantes, y llora el fútbol argentino",
+          "medio": "El Destape",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOV3BoWE81YlJCd3k3clRHQWo3c21lWkR0WjRaSWpTTkxHSUdFbHZacnY2c29zVUVMX1V4czRPeVoxMWJ1bGE4R3FHbExfQjJvZlBvZXpJWVJYSkxYelJvQTdXN3VfSVkwbnh0OWV3VTg2N3BCVkYwSkUxWlZGX1RHNXVYdkJqSERaX0k1T3FURU5Lcjd1TXdWYnpSNmN3R0ZuS1hDYmJwdWdFS1NaajQ3ZjZ6YVlpS25BUkxDT1lHT2JuZ1ZwUENLeGV1bXEtZWRB0gHkAUFVX3lxTFBCczNwOWJYU0EtUGNPak8xM282cVpROC14WXFQQWlLcFJJVGZhUlhDZTQ2Z1hGUFFTODd1cmNmRW56X1NRdnB3SjBreGo5ZDY2cWp3dDU0bGIxSW9MQ1Vkenh2Y2txdlJ0cHVZWGp4Q2RFRFlPeVNfQlo5M3pXN244bWN3OVB0THk0R1pYMXdtR1FvenZ2N1lQNEpKX28yMGFtakM0QXZjMThSbVBsZVh6MmdqMko2bXRFNUtQbEJWeEFVTU1yR1VvMGpBc0lhX182SmVFVzF3VThJeEdGYVJiQmpHdg?oc=5",
+          "fecha": "2026-12-22T18:42:21.000Z"
         }
       ]
     },
