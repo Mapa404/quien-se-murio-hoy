@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-22T19:43:13.206Z",
+  "actualizado": "2026-12-22T20:12:21.154Z",
   "personas": [
+    {
+      "id": "prensa:adolfo kuznitzky",
+      "nombre": "Adolfo Kuznitzky",
+      "descripcion": "reconocido abogado sanfrancisqueño y autor de numerosas obras",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-22",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-22T20:12:21.154Z",
+      "fuentes": [
+        {
+          "titulo": "Falleció Adolfo Kuznitzky, reconocido abogado sanfrancisqueño y autor de numerosas obras",
+          "medio": "La Voz de San Justo",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdzVKbVRBSTdMczVPTnMwM2U5RWFkN0pKN1lKQkJxbHZfYkNTUFlIZ2tSWXM5SnZTOHJJYV91d2JRdENBaVlZeVVjWnhEWlNucFBMdkRJZmFTdUF1b2RQQnNzN293VEd3NjdjcXRYQzhHbE82WHg3YmlTZm5DaUVhNFcwb3FxeGlTYXZLMFE4T3NSMTlLRWpJR3ZWVjRHR29MRkZwOXpwdWJNVHNuUkZhSThIc3hhdDRVVTRzSlVQcw?oc=5",
+          "fecha": "2026-12-22T19:54:02.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:flaco poletti",
       "nombre": "Flaco Poletti",
@@ -28,6 +52,12 @@
           "medio": "ADNSUR",
           "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNR1dOd0U0SFZEMlBnNF9Cb2dLelNkcXZlaHdEd3c5dkNRSFRHcE1wRmxsWXBwRGpuTHJUbi1hVElBXzFmWGhwblpPWDFzRVdzVElvbEc0WHpPdEM5bWVSVm5NWGNwMzlPVjJEdlpiX2hTLXRXTTIweEZXVzZvMDduX09TN012Rzk4NmlfRW9yMU1PeTdlT2liTE44a3JyaExZNE9YbWtmSFNCc0lsQThHbWdxZTNnalpfUzlQM0hmcDFYdjlVbjlVTzctRENmNjVCbGJVME5sRXFyYnRqUkw4WVowaWJKbVE?oc=5",
           "fecha": "2026-12-22T18:40:52.000Z"
+        },
+        {
+          "titulo": "Murió el Flaco Poletti, leyenda de Estudiantes: cuando fue preso en dictadura por 30 días tras una final",
+          "medio": "TyC Sports",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPQUU3eUFibnJuOTRXV2FsVFN1a3IteGk2TWJWZUJrOC11eXVXZHVHMmxwaEZxZk1tX3pYRDI3RlN0dUQxOGxlQ2YycHJGVlJabHlPYlh3b0E5SUMwVE5WRzJDMF9wOFZrNGtBdnVGR2N6U3hlWGJPakRJMThkXzdWWVlmdy1OM0Yzb3k1bDRZc3IwbGNhT3NqN1lfVHV1aE5KNG5NTk9WNkIxU0Y2YzBNaHIxbzA1N1BlOWNFbXpBLXM0T1p0TzBoclBjaVIyZGIyUjYwQk1FcXQ5b2hvamQxWldySkl2aERvOUhSTTVpZElVSE5xU0h5ekUydVdjdw?oc=5",
+          "fecha": "2026-12-22T19:55:15.000Z"
         }
       ]
     },
