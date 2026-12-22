@@ -1,6 +1,32 @@
 {
-  "actualizado": "2026-12-22T20:40:52.176Z",
+  "actualizado": "2026-12-22T21:09:30.531Z",
   "personas": [
+    {
+      "id": "Q142445841",
+      "nombre": "Domingo Amaisón",
+      "descripcion": "",
+      "descripcionEn": "",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Domingo_Amais%C3%B3n",
+      "muerte": "2026-12-22",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-22T21:09:30.531Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Domingo Amaison, prócer del atletismo nacional e impulsor del boom de las carreras de calle",
+          "medio": "Clarin.com",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZS1YMXA1bWRlNVFOMmpPWUdqckh6RVRnbkl2NTFzUWxoRDN2WllMdHJwa2JKa3RuaGNDang5cHJsZjZZNEI1aXdGbDQxS2RObmRUeVhqNXVWQmVtQUpKaWkydHlya1FuaVFCbDVBN1NFdml1SGRyTm5UNVk5b0FrTi1OandhWXRFZVZYbXFULVZYMlY3NGlSVkdUQzFNMVhGaE9PY0RWT25qeE1yMkExSGRmV2dBaXVyenAya1R3OG9OeU1N?oc=5",
+          "fecha": "2026-12-22T20:57:06.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:adolfo kuznitzky",
       "nombre": "Adolfo Kuznitzky",
