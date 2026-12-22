@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T22:35:13.419Z",
+  "actualizado": "2026-12-22T23:04:11.088Z",
   "personas": [
     {
       "id": "Q142445841",
@@ -13,10 +13,10 @@
       "fotoCredito": null,
       "wikipedia": "https://es.wikipedia.org/wiki/Domingo_Amais%C3%B3n",
       "muerte": "2026-12-22",
-      "edad": null,
+      "edad": 92,
       "confirmado": false,
       "fuenteDatos": "wikipedia",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-22T21:09:30.531Z",
       "fuentes": [
         {
@@ -24,6 +24,18 @@
           "medio": "Clarin.com",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZS1YMXA1bWRlNVFOMmpPWUdqckh6RVRnbkl2NTFzUWxoRDN2WllMdHJwa2JKa3RuaGNDang5cHJsZjZZNEI1aXdGbDQxS2RObmRUeVhqNXVWQmVtQUpKaWkydHlya1FuaVFCbDVBN1NFdml1SGRyTm5UNVk5b0FrTi1OandhWXRFZVZYbXFULVZYMlY3NGlSVkdUQzFNMVhGaE9PY0RWT25qeE1yMkExSGRmV2dBaXVyenAya1R3OG9OeU1N?oc=5",
           "fecha": "2026-12-22T20:57:06.000Z"
+        },
+        {
+          "titulo": "Murió a los 92 años Domingo Amaison, creador del maratón de Buenos Aires y gran atleta",
+          "medio": "TN",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMXhXS3V4dE03ZHVLclJmVmZid3hNVm1pV1FjeGlGb2hFT0JBMjF1Qmw0T2E3ZHlfVmlTM2hDdnhSQ1IyRDR6Q1AxbjFKajZQcmwtTnF0NXFCZGVyQ2FZWFg4cHVTb3FuT3RLTHVTZllWWGZycGpHSFFtWGNKVGpHbkpRY25mNUJYQnpEdVJLcEpYUmtWeGdLZVlvM2loemxYM0VDaDktaWJwb3hfSkdGd1JyVmF4Z2pkdzdtV01MS1pPYXJrY2xMdEg2b9IB3wFBVV95cUxQSFBoWnJnOEZJaFd1b2FSOGpiT21lLU1TbG5HNUx5XzYzT3kzSlA1Q3U4VEVjaGRGTTdtVmhWeGYxOHBBN2lrZ2V5b1VKMzlHQ3c5ZEs5ODdCZGNTejhzQXdNS2daRHdDT3FtNXRyYTFSc1g1aGlpdF9XanNHa1luNXRlMWlvWjJLcjhnOTExZlJDcllPN1dVakdKVmRQdnBGeFFGVjZ0MXJGRzdBZGhwbFUwbmVqcUpEUVV6M3k2STFzNmpyTjlKNEdYQjFhSTdKNXpnWTU2YzNaMC1aRFJV?oc=5",
+          "fecha": "2026-12-22T22:32:49.000Z"
+        },
+        {
+          "titulo": "Murió a los 92 años Domingo Amaison, campeón argentino y creador de la maratón de Buenos Aires",
+          "medio": "TN",
+          "url": "https://tn.com.ar/running/2026/12/22/murio-a-los-92-anos-domingo-amaison-campeon-argentino-y-creador-de-la-maraton-de-buenos-aires/",
+          "fecha": "2026-12-22T22:32:49.000Z"
         }
       ]
     },
