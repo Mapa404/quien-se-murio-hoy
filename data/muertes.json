@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-22T10:11:08.156Z",
+  "actualizado": "2026-12-22T10:39:36.480Z",
   "personas": [
+    {
+      "id": "prensa:julio sosa",
+      "nombre": "Julio Sosa",
+      "descripcion": "histórico dirigente ferroviario de La Fraternidad e ITF",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-22",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-22T10:39:36.480Z",
+      "fuentes": [
+        {
+          "titulo": "Falleció Julio Sosa, histórico dirigente ferroviario de La Fraternidad e ITF",
+          "medio": "LineaSindical.com.ar",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeDl1Vlh1Vm5FcWlCWkhkaW5oTWc2WTVwdDFjYlJtOU5sRGQ3TjE4NklCRXF2UDB1dnVVRGZHazh2VmVES0ZTTGNFQzREUjhQWXcwYVUzMkZsSFFPZ3ZQU1Z4WWpwbGZnQTZUWFVnX1hWbDVscDVyelNBX2xSdmxzbEFUSjhqTkFVZmg0U1NFTDJGRzMxVVBfX2c3UHU3M1BqWEFwSXZDcFpZdmZjMnc?oc=5",
+          "fecha": "2026-12-22T10:38:09.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:raul marin",
       "nombre": "Raúl Marín",
@@ -194,6 +218,18 @@
           "medio": "ELHERALDO.CO",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWFFPSkd1MkFQT3RIeUd5ZDVRR2xOMG45aWN0ODVVR1hsYm9oLWc2dUpEUV9CNHU2dTRjMEZWenBWUGU1MUZQaVFjLUwyZEZYeFROOS0xNXFQVGtpeHZFR3d4SlNURkZDS0tVeGZTcjAzdi1fYzdBSGNFWGYxcGt2RWFhVGJZdkNwNWI1VmthZVJ4eVdmVjJHQmFFVmNzYXEwRVhyM0JibTh2UdIBxAFBVV95cUxOUnZ5eGw0aGRiQ2R3dGJVU0JOUGhaYmtMTDgzbjJHdTUzYjU4VGNKVXdCVFVVYVRiaFNWSFQ0WUdpSUsxYjJXbXI2c253bGZEUkJfSkcyOUZ3MTl4eUZqYWZKZjlRUzRVOVI5QWdSMVEydUY3bGhGZ3JzeWR1YkZ4XzdFMEpOd2ZCb0Vpc3B1TTJFdmEwWkoyOTVmMWJyMGJkeENEaVFFUVhSMzRzOHBBNGdaNkVIVnEzaEh2ZVNuS2Jid28x?oc=5",
           "fecha": "2026-12-22T03:14:40.000Z"
+        },
+        {
+          "titulo": "Murió a los 79 años Richard Portnow, uno de los actores de Los Soprano",
+          "medio": "TN",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSUJ2VkVPblF6a3g2RGl2LXl2bFdFdXliclAtX2IyUGVMN0FHQjRhWE92ZTd2YWxLTDNwSDc0MUpKTS1NbUtQZVNubVJIXzJfSkdEWG1IWFBzcGs2UkotcFVsZDN5TDF4a1NGanFUMzZ6UVFaazNsZWQ2SmtLSm5aWHF6eEYwbUFlN0RBODBzRmU2NkdOUFNHcVlkVTkyaWZNb2MtQkRsMkpnT3lsblVPQTZrR2_SAcgBQVVfeXFMTmxoeEI1dkxOWEJzTjRBcFVkYmxROWVoU3hEQXplQTh5cDNpa05qNWpjYkl4YUg1cDFxSXlfUENfb0FQNkpWN3dyZnNDeEVLcWgyam5HcWFZVlRaQ0gyRVpLT3lQRDRPb1FpQjJOc25LZjB1NXBmQVhQbjZFV1VMV1NGLUV4UGF3VXFvbm5razRvT3BwTzJ1TkdXV2xaU3dHaXFCWDdKZVVnN2VnZXUydmdLdjNxd1lXSHVlcS1ZMjNhQnp5ZUhpb3g?oc=5",
+          "fecha": "2026-12-22T10:19:18.000Z"
+        },
+        {
+          "titulo": "Murió a los 79 años Richard Portnow, uno de los actores de “Los Soprano”",
+          "medio": "TN",
+          "url": "https://tn.com.ar/show/hollywood/2026/12/22/murio-a-los-79-anos-richard-portnow-uno-de-los-actores-de-los-soprano/",
+          "fecha": "2026-12-22T10:19:18.000Z"
         }
       ]
     },
