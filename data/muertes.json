@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T15:24:56.951Z",
+  "actualizado": "2026-12-22T15:53:30.085Z",
   "personas": [
     {
       "id": "Q26924469",
@@ -20,7 +20,7 @@
       "edad": 80,
       "confirmado": false,
       "fuenteDatos": "wikipedia",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-22T15:24:56.951Z",
       "fuentes": [
         {
@@ -28,6 +28,12 @@
           "medio": "Diario El Día de La Plata",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONjFkcks4bF93ZzlwMENhcW9DSlRuSlgzZE9RX01DRmt5SEtJNTU3Q3lfVThmUm1qMnozLXhtMHVodGRTWmFvcFNaX3Z0YU03S2hPS0M0Mi10dkgzbndrOWR2WC03OGNtYkJHVUtUb2taQ04ybDBGLVBOVWpreDduUThRODJ4V0pObkxtbnJ1N0w2dVo3Sl8yTWphTGJ6cFE?oc=5",
           "fecha": "2026-12-22T15:02:23.000Z"
+        },
+        {
+          "titulo": "Luto en Estudiantes: murió Alberto Poletti, el arquero campeón del mundo en 1968",
+          "medio": "0221",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZEVOdjk3b2gxc01yRWxjYkNKVWxfVnJTMEVNc2w4dWZtTnN6bVRfWWhockR6ZmJKR3cxZXdMRXlVajROaE1fZHBnY2ZtVENCZ2dvTjFfUUxmMDhSREJoRlp1TkFFYzNscE1wODVBNzhFYmprM0lia0pUNS1XY2hnR3ozaTJjTE1ieDNoVWxsLTI3bnpNNno1b3NLSFpUQnNjek53d05RanY4MHZ6WFh0SFR2NzBpVVnSAbwBQVVfeXFMTXdkRWFKTktrTnE5QUZCa1FRYWV1ZUN2d3puZU9aNm96TzRwVU1fUE1TYW83WGQ5NVA1SnNlZ3dTU2pTWEctZnc4QndZbVZCM052c3l1ZGxGU3k5WXcyUEF6NUZzVEFRUWFKWHlyWnRqc2pHWklDNWF0OGR1RkdsNXJaRGNaYXlLaHVJd2NPT1Nrb3dEUEk5eUlQclVrblk4bE9oRkZ0TDdzTExyWkx4N2tJTVpxMkg1OU9kN2M?oc=5",
+          "fecha": "2026-12-22T15:33:00.000Z"
         }
       ]
     },
