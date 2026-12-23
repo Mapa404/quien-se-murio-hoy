@@ -1,6 +1,32 @@
 {
-  "actualizado": "2026-12-23T21:55:26.040Z",
+  "actualizado": "2026-12-23T22:23:56.701Z",
   "personas": [
+    {
+      "id": "Q30904584",
+      "nombre": "Ricardo Degoumois",
+      "descripcion": "piloto de automovilismo argentino",
+      "descripcionEn": "",
+      "nacimiento": "1999-02-17",
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Ricardo_Degoumois",
+      "muerte": "2026-12-23",
+      "edad": 27,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-23T22:23:56.701Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Ricardo Degoumois",
+          "medio": "ACTC",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Za3FCMGJ3ZGxHazhfeWs2VXlPY0djXzVtVVF1QjV3WEJvUWFPVjRWQV9qRjE3blpSREZaWnowajc3NFdJZDJVZENHVEJKRTB3M0pkZTV4OW9OOURYWVRKQlBLVE96UQ?oc=5",
+          "fecha": "2026-12-23T16:28:52.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:georgina melatini",
       "nombre": "Georgina Melatini",
@@ -224,6 +250,42 @@
           "medio": "Pronto",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYno0QUJHY0pfSkJSUW4yUm9PaVZKUWxJVXpRSFliRjB1OWlXb3JjbmxtbmZQZXQzVTAwRzA2by1lZjAwQ1c1ZUdpN0ppczAyakJCblVyZ3FJamdqNEZYalpLTkExZmlmNlRmRHhBaG8ybk1FcnlaejFvVkZza3BTTTBDTG8xX2VaT2FSbzNSbDBGVXdkYmtpNlh2d2Q3c1Fia3poVzdTLS04ZUFyWExNZ3d6VFdtdl9meVFjUHM3UDZnZw?oc=5",
           "fecha": "2026-12-23T11:24:39.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Q43470821",
+      "nombre": "Domingo Amaizón",
+      "descripcion": "atleta argentino",
+      "descripcionEn": "Argentine athletics competitor",
+      "nacimiento": "1934-04-22",
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Domingo_Amais%C3%B3n",
+      "muerte": "2026-12-22",
+      "edad": 92,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-23T22:23:56.701Z",
+      "fuentes": [
+        {
+          "titulo": "Murió a los 92 años Domingo Amaison, creador del maratón de Buenos Aires y gran atleta",
+          "medio": "TN",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSFBoWnJnOEZJaFd1b2FSOGpiT21lLU1TbG5HNUx5XzYzT3kzSlA1Q3U4VEVjaGRGTTdtVmhWeGYxOHBBN2lrZ2V5b1VKMzlHQ3c5ZEs5ODdCZGNTejhzQXdNS2daRHdDT3FtNXRyYTFSc1g1aGlpdF9XanNHa1luNXRlMWlvWjJLcjhnOTExZlJDcllPN1dVakdKVmRQdnBGeFFGVjZ0MXJGRzdBZGhwbFUwbmVqcUpEUVV6M3k2STFzNmpyTjlKNEdYQjFhSTdKNXpnWTU2YzNaMC1aRFJV0gHfAUFVX3lxTFBIUGhacmc4RkloV3VvYVI4amJPbWUtTVNsbkc1THlfNjNPeTNKUDVDdThURWNoZEZNN21WaFZ4ZjE4cEE3aWtnZXlvVUozOUdDdzlkSzk4N0JkY1N6OHNBd01LZ1pEd0NPcW01dHJhMVJzWDVoaWl0X1dqc0drWW41dGUxaW9aMktyOGc5MTFmUkNyWU83V1VqR0pWZFB2cEZ4UUZWNnQxckZHN0FkaHBsVTBuZWpxSkRRVXozeTZJMXM2anJOOUo0R1hCMWFJN0o1emdZNTZjM1owLVpEUlU?oc=5",
+          "fecha": "2026-12-22T22:32:49.000Z"
+        },
+        {
+          "titulo": "De dormir en la pensión de Independiente al Olimpo del atletismo: el adiós a Domingo Amaison, el maestro que nos enseñó por qué corríamos",
+          "medio": "TN",
+          "url": "https://tn.com.ar/deportes/2026/12/23/de-dormir-en-la-pension-de-independiente-al-olimpo-del-atletismo-el-adios-a-amaison-el-maestro-que-nos-enseno-por-que-corriamos/",
+          "fecha": "2026-12-23T21:11:04.000Z"
         }
       ]
     },
