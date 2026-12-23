@@ -1,6 +1,50 @@
 {
-  "actualizado": "2026-12-23T10:30:58.479Z",
+  "actualizado": "2026-12-23T10:59:27.940Z",
   "personas": [
+    {
+      "id": "Q105396555",
+      "nombre": "Jorge Bocacci",
+      "descripcion": "periodista, locutor y presentador televisivo argentino",
+      "descripcionEn": "",
+      "nacimiento": "1945-07-02",
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Jorge_Bocacci",
+      "muerte": "2026-12-23",
+      "edad": 81,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-23T10:59:27.940Z",
+      "fuentes": [
+        {
+          "titulo": "Dolor en la radio y la televisión argentina: murió Jorge Bocacci a los 81 años, histórico locutor de Titanes en el Ring",
+          "medio": "Canal26",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQbjFXQ2tKVUEybHFRM3pkRDhjWXdORW1ZQlh0NFg2MXc5dWVIU1IxNGVmYTlhMFhxRmZnMEozS3l6NHJqTm53U3hqWDcyTWNsN3JEaVZTZGNNeUFSWmIzcXFHdTF0Q0lnQlliR1o1dkdpMkJTLVRrcF9ZLWJKYmN2TTRhTnZLUTlUR196bExuazk1bTZ2ZUlxQm9NVFRBRTNaNk9MVjNlT25Xc1lxZGc3NkNHNHpFdk5UeDFfd3N2RHM4NllYbU5MYXVEbEF0cGdxRnlkcm80MVZyMkU3X2F2YzdURlFqY0RLZTlqMmJ4YXBTNFZXTi1HT0Nn?oc=5",
+          "fecha": "2026-12-23T10:41:56.000Z"
+        },
+        {
+          "titulo": "Murió a los 81 años Jorge Bocacci, la voz que presentó a los Titanes en el Ring y defendió el tango en la radio argentina",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNSmI0YWJ4WHEzYUl0eVBWX1JqR0htdnRRQmc2a2tNQk1RWl9nMHJHZjA5b0lCVmFyeHdnVVNieTVwTG1teWNKZktHYklxQ1lzYkhNRGF3ZHViTEZRQThpUnlkby16UmEzYnFaWGhaeUVTREZYSzZTTTZIUE93a3ZEeUVHamg4Qm40OFBUX18yejdGLWpfcXZEYWJPU3d5V25SN2VaOEs5N3piV0M4Z0pVZkpndkxaNDJMcThxSl9NQ2xzT0hUa3JyNFRqbF84TFFqcWtNS0lsdVZBcWQwT2YzSnVVSFlmU29PeU9BSjFNZDNKcTc1UjFkZNIBkwJBVV95cUxNS2JNdUE0X3JZTXhHczVMUkhpUm1jVnZqV0VfdUdvbjFmcFhmZWZPd3czUTIybndLa2hPZWFiT241c0NweWdEUl9aOVJWRTZwV2xkWlZvRkpJc3B3M2JrdGh1cWlzdUFLVmVuOWVDVV9xUXBPNVpVbzU5SFF6NW9XVmFMeWxyRUdHRUt2cUZlNDdnci0xUHhYQlVEYXIwd0RsMVJzWXBTSndjQ2tWUjhGeGZuSGpEamZySHBneVhHSUljT1NlaDdsMkRPV1JBQnRlTERVSU1pN3Z1clFUdGcxMElid0xmZzVydW1tRTljSDh1amQ5Z3k5UlNBZ0lhVnEyUmNrTXFqcHFTZjF2QzFER2wzMA?oc=5",
+          "fecha": "2026-12-23T10:22:00.000Z"
+        },
+        {
+          "titulo": "🔴 Murió a los 81 años Jorge Bocacci",
+          "medio": "La 100",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWWktOENJYzhBNTczZGZObldWTG1xeGhQUTRFMkZ4aV9ad19CYkVfYmpKOE8yUEk3cXRDX1lyQ3RfbzlaWUxHTEtBRzFsbUV0MHJhdDBXT1ctSmk1N2xxT3o2YlZnQXVmZ1gwMWtaSWN3WmhHejJGcGZUZFFGOWswY1pB?oc=5",
+          "fecha": "2026-12-23T10:40:55.000Z"
+        },
+        {
+          "titulo": "Murió a los 81 años Jorge Bocacci, la voz que presentó a los Titanes en el Ring y defendió el tango en la radio argentina",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/teleshow/2026/12/23/murio-a-los-81-anos-jorge-bocacci-la-voz-que-presento-a-los-titanes-en-el-ring-y-defendio-el-tango-en-la-radio-argentina/",
+          "fecha": "2026-12-23T10:48:20.000Z"
+        }
+      ]
+    },
     {
       "id": "Q43203",
       "nombre": "Clint Eastwood",
@@ -78,7 +122,7 @@
       "nombre": "Domingo Amaizón",
       "descripcion": "atleta argentino",
       "descripcionEn": "Argentine athletics competitor",
-      "nacimiento": "1936-04-22",
+      "nacimiento": "1934-04-22",
       "argentino": true,
       "pais": {
         "nombre": "Argentina",
@@ -89,7 +133,7 @@
       "fotoCredito": null,
       "wikipedia": "https://es.wikipedia.org/wiki/Domingo_Amais%C3%B3n",
       "muerte": "2026-12-22",
-      "edad": 90,
+      "edad": 92,
       "confirmado": true,
       "fuenteDatos": "wikipedia",
       "publicable": true,
