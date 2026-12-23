@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T00:59:21.909Z",
+  "actualizado": "2026-12-23T01:27:50.227Z",
   "personas": [
     {
       "id": "Q142445841",
@@ -388,8 +388,8 @@
     {
       "id": "Q3361195",
       "nombre": "Richard Portnow",
-      "descripcion": "actor estadounidense",
-      "descripcionEn": "American actor",
+      "descripcion": "actor estadounidense (1947–2026)",
+      "descripcionEn": "American actor (1947–2026)",
       "nacimiento": "1947-01-26",
       "argentino": false,
       "pais": {
