@@ -1,6 +1,54 @@
 {
-  "actualizado": "2026-12-23T14:19:03.669Z",
+  "actualizado": "2026-12-23T14:47:28.262Z",
   "personas": [
+    {
+      "id": "prensa:raul robles",
+      "nombre": "Raúl Robles",
+      "descripcion": "histórico dirigente de AMET y la UCR en Santa Cruz",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-23",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-23T14:47:28.262Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Raúl Robles, histórico dirigente de AMET y la UCR en Santa Cruz",
+          "medio": "Tiempo Sur",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLS13UW1CbjBxbUhSM1FtLXVwM21xN2xsYm9HbHRRRGlmcHZ2WWFpUEd4X0FwMWRrVlQ0MW1YWGhZNVI0alFVakRpUmdKaFBGVkliVjF2cEdZeF90c2dhQVRrRTkxdmV1NmI3OXRuSVgySV95bFVTaXIxcVhwUHlhdHc2UVo5QTgyX2JwR2lMSVNkS2VWdnVIY1ozbWxMOW8?oc=5",
+          "fecha": "2026-12-23T14:25:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "prensa:fernando delgado",
+      "nombre": "Fernando Delgado",
+      "descripcion": "histórico periodista deportivo de Osorno",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-23",
+      "edad": 102,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-23T14:47:28.262Z",
+      "fuentes": [
+        {
+          "titulo": "Falleció a los 102 años Fernando Delgado, histórico periodista deportivo de Osorno",
+          "medio": "Diario de Osorno",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUllScEN4cFRDSm5SMVV3UjludE1ZeXpOVlNmMzJUVm9mbkp0d0xjUS1zeWVITk5paVNnSnJqWklvU2F6Ml9WcE1lNGs4UVpyQ3o2dU43eDAyOEkzb00wcU82aU54R0pQYjllNmpsbDJrdEN2eWV5WnBQYjRLVTc0bjZGbTA5ZnpMNnFRX190V2J6WWE1emNOaVk2bUMtaVM4UE1vc0J2NTBrNkc4ZlpfVGxrNUt6YllNbTE3dWpUbV9GdmVOYTM2bS1ycHRIZm5PWXBoUg?oc=5",
+          "fecha": "2026-12-23T14:06:00.000Z"
+        }
+      ]
+    },
     {
       "id": "Q105396555",
       "nombre": "Jorge Bocacci",
