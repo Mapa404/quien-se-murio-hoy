@@ -1,6 +1,76 @@
 {
-  "actualizado": "2026-12-23T20:58:33.420Z",
+  "actualizado": "2026-12-23T21:26:58.667Z",
   "personas": [
+    {
+      "id": "prensa:georgina melatini",
+      "nombre": "Georgina Melatini",
+      "descripcion": "atleta",
+      "nacimiento": null,
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-23",
+      "edad": 27,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2026-12-23T21:26:58.667Z",
+      "fuentes": [
+        {
+          "titulo": "Conmoción en el deporte argentino: murió a los 27 años Georgina Melatini, medallista en el Mundial de surf adaptado",
+          "medio": "TN",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMUg2VXYtTGRmVzdpaUdNME9FSWo1OG9WWlFPcWZaNGRkZEF3dUcxMHM1M093S0l4ZmlweUI3cU9NRUpXYXlTYU1qOWZ2YTBIb2o3bTFLQTMtYkhQaUhUQ3hQZEJpTkdpRVJQQk9mQ1VTVHhwMTFHejRxOUxGOWN1eERlT1VxTklqd0VxS01ucmFmVTN4aHRncXNaTHp6LUVySTFzY0YxWGZrUDg4ZTFpa25VNk9RZjdLeVlmTThWRDNWT3BWd2F2NWEyWUhvLTBYTjYxS2NQSjc4bzZPVUZERkhqczhEWTDSAfsBQVVfeXFMTjM4RFJDY3M1Y3ZvbG41bWtmYUJWUmkwbEI3NkwtYlBaV3FoS3lSRVpuTDNhQnhCemk2SEl3VFFmNDlGcUJOQUNYRzg4UWg5NDBHZXVfY0JKTWNJZXRtMC1xeVZwaGRrWGdlU01mSm1jS1NMVzRpNDVac0E5cU1wak9pUkloMFE0OGJjTXQwai1VdlotS2lQS2N1SmVBQmE3LUljVW01S3Z1bW9vd2c4NG5QZVJueVJXV2NuUzhncjRRNTVRcHpSd3RkVWR2RDAwR0kwQXBqMThSOHRkQnFjM3VxdS1jSk1LRDJlUU14ZEJMYnc1NWtKN2lEODQ?oc=5",
+          "fecha": "2026-12-23T16:05:33.000Z"
+        },
+        {
+          "titulo": "Dolor en el deporte argentino, murió a los 27 años Georgina Melatini, referente del surf adaptado",
+          "medio": "El Esquiu",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOU2hYQUt6RDhCUW82eE82VmJJWm4ySXNTXzloeDR5UzA5WHZqaDgzc3VkUjZEc2JzTVVTMFpZbXo5dmpCUUtRSURFdzdfMjY4ejhMandXY2NOTjJ6dWVTVGt4cTJYWGFxTGtJSzh6LTRLMkJlcjRlLUhDaG54TXBjSDVIUFotamVMOFN3ZWwwSGJKUzliMGdicEJnVTlsNWVyVTBQc2xLWWhsVU1uQzQ3dkVjMFFRNHhkbVJ2ZnFjaE9UTTZzT3ktTUUxOHhOS1M0elVVNjhZR1FfaGR6LXZaRlJYMFJ4dWM?oc=5",
+          "fecha": "2026-12-23T16:38:23.000Z"
+        },
+        {
+          "titulo": "Conmoción en el deporte: murió Georgina Melatini, medallista en el Mundial de surf adaptado",
+          "medio": "Cadena 3 Argentina",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSzB6NkthbEpJbkRlczVjNHFGcTBSa1JXbmg1TEl6MW5lc2s2T09VLTE0YV93bG1VR1JzNlVpck5RR0pUN2RTSWpVY3lPemlOeXRwM2lVbHpqd3d5TGtMUTFxWGtsaFg2SUtqLXN0S2N3d1pyOUhFNjVDZ1YyX1dibUNZS0FfR19BRlNGVXlhenNhamk3WGNXVFFjUy1fb1J1MkI0aklseTcxZjRrUjBQczdqa28zZkV2VUNuMEFrT0VxLWp4dkJoNERQRmtkMUxXaUtj?oc=5",
+          "fecha": "2026-12-23T17:45:52.000Z"
+        },
+        {
+          "titulo": "Murió la atleta Georgina Melatini, referente del surf adaptado",
+          "medio": "AHORA Entre Ríos",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81RXpvVkJxTXRqSHIxeFB1WEkyUk4wWURWMXQ3WjZQVTFTYXhHRWF6dWlZSUQ5WDdFWkJYdUswZFZrVERCWkUyc0JHQkJXOTJFQV9lQXUxNkZEb2FsRzlzU2k0dDdaNXV3ZEZPbm9WQ21xb3RnYkE?oc=5",
+          "fecha": "2026-12-23T16:31:32.000Z"
+        },
+        {
+          "titulo": "Falleció la medallista mundialista argentina Georgina Melatini",
+          "medio": "Duke Surf",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOU1KRzVkcFMzYW5RdlpvZ2RtM0dudlV5czFxdjZLb2dOSVlma0Z1TVFaQ2FWbTlaVjVySF8tS1JfM0FCLUdzWnYtMWw0V0NNZEJNRzB5dFNLcGpoTnQtTzNWWHlaYUs3Mm9VWnA5Z3JFeGk4RDNzRTZHeUgxX21KUDF6ZDY1U1gzS0cyeA?oc=5",
+          "fecha": "2026-12-23T13:42:52.000Z"
+        },
+        {
+          "titulo": "Conmoción en el deporte argentino: murió a los 27 años Georgina Melatini, medallista mundial de surf adaptado",
+          "medio": "InfoVeloz.com",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSFpQVWd5UFJPb0hyZ21CUFJhYURTd0RDd1NTSUZWYUdHaFZtLWhvY2NRUGplRHJaMVhVaXdYXzBwaDNPVG1MT0VtWE5Oc05uWk5MejA2MUhNdzI1aWJYUF95U1VDMVl0NGxEQjFzNXkwWmEyc1E1ZkRSOFM3d3BDRmEyUk9ScGc3UzNWTEJ0SXZ3Z2lGUFcxcHNXQS1VakNkX0o1eHVKbnpRSTFsMTRXWWxCbE5MVXBISC0yMFNhTjlSYUNkMjlZMjhPb09sMGgzVU8zZ1QxVWJHbnJ4Vnc?oc=5",
+          "fecha": "2026-12-23T19:15:19.000Z"
+        },
+        {
+          "titulo": "Murió a los 27 años Georgina Melatini, destacada referente del surf adaptado argentino",
+          "medio": "Rosario3",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPS09aa0lPNElrMkthQ0p4Yy1jN2lMNVhSb1NyOFQ2SkdxbEp0S0E1ME5LWGd0ekRFM1dGLWQ5ZXo2bXlETjg1Sy1uaWktVWdNaFI0V1FWS0k1UkQ3M2ZNV011bmVCcVFsX1d5WmJERVVSYnZRZF9EM3d4WnlzV05MVm8yUnYzXzZUeXViYmVaRUVVRzVXaG1rM1VpR1pVdlo3OUpHTWxJbC1pWEltWVF2T3dTVmRtUnVPWnlVbFN1RlVjdml0MDJoNHk0WG9BVlRPVEVfbdIB1AFBVV95cUxPS09aa0lPNElrMkthQ0p4Yy1jN2lMNVhSb1NyOFQ2SkdxbEp0S0E1ME5LWGd0ekRFM1dGLWQ5ZXo2bXlETjg1Sy1uaWktVWdNaFI0V1FWS0k1UkQ3M2ZNV011bmVCcVFsX1d5WmJERVVSYnZRZF9EM3d4WnlzV05MVm8yUnYzXzZUeXViYmVaRUVVRzVXaG1rM1VpR1pVdlo3OUpHTWxJbC1pWEltWVF2T3dTVmRtUnVPWnlVbFN1RlVjdml0MDJoNHk0WG9BVlRPVEVfbQ?oc=5",
+          "fecha": "2026-12-23T19:50:00.000Z"
+        },
+        {
+          "titulo": "Conmoción en el deporte argentino: murió a los 27 años Georgina Melatini, medallista en el Mundial de surf adaptado",
+          "medio": "TN",
+          "url": "https://tn.com.ar/deportes/2026/12/23/conmocion-en-el-deporte-argentino-murio-a-los-27-anos-georgina-melatini-medallista-en-el-mundial-de-surf-adaptado/",
+          "fecha": "2026-12-23T16:05:33.000Z"
+        }
+      ]
+    },
     {
       "id": "Q1712353",
       "nombre": "Julio Cesar Vidal Ortiz",
@@ -274,6 +344,12 @@
           "medio": "TN",
           "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSFBoWnJnOEZJaFd1b2FSOGpiT21lLU1TbG5HNUx5XzYzT3kzSlA1Q3U4VEVjaGRGTTdtVmhWeGYxOHBBN2lrZ2V5b1VKMzlHQ3c5ZEs5ODdCZGNTejhzQXdNS2daRHdDT3FtNXRyYTFSc1g1aGlpdF9XanNHa1luNXRlMWlvWjJLcjhnOTExZlJDcllPN1dVakdKVmRQdnBGeFFGVjZ0MXJGRzdBZGhwbFUwbmVqcUpEUVV6M3k2STFzNmpyTjlKNEdYQjFhSTdKNXpnWTU2YzNaMC1aRFJV0gHfAUFVX3lxTFBIUGhacmc4RkloV3VvYVI4amJPbWUtTVNsbkc1THlfNjNPeTNKUDVDdThURWNoZEZNN21WaFZ4ZjE4cEE3aWtnZXlvVUozOUdDdzlkSzk4N0JkY1N6OHNBd01LZ1pEd0NPcW01dHJhMVJzWDVoaWl0X1dqc0drWW41dGUxaW9aMktyOGc5MTFmUkNyWU83V1VqR0pWZFB2cEZ4UUZWNnQxckZHN0FkaHBsVTBuZWpxSkRRVXozeTZJMXM2anJOOUo0R1hCMWFJN0o1emdZNTZjM1owLVpEUlU?oc=5",
           "fecha": "2026-12-22T22:32:49.000Z"
+        },
+        {
+          "titulo": "De dormir en la pensión de Independiente al Olimpo del atletismo: el adiós a Domingo Amaison, el maestro que nos enseñó por qué corríamos",
+          "medio": "TN",
+          "url": "https://tn.com.ar/deportes/2026/12/23/de-dormir-en-la-pension-de-independiente-al-olimpo-del-atletismo-el-adios-a-amaison-el-maestro-que-nos-enseno-por-que-corriamos/",
+          "fecha": "2026-12-23T21:11:04.000Z"
         }
       ]
     },
