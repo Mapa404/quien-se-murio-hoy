@@ -1,6 +1,78 @@
 {
-  "actualizado": "2026-12-23T01:27:50.227Z",
+  "actualizado": "2026-12-23T01:56:28.674Z",
   "personas": [
+    {
+      "id": "Q43203",
+      "nombre": "Clint Eastwood",
+      "descripcion": "actor, director, guionista y productor de cine estadounidense",
+      "descripcionEn": "American actor and film director (born 1930)",
+      "nacimiento": "1930-05-31",
+      "argentino": false,
+      "pais": {
+        "nombre": "Estados Unidos",
+        "nombreEn": "United States",
+        "codigo": "us"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Clint%20Eastwood%20at%202010%20New%20York%20Film%20Festival.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Clint_Eastwood_at_2010_New_York_Film_Festival.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Clint_Eastwood",
+      "muerte": "2026-12-22",
+      "edad": 96,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-23T01:56:28.674Z",
+      "fuentes": [
+        {
+          "titulo": "Luto. Murió Clint Eastwood, una de las grandes leyendas de Hollywood, a los 96 años",
+          "medio": "La Voz del Interior",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVE12MjhFWWpwNDNHMC15cXRGRWNlcDJIUWdJRW1IMXZ4SWs2S3ZDWUdIZ2hLdkFmZS1KazNSaHJmZlBBNHE4aEgxZGJtZl9BMzBVdW5xNjdiSlpfdndySm9td01tRl84dWlweW1MM0tGVjhzQXlEeTBfbXJMV01WeFJ0Wmw4N1E1VTMyWW93SDhTUG44LXRtQi1DcHRHbi1JSXJJOE1rU21HMi12MnhpVQ?oc=5",
+          "fecha": "2026-12-23T01:50:56.000Z"
+        },
+        {
+          "titulo": "Murió el emblemático actor Clint Eastwood a los 96 años",
+          "medio": "La Nación",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZnhkNnBwenpSdGw2dUdaNzZ6N2tMOEJDVW1YZzhwVUFoOVNxNnpvd0JGVFl3b095Q2liVzJmb0NZU1JLaDJ2cUpFVjNTanFQR0lFcWlpZTIzOFgwanRZUnBtTnEzbTZLaE5MREV6SzJFemc5YUZxOEU0a24zdE9uR2VNSmNHN1E4d080RVV1RGZ3X0Ita1c2dFVLOGlqenZiay12RkpIZGNScWNlQnc?oc=5",
+          "fecha": "2026-12-23T01:48:00.000Z"
+        },
+        {
+          "titulo": "Murió Clint Eastwood, leyenda del cine estadounidense, a sus 96 años",
+          "medio": "Indie Hoy",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOa3hjazNSSWhQeC04UEFIU3FiQmVWRGxqYzJyYlR0ZzlFLTRPYjk4Y0JLWWFDX0tzRVkxMXctbUx2TTBzMkY2bXFrQXZwaGpZejE0RmJhX1pleXc3RnVYT2ZaRDJuSUREeWVCNi0wNTlJeVMzUmotYUZrQURpWGFMMGtBS1dWZ9IBjgFBVV95cUxPc1VIeFdBek1TMmxfUEpVbTNQWkkzbS1PSlhXM04xLVhpR2ZhV2N3QWJ0aVVYeVZXLUZrUnFkakUzaWVWTVZhekRtMmFITkFIMkpJR19MMy1LV01MR1FMblpCS0lMOUJJbDFGdVpWSnJiMlpUN3oza3dxeEVZU1hsZDRTYnZid0dpQ3JpZGNR?oc=5",
+          "fecha": "2026-12-23T01:50:18.000Z"
+        },
+        {
+          "titulo": "Murió el actor y director Clint Eastwood, una leyenda de Hollywood: tenía 96 años",
+          "medio": "Clarin.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY1plc29QUWxySmZ3UXgyWV9lRlNYQjA5ZHczemRyYndNNnhEbjN2NU5jZURyRWxpSHphQ09yM2FDZ0dlWnJ1S0s3Vl95M2szbi1CYTM4NXVvbzE1MGp6U0U3SGt4UHd5TDJDNk14WDZNV0VRNFVlMGF6MlJHNW5pVE05bWtrRlU3Q2xBSUVKVHNsalltaFJiU01IaGs4MVZEV19yM0k0TUlhQVI2clRndUpwTUpqZw?oc=5",
+          "fecha": "2026-12-23T01:44:12.000Z"
+        },
+        {
+          "titulo": "Impacto en el cine: murió Clint Eastwood, la histórica estrella, a los 96 años",
+          "medio": "El Chorrillero",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc095enFFMkg5SXY5bzhPb3dnd3ZuTXQ5UU9Kal9yQ2o5eTA3ZzJkYjdLaGVfT212THdvSUc0SnJMQUhSNVVJbmdlSzRZU05pcGludnJZbDRMNG11V0J6ODkzOVlDTWsyRE85VmVEMmk2ZUxjc0o0ZlJQb0w3aWpWOVRQQW8xRXgwSU9EZ2RaYVJCS2ZwOUNIdWZiV2k3aHo1U28walJ3RTREYWxVQzB5bEIzd29nRWIwU0tYeU9zaDNkRG55aDNVRdIByAFBVV95cUxNc095enFFMkg5SXY5bzhPb3dnd3ZuTXQ5UU9Kal9yQ2o5eTA3ZzJkYjdLaGVfT212THdvSUc0SnJMQUhSNVVJbmdlSzRZU05pcGludnJZbDRMNG11V0J6ODkzOVlDTWsyRE85VmVEMmk2ZUxjc0o0ZlJQb0w3aWpWOVRQQW8xRXgwSU9EZ2RaYVJCS2ZwOUNIdWZiV2k3aHo1U28walJ3RTREYWxVQzB5bEIzd29nRWIwU0tYeU9zaDNkRG55aDNVRQ?oc=5",
+          "fecha": "2026-12-23T01:53:07.000Z"
+        },
+        {
+          "titulo": "Murió a los 96 años Clint Eastwood, leyenda de Hollywood y protagonista de 'Harry el Sucio': ganó varios premios Oscar como director",
+          "medio": "El Tiempo",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOQmtvSWZodmtNZHFMZ0FOcWk2My1TbmVFOUFSWGY0TVVkNktOdzduV1k0amp4OUd0YndNbWZXSHJ1N0FmcnNxSTJxcE9kc3hhM0Z4MlcycFJLQnJmR1dtSUs2SGVHMU5XSVZLZ2lYdGxTOXlrUDl6eHZtdHhRcXRjeExKRzk2M0hCMjlIRmVKNjk0QlhJQzVoRzgyUVZFR0p0UmtGa0pZc21yT1B1TmRMVFdCaG81cE5oVzBEbklxLVBkSldSVHdneUtCdmsxM0JfTzhVVll4bVhvZFlIN2RkTGEwVmw2Y2ZfNktaMUxqOXpCSndHVDRPWEVCUDhYd25XYkpoMWNJUUZScWfSAZACQVVfeXFMT3QtYzMwWlJmbklBbFQ3ZlNtWExKTm03a2g2MldudXRtS0pObm5lcURCVWc3R2NHVHEtOUJEamNFaDA1VENJcDNLYkd3ZnFObGZSODlCdTdSNklVVnFzQmJmR3lvRVZDSnY3WW5yNzJWUzhjNGZPNjFkZ1dCOEJhVGNHXzA3eFdIQlNFVnBIZkdodFpCR0lTb0Vwd0JDWVFFUWFONkdpQU1MU3Zwb0h0WS1CTmJlMkJPTWphRWh3N1hLemdRVGNGTWo0UFV3cFR2M1BjOTFNRl9YSHd5aDFYZlRVZGRWV2doUFBCem5RWjc0VERlMW5zSVBjN3RwOW1HMlhXMHB6a0VURk10ODlVR0E?oc=5",
+          "fecha": "2026-12-23T01:49:30.000Z"
+        },
+        {
+          "titulo": "Clint Eastwood murió a los 96 años",
+          "medio": "CR Hoy",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tU3BacHJ3ZHNwNEU4QzRIemxId1J3SkZBbVRmcVVqU0MtUDZ0WkVCYmlyYU9reW8wa2JkY016R2NTYTFlcEI3UUFOaXpFSXRRQU0xSlgzeHh2dVdxenF2QTc0UTB4VHZaX0dv?oc=5",
+          "fecha": "2026-12-23T01:50:26.000Z"
+        },
+        {
+          "titulo": "Murió el emblemático actor Clint Eastwood a los 96 años",
+          "medio": "La Nación",
+          "url": "https://www.lanacion.com.ar/espectaculos/murio-el-emblematico-actor-clint-eastwood-a-los-96-anos-nid22122026/",
+          "fecha": "2026-12-23T01:48:58.000Z"
+        }
+      ]
+    },
     {
       "id": "Q142445841",
       "nombre": "Domingo Amaisón",
