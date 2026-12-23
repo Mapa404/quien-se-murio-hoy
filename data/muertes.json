@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T09:05:00.217Z",
+  "actualizado": "2026-12-23T09:33:50.132Z",
   "personas": [
     {
       "id": "Q43203",
@@ -13,8 +13,8 @@
         "nombreEn": "United States",
         "codigo": "us"
       },
-      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Clint%20Eastwood%20(2019).jpg?width=480",
-      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Clint_Eastwood_(2019).jpg",
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Clint%20Eastwood%20at%202010%20New%20York%20Film%20Festival.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Clint_Eastwood_at_2010_New_York_Film_Festival.jpg",
       "wikipedia": "https://es.wikipedia.org/wiki/Clint_Eastwood",
       "muerte": "2026-12-22",
       "edad": 96,
@@ -75,10 +75,10 @@
     },
     {
       "id": "Q142445841",
-      "nombre": "Domingo Amaisón",
+      "nombre": "Domingo Amaizón",
       "descripcion": "atleta argentino",
-      "descripcionEn": "",
-      "nacimiento": "1934-04-22",
+      "descripcionEn": "Argentine athletics competitor",
+      "nacimiento": "1936-04-22",
       "argentino": true,
       "pais": {
         "nombre": "Argentina",
@@ -89,7 +89,7 @@
       "fotoCredito": null,
       "wikipedia": "https://es.wikipedia.org/wiki/Domingo_Amais%C3%B3n",
       "muerte": "2026-12-22",
-      "edad": 92,
+      "edad": 90,
       "confirmado": true,
       "fuenteDatos": "wikipedia",
       "publicable": true,
