@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T08:36:13.929Z",
+  "actualizado": "2026-12-23T09:05:00.217Z",
   "personas": [
     {
       "id": "Q43203",
@@ -76,17 +76,21 @@
     {
       "id": "Q142445841",
       "nombre": "Domingo Amaisón",
-      "descripcion": "",
+      "descripcion": "atleta argentino",
       "descripcionEn": "",
-      "nacimiento": null,
-      "argentino": false,
-      "pais": null,
+      "nacimiento": "1934-04-22",
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
       "foto": null,
       "fotoCredito": null,
       "wikipedia": "https://es.wikipedia.org/wiki/Domingo_Amais%C3%B3n",
       "muerte": "2026-12-22",
       "edad": 92,
-      "confirmado": false,
+      "confirmado": true,
       "fuenteDatos": "wikipedia",
       "publicable": true,
       "detectado": "2026-12-22T21:09:30.531Z",
