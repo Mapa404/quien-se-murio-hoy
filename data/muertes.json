@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-23T17:39:03.019Z",
+  "actualizado": "2026-12-23T18:07:29.205Z",
   "personas": [
+    {
+      "id": "Q1712353",
+      "nombre": "Julio Cesar Vidal Ortiz",
+      "descripcion": "sacerdote católico colombiano",
+      "descripcionEn": "Colombian catholic priest",
+      "nacimiento": "1944-06-19",
+      "argentino": false,
+      "pais": {
+        "nombre": "Colombia",
+        "nombreEn": "Colombia",
+        "codigo": "co"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Julio_C%C3%A9sar_Vidal_Ortiz",
+      "muerte": "2026-12-23",
+      "edad": 82,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-23T18:07:29.205Z",
+      "fuentes": [
+        {
+          "titulo": "Murió el monseñor Julio César Vidal Ortiz, que participó en el proceso de paz con las extintas Autodefensas Unidas de Colombia en el gobierno de Álvaro Uribe: esto es lo que se sabe",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/colombia/2026/12/23/murio-el-monsenor-julio-cesar-vidal-ortiz-que-participo-en-el-proceso-de-paz-con-las-extintas-autodefensas-unidas-de-colombia-esto-es-lo-que-se-sabe/",
+          "fecha": "2026-12-23T17:51:48.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:raul robles",
       "nombre": "Raúl Robles",
