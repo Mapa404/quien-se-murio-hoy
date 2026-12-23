@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T20:30:03.825Z",
+  "actualizado": "2026-12-23T20:58:33.420Z",
   "personas": [
     {
       "id": "Q1712353",
@@ -91,14 +91,18 @@
       "descripcion": "periodista, locutor y presentador televisivo argentino",
       "descripcionEn": "",
       "nacimiento": "1945-07-02",
-      "argentino": false,
-      "pais": null,
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
       "foto": null,
       "fotoCredito": null,
       "wikipedia": "https://es.wikipedia.org/wiki/Jorge_Bocacci",
       "muerte": "2026-12-23",
       "edad": 81,
-      "confirmado": false,
+      "confirmado": true,
       "fuenteDatos": "wikipedia",
       "publicable": true,
       "detectado": "2026-12-23T10:59:27.940Z",
