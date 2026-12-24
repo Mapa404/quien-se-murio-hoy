@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T01:43:14.914Z",
+  "actualizado": "2026-12-24T02:11:48.302Z",
   "personas": [
     {
       "id": "prensa:russell hoult",
@@ -14,7 +14,7 @@
       "edad": 54,
       "confirmado": false,
       "fuenteDatos": "prensa",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-24T00:17:33.895Z",
       "fuentes": [
         {
@@ -22,6 +22,12 @@
           "medio": "TN",
           "url": "https://tn.com.ar/deportes/futbol/2026/12/23/murio-a-los-54-anos-russell-hoult-el-arquero-que-fue-parte-de-una-hazana-historica-en-el-futbol-ingles/",
           "fecha": "2026-12-24T00:00:32.000Z"
+        },
+        {
+          "titulo": "Murió Russell Hoult, el arquero protagonista de una de las grandes hazañas del fútbol inglés",
+          "medio": "La Voz del Interior",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQXJWa0ltb3BsajZMOC1nQmRSNndQUTZaSWZueFpkWUg2SXdNRFZVV0NCaFNBNGxJZEZrVm9MQ3hPNEdXdXQ0RGdsQVV2d3ZjTDJVT2wtUmdmRmRHVTZMbnR1QzV2dE95Mm5tS3pDb3Fia2NUM0ZRdGFRVk1xTVctVWoyNmlteUlabFliZTNLTDFyWEtSYWZDdS1ZQ1I5bDNpbHNXTHZ4b2NGMzVkQU1QbDZnRlA1UnV2b29md3hmNA?oc=5",
+          "fecha": "2026-12-24T02:01:26.000Z"
         }
       ]
     },
