@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-24T13:07:17.678Z",
+  "actualizado": "2026-12-24T13:35:40.428Z",
   "personas": [
+    {
+      "id": "Q5800153",
+      "nombre": "David Manzur",
+      "descripcion": "artista colombiano",
+      "descripcionEn": "BColombian painter (born 1929)",
+      "nacimiento": "1929-12-14",
+      "argentino": false,
+      "pais": {
+        "nombre": "Colombia",
+        "nombreEn": "Colombia",
+        "codigo": "co"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/David_Manzur",
+      "muerte": "2026-12-24",
+      "edad": 97,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-24T13:35:40.428Z",
+      "fuentes": [
+        {
+          "titulo": "Murió David Manzur, maestro de la pintura colombiana, a los 97 años",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNExFQTBOU056MV9pdWludm1ncjBFYXJNNmduSks4dWFQaTR6WGlKTW10dmYwMGRBRUROR1FsbGtaZ0ozOVFuX2RZcS04bmYzLUNaWVl1eVN5NlR5NFNKNjNPMmk3VTZJLVE1SVFLV3IxUDBTVzdONWFuZERwZV9rT0hwdDYyZHZVNnZEWW9KWGZCZnBvbkVOSnp3YVdXb3FuWjN4UEZKRWtucVhmUF8w0gHKAUFVX3lxTE1UVXVHQUFzUS1CNHlfVFdqZEREbEVUSzNISmRFaFJUOFdfbWc5WDA1YklGNjYtSFk5NjVkU3VYbWREeEZULWFHNmxtOVJCeGNUa1lhQVZUVFZNbXBOQnIyV0FNcnZ0SzdJVWRveUdYdWQwTHF6eFVKNUZvZWFTeVZ2dEROZGtwZ1RodS1WRkNEZnFtUExxRzBLTTRwN1dtOGVGRkttX1BKWW1kMHpuSUZZOWhEUTlQX3M5NEVJelN2RktET2xnWmNzenc?oc=5",
+          "fecha": "2026-12-24T13:18:45.000Z"
+        },
+        {
+          "titulo": "Murió David Manzur, maestro de la pintura colombiana, a los 97 años",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/colombia/2026/12/24/murio-david-manzur-maestro-de-la-pintura-colombiana-a-los-97-anos/",
+          "fecha": "2026-12-24T13:29:43.000Z"
+        }
+      ]
+    },
     {
       "id": "Q5753248",
       "nombre": "Carolina Navarro",
