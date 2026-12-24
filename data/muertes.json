@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T13:35:40.428Z",
+  "actualizado": "2026-12-24T14:04:05.631Z",
   "personas": [
     {
       "id": "Q5800153",
@@ -18,9 +18,9 @@
       "wikipedia": "https://es.wikipedia.org/wiki/David_Manzur",
       "muerte": "2026-12-24",
       "edad": 97,
-      "confirmado": false,
+      "confirmado": true,
       "fuenteDatos": "wikipedia",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-24T13:35:40.428Z",
       "fuentes": [
         {
@@ -34,6 +34,12 @@
           "medio": "Infobae",
           "url": "https://www.infobae.com/colombia/2026/12/24/murio-david-manzur-maestro-de-la-pintura-colombiana-a-los-97-anos/",
           "fecha": "2026-12-24T13:29:43.000Z"
+        },
+        {
+          "titulo": "Murió a los 97 años el maestro David Manzur, referente del arte colombiano",
+          "medio": "City Tv",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNkFfX19RQUEyRnhDYV9KZk5nQTZYdWJQV0lEUzUtYS1kbWkyVUJCekx0RjJuaV9GVmtVTjc1SjI4ZERKdlFseFFxZnpseGhMMG1tYWNkMDFXeXRxZVByZlA3VlBPU2t2Wnh1Y3NCVmE5Q09XRHVuVC1BMVZ4NzVxTG93Y1czVWtQYlB5Q0pCYzJnQ3VoWEVyWGNaSnh6c3UxdlFWcjF3Y1BCb1hWUGJnbjFoazdZb2dYWnU2SHdSdG5yRHNHWjd1MExIMzFjTjc3dkE1M1JB?oc=5",
+          "fecha": "2026-12-24T13:37:42.000Z"
         }
       ]
     },
@@ -70,7 +76,7 @@
     {
       "id": "prensa:horacio beamonte",
       "nombre": "Horacio Beamonte",
-      "descripcion": "actor",
+      "descripcion": "actor de La Rosa de Guadalupe",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
@@ -94,6 +100,18 @@
           "medio": "Infobae",
           "url": "https://www.infobae.com/mexico/2026/12/24/murio-el-actor-horacio-beamonte-a-los-49-anos-tras-70-dias-hospitalizado-por-leucemia-linfoblastica-aguda/",
           "fecha": "2026-12-24T06:52:15.000Z"
+        },
+        {
+          "titulo": "De qué murió Horacio Beamonte, actor de La Rosa de Guadalupe, tras pasar 70 días hospitalizado",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZy1kbkNMX0p2bUhQVXNUT2M2V0NlTlo1THljV05UWHFWUkZFdHhtQTRSeW5MMUtubmNPbVZUV3l4Q0ZIN2dld3VQa0xXUHo0eFRNeEZnS2ZkZHNNNk1LQVBqQTdmNFJNWFc4UE1LUURhMGtnQ29nYTB1WG1rM0kteGp4LWY1RlNFRkY4dklTNVVFM0M2ZDJ5bEFQZjk1NHp1aWYyWmx0bHg1NFA4YmtJMWtGV2laQ0lJTDh1VjBtdEtIamd3Yzd3SEh6SWlITjY00gHrAUFVX3lxTE1pZVljajYyYl9ULTdMbk5fZ05SY3VWaEVvRWl6Yi1YXzViemdoWlBfYXd6bXBtcVllLXNmVXRVRjRVT1p1N3c3VWg1cGVEVUkzNzg1RWdvd3pSSHA1VGdsQ194QTVueV81aFdpcW1Qd2tWR1ZBWXJ6dGc0aUU5aGdvVk9YaTN0V2pYSU5iMHh6UXNSZkVoS0JJbGVrU0FXcDVWT2RONWowZl9qM2QtTGo1QmhTSHp1eFVWcm9MZnM0VDdBVzRVekl5eEtjVTlFc2QwbkZfQXp1bDZhUldKSEFMbExzWWlhazNSTE0?oc=5",
+          "fecha": "2026-12-24T13:48:00.000Z"
+        },
+        {
+          "titulo": "De qué murió Horacio Beamonte, actor de La Rosa de Guadalupe, tras pasar 70 días hospitalizado",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/mexico/2026/12/24/de-que-murio-horacio-beamonte-actor-de-la-rosa-de-guadalupe-tras-pasar-70-dias-hospitalizado/",
+          "fecha": "2026-12-24T13:49:32.000Z"
         }
       ]
     },
