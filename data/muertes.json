@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T14:04:05.631Z",
+  "actualizado": "2026-12-24T14:32:30.356Z",
   "personas": [
     {
       "id": "Q5800153",
@@ -216,7 +216,7 @@
     {
       "id": "prensa:georgina melatini",
       "nombre": "Georgina Melatini",
-      "descripcion": "atleta",
+      "descripcion": "atleta paraolímpica de surf adaptado",
       "nacimiento": null,
       "argentino": true,
       "pais": {
@@ -478,7 +478,7 @@
     {
       "id": "Q43203",
       "nombre": "Clint Eastwood",
-      "descripcion": "actor y director de cine estadounidense (1930–2026)",
+      "descripcion": "actor y director de cine estadounidense (1930-2026)",
       "descripcionEn": "American actor and film director (1930–2026)",
       "nacimiento": "1930-05-31",
       "argentino": false,
