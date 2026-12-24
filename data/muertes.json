@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-23T23:49:11.156Z",
+  "actualizado": "2026-12-24T00:17:33.895Z",
   "personas": [
+    {
+      "id": "prensa:russell hoult",
+      "nombre": "Russell Hoult",
+      "descripcion": "arquero que fue parte de una hazaña histórica en el fútbol inglés",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-23",
+      "edad": 54,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-24T00:17:33.895Z",
+      "fuentes": [
+        {
+          "titulo": "Murió a los 54 años Russell Hoult, el arquero que fue parte de una hazaña histórica en el fútbol inglés",
+          "medio": "TN",
+          "url": "https://tn.com.ar/deportes/futbol/2026/12/23/murio-a-los-54-anos-russell-hoult-el-arquero-que-fue-parte-de-una-hazana-historica-en-el-futbol-ingles/",
+          "fecha": "2026-12-24T00:00:32.000Z"
+        }
+      ]
+    },
     {
       "id": "Q30904584",
       "nombre": "Ricardo Degoumois",
