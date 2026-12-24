@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-24T14:32:30.356Z",
+  "actualizado": "2026-12-24T15:00:55.315Z",
   "personas": [
+    {
+      "id": "prensa:graciela attademo",
+      "nombre": "Graciela Attademo",
+      "descripcion": "médica",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-24",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-24T15:00:55.315Z",
+      "fuentes": [
+        {
+          "titulo": "Falleció la distinguida médica Graciela Attademo",
+          "medio": "La Opinión – de Trenque Lauquen",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZdlJ5X2MyYWM2Vlp0NVZyWE5lLXdnazEzR0lsUlRkOHNJOUFSQzB3cnVjSnlUODNWTldFQ25lcWJyMlhKWkNoVTA0RXI5Ui1scWFIZnJDdkZzRnNWelZhZHpqRmdoaVpZOGdaV2dwZXFIRXZ4dDNmbVVZb2E1Skk?oc=5",
+          "fecha": "2026-12-24T14:39:11.000Z"
+        }
+      ]
+    },
     {
       "id": "Q5800153",
       "nombre": "David Manzur",
@@ -86,7 +110,7 @@
       "edad": 49,
       "confirmado": false,
       "fuenteDatos": "prensa",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-24T06:57:06.045Z",
       "fuentes": [
         {
@@ -112,6 +136,12 @@
           "medio": "Infobae",
           "url": "https://www.infobae.com/mexico/2026/12/24/de-que-murio-horacio-beamonte-actor-de-la-rosa-de-guadalupe-tras-pasar-70-dias-hospitalizado/",
           "fecha": "2026-12-24T13:49:32.000Z"
+        },
+        {
+          "titulo": "¿De qué murió Horacio Beamonte? Confirman que el actor de \"La Rosa de Guadalupe\" luchó contra la leucemia y pidió ortotanasia",
+          "medio": "Clarin.com",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQ2hna2dudVBDTUNnYVpEOG5ORHZna0xTUFhhTllKMmFRbVp1RzFtYlkyX3R5aHJqSG9URGpEcUYzUE53V1FZbkdxVHRVdnBEejE3TnhUMzVLbnRTWXJVekdPd3o5bHpaaThKZFozYThqQUVNUk5nbWlWY1BDRGlqUUxVek5PVFlPVU5HQVluangtSHZlczktaXZjaWZUbXlSelZwekoxUm1kUThDeE1HZ2p0OTIxMkE0TEZTY2ZMeUd0ZldOanc4aVdqQjZWUlBTbDA4aWNLSEhOZ9IB3wFBVV95cUxPNkV0TWF1WkVWdkdHY0NrQWtSaVpHWk50SUZRSmF4WDdaRHotTGtlYTdYRkJVeWZEQUk5bzl1UURsSGhiTThBWkEwNFRrdWFPQS13aEpHM1RuZXpfVjk3MVZBaEM5d3hQcjhiSTBzeUtuQnNhcFdRN0dLeW1SM1d2amZ3Y3VFZHMweUNkcmNjYWhXOVplRXZ5NGhYSkJhUmlLalZXMTBibnMwYWhRQ1I4OGxrbm9LRVdzdzRMcDlKSndPUUY4UnZIbmxSRUxrbEY5Q0VxQkN6ZnFtems5ZUY0?oc=5",
+          "fecha": "2026-12-24T14:29:39.000Z"
         }
       ]
     },
