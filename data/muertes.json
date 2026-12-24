@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-24T06:28:42.261Z",
+  "actualizado": "2026-12-24T06:57:06.045Z",
   "personas": [
+    {
+      "id": "prensa:horacio beamonte",
+      "nombre": "Horacio Beamonte",
+      "descripcion": "actor",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-24",
+      "edad": 49,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-24T06:57:06.045Z",
+      "fuentes": [
+        {
+          "titulo": "Murió el actor Horacio Beamonte a los 49 años tras 70 días hospitalizado por leucemia linfoblástica aguda",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNczlMM2R0T2N6aTQ3aXZKaDd1S1llSUloMVFuTXltU2lBU050TUtfaVBOcFI3T09BbF83V21uM1RyOXRFTjVUNF9oTXNaT2ZTU1JRTVRyRVpPQzMzMTdKRHNtVjNzdGFzcl8wa19GV3NsOFEzOGxxZ0xsdFo3LUFVQ2IwV2l6T2lGN0NhQXBUSk4wck93ekZKekpwa1JGeXhyYWl5eUxvcEZHWnR1bmgyZ0dkNUFyM0RjTDdQbFNRZllwUjI4ODgwTHFaZkI5b2hLZjc1bmxfYk5KTXBqU0ppblln0gH8AUFVX3lxTFBNRjZsT1k5b2Mzb254SVhQU0d2eUxiMUdERXJScS1IRk4tek94MW94Y1dJT3hWQkxQLTE0dFRCZU85azdwbmdMV18xdGR1RXlJSkVuc2h3UEl6N0s4UHBrVkNpbGp5TVE3UjZja3RhWnNDazM3YVA3SEd6UWZlVk82VTRoNm1OdHZkaFNUWEpYd09DekQ0elNIdkJ4NGpYZEhnNTJLVjI4UGVoek1DNFNQcTFtbFZzUVFsRTd4dWZJaFg0Nmh3bmZTZlQyb3paRGg2OFNXZVYzRXBQMGx0UEdiNDZfRnRxU1p6SzZEVFhlTWtIaTQ4alh2LXk3cg?oc=5",
+          "fecha": "2026-12-24T06:52:00.000Z"
+        },
+        {
+          "titulo": "Murió el actor Horacio Beamonte a los 49 años tras 70 días hospitalizado por leucemia linfoblástica aguda",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/mexico/2026/12/24/murio-el-actor-horacio-beamonte-a-los-49-anos-tras-70-dias-hospitalizado-por-leucemia-linfoblastica-aguda/",
+          "fecha": "2026-12-24T06:52:15.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:russell hoult",
       "nombre": "Russell Hoult",
