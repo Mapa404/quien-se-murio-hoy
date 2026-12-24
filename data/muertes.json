@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T10:44:48.706Z",
+  "actualizado": "2026-12-24T11:13:16.515Z",
   "personas": [
     {
       "id": "prensa:horacio beamonte",
@@ -34,14 +34,14 @@
     {
       "id": "prensa:russell hoult",
       "nombre": "Russell Hoult",
-      "descripcion": "arquero que fue parte de una hazaña histórica en el fútbol inglés",
+      "descripcion": "arquero protagonista de una de las grandes hazañas del fútbol inglés",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
       "foto": null,
       "wikipedia": null,
       "muerte": "2026-12-23",
-      "edad": 54,
+      "edad": null,
       "confirmado": false,
       "fuenteDatos": "prensa",
       "publicable": true,
@@ -120,6 +120,12 @@
           "medio": "ACTC",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfd0NBNkp3VlpVM0UwWWxzQ1JQN0UwcjhBYkRFeUZyUmtzQWtjZGxxNURGdkFNQ2piVTg2THFzNGcyWmZQN25QLXB5azUzdENnLTd3blUzdDlzczh6WGlUcGdjZ3doZkhpcm1Mc2VDTE40SjhX?oc=5",
           "fecha": "2026-12-23T22:09:10.000Z"
+        },
+        {
+          "titulo": "Automovilismo: murió Ricardo Degoumois, expiloto de TC Pista, a los 27 años",
+          "medio": "La Nación",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOS0ZZb254S3JZV0dSeURHUXdPaWdUNV9RRXNialNzc3FMNktKQ1R4Y2NaRmM1bHIyelFNVjJ6WWZDdmdZdXhvR01IcFM5RHJsbUNfT21KZnI5cVdsakZrYkJfTjY5UzlXeGpHOVJLVTJfMDQ3UWQ1RXRhSWVlR1NKYnVkd2tJZGdlb1dOTE4xaG15QTFocXJ2YzExY3N2YkRJNWxYT2UxWUhuTmQ2d2ZvdjNxbmNXVnNJc3ZjRzRSOGVPUHZmYmVKcnJKVzRWbDlUdkE?oc=5",
+          "fecha": "2026-12-24T10:57:00.000Z"
         }
       ]
     },
