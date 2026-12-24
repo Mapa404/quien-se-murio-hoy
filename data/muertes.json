@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-24T12:38:40.407Z",
+  "actualizado": "2026-12-24T13:07:17.678Z",
   "personas": [
+    {
+      "id": "Q5753248",
+      "nombre": "Carolina Navarro",
+      "descripcion": "jugadora de pádel española",
+      "descripcionEn": "",
+      "nacimiento": "1976-02-26",
+      "argentino": false,
+      "pais": {
+        "nombre": "España",
+        "nombreEn": "Spain",
+        "codigo": "es"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Carolina_Navarro",
+      "muerte": "2026-12-24",
+      "edad": 50,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-24T13:07:17.678Z",
+      "fuentes": [
+        {
+          "titulo": "Dolor en Río Gallegos: falleció Carolina Navarro tras el conmovedor pedido de su hermano",
+          "medio": "Diario Nuevo Día",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWWhQbnRjdE1KSVBLTzdPMDZXb2RlVHdydGtPMkxvTG9HY3VTUkpUbDJrbm1oU0Q1dXp1MnZtckZ5QkR2U1dvTkdLQXBpSmp3aldyS1plWG43OWZ4cG1wekRXNl9GR1RsYW91OXB3dFV3QzVlNEZkdUVSQktmcmVMN2M0TzhJQ0hITkFoSklwOUc5ek9PRjJSODIySTZMajVUNldsanVjTnBEU1pyaVVkQ0FVTW1MZW42SXVDOHlsNC1nQ2pHT0pnNkU0X2RLMUpybXNN0gHTAUFVX3lxTE1ZaFBudGN0TUpJUEtPN08wNldvZGVUd3J0a08yTG9Mb0djdVNSSlRsMmtubWhTRDV1enUydm1yRnlCRHZTV29OR0tBcGlKandqV3JLWmVYbjc5ZnhwbXB6RFc2X0ZHVGxhb3U5cHd0VXdDNWU0RmR1RVJCS2ZyZUw3YzRPOElDSEhOQWhKSXA5Rzl6T09GMlI4MjJJNkxqNVQ2V2xqdWNOcERTWnJpVWRDQVVNbUxlbjZJdUM4eWw0LWdDakdPSmc2RTRfZEsxSnJtc00?oc=5",
+          "fecha": "2026-12-24T12:56:36.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:horacio beamonte",
       "nombre": "Horacio Beamonte",
