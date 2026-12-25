@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T15:44:37.067Z",
+  "actualizado": "2026-12-25T16:13:12.128Z",
   "personas": [
     {
       "id": "Q85867654",
@@ -227,7 +227,7 @@
       "foto": null,
       "wikipedia": null,
       "muerte": "2026-12-24",
-      "edad": null,
+      "edad": 49,
       "confirmado": false,
       "fuenteDatos": "prensa",
       "publicable": true,
