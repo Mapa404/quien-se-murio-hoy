@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T05:45:56.681Z",
+  "actualizado": "2026-12-25T06:14:17.719Z",
   "personas": [
     {
       "id": "prensa:graciela attademo",
@@ -351,7 +351,7 @@
     },
     {
       "id": "Q1712353",
-      "nombre": "Julio Cesar Vidal Ortiz",
+      "nombre": "Julio César Vidal Ortiz",
       "descripcion": "sacerdote católico colombiano",
       "descripcionEn": "Colombian catholic priest",
       "nacimiento": "1944-06-19",
@@ -366,9 +366,9 @@
       "wikipedia": "https://es.wikipedia.org/wiki/Julio_C%C3%A9sar_Vidal_Ortiz",
       "muerte": "2026-12-23",
       "edad": 82,
-      "confirmado": false,
+      "confirmado": true,
       "fuenteDatos": "wikipedia",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-23T18:07:29.205Z",
       "fuentes": [
         {
