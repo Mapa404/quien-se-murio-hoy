@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-25T14:19:10.853Z",
+  "actualizado": "2026-12-25T14:47:41.367Z",
   "personas": [
+    {
+      "id": "Q85867654",
+      "nombre": "Eduardo Dávila Armenta",
+      "descripcion": "empresario, dirigente deportivo y narcotraficante colombiano",
+      "descripcionEn": "Colombian businessman and Drug Trafficker",
+      "nacimiento": "1950",
+      "argentino": false,
+      "pais": {
+        "nombre": "Colombia",
+        "nombreEn": "Colombia",
+        "codigo": "co"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Eduardo_D%C3%A1vila_Armenta",
+      "muerte": "2026-12-25",
+      "edad": 76,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-25T14:47:41.367Z",
+      "fuentes": [
+        {
+          "titulo": "Eduardo Dávila, máximo accionista del Unión Magdalena, falleció a los 76 años",
+          "medio": "Publimetro Colombia",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVVpTNk5iYmNRRDVxenJfX0hfRkZ4NGJBc2dpTWdiSTF3XzlpVDhIa21FUG5GUlZ3VU9KVXVVY1BrZ2J1ZlhfTl9WNThZY2RSbkx4QVduY3ZRckRyeEFmRmppTG5OU2JlaGZWME9ES0duT1E0MFc4S0kzUVF6OWtwWGU0cjBpWTBKYTZ6QkwtM3hiOVVkdkVGNFpieXBCWDJlZXdKbV9YMlBOeEtuNXZHNEFlaFNUVU9lN2dNVURnQQ?oc=5",
+          "fecha": "2026-12-25T13:17:56.000Z"
+        }
+      ]
+    },
     {
       "id": "Q16213344",
       "nombre": "Jorge Zarza",
@@ -20,13 +50,19 @@
       "edad": 56,
       "confirmado": false,
       "fuenteDatos": "wikipedia",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-25T14:19:10.853Z",
       "fuentes": [
         {
           "titulo": "¿Murió Jorge Zarza, conductor de TV Azteca? No, pero llora el doloroso adiós a su padre en Navidad",
           "medio": "Clarín",
           "url": "https://www.clarin.com/estados-unidos/murio-jorge-zarza-conductor-tv-azteca-llora-doloroso-adios-padre-navidad_0_TQS6goDRMT.html",
+          "fecha": "2026-12-25T13:30:33.000Z"
+        },
+        {
+          "titulo": "¿Murió Jorge Zarza, conductor de TV Azteca? No, pero llora el doloroso adiós a su padre en Navidad",
+          "medio": "Clarin.com",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUTZlaXJRYTdHTG9HTjJQeEs4ZTNGMldDRjJVWm1md0ctMkxNNkhIUVZsVDJhekpIMUEwYTFIMmhxbVRMN0dwRmQwS2tObC1ibTRSallraVE0V0x1N0VjVXlTejNZZVdIWGNVcnpCWEtvWVNXVU5ndTZzbWN5QU9wal9EeXBSOG5tV003N0hfeDhYR2NhdlFDeHVIZHFta1JQUkpLQU9EZWo4WkZhT1pQdXNYSlJJWUNHd2pKektzNE0zNmM4c3pn0gHMAUFVX3lxTE5PcWZOam1wRWs1RWZnMTduN3kwUnc4Y0IwTjg1ME9qNEpJSlcxdXR3UzZabGZXUFFLVUVvWFBBSnRWSXRPbjROdmdGZk5vQTBOb0dGcXB4Smg1ODlDbHQzdFRvRDBkLU0zQWdZNXN3QW5WVjFPVUwtczMzU3NwOGR5eXJQZFZEUzJ4UElGQnk1aTFZOTAyNWJMSGVLU3NCaklpV1JfeERfb1BFTWhEN09TeHpBS2JBdlhpbkVrekNnYnNDTU54bml6SXpRMA?oc=5",
           "fecha": "2026-12-25T13:30:33.000Z"
         }
       ]
@@ -191,7 +227,7 @@
       "foto": null,
       "wikipedia": null,
       "muerte": "2026-12-24",
-      "edad": null,
+      "edad": 49,
       "confirmado": false,
       "fuenteDatos": "prensa",
       "publicable": true,
@@ -238,6 +274,12 @@
           "medio": "La Gaceta",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPM044aVZsTUpzUXJKUXo0R1NCTXpJaG1MRFV3REg2SGpneGdPaEJJal9yOTZmN1czX2Q4bGRJY0Y4YUZPN1UwcC1GQ0VxTmVIaEI3OVpUSy1XT2I0MzczVFlzRUdtb1o4WU1MN2hkcGtBM3pfSDkwVUZ5b0V4SFk1RFVBN1AzeFE0ajRCZ2loY2NVandqajJ2RHRYTlowX3gzNkdVRUFueUt1anBqbTFwdTlsc3dmTFVBbHM0Z1RhTUZxVEdLN0JQSGJn0gHPAUFVX3lxTE1mYlVJWUR2M3JoSW1pWGx2ZEJpYXpBQXIzREoyTTkzVXFDeS1PbTJUbklKLUQtQUJQS3pTaG1Ma1B0akVhNlFReGdMY3hPMDkyUWFWVVdrUEhIclVkLVEyeXEwUldmS2F1Zkk5SnFqTXBBZkxsUU84cEExQkE1YjlzZ3gwRG1hZWJBX0V1MGJXc2N1RFBvSnVlMW1pYjVnd0RfS3M0UjJ6ajlIdWNHTV9XdG5UeS1EZksxQUFxVVZ2cS1FZzYtZ3p4d2luM19uOA?oc=5",
           "fecha": "2026-12-25T13:07:57.000Z"
+        },
+        {
+          "titulo": "Murió Horacio Beamonte a los 49 años tras 70 días hospitalizado por leucemia",
+          "medio": "Sinaloahoy",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZmdVb3Y1b1lBSHBrSDBISGV2LXMwbEdLV1psUFlKMzNfcmhlNVBKbGVZUWFFSHNrZUZ6X1R2MXhHVVYyZkNOR21jcF8wYlhMbFVXWXlKbktlYzFwbDNaMFBCNzZEUmJndjRFR09XemNlVGVEZTVXSTRfMUx5a0dJVjRPZXdQcDVEdDhvYVFB?oc=5",
+          "fecha": "2026-12-24T16:32:04.000Z"
         }
       ]
     },
