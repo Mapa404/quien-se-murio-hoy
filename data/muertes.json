@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-25T11:28:08.141Z",
+  "actualizado": "2026-12-25T11:56:33.737Z",
   "personas": [
+    {
+      "id": "prensa:bobby shantz",
+      "nombre": "Bobby Shantz",
+      "descripcion": "Jugador Más Valioso de la Liga Americana en 1952",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-24",
+      "edad": 101,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-25T11:56:33.737Z",
+      "fuentes": [
+        {
+          "titulo": "Murió a los 101 años Bobby Shantz, Jugador Más Valioso de la Liga Americana en 1952",
+          "medio": "Proceso",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTHhHQ3Vwb2dLQzV5b2EzV19uSmI3dVJLbTRSZnlSa1Z6U01haTl3a0haWUhsRnVlWFlmelRZVlNienNFWVVuUnNBWTJ4ZnBkWDhmdFc2ZWZ0VVh3aG9oQUtJSEVveUc4eEYxbWRKNnJNTHBVajZQQ3Q3cmY3M0lOZHNOMHh3akxYLWY1eGw1X195MUJaWV9BX2JsS1JlbUF5QUFCWEk4V0QyVHNLTUxGSlNhMDd3a1doOHZBM0wzRUlfYmNPOVZ2a2FXRmt2b1JfNWZQbENxWEk?oc=5",
+          "fecha": "2026-12-24T19:03:19.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:graciela attademo",
       "nombre": "Graciela Attademo",
