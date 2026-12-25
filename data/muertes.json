@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T16:41:38.903Z",
+  "actualizado": "2026-12-25T17:10:27.720Z",
   "personas": [
     {
       "id": "Q85867654",
@@ -64,6 +64,36 @@
           "medio": "Clarin.com",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUTZlaXJRYTdHTG9HTjJQeEs4ZTNGMldDRjJVWm1md0ctMkxNNkhIUVZsVDJhekpIMUEwYTFIMmhxbVRMN0dwRmQwS2tObC1ibTRSallraVE0V0x1N0VjVXlTejNZZVdIWGNVcnpCWEtvWVNXVU5ndTZzbWN5QU9wal9EeXBSOG5tV003N0hfeDhYR2NhdlFDeHVIZHFta1JQUkpLQU9EZWo4WkZhT1pQdXNYSlJJWUNHd2pKektzNE0zNmM4c3pn0gHMAUFVX3lxTE5PcWZOam1wRWs1RWZnMTduN3kwUnc4Y0IwTjg1ME9qNEpJSlcxdXR3UzZabGZXUFFLVUVvWFBBSnRWSXRPbjROdmdGZk5vQTBOb0dGcXB4Smg1ODlDbHQzdFRvRDBkLU0zQWdZNXN3QW5WVjFPVUwtczMzU3NwOGR5eXJQZFZEUzJ4UElGQnk1aTFZOTAyNWJMSGVLU3NCaklpV1JfeERfb1BFTWhEN09TeHpBS2JBdlhpbkVrekNnYnNDTU54bml6SXpRMA?oc=5",
           "fecha": "2026-12-25T13:30:33.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Q26704974",
+      "nombre": "Clarence Munyai",
+      "descripcion": "atleta sudafricano",
+      "descripcionEn": "South African sprinter",
+      "nacimiento": "1998-02-20",
+      "argentino": false,
+      "pais": {
+        "nombre": "Sudáfrica",
+        "nombreEn": "South Africa",
+        "codigo": "za"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Clarence%20Munyai.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Clarence_Munyai.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Clarence_Munyai",
+      "muerte": "2026-12-24",
+      "edad": 28,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-25T17:10:27.720Z",
+      "fuentes": [
+        {
+          "titulo": "Conmoción en el atletismo mundial: murió a los 28 años Clarence Munyai, el velocista que soñó ser Usain Bolt y marcó un hito en Sudáfrica",
+          "medio": "Clarin.com",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOYjB2a0NKSFEybWxfUFVIckdMTzVUTnEwU1RHQ05ibDhZc1ZiRDVfUjJaTjNwTmtrcEt5N3lxc1BpS2R4d1NHa0lYMFFPNWpwenJTNDVTTlZVLTBVcHBwbDE0ZVRINGlMTlZUSEJwVmNTV3pFX1VPWFAtUThzVGVORjZxTTZRUlF0NW93UC1SdWZLWHVPbk45NHhDSXZfeTRwaGlLVHNKNzBnSXh5UnNSYmpUT1NYckp2dER1N045bjZ2Y3pzMUxyQTM3ODFFQ003Q3k0Uk8zQkdhdzdndU90SERvRjZvUF9JX1E?oc=5",
+          "fecha": "2026-12-25T15:40:43.000Z"
         }
       ]
     },
@@ -964,6 +994,42 @@
           "medio": "LineaSindical.com.ar",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeDl1Vlh1Vm5FcWlCWkhkaW5oTWc2WTVwdDFjYlJtOU5sRGQ3TjE4NklCRXF2UDB1dnVVRGZHazh2VmVES0ZTTGNFQzREUjhQWXcwYVUzMkZsSFFPZ3ZQU1Z4WWpwbGZnQTZUWFVnX1hWbDVscDVyelNBX2xSdmxzbEFUSjhqTkFVZmg0U1NFTDJGRzMxVVBfX2c3UHU3M1BqWEFwSXZDcFpZdmZjMnc?oc=5",
           "fecha": "2026-12-22T10:38:09.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Q1927883",
+      "nombre": "Michael Holroyd",
+      "descripcion": "biógrafo británico (1935-)",
+      "descripcionEn": "English writer and biographer",
+      "nacimiento": "1935-08-27",
+      "argentino": false,
+      "pais": {
+        "nombre": "Reino Unido",
+        "nombreEn": "United Kingdom",
+        "codigo": "gb"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Michael_Holroyd",
+      "muerte": "2026-12-21",
+      "edad": 91,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-25T17:10:27.720Z",
+      "fuentes": [
+        {
+          "titulo": "A los 91 años, murió el escritor británico Michael Holroyd, renovador del género biográfico",
+          "medio": "La Nación",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPV3JxUEt4Rm1uTlNBUUVvSG9zVUJ1UEF6Uk14SW1PYUlib3hvTUJYblVnV0xXclNHM3FlRjVFU2NXSEtkS04yTV9LOGVZWHdlUHotSV9nZkxrWTRqRlhZRHJ4bWVtMHpZS3pVSDktdUNOVk90LTJxX0JIWk9GbnlwLXdrWW90aTVZN1lJMldVZkMwU1JDX2Jhem5PX1RMdjg1djBlMWFYMElPaVlYUjk3TzlkbWt0cDVqVXVFeG1vUEFCcDUyS2RSRm1lcDJUQVRKRGpQSw?oc=5",
+          "fecha": "2026-12-25T16:56:00.000Z"
+        },
+        {
+          "titulo": "A los 91 años, murió el escritor británico Michael Holroyd, renovador del género biográfico",
+          "medio": "La Nación",
+          "url": "https://www.lanacion.com.ar/cultura/a-los-91-anos-murio-el-escritor-britanico-michael-holroyd-renovador-del-genero-biografico-nid25122026/",
+          "fecha": "2026-12-25T16:56:36.000Z"
         }
       ]
     },
