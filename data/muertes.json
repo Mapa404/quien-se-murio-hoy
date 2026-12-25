@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T13:22:13.185Z",
+  "actualizado": "2026-12-25T13:50:40.383Z",
   "personas": [
     {
       "id": "prensa:bobby shantz",
@@ -161,7 +161,7 @@
       "foto": null,
       "wikipedia": null,
       "muerte": "2026-12-24",
-      "edad": 49,
+      "edad": null,
       "confirmado": false,
       "fuenteDatos": "prensa",
       "publicable": true,
