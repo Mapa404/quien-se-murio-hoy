@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-25T13:50:40.383Z",
+  "actualizado": "2026-12-25T14:19:10.853Z",
   "personas": [
+    {
+      "id": "Q16213344",
+      "nombre": "Jorge Zarza",
+      "descripcion": "periodista mexicano",
+      "descripcionEn": "Mexican journalist",
+      "nacimiento": "1970-11-22",
+      "argentino": false,
+      "pais": {
+        "nombre": "México",
+        "nombreEn": "Mexico",
+        "codigo": "mx"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Jorge_Zarza",
+      "muerte": "2026-12-25",
+      "edad": 56,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-25T14:19:10.853Z",
+      "fuentes": [
+        {
+          "titulo": "¿Murió Jorge Zarza, conductor de TV Azteca? No, pero llora el doloroso adiós a su padre en Navidad",
+          "medio": "Clarín",
+          "url": "https://www.clarin.com/estados-unidos/murio-jorge-zarza-conductor-tv-azteca-llora-doloroso-adios-padre-navidad_0_TQS6goDRMT.html",
+          "fecha": "2026-12-25T13:30:33.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:bobby shantz",
       "nombre": "Bobby Shantz",
@@ -452,7 +482,7 @@
       "edad": 102,
       "confirmado": false,
       "fuenteDatos": "prensa",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-23T14:47:28.262Z",
       "fuentes": [
         {
@@ -460,6 +490,12 @@
           "medio": "Diario de Osorno",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUllScEN4cFRDSm5SMVV3UjludE1ZeXpOVlNmMzJUVm9mbkp0d0xjUS1zeWVITk5paVNnSnJqWklvU2F6Ml9WcE1lNGs4UVpyQ3o2dU43eDAyOEkzb00wcU82aU54R0pQYjllNmpsbDJrdEN2eWV5WnBQYjRLVTc0bjZGbTA5ZnpMNnFRX190V2J6WWE1emNOaVk2bUMtaVM4UE1vc0J2NTBrNkc4ZlpfVGxrNUt6YllNbTE3dWpUbV9GdmVOYTM2bS1ycHRIZm5PWXBoUg?oc=5",
           "fecha": "2026-12-23T14:06:00.000Z"
+        },
+        {
+          "titulo": "Falleció a los 102 años Fernando Delgado, histórico periodista deportivo de Osorno",
+          "medio": "Diario Futrono",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaWwxMkZPQTRiei1JbmRwMG1xQ29FQVU3UzBFZnl1WHFQZ2llVkxwUEVHUVY2VW8wX2luVnNTRmZGR2ZPc19WTERkZ1d1LTlMS1lzdWJMQXh2ai01T1UyZUFZSEl1QWpKM2lFdjM1WnRoQ0FmbkVPcF9keG1zWmtjN3o3ZnMzR1pVOUUwaE42NEdjYTVJdlgtTlNfS25POHVtYVJ0SWs1Ynl1V01BRTRaVXJiSGR4OERFcVFNZzB4Y1VHWEt5ZGFFWE1mX3g0TUN4c1Rr?oc=5",
+          "fecha": "2026-12-23T18:00:02.000Z"
         }
       ]
     },
