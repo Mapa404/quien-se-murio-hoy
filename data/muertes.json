@@ -1,36 +1,6 @@
 {
-  "actualizado": "2026-12-25T19:33:21.374Z",
+  "actualizado": "2026-12-25T20:01:45.286Z",
   "personas": [
-    {
-      "id": "Q85867654",
-      "nombre": "Eduardo Dávila Armenta",
-      "descripcion": "empresario, dirigente deportivo y narcotraficante colombiano",
-      "descripcionEn": "Colombian businessman and Drug Trafficker",
-      "nacimiento": "1950",
-      "argentino": false,
-      "pais": {
-        "nombre": "Colombia",
-        "nombreEn": "Colombia",
-        "codigo": "co"
-      },
-      "foto": null,
-      "fotoCredito": null,
-      "wikipedia": "https://es.wikipedia.org/wiki/Eduardo_D%C3%A1vila_Armenta",
-      "muerte": "2026-12-25",
-      "edad": 76,
-      "confirmado": false,
-      "fuenteDatos": "wikipedia",
-      "publicable": false,
-      "detectado": "2026-12-25T14:47:41.367Z",
-      "fuentes": [
-        {
-          "titulo": "Eduardo Dávila, máximo accionista del Unión Magdalena, falleció a los 76 años",
-          "medio": "Publimetro Colombia",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVVpTNk5iYmNRRDVxenJfX0hfRkZ4NGJBc2dpTWdiSTF3XzlpVDhIa21FUG5GUlZ3VU9KVXVVY1BrZ2J1ZlhfTl9WNThZY2RSbkx4QVduY3ZRckRyeEFmRmppTG5OU2JlaGZWME9ES0duT1E0MFc4S0kzUVF6OWtwWGU0cjBpWTBKYTZ6QkwtM3hiOVVkdkVGNFpieXBCWDJlZXdKbV9YMlBOeEtuNXZHNEFlaFNUVU9lN2dNVURnQQ?oc=5",
-          "fecha": "2026-12-25T13:17:56.000Z"
-        }
-      ]
-    },
     {
       "id": "Q16213344",
       "nombre": "Jorge Zarza",
@@ -106,6 +76,36 @@
           "medio": "Perfil",
           "url": "https://www.perfil.com/deportes/murio-clarence-munyai-a-los-28-anos-el-velocista-olimpico-y-record-de-los-200-metros-en-sudafrica-atMMN3Y7AZ7p",
           "fecha": "2026-12-25T18:53:10.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Q85867654",
+      "nombre": "Eduardo Dávila Armenta",
+      "descripcion": "empresario, dirigente deportivo y narcotraficante colombiano",
+      "descripcionEn": "Colombian businessman and Drug Trafficker",
+      "nacimiento": "1950",
+      "argentino": false,
+      "pais": {
+        "nombre": "Colombia",
+        "nombreEn": "Colombia",
+        "codigo": "co"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Eduardo_D%C3%A1vila_Armenta",
+      "muerte": "2026-12-24",
+      "edad": 76,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-25T14:47:41.367Z",
+      "fuentes": [
+        {
+          "titulo": "Eduardo Dávila, máximo accionista del Unión Magdalena, falleció a los 76 años",
+          "medio": "Publimetro Colombia",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVVpTNk5iYmNRRDVxenJfX0hfRkZ4NGJBc2dpTWdiSTF3XzlpVDhIa21FUG5GUlZ3VU9KVXVVY1BrZ2J1ZlhfTl9WNThZY2RSbkx4QVduY3ZRckRyeEFmRmppTG5OU2JlaGZWME9ES0duT1E0MFc4S0kzUVF6OWtwWGU0cjBpWTBKYTZ6QkwtM3hiOVVkdkVGNFpieXBCWDJlZXdKbV9YMlBOeEtuNXZHNEFlaFNUVU9lN2dNVURnQQ?oc=5",
+          "fecha": "2026-12-25T13:17:56.000Z"
         }
       ]
     },
