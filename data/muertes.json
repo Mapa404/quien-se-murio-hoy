@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T10:31:08.228Z",
+  "actualizado": "2026-12-25T10:59:36.986Z",
   "personas": [
     {
       "id": "prensa:graciela attademo",
@@ -282,7 +282,7 @@
     {
       "id": "prensa:georgina melatini",
       "nombre": "Georgina Melatini",
-      "descripcion": "atleta argentina doble medallista mundial de surf adaptado",
+      "descripcion": "atleta paraolímpica de surf adaptado",
       "nacimiento": null,
       "argentino": true,
       "pais": {
