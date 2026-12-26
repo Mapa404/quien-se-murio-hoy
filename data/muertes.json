@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T12:12:05.786Z",
+  "actualizado": "2026-12-26T12:40:26.886Z",
   "personas": [
     {
       "id": "prensa:juan alberto mariel erostarbe",
@@ -38,7 +38,7 @@
       "edad": null,
       "confirmado": false,
       "fuenteDatos": "prensa",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-26T12:12:05.786Z",
       "fuentes": [
         {
@@ -46,6 +46,24 @@
           "medio": "HDP Noticias",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE05c3JRWU9VX2dpMkkwOWdsN2twaGNxdnMtamhRa2o4ZGlRSDc3YzdRdk4zS0RTOGRjdHdwWXIxaFpOZGVxVXpVZUNic29uM19uR3dKdzFnMGJUU2tZRUk5b2xCb1oyZw?oc=5",
           "fecha": "2026-12-26T12:04:49.000Z"
+        },
+        {
+          "titulo": "Murió el comerciante Miguel Katz, a más de dos meses de la agresión frente a su depósito",
+          "medio": "https://www.noticiero9.com.ar/",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcG1PazY3VVFwSFBFaWJSTkZaZk1iOWpxZmJvaGVia0RtUmVDeVV2YTNUSmNpRzVPb3RyWGRQeVJvNHpTSzl6S0pWamtoaVNETDMwZWEzUzJNWHdsSGNsNXFEb0pzUjZkS0duZV91TGt6VFNKTXVVZm1UMHE3R2dIQkhyNzBEcTlxcHhFZnhGUUU1cGJuYmdqdG5HdGpoM2pFR0NJcTlEbTNHNGxkY0Q2aEExdlJyY0YzN3JFODZ1UWo?oc=5",
+          "fecha": "2026-12-26T12:28:23.000Z"
+        },
+        {
+          "titulo": "Murió Miguel Katz, el comerciante que había sido agredido por un remisero",
+          "medio": "Diario TAG",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY3dEaExBTElKYmJjQ0lSNXg3OTh0WHpqMm1uTnJ1aHBZckFDSGJOTHhhUE9kUDNTWkwtdk5jeEg1dlowQ3BZOENzTjRLdkMwdEJQMXlYUVNfamZwZ25iamZHLUZvQm10blNVaGxNbUo0TDdHS01KSnNsQ0NfTjU4TmtWVWJXd1BPSzlORlZPcEdqQ3BrTXdDY0VyWW9tV2pBT2lHTUJmT0k?oc=5",
+          "fecha": "2026-12-26T12:30:08.000Z"
+        },
+        {
+          "titulo": "Falleció Miguel Katz, el reconocido comerciante que había sido agredido en pleno centro de Resistencia",
+          "medio": "Diario Chaco",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSjlsaHRGR1RIOTlrUGNzUjZJRFozS1g4a3JSS1htWWwtd3BNMGFxTkd0ODlMOFRhakNaTU9MRTliOEVYa1NaemNMWXJLVVR3R2ExbE9kMk5lOFNDUV9TX0Itd1hSejJtczBKdkhUazk0aXh1cnZSR3E1akJxbVRHeEFJQ1ZDaFZjdW8zaGU1MDhxLVBpdEVZd21sVDVsandFN241UGpZOUpQTW9nMzhxUXl6bEhGNFJvTjE1R1JTLV9uNkotNWtrN3pqZEpMTHlNdnc?oc=5",
+          "fecha": "2026-12-26T12:10:00.000Z"
         }
       ]
     },
@@ -560,12 +578,16 @@
       "nombre": "Georgina Melatini",
       "descripcion": "atleta paraolímpica de surf adaptado",
       "nacimiento": null,
-      "argentino": false,
-      "pais": null,
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
       "foto": null,
       "wikipedia": null,
       "muerte": "2026-12-23",
-      "edad": null,
+      "edad": 27,
       "confirmado": false,
       "fuenteDatos": "prensa",
       "publicable": true,
