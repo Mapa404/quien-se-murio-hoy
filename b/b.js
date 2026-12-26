@@ -10,7 +10,7 @@ const crear = (tag, props = {}) => Object.assign(document.createElement(tag), pr
 const leer = (k, def) => { try { return JSON.parse(localStorage.getItem(k)) ?? def; } catch { return def; } };
 const guardar = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
 
-const hoyISO = () => new Intl.DateTimeFormat('en-CA', { timeZone: TZ }).format(new Date());
+const hoyISO = () => fechaISO(new Date(), TZ);
 const aFecha = (iso) => new Date(`${iso}T12:00:00Z`);
 // Textos y formatos según el idioma elegido (ver /i18n.js)
 const t = (k, v) => I18N.t(k, v);
@@ -137,7 +137,7 @@ function principal(p, sinNovedadesHoy = false) {
 }
 
 function recuadro(visibles) {
-  const hace7 = new Intl.DateTimeFormat('en-CA', { timeZone: TZ }).format(new Date(Date.now() - 6 * 864e5));
+  const hace7 = fechaISO(new Date(Date.now() - 6 * 864e5), TZ);
   const semana = personas.filter((p) => p.publicable !== false && p.muerte >= hace7);
   const semanaFiltro = visibles.filter((p) => p.muerte >= hace7);
   $('#cifra-semana').textContent = String(semanaFiltro.length);

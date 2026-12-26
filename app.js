@@ -1,5 +1,5 @@
 const TZ = 'America/Argentina/Buenos_Aires';
-const hoyISO = new Intl.DateTimeFormat('en-CA', { timeZone: TZ }).format(new Date());
+const hoyISO = fechaISO(new Date(), TZ);
 // Textos y formatos según el idioma elegido (ver i18n.js)
 const t = (k, v) => I18N.t(k, v);
 const fmtLargo = () => new Intl.DateTimeFormat(I18N.locale, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });

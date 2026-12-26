@@ -50,3 +50,6 @@
 
 /* Ficha destacada al llegar desde un enlace compartido */
 .resaltada { outline: 2px solid currentColor; outline-offset: 6px; }
+/* Safari viejos sin <dialog> nativo: el modal se muestra fijo y centrado */
+.compartir-modal.dialogo-viejo { position: fixed; inset: 0; z-index: 1000; height: fit-content; max-height: calc(100% - 2rem); overflow: auto; }
+.compartir-modal:not([open]) { display: none; }
