@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T20:16:15.919Z",
+  "actualizado": "2026-12-26T20:44:54.872Z",
   "personas": [
     {
       "id": "Q503443",
@@ -76,36 +76,6 @@
           "medio": "Clarín",
           "url": "https://www.clarin.com/deportes/luto-futbol-italiano-murio-samuele-esposito-jugador-19-anos_0_cYVYItxPvQ.html",
           "fecha": "2026-12-26T19:23:19.000Z"
-        }
-      ]
-    },
-    {
-      "id": "Q503833",
-      "nombre": "Justin Francis Rigali",
-      "descripcion": "American Roman Catholic priest, cardinal",
-      "descripcionEn": "American Roman Catholic priest, cardinal",
-      "nacimiento": "1935-04-19",
-      "argentino": false,
-      "pais": {
-        "nombre": "Estados Unidos",
-        "nombreEn": "United States",
-        "codigo": "us"
-      },
-      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Justin%20cardinal%20rigali.jpg?width=480",
-      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Justin_cardinal_rigali.jpg",
-      "wikipedia": "https://es.wikipedia.org/wiki/Justin_Francis_Rigali",
-      "muerte": "2026-12-26",
-      "edad": 91,
-      "confirmado": false,
-      "fuenteDatos": "wikipedia",
-      "publicable": false,
-      "detectado": "2026-12-26T19:19:26.499Z",
-      "fuentes": [
-        {
-          "titulo": "Falleció a los 91 años el cardenal Justin Rigali, arzobispo emérito de Filadelfia",
-          "medio": "geniostv.pe",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVGY1MFZqX3JpOXYzVlVndmNwWDlieGtucVRHNVhqTVpTbk4yOHRRWkJ0WW8zUmJfZFcwb1RDVUx0VDFxTjlEMGtHU05nd0JScFJxYjdYOEJkeElueGkwV0xka0xsNGRGWDZqdVRnOFJSeTRRbU9aRHV6azRMN250SmpEQlFSZ3FTM1RGZW5YWERyMmYyVkRBOW5xU3Q2UWhRdkd4RktSdEhheUFWRDJRbmhoOHJtT21WUXc?oc=5",
-          "fecha": "2026-12-26T19:11:25.000Z"
         }
       ]
     },
@@ -298,6 +268,36 @@
           "medio": "www.libertaddigital.com.ar",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMUFLcExIazNfOGVMM0RHR2RpTkJKRWRGMkNlWUNDbW1ISTdERjVPYjUyMWNIanhheUo0bUxmemdPNTZpLVhBU0o3OGF5Y1hNZmZSVnloV3p4ekpQZXZtc2M4cURRY1JoYUhBOXNQQ2NHR2k3Q25GcDFOdXhaVUkxVkhrVHgtVHJiZUZ6N3dwSEl4YnpGYXBEazFXS1JoN2pmZVhNajRyaC15SjZ4dVdtbG41SFZwcG5U?oc=5",
           "fecha": "2026-12-26T12:42:41.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Q503833",
+      "nombre": "Justin Francis Rigali",
+      "descripcion": "American Roman Catholic priest, cardinal",
+      "descripcionEn": "American Roman Catholic priest, cardinal",
+      "nacimiento": "1935-04-19",
+      "argentino": false,
+      "pais": {
+        "nombre": "Estados Unidos",
+        "nombreEn": "United States",
+        "codigo": "us"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Justin%20cardinal%20rigali.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Justin_cardinal_rigali.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Justin_Francis_Rigali",
+      "muerte": "2026-12-25",
+      "edad": 91,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-26T19:19:26.499Z",
+      "fuentes": [
+        {
+          "titulo": "Falleció a los 91 años el cardenal Justin Rigali, arzobispo emérito de Filadelfia",
+          "medio": "geniostv.pe",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVGY1MFZqX3JpOXYzVlVndmNwWDlieGtucVRHNVhqTVpTbk4yOHRRWkJ0WW8zUmJfZFcwb1RDVUx0VDFxTjlEMGtHU05nd0JScFJxYjdYOEJkeElueGkwV0xka0xsNGRGWDZqdVRnOFJSeTRRbU9aRHV6azRMN250SmpEQlFSZ3FTM1RGZW5YWERyMmYyVkRBOW5xU3Q2UWhRdkd4RktSdEhheUFWRDJRbmhoOHJtT21WUXc?oc=5",
+          "fecha": "2026-12-26T19:11:25.000Z"
         }
       ]
     },
