@@ -1,6 +1,78 @@
 {
-  "actualizado": "2026-12-26T19:19:26.499Z",
+  "actualizado": "2026-12-26T19:47:50.471Z",
   "personas": [
+    {
+      "id": "Q503443",
+      "nombre": "Mitch Murray",
+      "descripcion": "compositor, productor y autor británico",
+      "descripcionEn": "English songwriter, record producer, and author",
+      "nacimiento": "1940-01-30",
+      "argentino": false,
+      "pais": {
+        "nombre": "Reino Unido",
+        "nombreEn": "United Kingdom",
+        "codigo": "gb"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/MitchMurray.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:MitchMurray.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Mitch_Murray",
+      "muerte": "2026-12-26",
+      "edad": 86,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-26T19:47:50.471Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Mitch Murray, autor de la primera canción que The Beatles grabaron en Abbey Road",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaDRGem0zejhVMzJYUlZ4bjU2SHZmUGtPdzd4Z2V3dHBweU5KVUlDZGNVM2hKNlAwam01ZHlfbVpKWWNGbkU1Wi1ySlZFd1dIb3FQMnBLQnBvQTZlckdTamRsdFdNbzlKTXNTRzJSRU9UOHlOeEg0SHpVTUFrZFVQZTQ3dVQ1d0NvOXp2TjBwMDJqbjJia19Gc3lOMThMZXMyYVpaZi1nT0c3TWhwMUFwZU1yQUxEMGRIM25LR3BjdlRReGhNeXlLT3dZczdoRzJwckNF0gHuAUFVX3lxTE9Xc2F3U2k1RGlmV1JnLXhWQzZ0NmZxR2xsRXNsWXJaZDU4THlJRENmcFBTeTB6V0RUTmRwOUo1Q2RwaTE5NkxWSnBVV05KWEdYN0RNLTBjdWdITmN1RXN3WTRjUmNYZkFTRVdjVjB6MFJ4U1hfWjI4cEg4Tk9ocXdnQTNLR0pxcThHZldVcE5sajVzRkVZU1B5RmpScndEWjBYbXNJd19ET1kxaVRLS2wzQkV4Wm9Oa1pJWnNiajJjdUJpd1BLd2lEdUdVanB1UjFMV21tblV1VzR6Q09XSUY2ZTdzRWQ0SUNfTjVTOHc?oc=5",
+          "fecha": "2026-12-26T19:21:00.000Z"
+        },
+        {
+          "titulo": "Murió Mitch Murray, autor de la primera canción que The Beatles grabaron en Abbey Road",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/entretenimiento/2026/12/26/murio-mitch-murray-autor-de-la-primera-cancion-que-the-beatles-grabaron-en-abbey-road/",
+          "fecha": "2026-12-26T19:21:12.000Z"
+        }
+      ]
+    },
+    {
+      "id": "prensa:samuele esposito",
+      "nombre": "Samuele Esposito",
+      "descripcion": "jugador de 19 años",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-26",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2026-12-26T19:47:50.471Z",
+      "fuentes": [
+        {
+          "titulo": "Luto en el fútbol italiano: murió Samuele Esposito, un jugador de 19 años",
+          "medio": "Clarin.com",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc0E4eWlMWkRLN0FiWHFyRXdpeTB6VDdyMFV2T29OR05zY1RYbllEdkZtc0lzUUNZdEFBeWtfNmRNbnljbE05Umt5alZRRHpsV3JhVnUzX3NRWldVOG5mRjVTV2Q0RGxoZjFIbkJ5NzNGX0lYY21DaXVpZktaSEVtdDBCMlBPdjVnSkFqeHFUbV9vSkFhTVdlNkhZSENEdl9FemctVm9UWUZ2WUNtQVE?oc=5",
+          "fecha": "2026-12-26T19:23:19.000Z"
+        },
+        {
+          "titulo": "Conmoción en el fútbol italiano: murió Samuele Esposito, una joven promesa de 19 años, mientras dormía",
+          "medio": "Radio Mitre",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOHFwSVZRU1NLVjRwWk1mSXh4c0psOE1IcTNnak9UbWhUTmRaU3NYS3N3cmV4bFBXX3h6X1kwblUzWWJqV0xjTkFIUHg0WGFuREtOX3VRTmFPcndUMktXR2RVMEF1RERIc01ZUHplaEprZ05SeVcxRVNOcUQ0VS1ha2N2SFp4MFAwUjFaNTFKa1M3SExSMUNVakRKZmk3T2F0Q21NNDhfYzhKRjJweHpCQlRtSHRRWWMxel9Zc1p5R2JCc0lkMXhxZ0haa3dNYjdhYktkVTJUUUtoSjg?oc=5",
+          "fecha": "2026-12-26T12:31:55.000Z"
+        },
+        {
+          "titulo": "Murió Samuele Esposito, jóven promesa del fútbol italiano: tenía 19 años y también entrenaba a chicos",
+          "medio": "La 100",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNU1FJNlVPX3VsUjVoa0VhcnNrZ0h6aWJydkU1d21wRkt4bEdHMWVjeDdYNlI4a2JEUkJWQ253RUgyRGlYLVFVWVVOVld5cS1JVmJxcFlXRVBmMGhWVExFOTV4TUxRRloyV2RlSnl0X3hNdVlnSkJpNC1STEhzY1ZsMEVyeWxsN1p1WFNPMTBVeEFlVWh6R2Y5cE1taEVuUC1SNmlpUm54OG1xOVUzTzVDNUNfTWlDSlkyLWdaU2NySGI5S2d3SnV4QTVDcld3dkl3?oc=5",
+          "fecha": "2026-12-26T12:31:53.000Z"
+        }
+      ]
+    },
     {
       "id": "Q503833",
       "nombre": "Justin Francis Rigali",
@@ -268,6 +340,12 @@
           "medio": "Crónica del Quindio",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQVhJR3ZIdENmSzh5ZlNSMlBfdVBob0JaYU95SjkzQUl2ZkRfSFV5emJDXzNoQ0hwVm9GVGlNOERrYUtKN3BIWm9wMjVFZTItS3VYXzF0WGwzYnZ2RjJmVjd1WW9tcXV3cDYwV2FGbG1Md1AtZTZDX1pqbjIzOVBFZkQ0X2NMMjEwaFlWQUVtRm1nbklnUlZF?oc=5",
           "fecha": "2026-12-26T17:24:38.000Z"
+        },
+        {
+          "titulo": "Murió a los 86 años Miguel Pascuas, el último sobreviviente de los fundadores de las Farc",
+          "medio": "Diario del Cesar",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNEUxd0dCS0Q2ckhZMXNoSFRDczFPYXJuSWptbV9VWFloQjk5Wl9vX05hVVctYy0tS2VydVhJV3dqMDhLWDk3R2tlbEFkNDFGd3VKUG1uSUZ1UVZ0RXBuVmYyNGczVGpYVnlPa1dON3NYQi1LdlFUMjFYZW5hMXZ2SldLMG9tLW04LVZ4Qjd6TzFOYnByRE1TN09fX0ZjTVpESVlwSHZDeVc4Xy1FdjdIWjdab2FnMmdwYnY5bXhYeEhVYzg4dE5zZE96NmwtUGZwbHc?oc=5",
+          "fecha": "2026-12-26T19:39:08.000Z"
         }
       ]
     },
