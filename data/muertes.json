@@ -1,6 +1,54 @@
 {
-  "actualizado": "2026-12-26T11:43:37.488Z",
+  "actualizado": "2026-12-26T12:12:05.786Z",
   "personas": [
+    {
+      "id": "prensa:juan alberto mariel erostarbe",
+      "nombre": "Juan Alberto Mariel Erostarbe",
+      "descripcion": "destacado escritor e investigador sanjuanino",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-26",
+      "edad": 82,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-26T12:12:05.786Z",
+      "fuentes": [
+        {
+          "titulo": "A los 82 años, murió Juan Alberto Mariel Erostarbe, destacado escritor e investigador sanjuanino",
+          "medio": "0264Noticias",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOOExRUHY4cGpkbFZZMlpPajJ4WGc1Yl9rZS16bWM5R3lobzNsWDRLdE5yYnJlVUdUSnpJVmpmS004Wm1VZzc4ZzFueWdRMEN1S2ljX3hxUjJ3QzlUbTN0NUFlY3VZN3d6TG9takhMLVl6UFIwSndBTFpKZ09LY3NiaXhVNWNNU0d2SU9XeDItRUEtcGxSXzF5QUhXNHMyQVZneGxXUWFJT3VIeDNUUEEwOEZsaE1pVzNhRkJoNWNWekROdjdFSEpSQXBsYVZsWG5nOGNsbnZnSGZ2UHNjZDduWDJoOXFkdVc00gHuAUFVX3lxTE1FemZPQ1U3Z2dZSVBZVFVvR2NwTGk2dC12eXhZOG5md3cwVnRsdXRMb05EenE2dXU1S1BYem16R1hETVdFRFFEVkQxU0VLRnJiOWZrNkM1SzlaVTBpWmJQV09nZTk2bnRkanc2UF9HY2MtY0FVcFkzRERHd0xWMC1oYW9qMUE2cWJWbU1jWDNKX3B3OF9YX0FyaGRSYjZORWp4ZDJMWDh3TlVBZDVYNzBKd3FzT2hrN1FOYWRwMENjRElVam5zUFhwQmJJQURQQ3NacnpzTHcwNm5kTXFpblVpNktxMnJ2OGV2X0M0Ymc?oc=5",
+          "fecha": "2026-12-26T11:23:43.000Z"
+        }
+      ]
+    },
+    {
+      "id": "prensa:miguel katz",
+      "nombre": "Miguel Katz",
+      "descripcion": "empresario",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-26",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-26T12:12:05.786Z",
+      "fuentes": [
+        {
+          "titulo": "Murió el empresario Miguel Katz tras más 2 meses de agonía: agredido por un remisero",
+          "medio": "HDP Noticias",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE05c3JRWU9VX2dpMkkwOWdsN2twaGNxdnMtamhRa2o4ZGlRSDc3YzdRdk4zS0RTOGRjdHdwWXIxaFpOZGVxVXpVZUNic29uM19uR3dKdzFnMGJUU2tZRUk5b2xCb1oyZw?oc=5",
+          "fecha": "2026-12-26T12:04:49.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:eduardo viale",
       "nombre": "Eduardo Viale",
@@ -512,16 +560,12 @@
       "nombre": "Georgina Melatini",
       "descripcion": "atleta paraolímpica de surf adaptado",
       "nacimiento": null,
-      "argentino": true,
-      "pais": {
-        "nombre": "Argentina",
-        "nombreEn": "Argentina",
-        "codigo": "ar"
-      },
+      "argentino": false,
+      "pais": null,
       "foto": null,
       "wikipedia": null,
       "muerte": "2026-12-23",
-      "edad": 27,
+      "edad": null,
       "confirmado": false,
       "fuenteDatos": "prensa",
       "publicable": true,
