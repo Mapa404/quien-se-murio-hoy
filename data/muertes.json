@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-26T03:37:49.938Z",
+  "actualizado": "2026-12-26T04:06:22.625Z",
   "personas": [
+    {
+      "id": "prensa:eduardo viale",
+      "nombre": "Eduardo Viale",
+      "descripcion": "juez laboral y vicepresidente del Tribunal N° 2 de Trabajo de San Nicolás - Diario El Norte",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-25",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-26T04:06:22.625Z",
+      "fuentes": [
+        {
+          "titulo": "Falleció Eduardo Viale, juez laboral y vicepresidente del Tribunal N° 2 de Trabajo de San Nicolás - Diario El Norte",
+          "medio": "Diario El Norte - San Nicolás",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOR0h2TmlyZEVuR2h3Uld2QWdud2Y5ZWc1TGRfNTd5am1YQ1RreHM1a2tXRkk4eUpQUG1sSU9nQWFJRldPS3FTd2hiRzF0UFBQN09MNWxYcTh3akxVVnBadkg5c3Vxc0dQM2N2XzB4M2pGd3dwdnFyTTRPYk5kYS02UnN0RFZCZzhoQXY2TzFUbWFnRlVFbVQtOHFram1MUVVYR3JsT3R0MWp6RTE0QU5FUjlxZUdzYkg1WGtfc3ZLZDlYT28?oc=5",
+          "fecha": "2026-12-26T02:19:23.000Z"
+        }
+      ]
+    },
     {
       "id": "Q2836297",
       "nombre": "Gisela von Wobeser",
