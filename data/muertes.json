@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-26T17:25:19.187Z",
+  "actualizado": "2026-12-26T17:53:53.920Z",
   "personas": [
+    {
+      "id": "prensa:juan mariel erostarbe",
+      "nombre": "Juan Mariel Erostarbe",
+      "descripcion": "destacado escritor e investigador sanjuanino",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-26",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-26T17:53:53.920Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Juan Mariel Erostarbe, destacado escritor e investigador sanjuanino",
+          "medio": "Diario Huarpe",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVGRLRThXcHNQWTY0LUt1a2tnU0VJZXdTbjVjUHNXNWI0LTFtMWNRQWFja2FVQUQ2RTZ2NEUyRG9RcHQ5R1RVTkJDeGhCYWdRdFhQTWVfMGlTR25abnFhcTBJWjFOZUxUMXp1LW84WDZGaFctcERqMmNGUkRBbnFMdkVWTWZXWmp6N2dlX0o0RVhXeHFudEE3enVyNnpuNFA2bmVNOTVqdGNyb1VkUFFnVjd1THpyV1I3eU12cl8xSzlUUnd4ME1XdE04QQ?oc=5",
+          "fecha": "2026-12-26T17:47:09.000Z"
+        },
+        {
+          "titulo": "Murió Juan Mariel Erostarbe, referente de la cultura y las letras sanjuaninas",
+          "medio": "Diario Huarpe",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYkpTV0FxeXRNT2tPMWlDWVBMeHpmQ0RzbE52ZTRiVXUtaVlMeDJtcEdWeXdHZU05eVYwc3RTbU1rVV82NUpwXy04ZTc2c0huXzdIUm90WTdPanNqaFlmS0FtS2ctYzlpZGRfaDA5ckY0eFNqbWdLbE1ZbnZ1My10N3VwNlNKVmRlRHFQVnZkeHpDbmRFcEdGT1ZTbW9WN3V3MXljdTZzNW5xX25DNjZ2MVRTVUxnc3AtWmFhZVVrUFoxU3M?oc=5",
+          "fecha": "2026-12-26T12:04:07.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:roberto schmit",
       "nombre": "Roberto Schmit",
@@ -34,7 +64,7 @@
     {
       "id": "prensa:norbert putnam",
       "nombre": "Norbert Putnam",
-      "descripcion": "bajista de Elvis Presley y productor de grandes figuras de la música",
+      "descripcion": "histórico bajista de Elvis Presley",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
@@ -44,7 +74,7 @@
       "edad": null,
       "confirmado": false,
       "fuenteDatos": "prensa",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-26T13:08:51.132Z",
       "fuentes": [
         {
@@ -58,6 +88,12 @@
           "medio": "Infobae",
           "url": "https://www.infobae.com/entretenimiento/2026/12/26/murio-norbert-putnam-bajista-de-elvis-presley-y-productor-de-grandes-figuras-de-la-musica/",
           "fecha": "2026-12-26T12:49:05.000Z"
+        },
+        {
+          "titulo": "Murió Norbert Putnam, histórico bajista de Elvis Presley",
+          "medio": "Diario Huarpe",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQXzQ5SnJyeWlrMXBNUW5hakdJM1JVckQ5Rzh2R0FudHhzRndiNy00MFhxRzAwUFNtSWpaOUNGWlBrNXFxTHNXdnN3RU5MU3ZzU1Z4OFpGNF9weFR1TTM4emFBMjZkaWlrci1lRS1rdVBwZnJJclJhNk55MWNDMG4zSFAzSnhuWHBmbEgybUpaN3lCM2JrS0gwektWX0dJbWd1cHNlM1c4ZzZ2M2p5ZlNVLXRJZkp3TmlPWmJnYkZ3?oc=5",
+          "fecha": "2026-12-26T17:42:54.000Z"
         }
       ]
     },
@@ -196,6 +232,12 @@
           "medio": "Infobae",
           "url": "https://www.infobae.com/colombia/2026/12/26/las-criticas-a-rodrigo-londono-por-su-mensaje-de-condolencia-tras-la-muerte-de-miguel-angel-pascuas-uno-de-los-fundadores-de-las-farc-delincuentes/",
           "fecha": "2026-12-26T17:21:39.000Z"
+        },
+        {
+          "titulo": "Murió a los 86 años Miguel Pascuas, último fundador de las extintas FARC",
+          "medio": "Crónica del Quindio",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQVhJR3ZIdENmSzh5ZlNSMlBfdVBob0JaYU95SjkzQUl2ZkRfSFV5emJDXzNoQ0hwVm9GVGlNOERrYUtKN3BIWm9wMjVFZTItS3VYXzF0WGwzYnZ2RjJmVjd1WW9tcXV3cDYwV2FGbG1Md1AtZTZDX1pqbjIzOVBFZkQ0X2NMMjEwaFlWQUVtRm1nbklnUlZF?oc=5",
+          "fecha": "2026-12-26T17:24:38.000Z"
         }
       ]
     },
