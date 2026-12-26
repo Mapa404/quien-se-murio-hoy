@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-26T15:31:27.172Z",
+  "actualizado": "2026-12-26T15:59:51.133Z",
   "personas": [
+    {
+      "id": "prensa:roberto schmit",
+      "nombre": "Roberto Schmit",
+      "descripcion": "historiador",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-26",
+      "edad": 65,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-26T15:59:51.133Z",
+      "fuentes": [
+        {
+          "titulo": "A los 65 años, murió el historiador Roberto Schmit, vicedirector del Instituto Ravignani",
+          "medio": "La Nación",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNThyV2VidnBQam9mQUFFOU1hRF9qMnIyeHNnRGphSkk1US1Yc3BTak5ZYUVqaFV2MHhYOVhrMVA5LVQyQkM5Y0pXdWR2V1dMOWpuc1kyRHZGXzgyUDBuV0JXQTBXSHphbkdMZDV2QUVMbTBlQnd3U3Q5ZHd5TWZYR0kxTjZjalVGWWkwSjVwMlVJOGVKSW9TSkN0YnI4dGU5M0E4TVJLbWtKWWNvZDM2ODdyTzlWVjBqNS04WHRoMEV1U1RXbzM2REZfV1JsT1kt?oc=5",
+          "fecha": "2026-12-26T15:34:00.000Z"
+        },
+        {
+          "titulo": "A los 65 años, murió el historiador Roberto Schmit, vicedirector del Instituto Ravignani",
+          "medio": "La Nación",
+          "url": "https://www.lanacion.com.ar/cultura/a-los-65-anos-murio-el-historiador-roberto-schmit-vicedirector-del-instituto-ravignani-nid26122026/",
+          "fecha": "2026-12-26T15:34:06.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:norbert putnam",
       "nombre": "Norbert Putnam",
@@ -118,6 +148,36 @@
           "medio": "www.libertaddigital.com.ar",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMUFLcExIazNfOGVMM0RHR2RpTkJKRWRGMkNlWUNDbW1ISTdERjVPYjUyMWNIanhheUo0bUxmemdPNTZpLVhBU0o3OGF5Y1hNZmZSVnloV3p4ekpQZXZtc2M4cURRY1JoYUhBOXNQQ2NHR2k3Q25GcDFOdXhaVUkxVkhrVHgtVHJiZUZ6N3dwSEl4YnpGYXBEazFXS1JoN2pmZVhNajRyaC15SjZ4dVdtbG41SFZwcG5U?oc=5",
           "fecha": "2026-12-26T12:42:41.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Q17622470",
+      "nombre": "Miguel Ángel Pascuas",
+      "descripcion": "Guerrillero colombiano, confundador de las FARC-EP.",
+      "descripcionEn": "",
+      "nacimiento": "1940-11-20",
+      "argentino": false,
+      "pais": {
+        "nombre": "Colombia",
+        "nombreEn": "Colombia",
+        "codigo": "co"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Miguel_%C3%81ngel_Pascuas",
+      "muerte": "2026-12-25",
+      "edad": 86,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-26T15:59:51.133Z",
+      "fuentes": [
+        {
+          "titulo": "Murió a los 86 años Miguel Pascuas, el último sobreviviente de los fundadores de las Farc",
+          "medio": "La FM",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMFRrTXR0VVFjblV2am5PUGdmZGJMWUwzeDNoZUxjYlpvWnMwbVMwd05IVjJ0QU9LenlaNjQ4M096MGNJLTkydVd4bUZTQy1KWlZ5SEsyNnNfTXNHX1hrR3lia0dxV0cxV29JMEVCeE02VmhMS1RNczZNOF92YlFoMkxVclcxRHBuMHNJbVpLN2tLalBpZHZIZ0hwM1RkTU9w0gGgAUFVX3lxTE1zOFdZWWZzXzl6cUhmd2ctc2Z1LU15MUpjalhvZHlYWWx3WWp2NmZWS3VjM0IxVVZiZWFscGM2MWQyOFhBVjhlaXRFRjYwdHlQeGZBSlZXRks4NjhFVlliUWVxakg4Sk9lY2h5V2ZfalNtSTc0TFEtQkNVLU1feHlXdGdCNWt5STk4VmtPOHRQSUR6LXJfTDJOSHViVGJIQVI?oc=5",
+          "fecha": "2026-12-26T15:45:19.000Z"
         }
       ]
     },
