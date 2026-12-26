@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-26T00:46:49.862Z",
+  "actualizado": "2026-12-26T01:15:17.959Z",
   "personas": [
+    {
+      "id": "Q2836297",
+      "nombre": "Gisela von Wobeser",
+      "descripcion": "historiadora, investigadora y académica mexicana",
+      "descripcionEn": "Mexican historian (1944-)",
+      "nacimiento": "1944-01-23",
+      "argentino": false,
+      "pais": {
+        "nombre": "México",
+        "nombreEn": "Mexico",
+        "codigo": "mx"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Gisela_von_Wobeser",
+      "muerte": "2026-12-25",
+      "edad": 82,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-26T01:15:17.959Z",
+      "fuentes": [
+        {
+          "titulo": "Murió a los 82 años Gisela von Wobeser, pionera en el estudio de la Nueva España",
+          "medio": "La Jornada",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWV84dWFlNWFCQWtrSlhWWjlEUDU2dVA4dm16bjl1SkNzTDBoUEFzdHNXNnVuZkJUUm1NUW13QmVBYnBveHFvRVl0WWlfeXFfY0Y4ak1LMkIwRlNmbElvN2NGUksxcWhlSzE1X3prMjJwb0hYYzVZVTM5LVloZG82UHg1bEFuZzY4QnZ2QTVhbXJwLVd5bm1wUzBfNi1HeDBDNVk1UlE0RXowWnA1eFdBZTh2M2paSThqUkhfN0J0TUZabk1YMHh2Qm5EY213UQ?oc=5",
+          "fecha": "2026-12-26T00:38:00.000Z"
+        }
+      ]
+    },
     {
       "id": "Q16213344",
       "nombre": "Jorge Zarza",
