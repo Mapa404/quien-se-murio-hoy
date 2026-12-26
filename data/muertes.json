@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T15:59:51.133Z",
+  "actualizado": "2026-12-26T16:28:15.386Z",
   "personas": [
     {
       "id": "prensa:roberto schmit",
@@ -178,6 +178,12 @@
           "medio": "La FM",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMFRrTXR0VVFjblV2am5PUGdmZGJMWUwzeDNoZUxjYlpvWnMwbVMwd05IVjJ0QU9LenlaNjQ4M096MGNJLTkydVd4bUZTQy1KWlZ5SEsyNnNfTXNHX1hrR3lia0dxV0cxV29JMEVCeE02VmhMS1RNczZNOF92YlFoMkxVclcxRHBuMHNJbVpLN2tLalBpZHZIZ0hwM1RkTU9w0gGgAUFVX3lxTE1zOFdZWWZzXzl6cUhmd2ctc2Z1LU15MUpjalhvZHlYWWx3WWp2NmZWS3VjM0IxVVZiZWFscGM2MWQyOFhBVjhlaXRFRjYwdHlQeGZBSlZXRks4NjhFVlliUWVxakg4Sk9lY2h5V2ZfalNtSTc0TFEtQkNVLU1feHlXdGdCNWt5STk4VmtPOHRQSUR6LXJfTDJOSHViVGJIQVI?oc=5",
           "fecha": "2026-12-26T15:45:19.000Z"
+        },
+        {
+          "titulo": "Murió a los 86 años Miguel Pascuas, el último sobreviviente de los fundadores de las Farc",
+          "medio": "hoy diario del magdalena",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQmtkeGNreTFURUpNWDhoQmRSeVQzUmpOQUxIbFRMM0tTbXBmUDFvUFJ1LUJOOERUNko3a0pNWVVEZVFtdElBWkg1MWJRQ0EwMERUNmdBaXo0ZjdON01sN1RlTXU3amlvX3hpTVM4OFpRbkRHM253TUp6eE54Q2tzVzlCSUVQODV3eExUYWFGMk16amN3ZG9ETEZoczZZQlY4Sk1ZRWVLbC1YN2c3Sm92ajZEcWZsMU45am9LV2NidzZNQy1sR09qblZrTlNXTlBaSE9pZjBEejh3QXc?oc=5",
+          "fecha": "2026-12-26T15:57:00.000Z"
         }
       ]
     },
@@ -690,7 +696,7 @@
     {
       "id": "prensa:georgina melatini",
       "nombre": "Georgina Melatini",
-      "descripcion": "atleta paraolímpica de surf adaptado",
+      "descripcion": "atleta argentina doble medallista mundial de surf adaptado",
       "nacimiento": null,
       "argentino": true,
       "pais": {
