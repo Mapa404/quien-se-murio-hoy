@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-26T12:40:26.886Z",
+  "actualizado": "2026-12-26T13:08:51.132Z",
   "personas": [
+    {
+      "id": "prensa:norbert putnam",
+      "nombre": "Norbert Putnam",
+      "descripcion": "bajista de Elvis Presley y productor de grandes figuras de la música",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-26",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-26T13:08:51.132Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Norbert Putnam, bajista de Elvis Presley y productor de grandes figuras de la música",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNeV9USTFkUUZXVlhfclpwczRfbzZ2UE9salhCekZEcEt1SG1EMjBXbjV4LWtVNDVFTWx0VjhKU3Nacml6MkdIbWxZRkJBeVRPektUanVKdXpWT2ZfeFFHVlNoLUNOTkxJMmQwekJPSkwwcjhFcnRPdk5hUFZLNEpZTUNuemk1ME9DOTVDV0ZHRUxXR0RHZnRKRjZ6TmUxM0JEbEliczZjX2lESEhseTdRVXg5MHg1UXVqQXNrZ2E1YVpHQUVNRE1PNG5QYkx0SHlrMVo5VGRBZnDSAfMBQVVfeXFMTXhGQXNiS0t4RnlCa1pmMm1uVTRNeFBzNmlieGV4b2E3U19zWjVvOTlUcjhYdnltMjZjbTNDSVFMOXdGMDhjY2h5cTRidGlJbjVBcjBXS20wcFJKVzNubDBNWlEwbGI4X21aSXcwYndhSjBkbkZTdVBMTmhLRm5vdHFDMDR6RlVpbkNUTTJfQk14b0xxaUVHQkYxVnMxOXFRNXZLWHFxbEVaQTNsZTJmSGI1VEVKMFAyZUFlb0xwZU1FMmF1RXZqcGFJM2Z6QTVzdk5ybTlaNDM2QTNzRk5ZRXB6TDJlQ1NzbTR4Yy05YmhqSktR?oc=5",
+          "fecha": "2026-12-26T12:49:00.000Z"
+        },
+        {
+          "titulo": "Murió Norbert Putnam, bajista de Elvis Presley y productor de grandes figuras de la música",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/entretenimiento/2026/12/26/murio-norbert-putnam-bajista-de-elvis-presley-y-productor-de-grandes-figuras-de-la-musica/",
+          "fecha": "2026-12-26T12:49:05.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:juan alberto mariel erostarbe",
       "nombre": "Juan Alberto Mariel Erostarbe",
@@ -64,6 +94,24 @@
           "medio": "Diario Chaco",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSjlsaHRGR1RIOTlrUGNzUjZJRFozS1g4a3JSS1htWWwtd3BNMGFxTkd0ODlMOFRhakNaTU9MRTliOEVYa1NaemNMWXJLVVR3R2ExbE9kMk5lOFNDUV9TX0Itd1hSejJtczBKdkhUazk0aXh1cnZSR3E1akJxbVRHeEFJQ1ZDaFZjdW8zaGU1MDhxLVBpdEVZd21sVDVsandFN241UGpZOUpQTW9nMzhxUXl6bEhGNFJvTjE1R1JTLV9uNkotNWtrN3pqZEpMTHlNdnc?oc=5",
           "fecha": "2026-12-26T12:10:00.000Z"
+        },
+        {
+          "titulo": "Murió Miguel Katz, el comerciante agredido frente a su negocio",
+          "medio": "Diario Primera Linea",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbGRHeTNjUy1FQ2FzUUFNWGZueTZZSS1OUjhJQ184dHo2ck1pM3Y5TDJNNkU1X0RsM19tbi1seGtkMUNvUFg3YkZnM2p4OTJmWlVUc29FeWZjNW4xMEpvSi1oUmNrX1habEw1NTRtUmkzaFM4YmNXVkNFcWRpS0U1T1VuMjFFa1dyVFRNYzlYN09wYnIyOUVZMlVfeXQ?oc=5",
+          "fecha": "2026-12-26T12:42:20.000Z"
+        },
+        {
+          "titulo": "Resistencia: murió Miguel Katz, había sido herido durante una discusión frente a su comercio",
+          "medio": "Alerta Urbana",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUVR2VFJZbWpIdzhMNHZmV0VVbzJhZWJpZDVteE1RaDJXZmNWSHZHUzlCUGxhaFR3by12b1RyQ1BHYWE2YmNaQU02R2ZhN0ZtVTFWSkM5ZDY0elJjbWNVeV9YU3N2ZFpITXJuTG1yVVU3Qkw1clljekRyZmxXRjQyUG8tV1NnQXJTYVR6cGN2SGNGMElXVS0wS0tCRFBOUWJfSVZLSEJUeHBCOVVpc1VLcTJYOWROQUVMSUEtNmppTEswLW5XWlVoeg?oc=5",
+          "fecha": "2026-12-26T12:59:51.000Z"
+        },
+        {
+          "titulo": "Murió Miguel Katz, el comerciante agredido tras una discusión por estacionamiento",
+          "medio": "Infoqom",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZXlleDdDY05fb2M0XzE4UzZXRmd1dk01RU1fYUNyd1pnZGx0WUpxVE8xT1FnZHNDdXdzU0tOSUtuRnVkbHlpYUpNakVUYUJJRTFxdm1TbW9EUjQ2S1loOHdHak9SZ1g1OVc3OWtPakloRmVDX0t1YmM2RDRVendadC1aZDBrY3VJR3B3MV8tZkFPUE9mM016dzhDejBlb3FWZUdhU1FfUQ?oc=5",
+          "fecha": "2026-12-26T12:47:05.000Z"
         }
       ]
     },
