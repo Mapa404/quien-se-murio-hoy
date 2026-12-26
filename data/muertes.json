@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T08:52:07.308Z",
+  "actualizado": "2026-12-26T09:20:46.734Z",
   "personas": [
     {
       "id": "prensa:eduardo viale",
@@ -42,9 +42,9 @@
       "wikipedia": "https://es.wikipedia.org/wiki/Gisela_von_Wobeser",
       "muerte": "2026-12-25",
       "edad": 82,
-      "confirmado": false,
+      "confirmado": true,
       "fuenteDatos": "wikipedia",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-26T01:15:17.959Z",
       "fuentes": [
         {
