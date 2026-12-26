@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T16:28:15.386Z",
+  "actualizado": "2026-12-26T16:56:45.047Z",
   "personas": [
     {
       "id": "prensa:roberto schmit",
@@ -74,7 +74,7 @@
       "edad": 82,
       "confirmado": false,
       "fuenteDatos": "prensa",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-26T12:12:05.786Z",
       "fuentes": [
         {
@@ -82,6 +82,12 @@
           "medio": "0264Noticias",
           "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOOExRUHY4cGpkbFZZMlpPajJ4WGc1Yl9rZS16bWM5R3lobzNsWDRLdE5yYnJlVUdUSnpJVmpmS004Wm1VZzc4ZzFueWdRMEN1S2ljX3hxUjJ3QzlUbTN0NUFlY3VZN3d6TG9takhMLVl6UFIwSndBTFpKZ09LY3NiaXhVNWNNU0d2SU9XeDItRUEtcGxSXzF5QUhXNHMyQVZneGxXUWFJT3VIeDNUUEEwOEZsaE1pVzNhRkJoNWNWekROdjdFSEpSQXBsYVZsWG5nOGNsbnZnSGZ2UHNjZDduWDJoOXFkdVc00gHuAUFVX3lxTE1FemZPQ1U3Z2dZSVBZVFVvR2NwTGk2dC12eXhZOG5md3cwVnRsdXRMb05EenE2dXU1S1BYem16R1hETVdFRFFEVkQxU0VLRnJiOWZrNkM1SzlaVTBpWmJQV09nZTk2bnRkanc2UF9HY2MtY0FVcFkzRERHd0xWMC1oYW9qMUE2cWJWbU1jWDNKX3B3OF9YX0FyaGRSYjZORWp4ZDJMWDh3TlVBZDVYNzBKd3FzT2hrN1FOYWRwMENjRElVam5zUFhwQmJJQURQQ3NacnpzTHcwNm5kTXFpblVpNktxMnJ2OGV2X0M0Ymc?oc=5",
           "fecha": "2026-12-26T11:23:43.000Z"
+        },
+        {
+          "titulo": "A los 82 años, murió el escritor y docente Juan Alberto Mariel Erostarbe",
+          "medio": "San Juan 8",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWnlvSTA0OFRfOURCdkhGZlM3eDRMcFhRZ0FRVC1vU3BrM1NjekszN0xLY1FkM3I4angwTldMbm1ySi0wNXZIMHU1RWpTNmVIVm94NG91Tmh0V2ROX3hEVTNXcW5XY2VzNE1Vd1BOZWpxNHlQQS16OHRWbjRDRWNNUlBkeS1YT0g1STM3cmlXZmx3bFcyb08zNUZLRFFkNi1JY2tWTHYtVGlrRnhEMTEzaHlfMkc?oc=5",
+          "fecha": "2026-12-26T13:29:30.000Z"
         }
       ]
     },
