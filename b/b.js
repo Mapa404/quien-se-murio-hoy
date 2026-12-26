@@ -228,8 +228,18 @@ function irAFicha() {
 
 // ---------- datos ----------
 function cargar() {
-  const pedir = (url) => fetch(`${url}?v=${Date.now()}`).then((r) => (r.ok ? r.json() : Promise.reject()));
-  return pedir(DATOS_GITHUB)
+  const pedir = (url) => {
+    // Corta a los 12 s para pasar a la siguiente fuente si una se cuelga (pasa en algunos celulares)
+    const ctl = 'AbortController' in window ? new AbortController() : null;
+    const corte = ctl && setTimeout(() => ctl.abort(), 12000);
+    return fetch(`${url}?v=${Date.now()}`, ctl ? { signal: ctl.signal } : {})
+      .then((r) => (r.ok ? r.json() : Promise.reject()))
+      .finally(() => clearTimeout(corte));
+  };
+  // Primero la copia que sirve la propia web (mismo dominio: no la frenan bloqueadores ni Safari),
+  // después GitHub directo y, por último, la copia publicada en Vercel.
+  return pedir('/datos.json')
+    .catch(() => pedir(DATOS_GITHUB))
     .catch(() => pedir(DATOS_GITHUB_VIEJO))
     .catch(() => fetch(`/data/muertes.json?v=${Date.now()}`).then((r) => r.json()))
     .then((d) => {

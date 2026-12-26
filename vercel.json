@@ -13,11 +13,24 @@
           "value": "public, max-age=0, must-revalidate"
         }
       ]
+    },
+    {
+      "source": "/datos.json",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, s-maxage=60, stale-while-revalidate=300"
+        }
+      ]
     }
   ],
   "ignoreCommand": "git diff --quiet HEAD^ HEAD -- . ':(exclude)data'",
   "trailingSlash": true,
   "rewrites": [
+    {
+      "source": "/datos.json",
+      "destination": "https://raw.githubusercontent.com/Mapa404/quien-se-murio-hoy/datos/data/muertes.json"
+    },
     {
       "source": "/p/:id/",
       "destination": "/api/p?id=:id"
