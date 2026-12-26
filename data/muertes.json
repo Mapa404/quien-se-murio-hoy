@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T23:07:33.383Z",
+  "actualizado": "2026-12-26T23:36:07.749Z",
   "personas": [
     {
       "id": "Q503443",
@@ -94,6 +94,12 @@
           "medio": "Ámbito",
           "url": "https://www.ambito.com/deportes/conmocion-italia-murio-un-futbolista-19-anos-mientras-dormia-n6359895",
           "fecha": "2026-12-26T20:54:00.000Z"
+        },
+        {
+          "titulo": "Murió el futbolista Samuele Esposito, tenía 19 años y era una promesa del club italiano Portici",
+          "medio": "La Nación",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSmNJd2tfa3EzVWhwMUlDaTc4ZTNPZ05vWFBPY0ZfRjZENDRwQmRtRnhxdWZzRWdsTHhrUWhqWGVQZDY3ZVZrdFNDS2R6NXk0YnRIek5NR2JvYlVKTUdsZ05ZTTZyZG15UHJSTmF0akVDellPQlNmU2VHdE5GNEVFaEZ0UUxiWWlaZFFmeEszXzVORHhNbTQ1S0lDdlVBcUFRRGFCSFhHZVc2Nnh1dnJCckJWUnBURlBxRTZZNHVibE5vcW12UGlBVXloNjlZeWlGV2tFNnZUZVB6YXo0?oc=5",
+          "fecha": "2026-12-26T23:31:00.000Z"
         }
       ]
     },
@@ -292,7 +298,7 @@
     {
       "id": "Q503833",
       "nombre": "Justin Francis Rigali",
-      "descripcion": "American Roman Catholic priest, cardinal",
+      "descripcion": "cardenal estadounidense",
       "descripcionEn": "American Roman Catholic priest, cardinal",
       "nacimiento": "1935-04-19",
       "argentino": false,
