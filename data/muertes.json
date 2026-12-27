@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-27T19:04:37.098Z",
+  "actualizado": "2026-12-27T19:33:03.150Z",
   "personas": [
+    {
+      "id": "Q267861",
+      "nombre": "Tatiana Tarásova",
+      "descripcion": "patinadora artística sobre hielo rusa",
+      "descripcionEn": "figure skater (1947—2026)",
+      "nacimiento": "1947-02-13",
+      "argentino": false,
+      "pais": {
+        "nombre": "Unión Soviética",
+        "nombreEn": "Soviet Union",
+        "codigo": "su"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Tatiana%20Tarasova%202018.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Tatiana_Tarasova_2018.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Tatiana_Tar%C3%A1sova",
+      "muerte": "2026-12-27",
+      "edad": 79,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-27T19:33:03.150Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Tatiana Tarasova, la legendaria maestra rusa que revolucionó el patinaje artístico",
+          "medio": "Clarín",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQT055S0xhOUptN1FfdU5iQVotSEpVanJRdWZkQUUySDBYMmhVUGcwd0lQUTVNQ3dFRWdUS0s0UUJwSExRRnN1XzhMdkZaYjA5azRDOWtMNl9ZUDdTd21TZVVYY2FqeFFueE5OU2JVX1FrZnU2Wmk0SVhQV0ZtbENvUXlZcTByUjRxM24tTC1QVUFDOWEwSjZGVGNIM19WbGVOaUs0T3BhYnVidWFIVEV6a3pzQ05sMnVmTkZTYnVQeUJpRk15anc?oc=5",
+          "fecha": "2026-12-27T19:29:08.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:carlos kunkel",
       "nombre": "Carlos Kunkel",
