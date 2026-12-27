@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T02:27:01.239Z",
+  "actualizado": "2026-12-27T02:55:41.270Z",
   "personas": [
     {
       "id": "prensa:alberto cubria",
@@ -859,8 +859,12 @@
       "descripcion": "piloto de automovilismo argentino",
       "descripcionEn": "",
       "nacimiento": "1999-02-17",
-      "argentino": false,
-      "pais": null,
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
       "foto": null,
       "fotoCredito": null,
       "wikipedia": "https://es.wikipedia.org/wiki/Ricardo_Degoumois",
