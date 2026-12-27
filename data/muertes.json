@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-27T01:58:34.328Z",
+  "actualizado": "2026-12-27T02:27:01.239Z",
   "personas": [
+    {
+      "id": "prensa:alberto cubria",
+      "nombre": "Alberto Cubría",
+      "descripcion": "historiador y testigo de la memoria de Río Cuarto",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-26",
+      "edad": 87,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-27T02:27:01.239Z",
+      "fuentes": [
+        {
+          "titulo": "Murió a los 87 años Alberto Cubría, historiador y testigo de la memoria de Río Cuarto",
+          "medio": "puntal.com.ar",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYXc1NzE2aTFKOWRlSXRIY2VTX3MxTEVrcEQ2aW45aXBMNFN2NzduRHlGWHJQVy1xMkJPcktTTEt5c1c0ZzB3a2xUaFl5VVZpdEQ5enRaQWNGTzJDamlTVGRTX0V4bEZZVzA4ZzAyMzRFNmtXNF9uLVZTb3lsdGVyNk5MRGlmVmxlWDJXVmFwOFFwclUtNjl6aExibFJzVFM0Wl9Zcko1MEp5UWl4eFlQeHI5YURfRXllcGfSAb8BQVVfeXFMTkNEUkpaaWFMWFJQX1dCcG1jMjI5TzZlUk9mTUt5bmR0OWM0QV9NVmpYWWdOa3VzbDlqbE9WQ1Vrc1lMdGQydHB4RUZON3o0dVA2X2pGQnhkWU5SRFc5cVBpUnlxaEVhRVFiSkxaODhrSXJSSzdIRS1aUDQ4amMxX0t1b0xXelowU1hxVDQzRlJNQmtGMjYydlJ3YkRpeC1KMXBlakpWekU4d2pmb0ZUSUNNSzlud25Kb3NZVnVzRWc?oc=5",
+          "fecha": "2026-12-27T02:15:00.000Z"
+        }
+      ]
+    },
     {
       "id": "Q503443",
       "nombre": "Mitch Murray",
