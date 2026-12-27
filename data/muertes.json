@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-27T13:51:09.349Z",
+  "actualizado": "2026-12-27T14:19:35.224Z",
   "personas": [
+    {
+      "id": "prensa:carlos kunkel",
+      "nombre": "Carlos Kunkel",
+      "descripcion": "histórico dirigente peronista",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-27",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-27T14:19:35.224Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Carlos Kunkel, histórico dirigente peronista",
+          "medio": "Infosur Diario",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORU9SYWZBVmJxV2hQc1ZLRGRSZmRYekpEUHFQczNlTGRWY0JSVmRYYThwWDE1WGFFZU1nZUNyUjFMNUtNUWFRX2ctcGpkd1pHdjk0VlU0M0VSRzRYUm5Sb19CYnNwS0YyRVFfbVQzTGh1WEN5MGdqUmUzZng1VnlDVnVR?oc=5",
+          "fecha": "2026-12-27T13:58:35.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:uli stein",
       "nombre": "Uli Stein",
@@ -156,9 +180,9 @@
       "wikipedia": "https://es.wikipedia.org/wiki/Mitch_Murray",
       "muerte": "2026-12-26",
       "edad": 86,
-      "confirmado": false,
+      "confirmado": true,
       "fuenteDatos": "wikipedia",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-26T19:47:50.471Z",
       "fuentes": [
         {
@@ -1317,7 +1341,7 @@
       "id": "Q43203",
       "nombre": "Clint Eastwood",
       "descripcion": "actor y director de cine estadounidense",
-      "descripcionEn": "American actor and film director (1930–2026)",
+      "descripcionEn": "American actor and filmmaker (1930–2026)",
       "nacimiento": "1930-05-31",
       "argentino": false,
       "pais": {
@@ -1325,8 +1349,8 @@
         "nombreEn": "United States",
         "codigo": "us"
       },
-      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Clint%20Eastwood%20at%202010%20New%20York%20Film%20Festival.jpg?width=480",
-      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Clint_Eastwood_at_2010_New_York_Film_Festival.jpg",
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Clint%20Eastwood%20visits%20MCB%20Camp%20Pendleton%20(1)%20(cropped).jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Clint_Eastwood_visits_MCB_Camp_Pendleton_(1)_(cropped).jpg",
       "wikipedia": "https://es.wikipedia.org/wiki/Clint_Eastwood",
       "muerte": "2026-12-22",
       "edad": 96,
