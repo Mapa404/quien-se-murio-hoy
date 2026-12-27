@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-27T21:55:46.914Z",
+  "actualizado": "2026-12-27T22:24:23.589Z",
   "personas": [
+    {
+      "id": "prensa:denosh bennett",
+      "nombre": "Denosh Bennett",
+      "descripcion": "cantante que trabajó con Rihanna y Justin Timberlake",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-27",
+      "edad": 50,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2026-12-27T22:24:23.589Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Denosh Bennett, corista de Justin Timberlake",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM0hqM3AwbVprSUx4UmVWbHpiWmg5NGVGaE5teV9xb1V3N2JIMWlpaUhWTFJjVnNWamxwXzhlN1oxU2Q5a3pEVmM5THlWSjNIcDNfVVp2RURVTnlESEhSaWxSNEtSb182QVRTT3JrcVBoclZLWl9oTzlqdDJyejZ3WE1wVkl6VGxpdklsQkd4dGJBMW5kV1NmUG4wNng1Z0FsWWk00gG-AUFVX3lxTE4wVFd0aXlOZDJqX05ldGtITWl1UlJEa18tNzJDMHdJOEhsNnQtYjNfTTBfck1XMGNzRVZSWVVHRElaZk11eFVtWWgxdGpCWU1SV1ZDcU9SLVNJZVZqMDk4VE5rV042X0tiV1FSMGg1QnBPeHkxTUt6ZTNvZkZTSHZsUjV5RGtTeGJLcTZfU200WC1fQjUxQXlrQjJTT2E4c1FPSUNuTFJVUm5HOElHWGFscVFYYXI3dF9ReWxLTlE?oc=5",
+          "fecha": "2026-12-27T22:02:00.000Z"
+        },
+        {
+          "titulo": "Murió Denosh Bennett, la cantante que trabajó con Rihanna y Justin Timberlake, a los 50 años",
+          "medio": "La 100",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVURaMVoybEVyVXFidUxHbDU5cWlTamxpQlJ3eGxIZzNKa3dsTWhJeWtHV0tIa0FsSWpaNWNMbHZlOC1oN1o5aDdWYUt3cUhZMGRzcDZoMmlCbThlMS16TldpVDJEMFE0YU8yU0FLVHBVYzBXQU9RRTVkXzF4OWRWaWhJN1dQVlhyc3hNTTlDWG1xWlpvc2R5M1BWaU5lc1l2YWdkeVJQX2JSZWNuVEwxQVdYMHRFT3JneUJHcHpmTE80NHU4?oc=5",
+          "fecha": "2026-12-27T22:02:44.000Z"
+        },
+        {
+          "titulo": "Murió Denosh Bennett, corista de Justin Timberlake",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/entretenimiento/2026/12/27/murio-denosh-bennett-corista-de-justin-timberlake/",
+          "fecha": "2026-12-27T22:02:00.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:alberto yapur",
       "nombre": "Alberto Yapur",
@@ -167,7 +203,7 @@
       "foto": null,
       "wikipedia": null,
       "muerte": "2026-12-26",
-      "edad": 89,
+      "edad": null,
       "confirmado": false,
       "fuenteDatos": "prensa",
       "publicable": true,
