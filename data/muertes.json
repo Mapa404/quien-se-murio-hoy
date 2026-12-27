@@ -1,11 +1,35 @@
 {
-  "actualizado": "2026-12-27T20:30:01.369Z",
+  "actualizado": "2026-12-27T20:58:30.424Z",
   "personas": [
+    {
+      "id": "prensa:alberto yapur",
+      "nombre": "Alberto Yapur",
+      "descripcion": "abogado",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-27",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-27T20:58:30.424Z",
+      "fuentes": [
+        {
+          "titulo": "Concepción: murió el abogado Alberto Yapur en el incendio de una casa a metros de la plaza principal",
+          "medio": "Contexto Tucumán",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWW0yV2pDT05CamwtNk1jTjNaTGhjaWJHTUpjbHowWU1RY0liMjdqREJaSk41SVl1N29RN21HVFU3b0JtLUNRSWtpUzhlSVNUU3p2dTAySWdUajl3ZFBDUVpQd0NWQi1WTzZmOEhrVUh1dno2bWxRRW9OSk81TzNTM2E2ZEpCT0hUejdDWmh1OWlGanpNNGhJVHR5TnZzQk9UX19VeDI1M2dKN3MySU5kTTIzRU0wNGtIVmQ2UmFDVEVnT0ZCM2FQR3VmekNlaXZDMnE2SjFSSjdvZ0RGeHJDVEZR?oc=5",
+          "fecha": "2026-12-27T20:48:00.000Z"
+        }
+      ]
+    },
     {
       "id": "Q267861",
       "nombre": "Tatiana Tarásova",
       "descripcion": "patinadora artística sobre hielo rusa",
-      "descripcionEn": "figure skater (1947—2026)",
+      "descripcionEn": "Russian figure skater (1947–2026)",
       "nacimiento": "1947-02-13",
       "argentino": false,
       "pais": {
