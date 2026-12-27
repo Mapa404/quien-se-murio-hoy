@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-27T13:22:42.697Z",
+  "actualizado": "2026-12-27T13:51:09.349Z",
   "personas": [
+    {
+      "id": "prensa:uli stein",
+      "nombre": "Uli Stein",
+      "descripcion": "dibujante de humor con animales",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-27",
+      "edad": 73,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-27T13:51:09.349Z",
+      "fuentes": [
+        {
+          "titulo": "Uli Stein, dibujante de humor con animales, murió a los 73 años",
+          "medio": "Foro3D",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ2lqRVllTXJPY2ZfcEpsVUVOcEFXdy1VS0FCMmpfbGc3WU15OGIyUVZ0V1NBVDVMbTVrVkR5VHllN0N4SmFjc2p4OGxrUHZMcUU4aHhwYWVUbDdFVFRudjJ5TTdQUWRKVmw2TjdaVl9Kb2VMd2owRGt6QUNmMkxhd0I2bDc2TjJrZDdKc3FPSjNQdzRxQXAxeHI1RXB6cWJ1b2c?oc=5",
+          "fecha": "2026-12-27T10:00:00.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:greg roberts",
       "nombre": "Greg Roberts",
