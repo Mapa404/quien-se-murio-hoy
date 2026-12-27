@@ -1,6 +1,96 @@
 {
-  "actualizado": "2026-12-27T11:57:03.597Z",
+  "actualizado": "2026-12-27T12:25:29.297Z",
   "personas": [
+    {
+      "id": "prensa:greg roberts",
+      "nombre": "Greg Roberts",
+      "descripcion": "baterista de Big Audio Dynamite y Dreadzone",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-27",
+      "edad": 70,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-27T12:25:29.297Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Greg Roberts, baterista de Big Audio Dynamite y Dreadzone, a los 70 años",
+          "medio": "El Club Del Rock",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQa3JTVlNGcVg5Q25UYlpubGdWR194ZDhRSG5WVzE3NWd6WlJ4N2hHTTItZnFoVFhiSWo1MTZOSjJ5SnVmZmtBR0I3bEtfYmtkNnJja3o2elc2WW8xMVhud1RxU2N4OVhvcExWUjUzYVd3czdXbF8tY2MxUlRJWDZCQkFrZl9SNFJhQ3lfSnJSeG8yYzRTZEpjQmNLaFhZQVJ6eVprak9LcUR6bmpqMU55d1Jn?oc=5",
+          "fecha": "2026-12-27T12:17:10.000Z"
+        }
+      ]
+    },
+    {
+      "id": "prensa:julio duplaa",
+      "nombre": "Julio Dupláa",
+      "descripcion": "emblemático bailarín de tango y padre de Nancy Dupláa",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-26",
+      "edad": 89,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2026-12-27T12:25:29.297Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Julio Dupláa, emblemático bailarín de tango y padre de Nancy Dupláa: el emotivo adiós de su familia",
+          "medio": "La Gaceta",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaWF0R2ZiSWdmR2lfLTJldDJXWkRRX2loSWhGSzNPMHcwSDU3SGljSGFzSFpaRlZjdHZNYTBSa3pVYkpKTVh6OXdwZ3F5VGwxNXF4ZHI5NUJkcHNtd2VWWmx3X05lT3dpYWpHa1J3bzBwcFQ2dHZnQjRqbTlPaW5pTXYzWE9FdTFLN3FCbVhKMHk3c2xfMGdLWUktd0htaXlJRDJnUFhDQWphSW8xckQ5STVZUVFvc2NzVDZYLUdWQTd6REdqT3lLQ2RfWjBpNlZFLW1FbFFkT0rSAd4BQVVfeXFMUDYtV1hMekNJcEhrS2pyM0NUbWlzMFB6LXE0OFpKVnRyeVpMZVg0MDZIR1V2bXYxcFBOQldYZVY1dmVJUEVWMUpobnJJU1A0LWJFdVhtcDNsSnphMEExbV9CY21qYklmcER1VkJhXzl5MnowM01PQ3NrSDBIc0JsNXF6bTZFVU1aaGtmTC1EdTlFaFpBam9NeTVucHc5d3IwdUJKVnhTWi1QWVRaWUtMWXFKRGZENEhvR21KZUVUQkNKUmQ3SXV5SmRpUUxwNTRzWlgzUEZPS1JuRE9EaHdB?oc=5",
+          "fecha": "2026-12-27T12:17:40.000Z"
+        },
+        {
+          "titulo": "Murió Julio Dupláa, referente de la milonga porteña y padre de Nancy Dupláa",
+          "medio": "Cba24n",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWmVmazl3SE05NllTY2xyeURmWmYwUVZkdnZfYV9nbDRwUi02a1lSbFZBTFFSeTA5MFJwTUxRTWNCcEQtWmZYNHZHSGVxZXk0aHBoVlptSEFXTHBHT1NhWFRaZkdIX3RPUE1zRFpoT3ZmZmsxVUFaQ1MxU1A1UjFuSTFCRm05TGxJQ1F4Ml92VVBxY2JMYVVLOHN1dTgtenlLMWRQREpiUlJxa3F6ckU5cHg4T3JGcDluRVVUVk81SHljdlNaUGxwcU9mZl9HOTJzamx6c25aRQ?oc=5",
+          "fecha": "2026-12-27T11:03:06.000Z"
+        },
+        {
+          "titulo": "Murió Julio Dupláa, milonguero de ley y padre de Nancy Dupláa",
+          "medio": "La Nación",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbGZ2WE1HbWtlX1ZRVmVwWXRLVFY2aGFXZGVmbGQycWxjcTkwLUpxWFAtc1hBeFdLd0NUMG5sXzNOSE5Pcl8xUGhuSTR3eGlOMTc4dFlPODhNWkMzMkxweUJHVzV5RDlxc1J6ZzdVMlVSTDRWTUtDWU16UHhwR2wwWFVleVBzZjFLdUZIUGU4T25HUmN1UEdqVWpXZE1yLXVUUjNYUjFYTDRlV1IwRklPLTRWNUdYSEhoWlNiZkdvcE50N0k?oc=5",
+          "fecha": "2026-12-26T19:24:00.000Z"
+        },
+        {
+          "titulo": "Murió Julio Dupláa, el papá de Nancy Dupláa, a los 89 años: los conmovedores posteos",
+          "medio": "Diario La Unión",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc284cW05SmM3S2MzM1k5Qk1UcmQyT2lOM3gwT3JHbS16TlV5Wmg0MVg0bVN3OFRJTE1vZXhGQTRZaGM1a19kY3hwbDVqanhYNGhzbVllUjlYNkU1RkNHcDNvc3k5MjI4MHRFdHpWR3NoSUJhejE3S0cyNm00ZGVGUlFPalRzamdhREhyc3R1SG1QOG5tN3NIMENyWjZwb0N6cnlocm83eU9EdmZxcFJURWpiWGsxbm1WYS01U0tn0gHDAUFVX3lxTFBTbXI2b0wwQWpxc3FDOE13NjI1bW00cnQyR0M5ZW1nekxUMnp6ekxEamZsYndpV2pmMnMtUlFfaTA4dWxXZVRSbzZrUmlHdnFWcUZ5NzRjemNQSERBXzhtczF5OVhGVXFsNVJVQ3lJa1RUMHFwN2hmeU1tVVJ6aUJlV3VRbFA4Sm1udzBsTXh4c2tSMjc3UjRLd2hyUGp4WWNCbDRrSTNlNFk0dm9tZzlxaFFLSkhsd05zbDg0a3V0ZWMwRQ?oc=5",
+          "fecha": "2026-12-26T21:47:00.000Z"
+        },
+        {
+          "titulo": "Murió Julio Dupláa, referente del tango y padre de Nancy Dupláa",
+          "medio": "El Diario de Carlos Paz",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMUNzSXFfSGdYaVFFN2RfVzROOVM3a2pYVTFuclJwcmZBX2FyaUpnNVhHbVJVNnBsZUZ2ZUJkTkQzSUd1UFNuWHZyRkljcm9Eb2p5LUE1S01tRDd5Yllhb1BtWXJueThRNlVfMjRycGpTejROZmwwWTNtcGJPUFVISEN4MDdYdHFJV0dJZG1BZDBOSDIzTEdWbk1NdW5hUm5RSHpzMmlpbUszSEVKUjY2Wm1LYmtzWUpDTGxlWUdnUHR5bUVYVkZObk9TLTc5dw?oc=5",
+          "fecha": "2026-12-26T23:41:34.000Z"
+        },
+        {
+          "titulo": "Murió Julio Dupláa, referente del tango y padre de Nancy Dupláa, a los 89 años",
+          "medio": "Agencia Noticias Argentinas",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOd1BnWU5ZQzhuOTZ2LWdId09FQlNuX2dINXdkdnFWQldXRVZZeTRmN2o1TEhCWXlrUjFwZlR4cXlTQWprUVVyUXZBUHhRemdpZUFCbWF2Sld4UTRrZ1hWY3BSZE9OMFhSdjlVM0d1Vi1sY3hfMUh3MTZjSWh4YjdJTF9yc2VZRWpNZjZDamVvbWZiMEtfUjB0X01oZmozZGhnZjlPbGJ2VG1DR2ZQNGFDRENVcWhYb2VTM3hDZ0Qyd3NoakQ3N3lidS1SSVR3YmJwWUlTdUFSaWViZ3dLbVc5bnFn0gHwAUFVX3lxTE9ZV3lrU0s3SDc4b3Q1NlZybloza0dkME9SYkFqSi1aSzFWQzQzSHVFTElnUVFZN3c3WmVlOFlySm5yNWxZclJyTTRqQmtOOUVoLXZ3b0ZkaDFDMHBWWGcwVjRxZ213MFo0anlCNlhnVm1ydkk1SGdrSlRtT0pybE1fNEh2Q2hYMV9iZ05PUmdqbVpxWnlBQUpSNFZTT05QNEFiRThwYmRVamJtT2V3UENETVhEQm1Fal8tTy0zT0pLNmwwREJtaEt2TnY0bFhwc2Q3UjBJUlFldmE0elhqR0t0NnJJVEp1NmNPM1pwbFN5YQ?oc=5",
+          "fecha": "2026-12-26T19:47:42.000Z"
+        },
+        {
+          "titulo": "Murió Julio Dupláa a los 89 años, referente del tango",
+          "medio": "El Chubut",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYzIxZzRLdHRjV09rbk1vUTJQaWZEUFlNN1Vob2JXUWJHNE1jUlZXNjNBZTNScE16NEJ5c3JBUS1wSUxCY0tROGRrcWdSejZTMkg5NjNkc3NMcHQzTXZITnVSUG0wdEVGSXE3ai1CMExjUXMzWG9iVUprTDY3WWQ0RW1JMlZTLWJYT09DQTZ0NlVpSzFrcS10UHZ6QldNU3RvQktwbHFZTGhFS0NEbnNN?oc=5",
+          "fecha": "2026-12-27T03:01:41.000Z"
+        },
+        {
+          "titulo": "Triste despedida: a los 89 años, murió Julio Dupláa, referente del tango como bailarín y docente, y padre de Nancy Dupláa",
+          "medio": "El Ciudadano",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSllpaHNxTW9kOHhtNDRaWTFKeWhfYkFZa0ZaS2JwdGpaWE54OU1xTkxYRVJTcnQ3TXp3T2NkVnBweEtnM2RudXRyY3d1SEVtUUtxOXVSczFnZkN3bWpYNFhJQ05LOVFOZzRZWkdLd1Y4SDRlRXVMNWRkQ200Nk1idWZfRlJFZmVTU3FKWnY1Y1JUVU9nMkJNYWNqLWhfMGozTTRzcU1JcTlSVnI1Z1VUZ0lzSmdRNVJDRmhqWG5GM2lta3ljVEN6Y1lwdm05TkV2UWZlbTBKbjBCZzM1NnfSAeMBQVVfeXFMTmtGcjBhdFRlN3dLTTRyMzhCTXB6ZlRlSERNY0ctdm55SHhyLUNMeE9mY2thcEQ2U1BoNF9wRTdpb0RBSnRhZW1ocW9TSGZHS0xPV0I4YlVpQll5c1hqdmNyVFdiUmRJSFRsMktpOWJRSDBzUEdKNjd5dXk3ZUQ2R2dzSFlsQndsbktYQnd5RmxBcTVtaDhqUjgwdnUxNFhrbzdOOHFtaVp3TmRjNnJPaG85ZTlNLUxWUjl5TldGQldrRHhNWkNVVHJKSV9OUnlOOTN0b21wdDc0S0hvTEhLdUtzNG8?oc=5",
+          "fecha": "2026-12-26T21:38:36.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:alberto cubria",
       "nombre": "Alberto Cubría",
