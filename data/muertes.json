@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T01:01:34.830Z",
+  "actualizado": "2026-12-27T01:30:00.457Z",
   "personas": [
     {
       "id": "Q503443",
@@ -484,8 +484,8 @@
     {
       "id": "Q26704974",
       "nombre": "Clarence Munyai",
-      "descripcion": "atleta sudafricano",
-      "descripcionEn": "South African sprinter (1998-2026)",
+      "descripcion": "atleta sudafricano (1998–2026)",
+      "descripcionEn": "South African sprinter (1998–2026)",
       "nacimiento": "1998-02-20",
       "argentino": false,
       "pais": {
