@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-28T13:09:01.137Z",
+  "actualizado": "2026-12-28T13:37:59.942Z",
   "personas": [
+    {
+      "id": "prensa:carlos rene andion",
+      "nombre": "Carlos René Andión",
+      "descripcion": "histórico dirigente peronista y exintendente de Pampa del Infierno",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-28",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-28T13:37:59.942Z",
+      "fuentes": [
+        {
+          "titulo": "Falleció Carlos René Andión, histórico dirigente peronista y exintendente de Pampa del Infierno",
+          "medio": "Diario Norte",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQzB5cHZzaEtnZUxHWF9Bbzl0Z01MQ0R3RWNQMmhHT0RRb3VxYlJGX01fTE5ubHRJU25GM2xpUmxxR244MFk1dU1wb2ZYbXAtY1U2Q1Z5bVFjV0duZFMyRFNXWUNRbGstSV8wS3ZDZllPdFZCSS1HQUZtYkc0LTRibUFrcmNNNE85N3haVEtjSDluaE5sWWFFU1BWYlNGbGFmV2hDMGhHckhUZmt0TWxJM1pFRXp1cWpXc3FWOHFHbUJ2ZmhwcEJzTg?oc=5",
+          "fecha": "2026-12-28T13:16:47.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:carlos andion",
       "nombre": "Carlos Andión",
