@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-28T19:49:11.522Z",
+  "actualizado": "2026-12-28T20:18:08.967Z",
   "personas": [
+    {
+      "id": "Q104425357",
+      "nombre": "Manuela Viale",
+      "descripcion": "actriz, modelo y presentadora argentina",
+      "descripcionEn": "Argentinian actress, female model and tv host",
+      "nacimiento": "1993-06-05",
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Manuela%20Viale%202015%20(cropped).png?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Manuela_Viale_2015_(cropped).png",
+      "wikipedia": "https://es.wikipedia.org/wiki/Manuela_Viale",
+      "muerte": "2026-12-28",
+      "edad": 33,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-28T20:18:08.967Z",
+      "fuentes": [
+        {
+          "titulo": "Tras la muerte de su abuela, Manuela Viale la despidió con un desgarrador mensaje: \"Nos dejaste a todos un poco perdidos\"",
+          "medio": "Perfil",
+          "url": "https://www.perfil.com/entretenimiento/tras-la-muerte-de-su-abuela-manuela-viale-la-despidio-con-un-desgarrador-mensaje-nos-dejaste-a-todos-un-poco-perdidos-arK0z3z2J1bI",
+          "fecha": "2026-12-28T19:51:05.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:gustavo rocchietti",
       "nombre": "Gustavo Rocchietti",
