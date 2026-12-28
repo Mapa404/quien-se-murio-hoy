@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T16:00:20.982Z",
+  "actualizado": "2026-12-28T16:28:51.850Z",
   "personas": [
     {
       "id": "prensa:gustavo rocchietti",
@@ -52,7 +52,7 @@
     {
       "id": "prensa:juan carlos bacalini",
       "nombre": "Juan Carlos Bacalini",
-      "descripcion": "intendente",
+      "descripcion": "exintendente de Casilda",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
@@ -62,7 +62,7 @@
       "edad": null,
       "confirmado": false,
       "fuenteDatos": "prensa",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-28T16:00:20.982Z",
       "fuentes": [
         {
@@ -70,6 +70,18 @@
           "medio": "El Litoral",
           "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNclVqWXNPbFJKVFVha2JWcWJTQmtVYnBfd1EzUnhRMjJ4ekZlb05QWDlmenc3aXpRXzd3SEdMUF9jaVN2eXFkeEg3Mi1lUWtPR3dhOGhkeTZXMDJJVnFNd1g1OXFoQVBCWnlTZHBuVkdPb1R6WEFkT01DQXR3bnZVNnZuTl9scWtIREttaEVhRWRLekNHMXJVQ3drdXR2b2tudFI3S2ppN1BiUGRyM25wd0k5aFlWMFlwTENUYUE1Q3R4azF3dk5fOXpYbzNnUmNQUFZwMnJuUDI5d25weENRTWdBNi1MamppUndvRUVB?oc=5",
           "fecha": "2026-12-28T15:26:15.000Z"
+        },
+        {
+          "titulo": "Murió Juan Carlos Bacalini, exintendente de Casilda",
+          "medio": "Rosario la Ciudad",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUzRKZG82cXpNN3B5dHZwTkhfSnlXUUowN0N1eE1FZTVNcmRFc1VQQ1FGMFpwc05MT1dRZDgyLW40V0FhdUczaVVSOXk0em9XbkVudmljMnQ3M3NGMG40cWlVRjZFaXZqUjFLenR2bDJEX2c0cTdFSlh2T0R5RTdEaXZ3SEtUdzVxN1E?oc=5",
+          "fecha": "2026-12-28T16:13:00.000Z"
+        },
+        {
+          "titulo": "Falleció Juan Carlos Bacalini, dos veces intendente de Casilda y referente histórico del peronismo",
+          "medio": "CasildaPlus",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQakJlcFpFU3NITEpTQXhxNzBZWlZfTVJRR3pvbXFWT2ZYN3RoT1VrdmQ0SDBiczh1ZzU1N2txelFabGJTZGFxLTNHRW16cHlJQ09oSjBlMDdQRlREQUIyN3FqNGV5b3NXSUZ3LW5ZemZDUDAxRVpERE5fclNBTTlWSThOVEYtRFMwenEyVWg3c2pWcl9BRkxKcmhRX3FHTHZ6N2VhdlRGNEFnOTNBcjRObUZTeWRDYVd3eTJXZ2l5V3NreU1mbmpJQXUxazZxM0kta2dKbTBqYjdfRXRQSGRfY1BDVnB1S2o3Z0FFY09LRFlEZUhhMS1UeGx2Y05Jcl84cXfSAZACQVVfeXFMUENKZ3lLWUNqSFVRaXd1SWkyQ3JwT0NFdXpYRjdmT3FsS1hJWE5xWnVIbTA4Qm52a0toYnNiSVQxWXpEMzBMVjFBWGx1RzBSZElKX2VWVVowMzRjcmQyMmN3RDJlNm5rUlBqN3JxNXZ4VkpHODd0bDZHQnpKR2pHSGVtX0dNVkYxRDVKVzhQWlVaR25FdVV6SVk3MFN3RGFLRW5vTTd6Wk5NWjBJTE52QWdWOFN4Rk1URkZ5ZzdtMkQ3UkZTbnZucVJPR1FpR2dVSExQTW1reGtoZGt0YVgtSFpwb1U1anpmVGFRTjFGZndiOUdYQ01IQXJXZ3cxVV9MQXRjcDdsYndrVFB3M0R6WTI?oc=5",
+          "fecha": "2026-12-28T11:45:49.000Z"
         }
       ]
     },
