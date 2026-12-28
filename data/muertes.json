@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T14:35:05.448Z",
+  "actualizado": "2026-12-28T15:03:28.179Z",
   "personas": [
     {
       "id": "Q5944014",
@@ -44,7 +44,7 @@
       "edad": null,
       "confirmado": false,
       "fuenteDatos": "prensa",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-28T13:37:59.942Z",
       "fuentes": [
         {
@@ -52,6 +52,12 @@
           "medio": "Diario Norte",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQzB5cHZzaEtnZUxHWF9Bbzl0Z01MQ0R3RWNQMmhHT0RRb3VxYlJGX01fTE5ubHRJU25GM2xpUmxxR244MFk1dU1wb2ZYbXAtY1U2Q1Z5bVFjV0duZFMyRFNXWUNRbGstSV8wS3ZDZllPdFZCSS1HQUZtYkc0LTRibUFrcmNNNE85N3haVEtjSDluaE5sWWFFU1BWYlNGbGFmV2hDMGhHckhUZmt0TWxJM1pFRXp1cWpXc3FWOHFHbUJ2ZmhwcEJzTg?oc=5",
           "fecha": "2026-12-28T13:16:47.000Z"
+        },
+        {
+          "titulo": "Murió Carlos René Andión, histórico dirigente peronista y exintendente de Pampa del Infierno",
+          "medio": "Alerta Urbana",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWFlXZVFxZW54MFBZa293Q1U2eW5PeVBlMFpkRDlwU0QwMzBieXpkQzlpdzJYbU96clFfd19ZS04zeE9QcHNidFlXNE9rdVRXX2VmWHJZNEJrN1Z4UEVUNDR6SFFRZ2Mzcmluby1BbE1WUWxJb2YzYnZ3eDZoclB5VW5OMGdSNmkyUnVkVHliaUdNdjFLT2I2aUNFMjRNMzgwam9wVE80WUJoaTRfeld4RDlDUHAtMU9CQ0xBbkpFNlJUYjFRVnBXdkpn?oc=5",
+          "fecha": "2026-12-28T14:13:45.000Z"
         }
       ]
     },
@@ -160,6 +166,18 @@
           "medio": "Diario El Norte - San Nicolás",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQzBnelB3ZF9NUjRQd2tTQXVFeHhZVUxtQWVGa1dpN09ndlpnZThYZ2lzYWxiNXR2R3hwNjFITTVCTjBNUXc5LVZ2VkJmWEVYd04wN2NGZWxwZU5DZWhMa1YxbGplV1ZBNS1xQTVlQlREMDdLTDVPNld1eW1HdHdYa2tHU2N1RktPOWhpUm5QUzk3amMwSnR5Qnd1UDdEM3dGNnVON3lFQjdTX3JmRXNVQmhzRzBKTWNyRzNIdEE1QlVlS0FSR0tsb1A4dkR6MHdKSUtnSw?oc=5",
           "fecha": "2026-12-27T22:43:23.000Z"
+        },
+        {
+          "titulo": "Murió Denosh Bennett, corista de Justin Timberlake, a los 50 años",
+          "medio": "La Nación",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN3R2WUhCbmNiRGhzTnZjRnBTbmhINE56ZE90dFJiSGVKeWg5eThjd3hnaTFVRFBwTHhKME5kTl9iRU1LNENRTFN3MjhzMUVQSW91bkRwek9qVmdWWkJ2RG9TeDBQeFZrem1wQ1E4bjdMMlZ5VWJfRVJ2RnBsNDZKQ1h4VThsY05DX0RsUGh6YlY4WkVlR1AwdHJPdloxSWVJV1JnWkhPMlJLcjlReDlXeU9OVlVla0I5?oc=5",
+          "fecha": "2026-12-28T14:35:00.000Z"
+        },
+        {
+          "titulo": "Murió Denosh Bennett, corista de Justin Timberlake, a los 50 años",
+          "medio": "La Nación",
+          "url": "https://www.lanacion.com.ar/espectaculos/murio-denosh-bennett-corista-de-justin-timberlake-a-los-50-anos-nid28122026/",
+          "fecha": "2026-12-28T14:35:09.000Z"
         }
       ]
     },
