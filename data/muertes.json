@@ -1,6 +1,34 @@
 {
-  "actualizado": "2026-12-28T20:18:08.967Z",
+  "actualizado": "2026-12-28T20:46:49.021Z",
   "personas": [
+    {
+      "id": "prensa:orlando gandola",
+      "nombre": "Orlando Gandola",
+      "descripcion": "recordado exfutbolista de Belgrano y dirigente vecinal",
+      "nacimiento": null,
+      "argentino": true,
+      "pais": {
+        "nombre": "Argentina",
+        "nombreEn": "Argentina",
+        "codigo": "ar"
+      },
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-28",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-28T20:46:49.021Z",
+      "fuentes": [
+        {
+          "titulo": "Falleció Orlando Gandola, recordado exfutbolista de Belgrano y dirigente vecinal",
+          "medio": "Elonce.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa1Z6R0dGTlN6akdPWkNJNXZlUG41LTBWUXpQaHYydkZQSXJqcTlTTmhFaWM3VEd4TW16dXBmaVg0RFdiQjMxLWxCMVRPaEM3ZGlHTG5wMzJUR0NVZGYyYkh0TTNMVVFuSVRCb0ZRNzJpdzlHY1ZiVWRrQ3NZTU1OU1pKNEJ5dkVuM0pxQnRhU25tUDdHWlIxeFh1U09Hc081MHRPTTNtaEJsNnlOTTNNWU5Ib9IBrwFBVV95cUxNVHY0NzlidzViUGljZV9FQ2ZTVTlmOEtXTi0yN2M1eVJKamtKcHdOVDgtMmdCNXR1OEVvYTJPamF5aVg5bTZoVmVoY1RHcFd4SlhCRFRWS1NqeHdkYjFBMWF0NGtYUHRpODY0M0JrcDlJS1ZTRVZWYkFYM1psdjl0TlNOdWEwVlYxV0R3VnlLM2xVbThFejl3SWRUaXROY21RSnhMWE1RcDZ4V3NTdlVF?oc=5",
+          "fecha": "2026-12-28T19:54:14.000Z"
+        }
+      ]
+    },
     {
       "id": "Q104425357",
       "nombre": "Manuela Viale",
@@ -622,7 +650,7 @@
     {
       "id": "prensa:samuele esposito",
       "nombre": "Samuele Esposito",
-      "descripcion": "futbolista italiano de 19 años del Portici",
+      "descripcion": "futbolista de 19 años",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
