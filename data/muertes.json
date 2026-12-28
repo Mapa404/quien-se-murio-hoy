@@ -1,6 +1,78 @@
 {
-  "actualizado": "2026-12-28T15:32:00.010Z",
+  "actualizado": "2026-12-28T16:00:20.982Z",
   "personas": [
+    {
+      "id": "prensa:gustavo rocchietti",
+      "nombre": "Gustavo Rocchietti",
+      "descripcion": "director del Coro de FaMAF",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-28",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-28T16:00:20.982Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Gustavo Rocchietti, director del Coro de FaMAF | 28 de diciembre de 2026",
+          "medio": "Hoy Día Córdoba",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsNV9DLWpjeEdJdDZCeGZFaEE3TmwzOVV6R25VMExFSF9EVlpYcUpDSlFyQkczQTJEX21zT0hzZ2hYQzE5OFBTNmlidXFUTTRnYkoydS1WV0ZPNHBWQ3VXSDhHYjVPZXZJRHFmQzFDdzVidmdSMS1iOQ?oc=5",
+          "fecha": "2026-12-28T15:09:15.000Z"
+        }
+      ]
+    },
+    {
+      "id": "prensa:juan manuel schang",
+      "nombre": "Juan Manuel Schang",
+      "descripcion": "histórico dirigente político y diácono de la Parroquia Santa Ana",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-28",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-28T16:00:20.982Z",
+      "fuentes": [
+        {
+          "titulo": "Falleció Juan Manuel Schang, histórico dirigente político y diácono de la Parroquia Santa Ana",
+          "medio": "El Eco",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRy1kTS1ZbU5yVGlMTlZQQkJCd2RuUUgtS1FpMk9lcWtQeGJhOEZSaS1lVkF0SFAxTDFpbTZLTE1wcVNfb3BHWWpxNUVFbTZ2b3h1T2E4R1B4NG96d0NPZHcwbkRJTDdDTldTNDlMUTBXUnFjU2d0bnNBQzU5S1RlMGhBblo4ZXZqZTdhdnNuNm1zZUxEVUdsMUpsdGk4T1o4NHQ4a2pSNFVsMEdEeWpxbnpoMklWS0pOWlRhMlFwWWgtanVieWc?oc=5",
+          "fecha": "2026-12-28T15:44:12.000Z"
+        }
+      ]
+    },
+    {
+      "id": "prensa:juan carlos bacalini",
+      "nombre": "Juan Carlos Bacalini",
+      "descripcion": "intendente",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-28",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-28T16:00:20.982Z",
+      "fuentes": [
+        {
+          "titulo": "Duelo en Casilda: falleció el ex intendente Juan Carlos Bacalini",
+          "medio": "El Litoral",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNclVqWXNPbFJKVFVha2JWcWJTQmtVYnBfd1EzUnhRMjJ4ekZlb05QWDlmenc3aXpRXzd3SEdMUF9jaVN2eXFkeEg3Mi1lUWtPR3dhOGhkeTZXMDJJVnFNd1g1OXFoQVBCWnlTZHBuVkdPb1R6WEFkT01DQXR3bnZVNnZuTl9scWtIREttaEVhRWRLekNHMXJVQ3drdXR2b2tudFI3S2ppN1BiUGRyM25wd0k5aFlWMFlwTENUYUE1Q3R4azF3dk5fOXpYbzNnUmNQUFZwMnJuUDI5d25weENRTWdBNi1MamppUndvRUVB?oc=5",
+          "fecha": "2026-12-28T15:26:15.000Z"
+        }
+      ]
+    },
     {
       "id": "Q5944014",
       "nombre": "José Miguel Salinas Moya",
@@ -58,6 +130,12 @@
           "medio": "Alerta Urbana",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWFlXZVFxZW54MFBZa293Q1U2eW5PeVBlMFpkRDlwU0QwMzBieXpkQzlpdzJYbU96clFfd19ZS04zeE9QcHNidFlXNE9rdVRXX2VmWHJZNEJrN1Z4UEVUNDR6SFFRZ2Mzcmluby1BbE1WUWxJb2YzYnZ3eDZoclB5VW5OMGdSNmkyUnVkVHliaUdNdjFLT2I2aUNFMjRNMzgwam9wVE80WUJoaTRfeld4RDlDUHAtMU9CQ0xBbkpFNlJUYjFRVnBXdkpn?oc=5",
           "fecha": "2026-12-28T14:13:45.000Z"
+        },
+        {
+          "titulo": "Murió Carlos René Andión, histórico dirigente peronista y exintendente de Pampa del Infierno",
+          "medio": "Diario Norte",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPak9LWTlqTDBkMy14NkltQVc3S2RWV1pGOEpvSTAzbXZ2aV9adnZFVnBTeExUT0UyeDVBcmVVQmpmSE9KVnI5ZWdfX1ppYmlrUlNhWEJROHB6cFR5Q0MxOGkyVFJ2c1I1ZkpDQU5WajhxNmtERDZfdTJVY2dlMzdNejh3dnNETXZkWlF5UHVRTklTUl81Q1dLYWZEdGNHOXBPOWZzdkx0b2Vqek1TSHMzNlpBTjhBb1drSEY4Vnp0RVVxNnda?oc=5",
+          "fecha": "2026-12-28T15:46:49.000Z"
         }
       ]
     },
@@ -88,6 +166,30 @@
           "medio": "DataChaco",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWUNReHZndVE0UGFLN3pOX0pSQXpuOHZieUEwdnJZdTBPeC0tY1UwMnZtQ0JDRmFQQXJoSHNfbTlfM1B2S0NKOUJoWkx1YW41cWhGX2hMU2F0MkNjMnRRdVFIU3E3bWhwQ3ZoaE9HSFFvS0ZKOHVONU5OZy1xa3N1cnJOc2M3X3BzYndOMkxzNFJkUVJ4LUxSSVNMTHNzZF84c09Oc0RWc2c5bWJyUVpkcjJQNndfYl9UNVlrRU5hb04?oc=5",
           "fecha": "2026-12-28T14:02:27.000Z"
+        }
+      ]
+    },
+    {
+      "id": "prensa:godfrey bitok stephen",
+      "nombre": "Godfrey Bitok Stephen",
+      "descripcion": "futbolista",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-27",
+      "edad": 26,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-28T16:00:20.982Z",
+      "fuentes": [
+        {
+          "titulo": "Murió a los 26 años el futbolista Godfrey Bitok Stephen tras desvanecerse en un entrenamiento",
+          "medio": "HolaSalta Noticias",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUjdTNnplWnBMXzFZN0dsZmZZZzNHUTFULWE1V2VNTG1lV2VoaGhUT1hUTzEyTU9rRW94Uk9CcFg3SWJxTHRLRFpWOFRudGEwVTF4RG1SYjBkMnh6ZWJ4blpSTHdRZ0ktWVFnemJsZy1YZGtYWG5BNE9TRk9EbDl3djNEb2ZSN2xzeV9vZ1dZOGxkOGVTa09DTWk5VVJCdFhGeVVuclNTTnd5OHZTVTRpM0FNRXhzbHhjLTZBZ0lB?oc=5",
+          "fecha": "2026-12-27T13:44:01.000Z"
         }
       ]
     },
