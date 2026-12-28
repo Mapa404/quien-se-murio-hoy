@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T21:44:04.916Z",
+  "actualizado": "2026-12-28T22:12:37.528Z",
   "personas": [
     {
       "id": "prensa:eve brenner",
@@ -42,7 +42,7 @@
       "edad": null,
       "confirmado": false,
       "fuenteDatos": "prensa",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-28T20:46:49.021Z",
       "fuentes": [
         {
@@ -50,6 +50,12 @@
           "medio": "Elonce.com",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa1Z6R0dGTlN6akdPWkNJNXZlUG41LTBWUXpQaHYydkZQSXJqcTlTTmhFaWM3VEd4TW16dXBmaVg0RFdiQjMxLWxCMVRPaEM3ZGlHTG5wMzJUR0NVZGYyYkh0TTNMVVFuSVRCb0ZRNzJpdzlHY1ZiVWRrQ3NZTU1OU1pKNEJ5dkVuM0pxQnRhU25tUDdHWlIxeFh1U09Hc081MHRPTTNtaEJsNnlOTTNNWU5Ib9IBrwFBVV95cUxNVHY0NzlidzViUGljZV9FQ2ZTVTlmOEtXTi0yN2M1eVJKamtKcHdOVDgtMmdCNXR1OEVvYTJPamF5aVg5bTZoVmVoY1RHcFd4SlhCRFRWS1NqeHdkYjFBMWF0NGtYUHRpODY0M0JrcDlJS1ZTRVZWYkFYM1psdjl0TlNOdWEwVlYxV0R3VnlLM2xVbThFejl3SWRUaXROY21RSnhMWE1RcDZ4V3NTdlVF?oc=5",
           "fecha": "2026-12-28T19:54:14.000Z"
+        },
+        {
+          "titulo": "Murió Orlando Gandola, exfutbolista de Belgrano y referente vecinal de Paraná",
+          "medio": "EntreMedios",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWUhRNVltVzMxaUxyakVMZ1FQbzZNR2t5c05iQzVuS2RMVDZKYVRveVh2NmhQZXZFakJvV0FYSkhDRV8xTDdDdVdJNDJJODZoYW5OeFpWVkJXQ0YxRUpwNzZUVUktWU1HcFItYmdhUXBHNWhJaXB5SXlJbDBSZUJaQ183WG4zUXZWU29RbVFjRjhhaUxQU2tXNHFsT0VMMDgxQ0I3QWxGSQ?oc=5",
+          "fecha": "2026-12-28T20:59:56.000Z"
         }
       ]
     },
@@ -206,7 +212,7 @@
     {
       "id": "prensa:carlos rene andion",
       "nombre": "Carlos René Andión",
-      "descripcion": "histórico dirigente peronista y exintendente de Pampa del Infierno",
+      "descripcion": "intendente de la puerta abierta",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
@@ -236,6 +242,12 @@
           "medio": "Diario Norte",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPak9LWTlqTDBkMy14NkltQVc3S2RWV1pGOEpvSTAzbXZ2aV9adnZFVnBTeExUT0UyeDVBcmVVQmpmSE9KVnI5ZWdfX1ppYmlrUlNhWEJROHB6cFR5Q0MxOGkyVFJ2c1I1ZkpDQU5WajhxNmtERDZfdTJVY2dlMzdNejh3dnNETXZkWlF5UHVRTklTUl81Q1dLYWZEdGNHOXBPOWZzdkx0b2Vqek1TSHMzNlpBTjhBb1drSEY4Vnp0RVVxNnda?oc=5",
           "fecha": "2026-12-28T15:46:49.000Z"
+        },
+        {
+          "titulo": "El último adiós a Carlos René Andión, el intendente de la puerta abierta",
+          "medio": "Diario Norte",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQmdDWko2bG1Ja2hTU3h2clFhMUJjTXNwUUQ2ZlhwMjRrSklHUndjcW9OOThka3NveTNDcVVTM0cwSjFkTnFwc19JM0ZpdGlic2NudkJRNjc4VllFT2dZTDlnYXFZdUtDd2VLR0lzT2I0NXdaMjJPeDhHSmZka2VWZWpVeTkwNmFLUEYxZ1hnTGRsSndEQmtwZUtjcVdvYlBNaWVBWkw4UG56QQ?oc=5",
+          "fecha": "2026-12-28T21:47:02.000Z"
         }
       ]
     },
