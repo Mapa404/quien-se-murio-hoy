@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-28T12:11:50.058Z",
+  "actualizado": "2026-12-28T12:40:24.567Z",
   "personas": [
+    {
+      "id": "prensa:carlos andion",
+      "nombre": "Carlos Andión",
+      "descripcion": "exintendente de Pampa del Infierno",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-28",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-28T12:40:24.567Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Carlos Andión, exintendente de Pampa del Infierno",
+          "medio": "Radio Facundo Quiroga",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSzhHMWRXamdMdzFnV0ppMlRkOFhQZ3E2aUFKR0hkRmRZajEzVmNvRFNOclBNQnl1dDdISmpQSl9IY1FoTVNPSHJqaFltNWRiRnNxYWZpUnZJeU1QRVJ1aDFYUVR0a0RvN3NNTmFWVGlCSDdlejNyUnRjN1hnbTR5eFBzVElyejliZEE?oc=5",
+          "fecha": "2026-12-28T12:16:48.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:miguel saiegh",
       "nombre": "Miguel Saiegh",
