@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-28T08:51:40.823Z",
+  "actualizado": "2026-12-28T09:20:24.534Z",
   "personas": [
+    {
+      "id": "prensa:miguel saiegh",
+      "nombre": "Miguel Saiegh",
+      "descripcion": "economista y dirigente peronista",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-27",
+      "edad": 81,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2026-12-28T09:20:24.534Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Miguel Saiegh",
+          "medio": "Página|12",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yR0RiMm8wbWhfRzJubE9rSldQNHlXWlpBWm91TWM0dkMtYl9udXpISkJZd3BmNkQ5OXotTEliR2thSTNBdFdlUkd1dXdNcEY1UDYyZzA1UFhOa1U3MU1scWxycU8wQ0JLQUM0?oc=5",
+          "fecha": "2026-12-27T21:17:02.000Z"
+        },
+        {
+          "titulo": "A los 81 años murió el economista y dirigente peronista Miguel Saiegh",
+          "medio": "Clarin.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZUpCLVlxZGJEeVNnWEI0VDFISWFjVHdnTmJKYnpyX2JaY2tvbEduY1FsUHNQUWZ1SUJzN1gxdWJ5X3A0S1VJRjQzeERyYW5jZnRObVVmQVdGdWlPUUNVWDZmQWdaTHJiTU1NT05INXd1YXRxaDhqY1BJbVJucjUwdXFob0c0SzgyY0lhMnRHWV9zN0JGb2RfRUdLR2Z2b3JTWGM1MW9vNDhXZ2JB?oc=5",
+          "fecha": "2026-12-28T00:42:45.000Z"
+        },
+        {
+          "titulo": "Murió Miguel Saiegh, economista y dirigente peronista, a los 81 años",
+          "medio": "Impacto Castex",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTkNJeGs5dF9jYV85aE8tLUhwdEpDNmhpdm5iUVd3aWsybUpGQlFtdFcxamFNTWZpR0lWZWk3bEItY1UzUk9mS2s3UzljdDRFZVlYOWlxRnVpZ1BtaERrRE1wRHkwQUtERXFWMDVDYk1CWlh5UlpBT0xST3FuU0tTOFJkd2gtSUlJRTF6aEZQZzBmdnIwbUxvVHBVWXpodTVXUVE2SWxvY0pPV2xISWNSOE53?oc=5",
+          "fecha": "2026-12-28T09:00:03.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:denosh bennett",
       "nombre": "Denosh Bennett",
