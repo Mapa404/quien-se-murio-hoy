@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-28T20:46:49.021Z",
+  "actualizado": "2026-12-28T21:15:31.998Z",
   "personas": [
+    {
+      "id": "prensa:eve brenner",
+      "nombre": "Eve Brenner",
+      "descripcion": "actriz de \"Star Trek\" y voz de personaje de Disney",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-28",
+      "edad": 101,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-28T21:15:31.998Z",
+      "fuentes": [
+        {
+          "titulo": "Eve Brenner, actriz de \"Star Trek\" y voz de personaje de Disney, murió a los 101 años",
+          "medio": "Listín Diario",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV0NOTFhjNGhLSGpGSkRQUXRKd25tS29UUmpQUFdBU2lCWG1Qd0NpNW9PVG9vcXVRUWg5YWhFLWhaWV84MnU0UjBnMlJUaDlYVW02cVJ3anFtZ09UdWxCT3kzZ2dtS2tjUms1OGE3N1duTDRoZjVRekVnRzRJQmVKSVUzZ01CcTJwYk5BRlNiQi1qNW1HcHo3cllmVkg2YmNvMWZ3VlZxd3F0dHFmeWE5MVpNSVRXWEhITWI0c19OM2c0VWR50gHKAUFVX3lxTFBjYUsxQkxvSHFIdEIwalZxUmV1UVhzODhkNVMyQVlpZnI1OHFJQkJJSi12Qm5pUko1NWZGZnVMMmtXSGtEX3VOdkxqWWNxYWpLakxDU3lwaURBdUFab3F4dXczS21QRDlzUm43XzBCb21Sb2poTkFkRjF0c3kwMmxXRTBPNTZqTUpqZXk2WXFTQ2U0VUpBc1BOZnQ5dnZGeHI0MFJiMWNPTWNsTUJiNjhfTzF3Yk5Ea20yRHRpVnAwXzJ5V1Nxb3dvY3c?oc=5",
+          "fecha": "2026-12-28T20:57:58.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:orlando gandola",
       "nombre": "Orlando Gandola",
