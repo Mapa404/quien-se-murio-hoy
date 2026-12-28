@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-28T13:37:59.942Z",
+  "actualizado": "2026-12-28T14:06:36.624Z",
   "personas": [
+    {
+      "id": "Q5944014",
+      "nombre": "José Miguel Salinas Moya",
+      "descripcion": "político español",
+      "descripcionEn": "Spanish politician",
+      "nacimiento": "1952-08-13",
+      "argentino": false,
+      "pais": {
+        "nombre": "España",
+        "nombreEn": "Spain",
+        "codigo": "es"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Jos%C3%A9_Miguel_Salinas",
+      "muerte": "2026-12-28",
+      "edad": 74,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-28T14:06:36.624Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Miguel Salinas, herido en una pelea en La Estación",
+          "medio": "El Zonda",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVURhem8zSW95WDRpVTQ3VXpMT290Nk5pYk13ZkhDVmZXVEt6N0JvSnVnMXhNeXcweXZldGdQNlhyTV9QWWNzYUJwNGpzdDk1Yk95VXBDNVRILUs0X0JUcDA2cmxvRldzV3YzWS1DOUpWYV9MQ001Y0ZPd0RlSW92TFFOZUtyODlmTWRsUURmOU9KbThpaVdVRmw2TWFCb1p6bG4w?oc=5",
+          "fecha": "2026-12-28T13:51:21.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:carlos rene andion",
       "nombre": "Carlos René Andión",
@@ -38,7 +68,7 @@
       "edad": null,
       "confirmado": false,
       "fuenteDatos": "prensa",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-28T12:40:24.567Z",
       "fuentes": [
         {
@@ -46,6 +76,12 @@
           "medio": "Radio Facundo Quiroga",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSzhHMWRXamdMdzFnV0ppMlRkOFhQZ3E2aUFKR0hkRmRZajEzVmNvRFNOclBNQnl1dDdISmpQSl9IY1FoTVNPSHJqaFltNWRiRnNxYWZpUnZJeU1QRVJ1aDFYUVR0a0RvN3NNTmFWVGlCSDdlejNyUnRjN1hnbTR5eFBzVElyejliZEE?oc=5",
           "fecha": "2026-12-28T12:16:48.000Z"
+        },
+        {
+          "titulo": "Falleció Carlos Andión: Capitanich despidió al histórico exintendente de Pampa del Infierno",
+          "medio": "DataChaco",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWUNReHZndVE0UGFLN3pOX0pSQXpuOHZieUEwdnJZdTBPeC0tY1UwMnZtQ0JDRmFQQXJoSHNfbTlfM1B2S0NKOUJoWkx1YW41cWhGX2hMU2F0MkNjMnRRdVFIU3E3bWhwQ3ZoaE9HSFFvS0ZKOHVONU5OZy1xa3N1cnJOc2M3X3BzYndOMkxzNFJkUVJ4LUxSSVNMTHNzZF84c09Oc0RWc2c5bWJyUVpkcjJQNndfYl9UNVlrRU5hb04?oc=5",
+          "fecha": "2026-12-28T14:02:27.000Z"
         }
       ]
     },
