@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-29T13:59:37.998Z",
+  "actualizado": "2026-12-29T14:28:09.096Z",
   "personas": [
+    {
+      "id": "prensa:rolando crocce leon",
+      "nombre": "Rolando Crocce León",
+      "descripcion": "compositor",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-29",
+      "edad": 92,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-29T14:28:09.096Z",
+      "fuentes": [
+        {
+          "titulo": "La música de Ica está de luto: falleció a los 92 años el maestro y compositor Rolando Crocce León",
+          "medio": "Diario Correo",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNmlxeXl2ZXg3QjVIX19MU0FUZDZIcXhjNDZORkVGalFzOGE2cTJ6SG9zRmh1aHdOcDV5T1BXTldHenVnb0N3SGhJNnFJem1YVmNVbUlnVEZaSnNMRXc3VXVzeWlnMHpoNUdKU3UtSno3c09RNF9qNWZPY09sZENMWHdnUTlEMEJUQkpXWnY0clJVTml3WHBNWFdHWkEyTnd1QWxELUNCUHVyUXBOZHNtNVRJU3ZRZjNxekVmek12VkxLQjFxWWhKYldTUkE2V2N4MGd3dy1jR2_SAewBQVVfeXFMUDRiTUVLSWgzeTRmLWdVTlpkaVl3X0RoWWgwZUhBeEkxQUZYWXB2NG50ZnBqbmFDbmc0b3FOSEoxdU5zZ1BVc0VseDdHTGZBUmhYdlpHekl0dXQ4TG9OQjZkY09scElKeGhUc1Nsel9pTFBlRk80SmlUYXJxUXhJNm96VVNRVWxpbVFBd1RGV1ptczczMVlFX2MxaWROUDVMS0FUeGREY1BCRFJEUlFfSENJdFhhUXltQlNLZUZ1NTZ2SzBubmZZLXFDdWQtdGdxUWUteG1vYVBIbkhRai1jcmZsSjBKWjhIODQ4dks?oc=5",
+          "fecha": "2026-12-29T14:00:11.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:rosa capilla",
       "nombre": "Rosa Capilla",
