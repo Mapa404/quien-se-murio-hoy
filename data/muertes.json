@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-29T16:50:51.395Z",
+  "actualizado": "2026-12-29T17:19:16.594Z",
   "personas": [
+    {
+      "id": "prensa:rodolfo maggi",
+      "nombre": "Rodolfo Maggi",
+      "descripcion": "histórico dirigente peronista y referente cultural de Rosario",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-29",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-29T17:19:16.594Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Rodolfo Maggi, histórico dirigente peronista y referente cultural de Rosario",
+          "medio": "Infocielo",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSEJBNFpLazMtdmx1NFlqZDBjMUxzXzQ3UEdacW55RmVCcGhIbXI4YjNvYVl1WjRwVDd6SlNDRGtXTFFlWVNVaUk3cHpaYU9PSlhHYXQxSkNLbExENnBlR1Z3dG9wZ0M5VXdrRy1vaUJaY1BLSWlmMlQxYS1VRmstS0lRaWp0V0piWE4wNWxBWVoyOUlTS0ZvUkVvMGF3OXhBTW5YeUd5dUhkU1BoSHBNVVE2Q1d4Yk0?oc=5",
+          "fecha": "2026-12-29T16:53:11.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:rodolfo agustin maggi",
       "nombre": "Rodolfo Agustín Maggi",
