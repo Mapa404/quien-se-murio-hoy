@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-29T06:47:37.544Z",
+  "actualizado": "2026-12-29T07:16:05.242Z",
   "personas": [
+    {
+      "id": "prensa:rosa capilla",
+      "nombre": "Rosa Capilla",
+      "descripcion": "pianista de 93 años que falleció tras un robo con violencia en Vilassar de Mar",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-29",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-29T07:16:05.242Z",
+      "fuentes": [
+        {
+          "titulo": "Detienen a un menor por la muerte de Rosa Capilla, la pianista de 93 años que falleció tras un robo con violencia en Vilassar de Mar, Barcelona",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQYjljc3BnSWxKLU9rV2FmMlZGZERkX3pKVnlMWlpXZUk1bW9TRkc0UXZMU0dmLVFiQXIxbnM4UUJnUWRneGwtU0hfTTRuTkNGQVBxMENqZGw0LWItTVdkcWtZdEJfYUh3Zm9MRmtkUDVCRjJ0Sm90ZHlscGIzdGZjWGwwRldxNHlOck9KbHhmRXV5TlIwdVVCLVU2aHk1bVlaT3FNREZNM2xkdFU4UHhQajE1Q3ZPMnhKLUpGM3JCSFZpTHhNOEVXRm5aaWUwOXRCV3l6cTA3bDdHalByLWZFN1gxaXUtSWx4Y1JQVWhkV1RmWG9rcy1zQjdkMDJZZ3lUQllzaEZBT05VMGRPTDA2S1R30gGsAkFVX3lxTE0tcDc5OTlqM1lmWm9sc0pDdHNtMG03c0NmMHJ4R3JESVJudm5mN0VtUVhyRFVQa3NBNUpOYTBMa1dNZ0NOSFRGU1pfRXk3WE1yMkpQaE9XRFRKbWthTUpFN2NNb29PSFExUElZNms4ZU9OcldjeWZQclRnYzVCRlFSeDE1UmhXMkVuOTFaWktHWGxKbWwzMGM2dWJQY1hLak5ZXzJRZndzS0p2dEEwTERJd1FmTWwxTHJ4TWRGQ2hEbi15djVDX1FaWjMzUDJlUGNfQXdUYVlvT1ZyU0ZUMVV3TEFsTlNzbVY3M2lEblpxLWJIdVVOMEpHQmJtTnpvYVVFaXRnSy1wSjh4MjNNMHRnVnJWN014N3h3NkNuak9Cem0xbGx0aW5oVklBNQ?oc=5",
+          "fecha": "2026-12-29T07:05:00.000Z"
+        },
+        {
+          "titulo": "Detienen a un menor por la muerte de Rosa Capilla, la pianista de 93 años que falleció tras un robo con violencia en Vilassar de Mar, Barcelona",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/espana/2026/12/29/detienen-a-un-menor-por-la-muerte-de-rosa-capilla-la-pianista-de-93-anos-que-fallecio-tras-un-robo-con-violencia-en-vilassar-de-mar-barcelona/",
+          "fecha": "2026-12-29T07:05:17.000Z"
+        }
+      ]
+    },
     {
       "id": "Q107652724",
       "nombre": "Ana Gabriela López",
