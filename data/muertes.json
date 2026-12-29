@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-29T14:28:09.096Z",
+  "actualizado": "2026-12-29T14:56:54.630Z",
   "personas": [
+    {
+      "id": "prensa:teodosio andres barrios",
+      "nombre": "Teodosio Andrés Barrios",
+      "descripcion": "artista comprometido con la identidad de la tierra colorada",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-29",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-29T14:56:54.630Z",
+      "fuentes": [
+        {
+          "titulo": "Falleció Teodosio Andrés Barrios, el artista comprometido con la identidad de la tierra colorada",
+          "medio": "Canal Doce Misiones",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWGF5MHh1X0FsRWpYalRjelEzUTdwSjB1TE5tdkh2X2FXcUE1NDQyemdvOU12M3g2eGRqdnl0dG5yV09WQVZYSjBSRFlyeVd0VnBhY0JldE12TUVJNXVwbzlHU09WTzFjZEJzdFdCTEk1MVRtZFhQOXFsV2ZPSVZSUTY2ZG0?oc=5",
+          "fecha": "2026-12-29T13:50:00.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:rolando crocce leon",
       "nombre": "Rolando Crocce León",
