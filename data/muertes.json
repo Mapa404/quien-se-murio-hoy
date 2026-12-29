@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T11:08:41.623Z",
+  "actualizado": "2026-12-29T11:37:13.192Z",
   "personas": [
     {
       "id": "prensa:rosa capilla",
@@ -52,7 +52,7 @@
       "edad": 32,
       "confirmado": false,
       "fuenteDatos": "wikipedia",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-29T06:47:37.544Z",
       "fuentes": [
         {
@@ -60,6 +60,24 @@
           "medio": "Bolavip México",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRDNWQVg3anBGa2RhekpJbGlXa2FpdGo3RlgzOU5OOTNOVDdsbXU3M2Q1SXJ5U09UbEdneDVZeVZjdzhnMWVyb3prZGxyVnBxc3RmOWhiYjJISnA4ZGM5ZHZSYnhYZkdieHdhbmNOTTBJOXBBX2dHRXlZUFcwQzBjb1diRFE4VlR1by1QQjFtMnVMb2hHaFFz0gGcAUFVX3lxTE5CMXFENnZqd24xTWswelJfNV9GaHh0Q3JibHJySkRqbk9laXpkaUswbTRoY3pjR3B5RzhUd2JDVERSbW9WaE9jeGZZU3dzS29sZDZ3X01JMS1zMmJHMG81ZTNIa2I4Qk1yU2x0YmoyRzNBMENGYzlOQ0JGZ0t3dHlua21jVWpHMzZMWU1GdVNad2VJUmVLUlNLSFp0Yg?oc=5",
           "fecha": "2026-12-29T04:34:38.000Z"
+        },
+        {
+          "titulo": "Murió Ana Gabriela, la esposa de Julián Quiñones, el delantero mexicano que hizo el primer gol del Mundial 2026",
+          "medio": "La Nación",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQc0ViVTZOcFZOdXdHQTFjVm5EcVUyLWJyeWVXUUlDak1sc0lPaERuNGVzUTZsa294bFFud0NBakNhTkVyN3ZNZEpHYzk1VlppYVZnMXNjYUNacUJROVQ1bndzRzRUQ2Q3bEpZc3ZZNzVIRV9XbUdoVkh0TEZncVVnd3JtZXZKZXJFV2JDd0k0cGpkMFIwRmJKWlZ2WTZBT3hRQmdrV2oyRnFWb0wzak1fSTl3U3QtMDA0cDRyamplRWs1X1J5cC15MDg3UGU0VFc3ZVpGZnFlUGFxSjV2SGNV?oc=5",
+          "fecha": "2026-12-29T11:25:00.000Z"
+        },
+        {
+          "titulo": "Conmoción en el fútbol mexicano: murió Ana Gabriela, esposa de Julián Quiñones",
+          "medio": "Vermouth Deportivo",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUXFKd29YcTdQWWdwcmNoblhzaFRlUWdXbk1ZblhoWkQ4ZmRWZEhoZlg1V0VGUVNycHVwT1p0ck9iLURZcHBKeWI3ZFZkZWkyMTFLQmFPanFuTmtCU3pmWkFwcVdNWldnaVFxZGdTaS1MUm5SSV9NRkpXcWVtalNZR05vTUlKM25pOTlzUGRQQ2J5N3pyMm0wWjFGTjZMTXI5NmVqWG1kODFkYmYwTDg1NnV6MFhpZw?oc=5",
+          "fecha": "2026-12-29T11:14:15.000Z"
+        },
+        {
+          "titulo": "Murió Ana Gabriela, la esposa de Julián Quiñones, el delantero mexicano que hizo el primer gol del Mundial 2026",
+          "medio": "La Nación",
+          "url": "https://www.lanacion.com.ar/deportes/murio-ana-gabriela-la-esposa-de-julian-quinones-el-delantero-mexicano-que-hizo-el-primer-gol-del-nid29122026/",
+          "fecha": "2026-12-29T11:25:02.000Z"
         }
       ]
     },
