@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T07:16:05.242Z",
+  "actualizado": "2026-12-29T07:44:32.266Z",
   "personas": [
     {
       "id": "prensa:rosa capilla",
@@ -28,6 +28,12 @@
           "medio": "Infobae",
           "url": "https://www.infobae.com/espana/2026/12/29/detienen-a-un-menor-por-la-muerte-de-rosa-capilla-la-pianista-de-93-anos-que-fallecio-tras-un-robo-con-violencia-en-vilassar-de-mar-barcelona/",
           "fecha": "2026-12-29T07:05:17.000Z"
+        },
+        {
+          "titulo": "Detenido un segundo menor de edad por la muerte de la pianista Rosa Capilla tras un robo",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/29/detenido-un-segundo-menor-de-edad-por-la-muerte-de-la-pianista-rosa-capilla-tras-un-robo/",
+          "fecha": "2026-12-29T07:30:27.000Z"
         }
       ]
     },
