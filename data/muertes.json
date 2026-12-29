@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-29T18:16:15.507Z",
+  "actualizado": "2026-12-29T18:44:37.180Z",
   "personas": [
+    {
+      "id": "prensa:gilda mendez",
+      "nombre": "Gilda Méndez",
+      "descripcion": "actriz",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-29",
+      "edad": 75,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2026-12-29T18:44:37.180Z",
+      "fuentes": [
+        {
+          "titulo": "De qué murió Gilda Méndez la “Chica a Go-Gó”, querida actriz de Televisa que salía en ‘La rosa de Guadalupe’",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPd1oySlJSUmVuNFM1TVFkWnFiR3RxOS1ZNU9iM1h6TVhwaWxSQmV6YmU3YUQydjhiMmpYcnczcm8zRU9sSXJ4TGtMdGhyY1VhTUpoQkpGWklqUG1RU0ZWUlNld2h5MHh3c2FKSGtkRzV1YkZzaGRsQXhyektsWGVtNXVUOUhXWGU2XzNtTTJ4MHBUUWgyUFFMOWd4NHRSTTFaT2FHTDUwOHZ5bVhsNnRFaEloMm8xVDVSX0U2bVlwc1BxNnJrSGRZaUhSdnlCejZhNXdacjRvNXZ2aVhwa3U00gH6AUFVX3lxTE5Vck9uTzhFeU50S3dWRFZQVjFGbWhsLURrcXZNenZCbklXVXY5dzhYUjVHdmQ3b2ZEd1NXbTAwQUY1dEhlUWl6TVlSUzlNQllSdmY0a0xveXBKTkhXcXdUem85TlJjc3M5aWlYcXNvTjJmS2ZBbnQwcl83OWxNUnJwaFRIR1V0TXFkY3dwT3VWc2dmT2Z3bzE0OXVhdF8tUnNRS09YMUZqeVFzbFVOX0RkaGhnX0dYWnZsOS11bERBSlRSdFE3MnBNQ1JxbEUxMy1KUUxzMGJmVm9pM0ZDVTBRUF9rVnpzVjJTVS1KOEM0bm9KR21NWkxVbUE?oc=5",
+          "fecha": "2026-12-29T13:40:00.000Z"
+        },
+        {
+          "titulo": "De qué murió la actriz Gilda Méndez, conocida como la \"Chica a Go-Gó\", a sus 75 años",
+          "medio": "Ambito",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVTE1c3EtSTU0cHdScm9mRzB5anZaRmI0ZUVHVDUtQzhRZkxMc2ZFOFBFZ3BRWlFCTi1iQmNMcUxVVGZBYVpwTTE4MU1wWFN1NTFGd2VUaW9tTXdtaUhPT3hrYXVCc1prQVhyRktqUUxUbHhXdnFDZnNQOGptRldfRHN3aTE4OG5aeUMteUxoS205SFJnTk1jQ2JHX045YS1HODFXTmt3SncydlBEMVhVNW5LU0JUdlBsTjROZThyS1PSAcYBQVVfeXFMTW9aTF9sUjlfcXBlVGotMG1nMm9WUUZhZ3lCalNoRWZINjF4WUwyZkI2ODUxX1pKUnEtcTRjbm5oMDE3RHd1YXlqSXRPWmY0dHlUVVlBQkljXzluZVJpV0wtRENnTjBZSEpvYjVtRHZRZWdxV21yOGhtTDlBRFhKV0paeDZtaThITkhsYU1HVE9paDBLMWVGZXZ6bzZONk8taXh2YzhfNldocGJwV0FHQkR4ZjdSMy1IdUlmMmhYYUxHTC1BRTZn?oc=5",
+          "fecha": "2026-12-29T16:20:26.000Z"
+        },
+        {
+          "titulo": "Murió a los 75 años la actriz mexicana Gilda Méndez, conocida por su papel en ‘La rosa de Guadalupe’",
+          "medio": "ELHERALDO.CO",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYmxVWG1ydzlxcXdGdEdidU44UkhkZDBCTlZyUkc1RmNidTJqNThLMmF5M1RmZ08yR0t6WEl3X3BYSVVseXo5Q1NWZnBKMkdhbGdkTGlNNllJVnVYbk9aakxseUgxamJuS1o1d0NWU25lcnNoT3hJMWVjWmhOeGVfTjhHV0t2Z1I3LWZzWmh0QXhGQ25TLS1Jb3pDU2xiYmY3N2l2bnhqU3lhYW5oT3lJWU40dTlaZmRGWklJb0FNdFNoaFFpUVM0THUteTNRRC14Y0YyTlBleUhSU1HSAfYBQVVfeXFMTnFhRDZtbkxKN2oxc0l5NEttUFVnNk1NczMweUxEbDBraHNUOGlHUzVvcExEaTMwQ01USU02ejNpamdRVHV5dG1GM1dFUlpvRE8ydTY3cHBIcU1DT0FlYW1uTHFTYU9JbXBzVXk4YVNaNWdyNUdwMnFtdTBFc2FMV2lrU2VaRjlIeUQ5ZDBvZWd0VXN3dGJMVzNpMV9VNE9fYjlEdWFMQUUxVElsRHNMYVhVTWZUbnQ4QzFfNEdmc3paeWNYU1FIOHp4aU11N2t3N1cwN0NWUV9nZHltTkU3dlhmaFdjNlJGSF8wcFpId2tWSE9pRUx3?oc=5",
+          "fecha": "2026-12-29T16:56:37.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:rodolfo maggi",
       "nombre": "Rodolfo Maggi",
@@ -44,7 +80,7 @@
       "edad": 76,
       "confirmado": false,
       "fuenteDatos": "prensa",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-29T15:53:50.733Z",
       "fuentes": [
         {
@@ -52,6 +88,12 @@
           "medio": "El Ciudadano",
           "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUmNtbGhSWlgybXFodmNxc2ZSbllCald2c0xDTm1RZDA0cWtLVmFxYXBBajR4LU5ZVHpkWVpXZW1meVhHX2stU1F5R0N0djN5cHd0WkxVeTFaLTZjbjJJLWlGbndhWmVwWGhmdkhfX0dTYmZuRklLRTJKaWFiM1F2ZDgwdHM4bXd2a2ZiRHp4S1NGcThKQnFSdWRMZHFKa1o0eFVDS0JhNy0wWFVfRENrWU9pSk5qdHA3MnhEX0xucjZPeFJ3aV9lUUdjdURYZEw4dk5PdzRSdkU3QkRoNWtmM0F30gHnAUFVX3lxTFBEYURDYjhJUVcxWGNCTzA4a3l3Z29ZV3E3cHBfd3NNWEJ6MjdWRG9HZXpnNjNDQWFBZi03MjZ2UE9DQUxvUldNSjR0bmFRQ0RXUGEyRWwwSVFOUFgzbUxmTlRsMk4zTm5qMnBBYWV1bDNEVmJXVEZJM3Z3bTRHSVllSTd4NWk3cUF4b25VeXdYT1NkTjhSOWRtZklHVUdYY1RtQTFxc2pORFJ6T095akxBbFZhbDFwcHJyQl9sUE55UGVxVzF3VWo1TUVuZDdwU3RRVU1NM2IyVEMzREJ2WjlDbGRQbmVTbw?oc=5",
           "fecha": "2026-12-29T15:39:32.000Z"
+        },
+        {
+          "titulo": "Falleció Rodolfo Agustín Maggi, exconcejal de Rosario y mentor del Complejo Cultural Atlas",
+          "medio": "La Capital",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRmdUdlBTZkhOYXJKa0RvRWNydFY3LXlUQ09JX3FXQTBzWk5DV0l4czF4Ty1GRnhZWVNJVzJJb1VITVkzY0hRd1BJcEs5NGFOMi1XcVJkeTJmVjN5WDNMR0I3SmgxV2tDa2Nndzd6elIwOGllcFp5R1NiZnhzWmY0T1JkS1NsYTV2SFFuRE9IYl8zNWdKMlBiNVZMZWRuVlZaY2poc2FrdmVsakhTdlJHOUxGYW94Z0wwSERpRDhfX2h1NHlYZVQzbEE2a09jNDVjZV9SZlpn?oc=5",
+          "fecha": "2026-12-29T18:06:23.000Z"
         }
       ]
     },
