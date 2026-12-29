@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T17:19:16.594Z",
+  "actualizado": "2026-12-29T17:47:47.394Z",
   "personas": [
     {
       "id": "prensa:rodolfo maggi",
@@ -14,7 +14,7 @@
       "edad": null,
       "confirmado": false,
       "fuenteDatos": "prensa",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-29T17:19:16.594Z",
       "fuentes": [
         {
@@ -22,6 +22,12 @@
           "medio": "Infocielo",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSEJBNFpLazMtdmx1NFlqZDBjMUxzXzQ3UEdacW55RmVCcGhIbXI4YjNvYVl1WjRwVDd6SlNDRGtXTFFlWVNVaUk3cHpaYU9PSlhHYXQxSkNLbExENnBlR1Z3dG9wZ0M5VXdrRy1vaUJaY1BLSWlmMlQxYS1VRmstS0lRaWp0V0piWE4wNWxBWVoyOUlTS0ZvUkVvMGF3OXhBTW5YeUd5dUhkU1BoSHBNVVE2Q1d4Yk0?oc=5",
           "fecha": "2026-12-29T16:53:11.000Z"
+        },
+        {
+          "titulo": "Falleció Rodolfo Maggi, exconcejal y “pilar fundamental” del Complejo Cultural Atlas",
+          "medio": "Página|12",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbXB0eVg5RWRXZFdYOFB1eWc3Vk5QUVZ1V0ItZ1VMbmdGNWNyWlVjMnlxaTBJYjNtU3Izb01KNzZuaW9xaWR5ZExJWDJmaUduMnBuN2xHMEFVS1VOVndhclpsbGU5WUxxRmFpckJoUC05Y2w1ZnJneEM5TVhNVS03MDZ5N3FKQXlqVFBGWWJiWm43bkZzNVozVkViR3c2SmhJSm5Sc2o5OVdEWmxGMkpFcEdiTWE5WXVfV2FMZHd3?oc=5",
+          "fecha": "2026-12-29T17:19:14.000Z"
         }
       ]
     },
