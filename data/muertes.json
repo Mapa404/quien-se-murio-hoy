@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T00:07:25.985Z",
+  "actualizado": "2026-12-29T00:36:08.941Z",
   "personas": [
     {
       "id": "prensa:eve brenner",
@@ -14,7 +14,7 @@
       "edad": 101,
       "confirmado": false,
       "fuenteDatos": "prensa",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-28T21:15:31.998Z",
       "fuentes": [
         {
@@ -22,6 +22,12 @@
           "medio": "Listín Diario",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV0NOTFhjNGhLSGpGSkRQUXRKd25tS29UUmpQUFdBU2lCWG1Qd0NpNW9PVG9vcXVRUWg5YWhFLWhaWV84MnU0UjBnMlJUaDlYVW02cVJ3anFtZ09UdWxCT3kzZ2dtS2tjUms1OGE3N1duTDRoZjVRekVnRzRJQmVKSVUzZ01CcTJwYk5BRlNiQi1qNW1HcHo3cllmVkg2YmNvMWZ3VlZxd3F0dHFmeWE5MVpNSVRXWEhITWI0c19OM2c0VWR50gHKAUFVX3lxTFBjYUsxQkxvSHFIdEIwalZxUmV1UVhzODhkNVMyQVlpZnI1OHFJQkJJSi12Qm5pUko1NWZGZnVMMmtXSGtEX3VOdkxqWWNxYWpLakxDU3lwaURBdUFab3F4dXczS21QRDlzUm43XzBCb21Sb2poTkFkRjF0c3kwMmxXRTBPNTZqTUpqZXk2WXFTQ2U0VUpBc1BOZnQ5dnZGeHI0MFJiMWNPTWNsTUJiNjhfTzF3Yk5Ea20yRHRpVnAwXzJ5V1Nxb3dvY3c?oc=5",
           "fecha": "2026-12-28T20:57:58.000Z"
+        },
+        {
+          "titulo": "De Superman a Star Trek: murió la actriz Eve Brenner a los 101 años",
+          "medio": "El Destape",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcHVodDI2WEV5aHdSQXVub0RxTW5NeGg2cndJZ2xJZTFobXNwdUdKMENmQW5uY29nSDFFY1dueF9JNUxtZ2Zfd01FZDM0S1MtakxhQ2QwZkhjUUttTER1VU96UmJBSFlZZnRGQW1Ub0ljMEJ3Rkh5dFNlb19pUFhxU1N5dnM3RWRJcURGRzAzNDRNbE1TN01QRVRTenNhcWYwWnp4cGpiONIBuwFBVV95cUxQcDBnRE44UXJvQ1lfWDVUWDBYQjYxUnJFLXhfcXI3LWVUOTNQanl2azkxM194eHVNbWNpTXZBRmkwTnBBenRTX1d4SUptSmVWWUJ1ZzlNU3pUZENzNVlPaktEWWJOX0g1aEU3T0tfV3MxWEYwV2RSUmx4NVBaTzB4MWZiTEVFVGNhUzhYNVhmXy11aEl5ejVKNWZIV3JMbUM3T2Y4Nl9nRE5JYksyekNlTjdmNlM5bFNDT1M4?oc=5",
+          "fecha": "2026-12-29T00:15:02.000Z"
         }
       ]
     },
