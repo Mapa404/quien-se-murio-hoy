@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T08:13:00.199Z",
+  "actualizado": "2026-12-29T08:41:23.217Z",
   "personas": [
     {
       "id": "prensa:rosa capilla",
@@ -328,6 +328,12 @@
           "medio": "Diario Chaco",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYjAxYVlEUkdCbF9xSkVEV1pDQmFSc3VuM01oaEpmRmJ3RXdWSHhla242ZjVQZkp6ZGN6V24tQ2Z0WjZhWlJlNkxmdHRBV1BLLW1COXB4ckVyRk9acFZEOThPU3ZCT09OVXpVUlkxS1E2SDNnZjNzVFBpSmR2WUpLazJHNTUwaFhYbUVGSklVYTZyWk40dEdSdUZDLUVnY09BNTUtLVQ5LS1SRm9NcWpsVnFNZVZwZ1hDSWc?oc=5",
           "fecha": "2026-12-28T23:22:49.000Z"
+        },
+        {
+          "titulo": "Murió Carlos René Andión, exintendente de Pampa del Infierno y exdiputado provincial",
+          "medio": "www.examedia.com.ar",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4ySjJyZ3VHVmtFclV1N25qZER1bzlmYW1DVzFlTWN2dE9pUkcwVWNwNzg3VV9POFk0aEp3d1R5WExmcFQtcDhybTdHNldlWU52Y3lkdkJSVVdBRzYyd2c?oc=5",
+          "fecha": "2026-12-29T00:31:02.000Z"
         }
       ]
     },
