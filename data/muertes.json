@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-29T19:41:47.143Z",
+  "actualizado": "2026-12-29T20:10:22.163Z",
   "personas": [
+    {
+      "id": "Q3266597",
+      "nombre": "Luis Alva Castro",
+      "descripcion": "político peruano",
+      "descripcionEn": "Peruvian economist and politician",
+      "nacimiento": "1942-02-17",
+      "argentino": false,
+      "pais": {
+        "nombre": "Perú",
+        "nombreEn": "Peru",
+        "codigo": "pe"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Luis%20Alva%20Castro%20070809-N-8704K-125%200X1WO.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Luis_Alva_Castro_070809-N-8704K-125_0X1WO.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Luis_Alva_Castro",
+      "muerte": "2026-12-29",
+      "edad": 84,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-29T20:10:22.163Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Luis Alva Castro, histórico dirigente aprista, exministro y expresidente del Congreso",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUVlOQlpWMENSV1lBWGFjY0hTUFowQ01FT2xPRE1pVGRKRXdIcE04LTdfWFlaVGVqc0JQeDBWOEFHNmc5ajBua0doSFRBRHZkR3pqRVVOYkctVC13bjNUWThVcEhXM1VSXy1FRmpjdTNCcVh6T09STXd1aDFCdl9pckM0NzkxUlpuVmtDd2xRN244bXY5WTlpdnU2ekRxWkN2LVBvN0ZlaEE5X1RJV1RsQV9Ycm94UXRZbTZFNGRPLWZHR0VmNEF1UjJ30gHkAUFVX3lxTFA5akFyQ2FtUDRkQWUyMGRzQlFCQ3hocDRKY19QYUdPU09HcFhOYjNwVHhvbnBoSFE3VFpsTm5SNUxhd00zVUFMRTZXZG9UQTdpRGxPWHlZb0dwTWV2ZkhvZzRBaVlRVUx1RHROVUY5a2Z4ckF5UVhUUDFtNXY2MEZ4bkx1V0FFV3N2ampMQUc1ZEZ3TkRiaEdKRDdZSkUzNnZ5MHNXTi1WYjB1Q1FPMHVHbURQN25vOXdIT1g0aUNDdFB2ZVRFa3ZreHRVM0J4Tng5amdDSm5BUnF0ZHZ2bUVndEhEbQ?oc=5",
+          "fecha": "2026-12-29T20:01:00.000Z"
+        },
+        {
+          "titulo": "Murió Luis Alva Castro, histórico dirigente aprista, exministro y expresidente del Congreso",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/peru/2026/12/29/murio-luis-alva-castro-historico-dirigente-aprista-exministro-y-expresidente-del-congreso/",
+          "fecha": "2026-12-29T20:03:47.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:gilda mendez",
       "nombre": "Gilda Méndez",
