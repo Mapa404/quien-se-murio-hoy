@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T09:38:27.941Z",
+  "actualizado": "2026-12-29T10:11:39.877Z",
   "personas": [
     {
       "id": "prensa:rosa capilla",
@@ -568,6 +568,12 @@
           "medio": "Radio Mitre",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWHFHWk82NnF4UzV3ZUI2UlV3NTZ2Q3ptTlA0eXo5ZGZOZzUwS2dWWWhmMW9KZHdTb2xzRTdFV1c0QnNvTlJieVVKTE5wOTYwVHpfbVBLbExjMzNZMUs2ZUJUQVNpOHB4aU9MMXRJdVRIcEZLQTJYbW5uMTZ0SFRoZ1llQlE1aFZNSzVmWWFOaGhYTG1Ddlg3TDAyS3o1M3FJWDFsTE9IaHpCVkxMdkxTbG90Tzc?oc=5",
           "fecha": "2026-12-28T01:52:55.000Z"
+        },
+        {
+          "titulo": "Adiós a Tatiana Tarásova",
+          "medio": "Expreso News",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YZUg3QkE2WnFkcWhnYUZoQVR0R2syc0lkTjlNYldoc2hGcy1aWl9pZzlqc08yRFh4OEhfYVhJZVdlQ0V4MVhoaFZPU3Bfb0duVndBbTZwMDE1bDJLXy11Q2VicDJVdFdJVkk00gFqQVVfeXFMT1M0TDdSVVVSU09NYlNhdUM2b3dvVjc0bU1QT0lVa3RFWm9yaE42dXdhRHNmcHVPWmozUzZDaTZsNm01d3hIcnBKWmtIQmZoNy14d0NNOE5wZFJDa19XQVNYbjlBUDZnOGhlQQ?oc=5",
+          "fecha": "2026-12-29T08:37:30.000Z"
         }
       ]
     },
@@ -1922,7 +1928,7 @@
     {
       "id": "Q43203",
       "nombre": "Clint Eastwood",
-      "descripcion": "actor y cineasta estadounidense (1930-2026)",
+      "descripcion": "actor y cineasta estadounidense",
       "descripcionEn": "American actor and filmmaker (1930–2026)",
       "nacimiento": "1930-05-31",
       "argentino": false,
