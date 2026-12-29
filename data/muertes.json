@@ -1,6 +1,32 @@
 {
-  "actualizado": "2026-12-29T06:19:00.470Z",
+  "actualizado": "2026-12-29T06:47:37.544Z",
   "personas": [
+    {
+      "id": "Q107652724",
+      "nombre": "Ana Gabriela López",
+      "descripcion": "Mexican weightlifter",
+      "descripcionEn": "Mexican weightlifter",
+      "nacimiento": "1994-09-22",
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Ana_Gabriela_L%C3%B3pez",
+      "muerte": "2026-12-29",
+      "edad": 32,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-29T06:47:37.544Z",
+      "fuentes": [
+        {
+          "titulo": "¿De qué murió Ana Gabriela, esposa de Julián Quiñones?",
+          "medio": "Bolavip México",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRDNWQVg3anBGa2RhekpJbGlXa2FpdGo3RlgzOU5OOTNOVDdsbXU3M2Q1SXJ5U09UbEdneDVZeVZjdzhnMWVyb3prZGxyVnBxc3RmOWhiYjJISnA4ZGM5ZHZSYnhYZkdieHdhbmNOTTBJOXBBX2dHRXlZUFcwQzBjb1diRFE4VlR1by1QQjFtMnVMb2hHaFFz0gGcAUFVX3lxTE5CMXFENnZqd24xTWswelJfNV9GaHh0Q3JibHJySkRqbk9laXpkaUswbTRoY3pjR3B5RzhUd2JDVERSbW9WaE9jeGZZU3dzS29sZDZ3X01JMS1zMmJHMG81ZTNIa2I4Qk1yU2x0YmoyRzNBMENGYzlOQ0JGZ0t3dHlua21jVWpHMzZMWU1GdVNad2VJUmVLUlNLSFp0Yg?oc=5",
+          "fecha": "2026-12-29T04:34:38.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:eve brenner",
       "nombre": "Eve Brenner",
