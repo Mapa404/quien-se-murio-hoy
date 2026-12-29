@@ -1,39 +1,39 @@
 {
-  "actualizado": "2026-12-29T20:10:22.163Z",
+  "actualizado": "2026-12-29T20:38:54.025Z",
   "personas": [
     {
-      "id": "Q3266597",
-      "nombre": "Luis Alva Castro",
-      "descripcion": "político peruano",
-      "descripcionEn": "Peruvian economist and politician",
-      "nacimiento": "1942-02-17",
+      "id": "Q711525",
+      "nombre": "Julián Herranz Casado",
+      "descripcion": "Cardenal católico español",
+      "descripcionEn": "Catholic cardinal",
+      "nacimiento": "1930-03-31",
       "argentino": false,
       "pais": {
-        "nombre": "Perú",
-        "nombreEn": "Peru",
-        "codigo": "pe"
+        "nombre": "España",
+        "nombreEn": "Spain",
+        "codigo": "es"
       },
-      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Luis%20Alva%20Castro%20070809-N-8704K-125%200X1WO.jpg?width=480",
-      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Luis_Alva_Castro_070809-N-8704K-125_0X1WO.jpg",
-      "wikipedia": "https://es.wikipedia.org/wiki/Luis_Alva_Castro",
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Julian-Herranz-Casado.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Julian-Herranz-Casado.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Juli%C3%A1n_Herranz_Casado",
       "muerte": "2026-12-29",
-      "edad": 84,
-      "confirmado": false,
+      "edad": 96,
+      "confirmado": true,
       "fuenteDatos": "wikipedia",
-      "publicable": false,
-      "detectado": "2026-12-29T20:10:22.163Z",
+      "publicable": true,
+      "detectado": "2026-12-29T20:38:54.025Z",
       "fuentes": [
         {
-          "titulo": "Murió Luis Alva Castro, histórico dirigente aprista, exministro y expresidente del Congreso",
+          "titulo": "Murió a los 96 años Julián Herranz, el cardenal que llevaba más tiempo en el Vaticano: el papa Francisco lo definió como “un tipazo”",
           "medio": "Infobae",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUVlOQlpWMENSV1lBWGFjY0hTUFowQ01FT2xPRE1pVGRKRXdIcE04LTdfWFlaVGVqc0JQeDBWOEFHNmc5ajBua0doSFRBRHZkR3pqRVVOYkctVC13bjNUWThVcEhXM1VSXy1FRmpjdTNCcVh6T09STXd1aDFCdl9pckM0NzkxUlpuVmtDd2xRN244bXY5WTlpdnU2ekRxWkN2LVBvN0ZlaEE5X1RJV1RsQV9Ycm94UXRZbTZFNGRPLWZHR0VmNEF1UjJ30gHkAUFVX3lxTFA5akFyQ2FtUDRkQWUyMGRzQlFCQ3hocDRKY19QYUdPU09HcFhOYjNwVHhvbnBoSFE3VFpsTm5SNUxhd00zVUFMRTZXZG9UQTdpRGxPWHlZb0dwTWV2ZkhvZzRBaVlRVUx1RHROVUY5a2Z4ckF5UVhUUDFtNXY2MEZ4bkx1V0FFV3N2ampMQUc1ZEZ3TkRiaEdKRDdZSkUzNnZ5MHNXTi1WYjB1Q1FPMHVHbURQN25vOXdIT1g0aUNDdFB2ZVRFa3ZreHRVM0J4Tng5amdDSm5BUnF0ZHZ2bUVndEhEbQ?oc=5",
-          "fecha": "2026-12-29T20:01:00.000Z"
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQOE5aQlVJc2VKYWI2M2psdHlneURwNzMzLXBselduOHV6SlRiVm1qM1VoMU1KZk1rRV9CQlR1RVJ6Rjl0YjROOThRUTBPQjZ1N1RLa0FQczByQ1dYZ05uOTBuZFBWQzFPTnVoUzFqYnBPOGczcmNwRnlwTlI2bEpmWmdnTHc4M2haMDU5a292Ry0tMmkwOGJZemYxOTB5Qmw5cTczTURtTU9GTnlJc1B3U1MtVWV1bk9iWUJxSDlMak5Mb0hVX0JZQWVOang4MTJhNFJlckFOendrT3RJV0g5bXdUd1k1dHJ3VkFMczFBWjJFUTBaSUxObmpmczRJdWNDVGtn0gGeAkFVX3lxTFBqZXl1Q20tYkFMTmlFUVktQmZuQUtYTG10NXdxamtaRzNZcDJDT2piYlQ3X2hzSGxMbFZNWm82aHlRcnQ4ZkV4dW9SUlYwcjZrdU9tRy1MT2NjQ0RRRW1YbWJRb3Vzc01CelRuY0U3bkhWRWZqc2RMZ2VUdjdkaXdpU01TSmV5UEpLLTJzTUROWEp1VEdjbzlqZ1Raa1dTVk5POHpNQmtmdENDdzdKZVVVRk5Jb3R3R0tKRkQ3OTJUcEpmeTRBUkpESFVFeG5SUEs5b0VWZ2RKb29MM0ZjYjh6SVdDUVNQcUtQeDRnZkh0SXVHbVNLN1k0VE84VXlZRm5yaW5ac1A0NS1DVEkxTk9DX0xpZVdiOUJTVVNyVmc?oc=5",
+          "fecha": "2026-12-29T20:21:00.000Z"
         },
         {
-          "titulo": "Murió Luis Alva Castro, histórico dirigente aprista, exministro y expresidente del Congreso",
+          "titulo": "Murió a los 96 años Julián Herranz, el cardenal que llevaba más tiempo en el Vaticano: el papa Francisco lo definió como “un tipazo”",
           "medio": "Infobae",
-          "url": "https://www.infobae.com/peru/2026/12/29/murio-luis-alva-castro-historico-dirigente-aprista-exministro-y-expresidente-del-congreso/",
-          "fecha": "2026-12-29T20:03:47.000Z"
+          "url": "https://www.infobae.com/sociedad/2026/12/29/murio-a-los-96-anos-julian-herranz-el-cardenal-que-llevaba-mas-tiempo-en-el-vaticano-el-papa-francisco-lo-definio-como-un-tipazo/",
+          "fecha": "2026-12-29T20:21:24.000Z"
         }
       ]
     },
@@ -142,7 +142,7 @@
     {
       "id": "prensa:teodosio andres barrios",
       "nombre": "Teodosio Andrés Barrios",
-      "descripcion": "artista Eldoradense comprometido con la identidad de la tierra colorada",
+      "descripcion": "artista comprometido con la identidad de la tierra colorada",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
@@ -294,6 +294,48 @@
           "medio": "Infobae",
           "url": "https://www.infobae.com/mexico/2026/12/29/embajada-de-mexico-en-arabia-saudita-expresa-condolencias-a-julian-quinones-por-la-muerte-de-su-esposa-ana-gabriela/",
           "fecha": "2026-12-29T13:26:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Q3266597",
+      "nombre": "Luis Alva Castro",
+      "descripcion": "político peruano",
+      "descripcionEn": "Peruvian economist and politician",
+      "nacimiento": "1942-02-17",
+      "argentino": false,
+      "pais": {
+        "nombre": "Perú",
+        "nombreEn": "Peru",
+        "codigo": "pe"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Luis%20Alva%20Castro%20070809-N-8704K-125%200X1WO.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Luis_Alva_Castro_070809-N-8704K-125_0X1WO.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Luis_Alva_Castro",
+      "muerte": "2026-12-28",
+      "edad": 84,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-29T20:10:22.163Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Luis Alva Castro, histórico dirigente aprista, exministro y expresidente del Congreso",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUVlOQlpWMENSV1lBWGFjY0hTUFowQ01FT2xPRE1pVGRKRXdIcE04LTdfWFlaVGVqc0JQeDBWOEFHNmc5ajBua0doSFRBRHZkR3pqRVVOYkctVC13bjNUWThVcEhXM1VSXy1FRmpjdTNCcVh6T09STXd1aDFCdl9pckM0NzkxUlpuVmtDd2xRN244bXY5WTlpdnU2ekRxWkN2LVBvN0ZlaEE5X1RJV1RsQV9Ycm94UXRZbTZFNGRPLWZHR0VmNEF1UjJ30gHkAUFVX3lxTFA5akFyQ2FtUDRkQWUyMGRzQlFCQ3hocDRKY19QYUdPU09HcFhOYjNwVHhvbnBoSFE3VFpsTm5SNUxhd00zVUFMRTZXZG9UQTdpRGxPWHlZb0dwTWV2ZkhvZzRBaVlRVUx1RHROVUY5a2Z4ckF5UVhUUDFtNXY2MEZ4bkx1V0FFV3N2ampMQUc1ZEZ3TkRiaEdKRDdZSkUzNnZ5MHNXTi1WYjB1Q1FPMHVHbURQN25vOXdIT1g0aUNDdFB2ZVRFa3ZreHRVM0J4Tng5amdDSm5BUnF0ZHZ2bUVndEhEbQ?oc=5",
+          "fecha": "2026-12-29T20:01:00.000Z"
+        },
+        {
+          "titulo": "Murió Luis Alva Castro, histórico dirigente aprista, exministro y expresidente del Congreso",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/peru/2026/12/29/murio-luis-alva-castro-historico-dirigente-aprista-exministro-y-expresidente-del-congreso/",
+          "fecha": "2026-12-29T20:03:47.000Z"
+        },
+        {
+          "titulo": "Falleció a los 84 años Luis Alva Castro, dirigente del APRA y ex primer ministro",
+          "medio": "Crónica Viva",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb0otdkRRZGkyUUQ3MWpfb29vdnB3a2ljN2xKcDRBd2FwNFlUUlRZZVdOdzlqaWJFMVQ3YVV2RDRTNEN5YjFvdDRXRWJhR0dSRElpOHRoSG9aWDBKMlNrZmlDRVZXdnkxQ01sc3hUc0VGZ283TE5EZ001R2R0Uzk3U2pzREF0MlJTTG81aERfZGRTVVRhbUdQM3M3M0xlODZrTEViNVp4dGlJVDVYRUxoQQ?oc=5",
+          "fecha": "2026-12-29T20:26:41.000Z"
         }
       ]
     },
