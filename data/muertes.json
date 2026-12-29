@@ -1,10 +1,34 @@
 {
-  "actualizado": "2026-12-29T15:25:22.211Z",
+  "actualizado": "2026-12-29T15:53:50.733Z",
   "personas": [
+    {
+      "id": "prensa:rodolfo agustin maggi",
+      "nombre": "Rodolfo Agustín Maggi",
+      "descripcion": "ex concejal de Rosario y artífice del Complejo Cultural Atlas",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-29",
+      "edad": 76,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-29T15:53:50.733Z",
+      "fuentes": [
+        {
+          "titulo": "Triste despedida: a los 76 años, murió Rodolfo Agustín Maggi, ex concejal de Rosario y artífice del Complejo Cultural Atlas",
+          "medio": "El Ciudadano",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUmNtbGhSWlgybXFodmNxc2ZSbllCald2c0xDTm1RZDA0cWtLVmFxYXBBajR4LU5ZVHpkWVpXZW1meVhHX2stU1F5R0N0djN5cHd0WkxVeTFaLTZjbjJJLWlGbndhWmVwWGhmdkhfX0dTYmZuRklLRTJKaWFiM1F2ZDgwdHM4bXd2a2ZiRHp4S1NGcThKQnFSdWRMZHFKa1o0eFVDS0JhNy0wWFVfRENrWU9pSk5qdHA3MnhEX0xucjZPeFJ3aV9lUUdjdURYZEw4dk5PdzRSdkU3QkRoNWtmM0F30gHnAUFVX3lxTFBEYURDYjhJUVcxWGNCTzA4a3l3Z29ZV3E3cHBfd3NNWEJ6MjdWRG9HZXpnNjNDQWFBZi03MjZ2UE9DQUxvUldNSjR0bmFRQ0RXUGEyRWwwSVFOUFgzbUxmTlRsMk4zTm5qMnBBYWV1bDNEVmJXVEZJM3Z3bTRHSVllSTd4NWk3cUF4b25VeXdYT1NkTjhSOWRtZklHVUdYY1RtQTFxc2pORFJ6T095akxBbFZhbDFwcHJyQl9sUE55UGVxVzF3VWo1TUVuZDdwU3RRVU1NM2IyVEMzREJ2WjlDbGRQbmVTbw?oc=5",
+          "fecha": "2026-12-29T15:39:32.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:teodosio andres barrios",
       "nombre": "Teodosio Andrés Barrios",
-      "descripcion": "artista comprometido con la identidad de la tierra colorada",
+      "descripcion": "artista Eldoradense comprometido con la identidad de la tierra colorada",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
@@ -14,7 +38,7 @@
       "edad": null,
       "confirmado": false,
       "fuenteDatos": "prensa",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-29T14:56:54.630Z",
       "fuentes": [
         {
@@ -22,6 +46,12 @@
           "medio": "Canal Doce Misiones",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWGF5MHh1X0FsRWpYalRjelEzUTdwSjB1TE5tdkh2X2FXcUE1NDQyemdvOU12M3g2eGRqdnl0dG5yV09WQVZYSjBSRFlyeVd0VnBhY0JldE12TUVJNXVwbzlHU09WTzFjZEJzdFdCTEk1MVRtZFhQOXFsV2ZPSVZSUTY2ZG0?oc=5",
           "fecha": "2026-12-29T13:50:00.000Z"
+        },
+        {
+          "titulo": "Falleció Teodosio Andrés Barrios, artista Eldoradense comprometido con la identidad de la tierra colorada",
+          "medio": "Stop en línea",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPR3YxeFF1MWlZaXlTQnJoeUNnNV91SFdjeUNNbjQyWVp2ZnREWnc5NWNIRjlCUlVYNTJzOW5HOGlDQW9HRm1TcVUyVWdsRk9YbWRodFpJZkRrQlRBZ1JmM2I4YzBqYXJHQmpMVDJFcmJvVng2dTNIU3gzMWdfOGZ3eDloQVM0bjFPVEZRU1hMN1FuNk9xdEU4TU5SSTVERmJ2MDVPb1k2ZFVsckZJQVZHdjdJSU1wOE9uWjI0b2hGVGZocmRxVEV1Z0xSdWs4cHZSRmVXcEgzU1QwNDdQNm90enhBVzlxSDZrMEJCN3dLc2NQY3Rz0gH6AUFVX3lxTE14cjZneHlsNS02cnM3RU5ldGFoMWpnd25SV3lDQ3Biel9fY21KcG54REFpbGlTZ0xmalFkR0hackxoMlNpSkdOR1VOYUIwSld5ZGc0SkZaSFNtNll1amNFQldTSFpmakZvQWxDVE4xRTJnaEIxVEU3QTlfa3dBeFl0ZHd2bDBDM1IxdVE1b3JpWUpucDdzVHJyU0x6YlQtZVpVem9tOGJfTlU0ZjlCa1JyTWtVNXJqNzNmOVlrT3RIZTFFb3NHM3hETDAxempRZE5vYXY4MW8wVHY5UHJLeWh0dWNVdExfWENpUGhyMDZjMGlyVElWZWtOeHc?oc=5",
+          "fecha": "2026-12-29T15:02:55.000Z"
         }
       ]
     },
@@ -156,7 +186,7 @@
     {
       "id": "prensa:eve brenner",
       "nombre": "Eve Brenner",
-      "descripcion": "actriz de \"Star Trek\" y voz de personaje de Disney",
+      "descripcion": "actriz de “Star Trek” y “El gran detective ratón”",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
@@ -192,6 +222,12 @@
           "medio": "Infobae",
           "url": "https://www.infobae.com/entretenimiento/2026/12/29/murio-a-los-101-anos-eve-brenner-voz-de-la-reina-raton-en-basil-el-raton-superdetective-y/",
           "fecha": "2026-12-29T13:15:22.000Z"
+        },
+        {
+          "titulo": "Eve Brenner, actriz de “Star Trek” y “El gran detective ratón”, falleció a los 101 años",
+          "medio": "El Comercio Perú",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQ1ZMR01JRnRTVElVT0lEVGozbXdEUDhEWFllUF8xdmpxTEw5bWJjUXQ2Y1o5UERwU1Nva1B1MjFlREJuTEtxQkpXbEJyNzVRbEdtWFVaUXVrdU1BN3ZoaDFxVkN1V0RVdzdsTzZ5T1ZDVDZvcjZNeWZQNU9UOWEwNDZrRkJScjA5amYxQndZUXljMURsMk85Nmk3MzdVZzQzX2RWcC1aWnltaVk3TnNEVFEtRm5yekZvQ3Zva09OdjE4LXozYWJ3TUkzS2p1Z2PSAeMBQVVfeXFMTTZQVTNYMS1ldTc1MG1mS19ldmtBbGh5NnlaWTBQMTllVXBIUEZwQS0yMzhBU3JpZ19PYzNlTTIxTHlCdmQxLUF2SXZNRUlQU2xZYm9fQW8zcURrQUpXU09zd2VZbjNPZi13Y3VTWDgxOWtaNFVJVUlDaXpyVlh5VFJrVjZhQW9sdV9jU2VNOW8zQktoWnhZaE5yMGxIR2NGYmhsUGlOVU1VWGRmVlc4M2E1WXVxdURhd05WOHlfdDNzblV0NlNrZDNpdkhoclJBMEh1RXdaWHljY0h4STZlS0JMc2c?oc=5",
+          "fecha": "2026-12-29T15:31:45.000Z"
         }
       ]
     },
