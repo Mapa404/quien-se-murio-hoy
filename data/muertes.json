@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-30T00:27:17.942Z",
+  "actualizado": "2026-12-30T00:55:44.582Z",
   "personas": [
+    {
+      "id": "Q5931164",
+      "nombre": "Jimmy Eulert",
+      "descripcion": "nadador paralímpico peruano",
+      "descripcionEn": "Peruvian Paralympic swimmer",
+      "nacimiento": "1952-01-01",
+      "argentino": false,
+      "pais": {
+        "nombre": "Perú",
+        "nombreEn": "Peru",
+        "codigo": "pe"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Jimmy_Eulert",
+      "muerte": "2026-12-29",
+      "edad": 74,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-30T00:55:44.582Z",
+      "fuentes": [
+        {
+          "titulo": "Falleció Jimmy Eulert, histórico paranadador peruano y máximo ganador nacional de medallas en los Juegos Paralímpicos",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdS10TFJoNzdfa092NVBHTVpfdUc1cWstalhvQU84N2RxZjFvY1NoNHpreWpuNGgtZjlOQ3liOEplc2VHUjdKUVdnaGZPUnBMdFdPZ1o5QXVNbk51REFNWHJUTHU4bmhGS0xuTnNnWnBuUHlFVVE5U21fTmNrbkZBNC1GNXJ5MF92TEc3b09OelFPU2hsM1VZTVN0aTd3LWlUWTFaUG85UXZuX1RZZWtZTFA0UlJlaWtqUGtwQktJQ3l5NWV6eTFNT1RuWDNFbW5pUTdIMUktUnozei05QXVtWnJOOGcwZnpsejl3WExkX0U2OUlJQkZpUWR30gGUAkFVX3lxTFA3TU15WTlHQ19RMWJscFd3QmZfWmwxWWtrUFdXeTA5clBJZHI1N3hxNE5nUkowTFI0VDFzYmstQVYyb3RtdXpxdjcxdmh4UzVZY0dWZ0Vla2NWV0RlNmk3RHhGbFd2OXRGaTNXZnVvcDZjTG94NUt1aXhDRDJ6c2d5ZUZpckozalBvaDhhUm15TVBfc0lidXNIWU9aVlJKaEFtWm1lUkU2VnVVNU1tVkV2ZVFxYnYyZWJqOE5wVm56LV9LUDNsai1RcVdPMkltcl9aUkNhOWxkb2FTTWNkR2tPS0dDYXlpVWl1ZFNnbFdnRnFmUEtkdW1fcWwxVkVYQ3ZVRUNwRHN1NUxsekl4MnV5MURGVA?oc=5",
+          "fecha": "2026-12-30T00:31:00.000Z"
+        },
+        {
+          "titulo": "Falleció Jimmy Eulert, histórico paranadador peruano y máximo ganador nacional de medallas en los Juegos Paralímpicos",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/peru/deportes/2026/12/30/fallecio-jimmy-eulert-historico-paranadador-peruano-y-maximo-ganador-nacional-de-medallas-en-los-juegos-paralimpicos/",
+          "fecha": "2026-12-30T00:31:40.000Z"
+        }
+      ]
+    },
     {
       "id": "Q645159",
       "nombre": "Felipe Arizmendi Esquivel",
