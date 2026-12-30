@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T14:43:27.954Z",
+  "actualizado": "2026-12-30T15:12:07.601Z",
   "personas": [
     {
       "id": "Q124528484",
@@ -74,6 +74,74 @@
       ]
     },
     {
+      "id": "Q107652724",
+      "nombre": "Ana Gabriela López",
+      "descripcion": "Mexican weightlifter",
+      "descripcionEn": "Mexican weightlifter",
+      "nacimiento": "1994-09-22",
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Ana_Gabriela_L%C3%B3pez",
+      "muerte": "2026-12-30",
+      "edad": 32,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-29T06:47:37.544Z",
+      "fuentes": [
+        {
+          "titulo": "¿De qué murió Ana Gabriela, esposa de Julián Quiñones?",
+          "medio": "Bolavip México",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRDNWQVg3anBGa2RhekpJbGlXa2FpdGo3RlgzOU5OOTNOVDdsbXU3M2Q1SXJ5U09UbEdneDVZeVZjdzhnMWVyb3prZGxyVnBxc3RmOWhiYjJISnA4ZGM5ZHZSYnhYZkdieHdhbmNOTTBJOXBBX2dHRXlZUFcwQzBjb1diRFE4VlR1by1QQjFtMnVMb2hHaFFz0gGcAUFVX3lxTE5CMXFENnZqd24xTWswelJfNV9GaHh0Q3JibHJySkRqbk9laXpkaUswbTRoY3pjR3B5RzhUd2JDVERSbW9WaE9jeGZZU3dzS29sZDZ3X01JMS1zMmJHMG81ZTNIa2I4Qk1yU2x0YmoyRzNBMENGYzlOQ0JGZ0t3dHlua21jVWpHMzZMWU1GdVNad2VJUmVLUlNLSFp0Yg?oc=5",
+          "fecha": "2026-12-29T04:34:38.000Z"
+        },
+        {
+          "titulo": "Murió Ana Gabriela, la esposa de Julián Quiñones, el delantero mexicano que hizo el primer gol del Mundial 2026",
+          "medio": "La Nación",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQc0ViVTZOcFZOdXdHQTFjVm5EcVUyLWJyeWVXUUlDak1sc0lPaERuNGVzUTZsa294bFFud0NBakNhTkVyN3ZNZEpHYzk1VlppYVZnMXNjYUNacUJROVQ1bndzRzRUQ2Q3bEpZc3ZZNzVIRV9XbUdoVkh0TEZncVVnd3JtZXZKZXJFV2JDd0k0cGpkMFIwRmJKWlZ2WTZBT3hRQmdrV2oyRnFWb0wzak1fSTl3U3QtMDA0cDRyamplRWs1X1J5cC15MDg3UGU0VFc3ZVpGZnFlUGFxSjV2SGNV?oc=5",
+          "fecha": "2026-12-29T11:25:00.000Z"
+        },
+        {
+          "titulo": "Conmoción en el fútbol mexicano: murió Ana Gabriela, esposa de Julián Quiñones",
+          "medio": "Vermouth Deportivo",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUXFKd29YcTdQWWdwcmNoblhzaFRlUWdXbk1ZblhoWkQ4ZmRWZEhoZlg1V0VGUVNycHVwT1p0ck9iLURZcHBKeWI3ZFZkZWkyMTFLQmFPanFuTmtCU3pmWkFwcVdNWldnaVFxZGdTaS1MUm5SSV9NRkpXcWVtalNZR05vTUlKM25pOTlzUGRQQ2J5N3pyMm0wWjFGTjZMTXI5NmVqWG1kODFkYmYwTDg1NnV6MFhpZw?oc=5",
+          "fecha": "2026-12-29T11:14:15.000Z"
+        },
+        {
+          "titulo": "Murió Ana Gabriela, la esposa de Julián Quiñones, el delantero mexicano que hizo el primer gol del Mundial 2026",
+          "medio": "La Nación",
+          "url": "https://www.lanacion.com.ar/deportes/murio-ana-gabriela-la-esposa-de-julian-quinones-el-delantero-mexicano-que-hizo-el-primer-gol-del-nid29122026/",
+          "fecha": "2026-12-29T11:25:02.000Z"
+        },
+        {
+          "titulo": "Conmoción en el fútbol mexicano: murió Ana Gabriela, la esposa de Julián Quiñones",
+          "medio": "Notife",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVlFuellNSWRJc002M3FPS0x0UkU0aWdiR1dXeXJCUXltTmJPV1cxT1NUck93SzNkbi00NTJDWFA5dnE2TTZKSXhZOHhzT3Y0MHJ6U3FTc2phUkUyWDZOLTQxNm5ORWhTWW1QQm9OTkNsVE1CYlFmTlJrVVpGZXNOYW5ob1ZETHdQb3BYUHcyZVFZU05Gakp2U2lVVVo3ckNsSWxmdQ?oc=5",
+          "fecha": "2026-12-29T11:33:11.000Z"
+        },
+        {
+          "titulo": "Falleció Ana Gabriela, esposa de Julián Quiñones, una de las figuras del último Mundial",
+          "medio": "Diario UNO",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQX2FsWUgzVmVfc0VERVpCRmFCQjJ5d2lFYVFIal84R3N0Mk93XzFjSmZJRnlET0RsUG1POUJabms4QkQxUXRHRW9zRERBWHg5LUh5VExHbDdHMEFHYk5lYUhQaXdXOHZuTGJsVjRqY09Fc3h4MU9aazhqdlBTSUI2Vm1vaGl0UlhKdFdobHF3dWlORDhjT3FyM2R3emcwaDhxQWNIQWlZdHZLMm1QUVhjWUxsVzhqYnJCNm4tMUt0N2tHN3dyRXJRMncxTFfSAdIBQVVfeXFMT1NYc2wyUERHWmxjV0VCVFgwcW56WFdMN1ZYMG1HYllwVjB4cTVfd3RlX2c3azktRHhiT1d2RGhXdHdpaFBxMmltVnQwcVNNdktqbVc0Q1pTSzZGQlNGalhCaXl6LWtHYUoxc0poT0VOUGRFb0U3Q2RMdzZEbWxMSEpwb2xyS0hoX25lbk5xS05oRW5XZzZVYjhmUXR0UEZrVWpOZ2RaQ0N4Ykt3RXpTNC1TUnVuOTBaR0diYUdfXzJoNHRadFJaYl94clItaXFyVm53?oc=5",
+          "fecha": "2026-12-29T11:31:00.000Z"
+        },
+        {
+          "titulo": "Tristeza en el fútbol mexicano: murió Ana Gabriela, la esposa del delantero Julián Quiñones",
+          "medio": "MinutoUno",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNakkyQVZrZ0VwOEpFSUpEbU1IMHBObVkzVW4yN2t4V0xEeS1KVWhuLTFfTno1OWd3N2VWMS1kMDNkaE8wbjFHXzVGc2RZVVFBdTVQcEV6RmtEZXp0eU5sa0Z6bllBOWJ0T3lKWU9VdWpTVzFXdDhtVUt2ZldpMERhbTJaME5QRlBOUHZCWUEySEY4dHdhaVNPOFpFSkVyb253cHplYU5KbXFXODRabVBNM3pGUlhKeWMwYnh3RXozQkd4WURoVGRUOHlB0gHKAUFVX3lxTE1qSTJBVmtnRXA4SkVJSkRtTUgwcE5tWTNVbjI3a3hXTER5LUpVaG4tMV9OejU5Z3c3ZVYxLWQwM2RoTzBuMUdfNUZzZFlVUUF1NVBwRXpGa0RlenR5TmxrRnpuWUE5YnRPeUpZT1V1alNXMVd0OG1VS3ZmV2kwRGFtMlowTlBGUE5QdkJZQTJIRjh0d2FpU084WkVKRXJvbndwemVhTkptcVc4NFptUE0zekZSWEp5YzBieHdFejNCR3hZRGhUZFQ4eUE?oc=5",
+          "fecha": "2026-12-29T12:03:00.000Z"
+        },
+        {
+          "titulo": "Embajada de México en Arabia Saudita expresa condolencias a Julián Quiñones por la muerte de su esposa, Ana Gabriela",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/mexico/2026/12/29/embajada-de-mexico-en-arabia-saudita-expresa-condolencias-a-julian-quinones-por-la-muerte-de-su-esposa-ana-gabriela/",
+          "fecha": "2026-12-29T13:26:00.000Z"
+        }
+      ]
+    },
+    {
       "id": "Q18044571",
       "nombre": "Philomena Lee",
       "descripcion": "Irish nurse",
@@ -112,7 +180,7 @@
     {
       "id": "prensa:barry cutler",
       "nombre": "Barry Cutler",
-      "descripcion": "actor de \"Days of Our Lives\" y \"Seinfeld\"",
+      "descripcion": "reconocido actor de \"Seinfeld\"",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
@@ -148,6 +216,12 @@
           "medio": "Infobae",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUHpkRGRoaHIzUVVrTXQ2SzNtcXZUTVlIMjJFQ1ViTUx4ZDg1a0VCRUhUeDZicjdSWU5nbjM3SG45S1paZVhibEZ6Yi1feVJscFZDR1VjMmxRNWMxN0NJMUVscXBXelhjOE8xNGk1X21uNWhEQXJDLWZLclc2bThzbDNZNzViVE1halF2TVBiYzN0MXBHdVU5VGxjc2xUdWlxSHZQTWVwaG1vc01oUjRKZlJldlZTVi0xbjRQYWloT3ZiUdIB3AFBVV95cUxNSWVpZ28wRjVHQXpoSW0xWkZSOE5YZ3hfVGpwOEE1QTlkbktTVkhGaXR6Mmt4dk00ZXNadk9teWJBRVJpV28yWGo5TnFIa2luSUlVekVya2RSV0JNMkZNODF4eHloYVNLcllfYUx3bUI2dEZnNjZuaF9Qa1FyUWo2djZTdEtBcnJ4TV9sNG5ZcFlRemxkU0NyVkU1b05kZWhfNFZuVURhWVFJeDlYd0IwbThFTUZjc25mbFpyWFNKcV9ncmFfWXZUb01zbUhSbHFIWTNKVzZIb19EQ2pj?oc=5",
           "fecha": "2026-12-30T11:17:00.000Z"
+        },
+        {
+          "titulo": "Murió Barry Cutler, el reconocido actor de \"Seinfeld\", a los 79 años",
+          "medio": "Crónica",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONFlGSENqcVcwT3J4akgwbzZ2OEN4Zl9FcnpTWlFRc2tpNmxUbXpiX29ud3VhTVlTaHhCQUJLWjN4dnRDcDlDaW9YdnNwZlg3V3U0bWMzRzNTeEpnNWhYYlhXbm1qQTZKNjVLN3NDejhxMGt5YTUyeGUtV1ctZEtuN3JEOHp2REpfRnlnMU1PUmJHRWdsTWdkOXJCRHdmVENpZFduRVN2TExuTm5GTXRmOE9xa2RsaThL?oc=5",
+          "fecha": "2026-12-30T14:26:43.000Z"
         }
       ]
     },
@@ -520,74 +594,6 @@
           "medio": "Infobae",
           "url": "https://www.infobae.com/espana/agencias/2026/12/29/detenido-un-segundo-menor-de-edad-por-la-muerte-de-la-pianista-rosa-capilla-tras-un-robo/",
           "fecha": "2026-12-29T07:30:27.000Z"
-        }
-      ]
-    },
-    {
-      "id": "Q107652724",
-      "nombre": "Ana Gabriela López",
-      "descripcion": "Mexican weightlifter",
-      "descripcionEn": "Mexican weightlifter",
-      "nacimiento": "1994-09-22",
-      "argentino": false,
-      "pais": null,
-      "foto": null,
-      "fotoCredito": null,
-      "wikipedia": "https://es.wikipedia.org/wiki/Ana_Gabriela_L%C3%B3pez",
-      "muerte": "2026-12-29",
-      "edad": 32,
-      "confirmado": false,
-      "fuenteDatos": "wikipedia",
-      "publicable": true,
-      "detectado": "2026-12-29T06:47:37.544Z",
-      "fuentes": [
-        {
-          "titulo": "¿De qué murió Ana Gabriela, esposa de Julián Quiñones?",
-          "medio": "Bolavip México",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRDNWQVg3anBGa2RhekpJbGlXa2FpdGo3RlgzOU5OOTNOVDdsbXU3M2Q1SXJ5U09UbEdneDVZeVZjdzhnMWVyb3prZGxyVnBxc3RmOWhiYjJISnA4ZGM5ZHZSYnhYZkdieHdhbmNOTTBJOXBBX2dHRXlZUFcwQzBjb1diRFE4VlR1by1QQjFtMnVMb2hHaFFz0gGcAUFVX3lxTE5CMXFENnZqd24xTWswelJfNV9GaHh0Q3JibHJySkRqbk9laXpkaUswbTRoY3pjR3B5RzhUd2JDVERSbW9WaE9jeGZZU3dzS29sZDZ3X01JMS1zMmJHMG81ZTNIa2I4Qk1yU2x0YmoyRzNBMENGYzlOQ0JGZ0t3dHlua21jVWpHMzZMWU1GdVNad2VJUmVLUlNLSFp0Yg?oc=5",
-          "fecha": "2026-12-29T04:34:38.000Z"
-        },
-        {
-          "titulo": "Murió Ana Gabriela, la esposa de Julián Quiñones, el delantero mexicano que hizo el primer gol del Mundial 2026",
-          "medio": "La Nación",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQc0ViVTZOcFZOdXdHQTFjVm5EcVUyLWJyeWVXUUlDak1sc0lPaERuNGVzUTZsa294bFFud0NBakNhTkVyN3ZNZEpHYzk1VlppYVZnMXNjYUNacUJROVQ1bndzRzRUQ2Q3bEpZc3ZZNzVIRV9XbUdoVkh0TEZncVVnd3JtZXZKZXJFV2JDd0k0cGpkMFIwRmJKWlZ2WTZBT3hRQmdrV2oyRnFWb0wzak1fSTl3U3QtMDA0cDRyamplRWs1X1J5cC15MDg3UGU0VFc3ZVpGZnFlUGFxSjV2SGNV?oc=5",
-          "fecha": "2026-12-29T11:25:00.000Z"
-        },
-        {
-          "titulo": "Conmoción en el fútbol mexicano: murió Ana Gabriela, esposa de Julián Quiñones",
-          "medio": "Vermouth Deportivo",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUXFKd29YcTdQWWdwcmNoblhzaFRlUWdXbk1ZblhoWkQ4ZmRWZEhoZlg1V0VGUVNycHVwT1p0ck9iLURZcHBKeWI3ZFZkZWkyMTFLQmFPanFuTmtCU3pmWkFwcVdNWldnaVFxZGdTaS1MUm5SSV9NRkpXcWVtalNZR05vTUlKM25pOTlzUGRQQ2J5N3pyMm0wWjFGTjZMTXI5NmVqWG1kODFkYmYwTDg1NnV6MFhpZw?oc=5",
-          "fecha": "2026-12-29T11:14:15.000Z"
-        },
-        {
-          "titulo": "Murió Ana Gabriela, la esposa de Julián Quiñones, el delantero mexicano que hizo el primer gol del Mundial 2026",
-          "medio": "La Nación",
-          "url": "https://www.lanacion.com.ar/deportes/murio-ana-gabriela-la-esposa-de-julian-quinones-el-delantero-mexicano-que-hizo-el-primer-gol-del-nid29122026/",
-          "fecha": "2026-12-29T11:25:02.000Z"
-        },
-        {
-          "titulo": "Conmoción en el fútbol mexicano: murió Ana Gabriela, la esposa de Julián Quiñones",
-          "medio": "Notife",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVlFuellNSWRJc002M3FPS0x0UkU0aWdiR1dXeXJCUXltTmJPV1cxT1NUck93SzNkbi00NTJDWFA5dnE2TTZKSXhZOHhzT3Y0MHJ6U3FTc2phUkUyWDZOLTQxNm5ORWhTWW1QQm9OTkNsVE1CYlFmTlJrVVpGZXNOYW5ob1ZETHdQb3BYUHcyZVFZU05Gakp2U2lVVVo3ckNsSWxmdQ?oc=5",
-          "fecha": "2026-12-29T11:33:11.000Z"
-        },
-        {
-          "titulo": "Falleció Ana Gabriela, esposa de Julián Quiñones, una de las figuras del último Mundial",
-          "medio": "Diario UNO",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQX2FsWUgzVmVfc0VERVpCRmFCQjJ5d2lFYVFIal84R3N0Mk93XzFjSmZJRnlET0RsUG1POUJabms4QkQxUXRHRW9zRERBWHg5LUh5VExHbDdHMEFHYk5lYUhQaXdXOHZuTGJsVjRqY09Fc3h4MU9aazhqdlBTSUI2Vm1vaGl0UlhKdFdobHF3dWlORDhjT3FyM2R3emcwaDhxQWNIQWlZdHZLMm1QUVhjWUxsVzhqYnJCNm4tMUt0N2tHN3dyRXJRMncxTFfSAdIBQVVfeXFMT1NYc2wyUERHWmxjV0VCVFgwcW56WFdMN1ZYMG1HYllwVjB4cTVfd3RlX2c3azktRHhiT1d2RGhXdHdpaFBxMmltVnQwcVNNdktqbVc0Q1pTSzZGQlNGalhCaXl6LWtHYUoxc0poT0VOUGRFb0U3Q2RMdzZEbWxMSEpwb2xyS0hoX25lbk5xS05oRW5XZzZVYjhmUXR0UEZrVWpOZ2RaQ0N4Ykt3RXpTNC1TUnVuOTBaR0diYUdfXzJoNHRadFJaYl94clItaXFyVm53?oc=5",
-          "fecha": "2026-12-29T11:31:00.000Z"
-        },
-        {
-          "titulo": "Tristeza en el fútbol mexicano: murió Ana Gabriela, la esposa del delantero Julián Quiñones",
-          "medio": "MinutoUno",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNakkyQVZrZ0VwOEpFSUpEbU1IMHBObVkzVW4yN2t4V0xEeS1KVWhuLTFfTno1OWd3N2VWMS1kMDNkaE8wbjFHXzVGc2RZVVFBdTVQcEV6RmtEZXp0eU5sa0Z6bllBOWJ0T3lKWU9VdWpTVzFXdDhtVUt2ZldpMERhbTJaME5QRlBOUHZCWUEySEY4dHdhaVNPOFpFSkVyb253cHplYU5KbXFXODRabVBNM3pGUlhKeWMwYnh3RXozQkd4WURoVGRUOHlB0gHKAUFVX3lxTE1qSTJBVmtnRXA4SkVJSkRtTUgwcE5tWTNVbjI3a3hXTER5LUpVaG4tMV9OejU5Z3c3ZVYxLWQwM2RoTzBuMUdfNUZzZFlVUUF1NVBwRXpGa0RlenR5TmxrRnpuWUE5YnRPeUpZT1V1alNXMVd0OG1VS3ZmV2kwRGFtMlowTlBGUE5QdkJZQTJIRjh0d2FpU084WkVKRXJvbndwemVhTkptcVc4NFptUE0zekZSWEp5YzBieHdFejNCR3hZRGhUZFQ4eUE?oc=5",
-          "fecha": "2026-12-29T12:03:00.000Z"
-        },
-        {
-          "titulo": "Embajada de México en Arabia Saudita expresa condolencias a Julián Quiñones por la muerte de su esposa, Ana Gabriela",
-          "medio": "Infobae",
-          "url": "https://www.infobae.com/mexico/2026/12/29/embajada-de-mexico-en-arabia-saudita-expresa-condolencias-a-julian-quinones-por-la-muerte-de-su-esposa-ana-gabriela/",
-          "fecha": "2026-12-29T13:26:00.000Z"
         }
       ]
     },
