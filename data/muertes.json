@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-30T01:52:41.438Z",
+  "actualizado": "2026-12-30T02:21:17.365Z",
   "personas": [
+    {
+      "id": "Q5751572",
+      "nombre": "Carlos Robles",
+      "descripcion": "futbolista colombiano",
+      "descripcionEn": "Colombian soccer player",
+      "nacimiento": "1992-05-16",
+      "argentino": false,
+      "pais": {
+        "nombre": "Colombia",
+        "nombreEn": "Colombia",
+        "codigo": "co"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Carlos_Robles_Rocha",
+      "muerte": "2026-12-29",
+      "edad": 34,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-30T02:21:17.365Z",
+      "fuentes": [
+        {
+          "titulo": "¿De qué murió Carlos Robles? Actor de Águila Roja y El internado falleció a los 46 años",
+          "medio": "www.adn40.mx",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSkhITzVHSlMyM2dJRG9iQTZybjk3eEdaUm1pOE5VYml1LXd5ZFBvVktrNGxVRU14T1JTOE9nUkFvTEV2NkVKdDhlbnA5RUhXVE1BOGtYWjBPel9ER3ZxS1RQZzNqb1BGTVVkbjZWZEF5dXZwWnZMLXFTLVlMOUNjaFZqQU1kRzQ2ZEpjSkdVcDlTLVNkZUY2bXlZWFo5eGxfSEVJZ1dlejB4Y1VmX09GbVZkV2JTTElUa185YXBsUl9Fa1d3UEliSTlHZFc?oc=5",
+          "fecha": "2026-12-30T01:56:14.000Z"
+        }
+      ]
+    },
     {
       "id": "Q5931164",
       "nombre": "Jimmy Eulert",
