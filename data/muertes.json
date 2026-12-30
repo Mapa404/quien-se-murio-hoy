@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T11:23:27.960Z",
+  "actualizado": "2026-12-30T11:51:54.086Z",
   "personas": [
     {
       "id": "prensa:tim curry",
@@ -22,6 +22,36 @@
           "medio": "Finestre sull'Arte",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPV0lYWnIwRUtjTmV3TmQtdWhhUENjdXpQY1FZQlJTbjdzUHRIcE12S212ZHB5d1hfZjRSaV9yRXhNeUY3VVZ0NTBtTmJpUm04Y3B1YzdfLWVuZGRBWGI3enlZRHpBRWczVm1pV24zNUN1ZkZpVjRBbTZ0NkxzWktNNXJaTU5CaTB2MFoyajY2TVhzRlpOamlDOG1EZGNXeWI0MzJYdWJpd3JlSGc5WlUtZHhSUnNKQQ?oc=5",
           "fecha": "2026-12-30T04:38:54.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Q18044571",
+      "nombre": "Philomena Lee",
+      "descripcion": "Irish nurse",
+      "descripcionEn": "Irish nurse",
+      "nacimiento": "1933-03-24",
+      "argentino": false,
+      "pais": {
+        "nombre": "Irlanda",
+        "nombreEn": "Republic of Ireland",
+        "codigo": "ie"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Philomena_Lee",
+      "muerte": "2026-12-29",
+      "edad": 93,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-30T11:51:54.086Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Philomena Lee: la historia que inspiró Philomena",
+          "medio": "MI PERIÓDICO",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SMmJKMmc3UjBWTXgxQU1CZ092THJ4VGhONUFOMjRGbzJrbFBUOW9BdlExek5VcVB6MjY0bG5vVks3VlJpcEgtVWxfOGs2ZVR2emowNThXbktsSFRuZ3dycVgxZ2lUNTVlY1NqVGpjaw?oc=5",
+          "fecha": "2026-12-30T11:00:00.000Z"
         }
       ]
     },
@@ -58,6 +88,12 @@
           "medio": "Infobae",
           "url": "https://www.infobae.com/estados-unidos/2026/12/30/murio-barry-cutler-el-actor-de-days-of-our-lives-y-seinfeld-a-los-79-anos/",
           "fecha": "2026-12-30T11:17:12.000Z"
+        },
+        {
+          "titulo": "Murió Barry Cutler, el actor de \"Days of Our Lives\" y \"Seinfeld\", a los 79 años",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUHpkRGRoaHIzUVVrTXQ2SzNtcXZUTVlIMjJFQ1ViTUx4ZDg1a0VCRUhUeDZicjdSWU5nbjM3SG45S1paZVhibEZ6Yi1feVJscFZDR1VjMmxRNWMxN0NJMUVscXBXelhjOE8xNGk1X21uNWhEQXJDLWZLclc2bThzbDNZNzViVE1halF2TVBiYzN0MXBHdVU5VGxjc2xUdWlxSHZQTWVwaG1vc01oUjRKZlJldlZTVi0xbjRQYWloT3ZiUdIB3AFBVV95cUxNSWVpZ28wRjVHQXpoSW0xWkZSOE5YZ3hfVGpwOEE1QTlkbktTVkhGaXR6Mmt4dk00ZXNadk9teWJBRVJpV28yWGo5TnFIa2luSUlVekVya2RSV0JNMkZNODF4eHloYVNLcllfYUx3bUI2dEZnNjZuaF9Qa1FyUWo2djZTdEtBcnJ4TV9sNG5ZcFlRemxkU0NyVkU1b05kZWhfNFZuVURhWVFJeDlYd0IwbThFTUZjc25mbFpyWFNKcV9ncmFfWXZUb01zbUhSbHFIWTNKVzZIb19EQ2pj?oc=5",
+          "fecha": "2026-12-30T11:17:00.000Z"
         }
       ]
     },
