@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-30T12:48:54.168Z",
+  "actualizado": "2026-12-30T13:17:19.220Z",
   "personas": [
+    {
+      "id": "Q124528484",
+      "nombre": "Diógenes Vinicius da Silva",
+      "descripcion": "futbolista brasileño",
+      "descripcionEn": "",
+      "nacimiento": "2001-01-06",
+      "argentino": false,
+      "pais": {
+        "nombre": "Brasil",
+        "nombreEn": "Brazil",
+        "codigo": "br"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Diogenes%20Santos%202023%20-%202.png?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Diogenes_Santos_2023_-_2.png",
+      "wikipedia": "https://es.wikipedia.org/wiki/Di%C3%B3genes_Vinicius_da_Silva",
+      "muerte": "2026-12-30",
+      "edad": 25,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-30T13:17:19.220Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Diógenes Vinicius, arquero del Santos que había desaparecido en Buzios",
+          "medio": "Lmneuquen.com",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZU0zenlUUk9oOG1SZ1lNZUpUa2w5VzN5N3BqY1BWUHQ1MlkwMm1iZnhUZUY0YllLcDBrZnYzOHFHQzZnRGhyZkNxMkF0OXNDSERqaVNYN3BEa3BXakJFQU9kNGV1ZmowSWptdFZNSkZwVU91b0pkcDZHallXVElxek5VTUllOU9mYnhMMlN4SmpmZ1hHalpTejJ3WG5zSFY3LVlSdnFiYnRvQ1hHVk1HZ3FDZUpSQzTSAbwBQVVfeXFMTmltUG01Qy05Z1hmeVJiWnhzNlBWeGNuRm0xQ081dGktektCYmY1d19NYi15VDlncjVUWGMzdUFWRmJnNjFnM3VITVFZWFlJRzk2cUNVQkZwVW54Z1dWa0x3cTh5ZVYzamVXSnFON0dlTHJCS0RsdjdWUndxMW5vN1Q0NFVocWU0LUJsZUc1cjUxWExkVTA2WlNMMGtLNXFkNU5QWnJObUFnOVRRWlJwTEJXY1Buc2VVRW9RZEg?oc=5",
+          "fecha": "2026-12-30T13:02:00.000Z"
+        },
+        {
+          "titulo": "Qué se sabe de la muerte de Diógenes Vinícius, el arquero de Santos, tras el vuelco de una lancha en Brasil",
+          "medio": "La Nación",
+          "url": "https://www.lanacion.com.ar/deportes/que-se-sabe-del-choque-de-lanchas-en-brasil-en-el-que-desaparecio-el-arquero-del-santos-tres-muertos-nid30122026/",
+          "fecha": "2026-12-30T13:00:20.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:tim curry",
       "nombre": "Tim Curry",
