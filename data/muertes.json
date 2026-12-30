@@ -1,6 +1,96 @@
 {
-  "actualizado": "2026-12-30T18:03:39.112Z",
+  "actualizado": "2026-12-30T18:32:14.923Z",
   "personas": [
+    {
+      "id": "prensa:diogenes vinicius",
+      "nombre": "Diógenes Vinicius",
+      "descripcion": "arquero del Santos que había desaparecido en Buzios",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-30",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2026-12-30T18:32:14.923Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Diógenes Vinicius, arquero del Santos que había desaparecido en Buzios",
+          "medio": "Lmneuquen.com",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZU0zenlUUk9oOG1SZ1lNZUpUa2w5VzN5N3BqY1BWUHQ1MlkwMm1iZnhUZUY0YllLcDBrZnYzOHFHQzZnRGhyZkNxMkF0OXNDSERqaVNYN3BEa3BXakJFQU9kNGV1ZmowSWptdFZNSkZwVU91b0pkcDZHallXVElxek5VTUllOU9mYnhMMlN4SmpmZ1hHalpTejJ3WG5zSFY3LVlSdnFiYnRvQ1hHVk1HZ3FDZUpSQzTSAbwBQVVfeXFMTmltUG01Qy05Z1hmeVJiWnhzNlBWeGNuRm0xQ081dGktektCYmY1d19NYi15VDlncjVUWGMzdUFWRmJnNjFnM3VITVFZWFlJRzk2cUNVQkZwVW54Z1dWa0x3cTh5ZVYzamVXSnFON0dlTHJCS0RsdjdWUndxMW5vN1Q0NFVocWU0LUJsZUc1cjUxWExkVTA2WlNMMGtLNXFkNU5QWnJObUFnOVRRWlJwTEJXY1Buc2VVRW9RZEg?oc=5",
+          "fecha": "2026-12-30T13:02:00.000Z"
+        },
+        {
+          "titulo": "Tragedia en el fútbol sudamericano: murió Diógenes Vinicius, arquero del Santos que volcó con su familia en lancha",
+          "medio": "Rosario Nuestro",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQldEN2NMWk85RWt1ZjNxbXNoSXBBTThMS0lWdUwzU1JaUjgzUnBkZnp0ZktBaFNJcURJby10N0hUTEVUWXItMW5feTRGMmNjWnhFaDBMMS1EUkRuU1BuVkJhMm8tel9IUW5WcWY0Y240ZzVSRlBCYVFXOHZrVHpRVTl4dGR1Z2phU1Q0ZWRRQjRueTQ3ai1yTk5zNUFVdVlsSlhlWGZIR05SaE9XbEFpRDhrX3lsY2pqOVo2OGQyek9XOE5PakZKRFJId05xa3F4OVNaX19kWThFYlE?oc=5",
+          "fecha": "2026-12-30T14:07:26.000Z"
+        },
+        {
+          "titulo": "Cancelan paseos en barco en Búzios y Arraial do Cabo tras la tragedia en la que murió Diógenes Vinícius",
+          "medio": "La Nación",
+          "url": "https://www.lanacion.com.ar/sociedad/cancelan-paseos-en-barco-en-buzios-y-arraial-do-cabo-tras-la-tragedia-en-la-que-murio-diogenes-nid30122026/",
+          "fecha": "2026-12-30T18:24:48.000Z"
+        },
+        {
+          "titulo": "Qué se sabe de la muerte de Diógenes Vinícius, el arquero de Santos, tras el vuelco de una lancha en Brasil",
+          "medio": "La Nación",
+          "url": "https://www.lanacion.com.ar/deportes/que-se-sabe-del-choque-de-lanchas-en-brasil-en-el-que-desaparecio-el-arquero-del-santos-tres-muertos-nid30122026/",
+          "fecha": "2026-12-30T16:37:21.000Z"
+        },
+        {
+          "titulo": "\"Se marchó demasiado pronto\": el dolor de Neymar por la muerte de Diógenes Vinicius",
+          "medio": "Perfil",
+          "url": "https://www.perfil.com/deportes/se-marcho-demasiado-pronto-el-dolor-de-neymar-por-la-muerte-de-diogenes-vinicius-a50-aA9zv8e7etBM",
+          "fecha": "2026-12-30T16:21:37.000Z"
+        }
+      ]
+    },
+    {
+      "id": "prensa:carlos robles",
+      "nombre": "Carlos Robles",
+      "descripcion": "actor de La Casa de Papel y The Walking Dead",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-30",
+      "edad": 46,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2026-12-30T18:32:14.923Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Carlos Robles, actor de La Casa de Papel y The Walking Dead, tras caer de un techo durante un rodaje",
+          "medio": "La Opinión Austral",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOeWhvTjl6YVpwWFFYbWxxMDNVV21EZ1M1alA3Ym95NVU3dzFvbU8zdGNHZTRvSFByVFVPR09Bd1hEUFhKd1hQQm5aSlZpQm5hY1Q3dnVxNFg1WkhRUmhCbFhqakZoM0c4MU1OdF9PTTVOTUlGcDV3V2NCRTl5bzZtUU9SVHduZmgyTXU3NTlLNkt2REt4QWNFTUpGcHJlNVpnSXVzREV1VWR0b1RHQzdXNm5hM2NudVhRQjZLYXFBV0NGeVF4eEJmLVNjanh1TGRWbXFSMm1FNElLZGxXYmxUbmZRUW0wdzlqenpBXzJB?oc=5",
+          "fecha": "2026-12-30T18:00:32.000Z"
+        },
+        {
+          "titulo": "Murió el actor Carlos Robles tras haber caído de un techo durante el rodaje de una película",
+          "medio": "Contexto Tucumán",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcV9hOEU5RzdPTS1KS1BpZHZDRDZYNkJkb0pHTlRIZklCMDFkaHNRNTlBdTczaTNkUmswdEZHUkVFZnNkdTBXS05PYVhBOHVqdzl6VTQySUZzak1hSVpMUk8ySkRFMGxqVkdXOE1DY29rOUxjWGs5bTIwcG9YVV9kUEFBLV9VTF9vTkVPUEg2aG9yNEMzamhpbE1NbTZtU2ZZc21FbHRxcWhRZm96VGIzVGZmRnBWRXJ6am9LWTZPZVFFa3JIcGVMb3JHT01BSTVmWlJYcTM4QQ?oc=5",
+          "fecha": "2026-12-30T17:55:00.000Z"
+        },
+        {
+          "titulo": "¿De qué murió Carlos Robles? Actor de Águila Roja y El internado falleció a los 46 años",
+          "medio": "www.adn40.mx",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSkhITzVHSlMyM2dJRG9iQTZybjk3eEdaUm1pOE5VYml1LXd5ZFBvVktrNGxVRU14T1JTOE9nUkFvTEV2NkVKdDhlbnA5RUhXVE1BOGtYWjBPel9ER3ZxS1RQZzNqb1BGTVVkbjZWZEF5dXZwWnZMLXFTLVlMOUNjaFZqQU1kRzQ2ZEpjSkdVcDlTLVNkZUY2bXlZWFo5eGxfSEVJZ1dlejB4Y1VmX09GbVZkV2JTTElUa185YXBsUl9Fa1d3UEliSTlHZFc?oc=5",
+          "fecha": "2026-12-30T01:56:14.000Z"
+        },
+        {
+          "titulo": "Murió el actor español Carlos Robles tras haber caído de un techo durante el rodaje de una película",
+          "medio": "TN",
+          "url": "https://tn.com.ar/show/famosos/2026/12/30/murio-el-actor-espanol-carlos-robles-tras-haber-caido-de-un-techo-durante-el-rodaje-de-una-pelicula/",
+          "fecha": "2026-12-30T17:41:12.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:jozue elizalde",
       "nombre": "Jozué Elizalde",
@@ -34,6 +124,12 @@
           "medio": "Debate",
           "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdUNfOVpUMTVWd0REUjctbHhUQ0JRV09NSmExOTF5OENiaDFFX0twdkQ3Um51aUU0ZUtlOVhDa3VncXRJc3dvNDVVSFo1UmxUVGNkay1oYl8wNEVtalhad0lwdGRfMjZGbDdWWHM2NG5sLXNLbkd3dmhOc2RZSGlrdjdfeURGWXlhb2Z4WmpQTlBiUzIycmwtanRLeVNCN21TYzUwTkdzM3VYckZDa2psbEFicnpYbFF3ZWs0cFBWTlNISEFqYjAxZ2Zqb2dMWEdzcnFzWlNOQ3J3NVlqLWxSZHV3LURPZGtVMHFr?oc=5",
           "fecha": "2026-12-30T15:53:09.000Z"
+        },
+        {
+          "titulo": "Falleció a los 31 años Jozué Elizalde, vocalista de Banda La Ejecutiva",
+          "medio": "Tiempo La Noticia Digital",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa05Rb0VDTVpxMFp5MnA0QUpHcmJsQXhNLWc5U0czYWV5WWFoSThndmxVZm1OT3dWRWt3NUVoVGYtUEJzenBWMTFoS3NXdi0tVzNhdXMtTjJTM0ZXSDJvY19OUnJ6VEFwNTFwMGs1X3kxUlNBbUtlX1pmcDZTVUJheFEyYmZxY0hUMVhSb1hjR2Zud0dtblBNOXNrdlU?oc=5",
+          "fecha": "2026-12-30T15:23:00.000Z"
         }
       ]
     },
