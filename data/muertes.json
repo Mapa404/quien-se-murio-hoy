@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T09:29:26.383Z",
+  "actualizado": "2026-12-30T09:58:04.298Z",
   "personas": [
     {
       "id": "prensa:barry cutler",
@@ -203,7 +203,7 @@
       "foto": null,
       "wikipedia": null,
       "muerte": "2026-12-29",
-      "edad": 75,
+      "edad": null,
       "confirmado": false,
       "fuenteDatos": "prensa",
       "publicable": true,
@@ -534,7 +534,7 @@
     {
       "id": "prensa:eve brenner",
       "nombre": "Eve Brenner",
-      "descripcion": "actriz de Star Trek",
+      "descripcion": "actriz de “Star Trek”",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
