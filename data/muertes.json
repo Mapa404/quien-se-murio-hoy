@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T19:29:24.146Z",
+  "actualizado": "2026-12-30T19:57:50.619Z",
   "personas": [
     {
       "id": "prensa:carlos robles",
@@ -113,7 +113,7 @@
       "id": "Q124528484",
       "nombre": "Diógenes Vinicius da Silva",
       "descripcion": "futbolista brasileño",
-      "descripcionEn": "",
+      "descripcionEn": "Brazilian footballer (2001–2026)",
       "nacimiento": "2001-01-06",
       "argentino": false,
       "pais": {
