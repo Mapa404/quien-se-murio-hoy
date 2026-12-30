@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-30T17:06:32.732Z",
+  "actualizado": "2026-12-30T17:35:08.007Z",
   "personas": [
+    {
+      "id": "prensa:jozue elizalde",
+      "nombre": "Jozué Elizalde",
+      "descripcion": "cantante sinaloense de Banda La Ejecutiva que falleció",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-30",
+      "edad": 31,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2026-12-30T17:35:08.007Z",
+      "fuentes": [
+        {
+          "titulo": "¿De qué murió Jozué Elizalde? Esto se sabe sobre la muerte del vocalista de Banda La Ejecutiva",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcjlVOXREWEJ0cVFsVHhYeHhwQW9qbUJNN0pwQW9XaE9JbHNuUlRrNG0wOWN1ZWhFU3QwMEo4bzUzOFhUSmZEU1ZhdW5MTFQ2U1BwamV3TEJhdEMyQ3RmSjV1b2lrMzB5M2M0eEQ4bUhTMnN1b01uODVQLU5CdmtkMUoza1R6NG42N1F5ZTFCYTJ5OGpwLUJLTzNLUTQ5YXpFdm5NZjg0TW11VTFwczBVaGw0U2cxX2lUOV9BMTBCSWVWdlhwVzBzWkJXS21rU0df0gHrAUFVX3lxTE5XWmxzZDBWZEhQTjhha01kZjBoV3BYNFl1ejktQ3JLYi1mdWZycDJiZkxEZ2l3c2JqNm1PeVNwTTlBVU1BMzFIVTBXNGtXQmNqOU5FV1FYLWRHVzNZLUw4N2RTdTJjdERuNVU2S3BZVUhndFFNNFpDakxPN01DeHRFUjVISHo3Y2ZacVBZX3FfV1hzeU5tQXZzTTIyUlVkWHV0dUt0aWNmeVpHZmllektlREQtVHd1aXItVHdzUzNoTkNGOHBVUkVXOUp1SlpYdWdOQXEwNlVLZTZEYVlXQU1FdS1QTUwxNWlvV0E?oc=5",
+          "fecha": "2026-12-30T13:54:00.000Z"
+        },
+        {
+          "titulo": "Falleció a los 31 años Jozué Elizalde, vocalista de Banda La Ejecutiva",
+          "medio": "Puente Libre",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOGtPaUM5TEdmZUpGOHhkR0Itb0NHaUlWX2hCWjNoY0pNdGVzQWNuM1Q2a2x2MV80dE40eEdmbEdHcmN2cFJZVTlvNmZFcXI4aG5TT0ZfaDFZamlRRnhIVmV6TFRDajZ3YlhueVdRX1VsWUVRN0lUWVNUYUxzNEFnRmM5aGVoUk1VbHRCMWtnSFRtUk1zeGQ0dg?oc=5",
+          "fecha": "2026-12-30T14:26:37.000Z"
+        },
+        {
+          "titulo": "De qué murió Jozué Elizalde, el cantante sinaloense de Banda La Ejecutiva que falleció a los 31 años",
+          "medio": "Debate",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdUNfOVpUMTVWd0REUjctbHhUQ0JRV09NSmExOTF5OENiaDFFX0twdkQ3Um51aUU0ZUtlOVhDa3VncXRJc3dvNDVVSFo1UmxUVGNkay1oYl8wNEVtalhad0lwdGRfMjZGbDdWWHM2NG5sLXNLbkd3dmhOc2RZSGlrdjdfeURGWXlhb2Z4WmpQTlBiUzIycmwtanRLeVNCN21TYzUwTkdzM3VYckZDa2psbEFicnpYbFF3ZWs0cFBWTlNISEFqYjAxZ2Zqb2dMWEdzcnFzWlNOQ3J3NVlqLWxSZHV3LURPZGtVMHFr?oc=5",
+          "fecha": "2026-12-30T15:53:09.000Z"
+        }
+      ]
+    },
     {
       "id": "Q124528484",
       "nombre": "Diógenes Vinicius da Silva",
