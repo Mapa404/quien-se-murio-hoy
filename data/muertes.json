@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T10:54:57.656Z",
+  "actualizado": "2026-12-30T11:23:27.960Z",
   "personas": [
     {
       "id": "prensa:tim curry",
@@ -28,7 +28,7 @@
     {
       "id": "prensa:barry cutler",
       "nombre": "Barry Cutler",
-      "descripcion": "recordado actor de “Seinfeld” y “Los días de nuestras vidas”",
+      "descripcion": "actor de \"Days of Our Lives\" y \"Seinfeld\"",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
@@ -38,7 +38,7 @@
       "edad": 79,
       "confirmado": false,
       "fuenteDatos": "prensa",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-30T03:18:14.210Z",
       "fuentes": [
         {
@@ -52,6 +52,12 @@
           "medio": "TN",
           "url": "https://tn.com.ar/show/hollywood/2026/12/29/murio-a-los-79-anos-barry-cutler-actor-de-seinfeld-y-los-dias-de-nuestras-vidas/",
           "fecha": "2026-12-30T02:49:05.000Z"
+        },
+        {
+          "titulo": "Murió Barry Cutler, el actor de \"Days of Our Lives\" y \"Seinfeld\", a los 79 años",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/estados-unidos/2026/12/30/murio-barry-cutler-el-actor-de-days-of-our-lives-y-seinfeld-a-los-79-anos/",
+          "fecha": "2026-12-30T11:17:12.000Z"
         }
       ]
     },
