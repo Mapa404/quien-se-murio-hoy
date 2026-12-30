@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-30T10:26:29.962Z",
+  "actualizado": "2026-12-30T10:54:57.656Z",
   "personas": [
+    {
+      "id": "prensa:tim curry",
+      "nombre": "Tim Curry",
+      "descripcion": "actor emblemático del cine de culto",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-30",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-30T10:54:57.656Z",
+      "fuentes": [
+        {
+          "titulo": "Adiós a Tim Curry, actor emblemático del cine de culto",
+          "medio": "Finestre sull'Arte",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPV0lYWnIwRUtjTmV3TmQtdWhhUENjdXpQY1FZQlJTbjdzUHRIcE12S212ZHB5d1hfZjRSaV9yRXhNeUY3VVZ0NTBtTmJpUm04Y3B1YzdfLWVuZGRBWGI3enlZRHpBRWczVm1pV24zNUN1ZkZpVjRBbTZ0NkxzWktNNXJaTU5CaTB2MFoyajY2TVhzRlpOamlDOG1EZGNXeWI0MzJYdWJpd3JlSGc5WlUtZHhSUnNKQQ?oc=5",
+          "fecha": "2026-12-30T04:38:54.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:barry cutler",
       "nombre": "Barry Cutler",
