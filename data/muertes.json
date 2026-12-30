@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T09:58:04.298Z",
+  "actualizado": "2026-12-30T10:26:29.962Z",
   "personas": [
     {
       "id": "prensa:barry cutler",
@@ -114,9 +114,9 @@
       "wikipedia": "https://es.wikipedia.org/wiki/Felipe_Arizmendi_Esquivel",
       "muerte": "2026-12-29",
       "edad": 86,
-      "confirmado": false,
+      "confirmado": true,
       "fuenteDatos": "wikipedia",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-29T23:58:40.815Z",
       "fuentes": [
         {
@@ -203,7 +203,7 @@
       "foto": null,
       "wikipedia": null,
       "muerte": "2026-12-29",
-      "edad": null,
+      "edad": 75,
       "confirmado": false,
       "fuenteDatos": "prensa",
       "publicable": true,
@@ -534,7 +534,7 @@
     {
       "id": "prensa:eve brenner",
       "nombre": "Eve Brenner",
-      "descripcion": "actriz de “Star Trek”",
+      "descripcion": "actriz de Star Trek",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
