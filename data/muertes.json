@@ -1,58 +1,10 @@
 {
-  "actualizado": "2026-12-30T18:32:14.923Z",
+  "actualizado": "2026-12-30T19:00:56.797Z",
   "personas": [
-    {
-      "id": "prensa:diogenes vinicius",
-      "nombre": "Diógenes Vinicius",
-      "descripcion": "arquero del Santos que había desaparecido en Buzios",
-      "nacimiento": null,
-      "argentino": false,
-      "pais": null,
-      "foto": null,
-      "wikipedia": null,
-      "muerte": "2026-12-30",
-      "edad": null,
-      "confirmado": false,
-      "fuenteDatos": "prensa",
-      "publicable": true,
-      "detectado": "2026-12-30T18:32:14.923Z",
-      "fuentes": [
-        {
-          "titulo": "Murió Diógenes Vinicius, arquero del Santos que había desaparecido en Buzios",
-          "medio": "Lmneuquen.com",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZU0zenlUUk9oOG1SZ1lNZUpUa2w5VzN5N3BqY1BWUHQ1MlkwMm1iZnhUZUY0YllLcDBrZnYzOHFHQzZnRGhyZkNxMkF0OXNDSERqaVNYN3BEa3BXakJFQU9kNGV1ZmowSWptdFZNSkZwVU91b0pkcDZHallXVElxek5VTUllOU9mYnhMMlN4SmpmZ1hHalpTejJ3WG5zSFY3LVlSdnFiYnRvQ1hHVk1HZ3FDZUpSQzTSAbwBQVVfeXFMTmltUG01Qy05Z1hmeVJiWnhzNlBWeGNuRm0xQ081dGktektCYmY1d19NYi15VDlncjVUWGMzdUFWRmJnNjFnM3VITVFZWFlJRzk2cUNVQkZwVW54Z1dWa0x3cTh5ZVYzamVXSnFON0dlTHJCS0RsdjdWUndxMW5vN1Q0NFVocWU0LUJsZUc1cjUxWExkVTA2WlNMMGtLNXFkNU5QWnJObUFnOVRRWlJwTEJXY1Buc2VVRW9RZEg?oc=5",
-          "fecha": "2026-12-30T13:02:00.000Z"
-        },
-        {
-          "titulo": "Tragedia en el fútbol sudamericano: murió Diógenes Vinicius, arquero del Santos que volcó con su familia en lancha",
-          "medio": "Rosario Nuestro",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQldEN2NMWk85RWt1ZjNxbXNoSXBBTThMS0lWdUwzU1JaUjgzUnBkZnp0ZktBaFNJcURJby10N0hUTEVUWXItMW5feTRGMmNjWnhFaDBMMS1EUkRuU1BuVkJhMm8tel9IUW5WcWY0Y240ZzVSRlBCYVFXOHZrVHpRVTl4dGR1Z2phU1Q0ZWRRQjRueTQ3ai1yTk5zNUFVdVlsSlhlWGZIR05SaE9XbEFpRDhrX3lsY2pqOVo2OGQyek9XOE5PakZKRFJId05xa3F4OVNaX19kWThFYlE?oc=5",
-          "fecha": "2026-12-30T14:07:26.000Z"
-        },
-        {
-          "titulo": "Cancelan paseos en barco en Búzios y Arraial do Cabo tras la tragedia en la que murió Diógenes Vinícius",
-          "medio": "La Nación",
-          "url": "https://www.lanacion.com.ar/sociedad/cancelan-paseos-en-barco-en-buzios-y-arraial-do-cabo-tras-la-tragedia-en-la-que-murio-diogenes-nid30122026/",
-          "fecha": "2026-12-30T18:24:48.000Z"
-        },
-        {
-          "titulo": "Qué se sabe de la muerte de Diógenes Vinícius, el arquero de Santos, tras el vuelco de una lancha en Brasil",
-          "medio": "La Nación",
-          "url": "https://www.lanacion.com.ar/deportes/que-se-sabe-del-choque-de-lanchas-en-brasil-en-el-que-desaparecio-el-arquero-del-santos-tres-muertos-nid30122026/",
-          "fecha": "2026-12-30T16:37:21.000Z"
-        },
-        {
-          "titulo": "\"Se marchó demasiado pronto\": el dolor de Neymar por la muerte de Diógenes Vinicius",
-          "medio": "Perfil",
-          "url": "https://www.perfil.com/deportes/se-marcho-demasiado-pronto-el-dolor-de-neymar-por-la-muerte-de-diogenes-vinicius-a50-aA9zv8e7etBM",
-          "fecha": "2026-12-30T16:21:37.000Z"
-        }
-      ]
-    },
     {
       "id": "prensa:carlos robles",
       "nombre": "Carlos Robles",
-      "descripcion": "actor de La Casa de Papel y The Walking Dead",
+      "descripcion": "actor y doble de riesgo",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
@@ -88,6 +40,24 @@
           "medio": "TN",
           "url": "https://tn.com.ar/show/famosos/2026/12/30/murio-el-actor-espanol-carlos-robles-tras-haber-caido-de-un-techo-durante-el-rodaje-de-una-pelicula/",
           "fecha": "2026-12-30T17:41:12.000Z"
+        },
+        {
+          "titulo": "Murió Carlos Robles, actor y doble de riesgo, tras caer de 10 metros durante un rodaje en España",
+          "medio": "Diario Río Negro",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbXZDeDRMN1dQNTBhdzZGSmx5SXpnd2tqZkUwczVUR3dzamxuelNEZUxET3Y5R290WVJQRmwwV1BMaWZVUzBVaHlXbU85TDVqejg4eUdkVy1xZm8zSG5pV0pUZkRnVGtyT0tBRzdHVjZfVnN6eWRNcGdKdmNuWjh2RFFCaXdpUDFSb0plam13ajAxdGt1NG1YN3BaQ3JfUkhMRFdwaUtVU3A4Vi1IdU5QNURLZw?oc=5",
+          "fecha": "2026-12-30T18:34:20.000Z"
+        },
+        {
+          "titulo": "Murió a los 46 años el actor español Carlos Robles",
+          "medio": "La Nación",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWndkb2s1RGZkeHNiZ25oT3ZDbmM2TVcxU05QbUt5dFRUczFIUmNvS1lhRWZmT01oekFqd0hUY1YwRU9UZHlkVzFaYXJmZTVNOFRmMGhDUUJrc3BxSE1sY0FCX1cxWm5zejBleW9GYjM4Mjl1QmdhdWpFeWliTkhSdHVDYXdlM2ZZcFdxdzdzeWNCMlk4SEtDN1ZjTWwxYjAycUt1MFJkMA?oc=5",
+          "fecha": "2026-12-30T18:54:00.000Z"
+        },
+        {
+          "titulo": "Murió a los 46 años el actor español Carlos Robles",
+          "medio": "La Nación",
+          "url": "https://www.lanacion.com.ar/espectaculos/murio-a-los-46-anos-el-actor-espanol-carlos-robles-nid30122026/",
+          "fecha": "2026-12-30T18:54:55.000Z"
         }
       ]
     },
@@ -184,6 +154,12 @@
           "medio": "Perfil",
           "url": "https://www.perfil.com/deportes/se-marcho-demasiado-pronto-el-dolor-de-neymar-por-la-muerte-de-diogenes-vinicius-a50-aA9zv8e7etBM",
           "fecha": "2026-12-30T16:21:37.000Z"
+        },
+        {
+          "titulo": "Cancelan paseos en barco en Búzios y Arraial do Cabo tras la tragedia en la que murió Diógenes Vinícius",
+          "medio": "La Nación",
+          "url": "https://www.lanacion.com.ar/sociedad/cancelan-paseos-en-barco-en-buzios-y-arraial-do-cabo-tras-la-tragedia-en-la-que-murio-diogenes-nid30122026/",
+          "fecha": "2026-12-30T18:30:35.000Z"
         }
       ]
     },
