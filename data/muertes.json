@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-30T02:49:45.637Z",
+  "actualizado": "2026-12-30T03:18:14.210Z",
   "personas": [
+    {
+      "id": "prensa:barry cutler",
+      "nombre": "Barry Cutler",
+      "descripcion": "recordado actor de “Seinfeld” y “Los días de nuestras vidas”",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-29",
+      "edad": 79,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-30T03:18:14.210Z",
+      "fuentes": [
+        {
+          "titulo": "Murió a los 79 años Barry Cutler, estrella de Seinfeld y Los días de nuestras vidas",
+          "medio": "TN",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOazRyeDVVdlRXWjRKcnB6YkVkVVJhQnNfNjFDb1N3c19qXzRUN093VTBoSnlNcGZIN2NIbFFQWWl5V0FvbzhvSWRDNnk1cmFoUzZmVDhBV05TLXgyQm1yV2JYallqekNxbG1aLTNRSzVQUzhCWW5uLWZGcVRaZHpXZ1g1djlYaGhRVzZtdHo5YUd3YlE5RkJWVDNuSHhFMUg5T2NOajJwRXlNakE2UW9mR2Njc3hiRnZaazdYbnZ4VHZTZ9IB1gFBVV95cUxOQjkzNmV1ZnhfTm5uNzFsZjY1OXV1LUcyZ1I0Zkh3UWlTTVN3cmVKNG04TGFOb2k4MXpFRllEX01QV1FHODI1NnhDbkNfazBOY1FVVDlROTBzOXFEazJGcG8tcUdLcGZNdExCNGJQbEFBZnBmVWRIOXZ4cmdVam9IMHdLekQwclRWRGtqLVRTSmdLaHBDOTdfQlRtX3NBWGpCVnR1a3lSVUtxNktCMG11NDdGckpvOHktVDFTRDFXRWtRcFdpQml0WHhkVVY0aFR0OE1nb2FR?oc=5",
+          "fecha": "2026-12-30T02:49:00.000Z"
+        },
+        {
+          "titulo": "Murió a los 79 años Barry Cutler, recordado actor de “Seinfeld” y “Los días de nuestras vidas”",
+          "medio": "TN",
+          "url": "https://tn.com.ar/show/hollywood/2026/12/29/murio-a-los-79-anos-barry-cutler-actor-de-seinfeld-y-los-dias-de-nuestras-vidas/",
+          "fecha": "2026-12-30T02:49:05.000Z"
+        }
+      ]
+    },
     {
       "id": "Q5751572",
       "nombre": "Carlos Robles",
