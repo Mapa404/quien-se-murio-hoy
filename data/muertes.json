@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-31T20:09:46.891Z",
+  "actualizado": "2026-12-31T20:38:21.186Z",
   "personas": [
+    {
+      "id": "Q28501429",
+      "nombre": "Mónica Olivia Rodríguez",
+      "descripcion": "atleta mexicana",
+      "descripcionEn": "Mexican Paralympic athlete",
+      "nacimiento": "1989-06-14",
+      "argentino": false,
+      "pais": {
+        "nombre": "México",
+        "nombreEn": "Mexico",
+        "codigo": "mx"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/M%C3%B3nica_Olivia_Rodr%C3%ADguez",
+      "muerte": "2026-12-31",
+      "edad": 37,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2026-12-31T20:38:21.186Z",
+      "fuentes": [
+        {
+          "titulo": "Dolor en Arroyito: falleció a los 81 años la doctora Mónica Rodríguez, histórica referente de la salud local",
+          "medio": "Howl.Link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE56bDFkT1JyR2dzWmlVdnB5TVdLQ1FrZVJsb0pseFBwV29hQjFYUG83RHhRbjdaOXhWZkdn?oc=5",
+          "fecha": "2026-12-31T20:27:57.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:dora isdatne",
       "nombre": "Dora Isdatne",
