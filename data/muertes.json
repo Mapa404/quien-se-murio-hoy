@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-31T20:38:21.186Z",
+  "actualizado": "2026-12-31T21:07:06.064Z",
   "personas": [
+    {
+      "id": "Q273712",
+      "nombre": "Caroline Thompson",
+      "descripcion": "cineasta y escritora estadounidense",
+      "descripcionEn": "American writer",
+      "nacimiento": "1956-04-23",
+      "argentino": false,
+      "pais": {
+        "nombre": "Estados Unidos",
+        "nombreEn": "United States",
+        "codigo": "us"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Caroline_Thompson",
+      "muerte": "2026-12-31",
+      "edad": 70,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-31T21:07:06.064Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Caroline Thompson, guionista de ‘El extraño mundo de Jack’ y ‘El joven manos de tijera’",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/entretenimiento/2026/12/31/murio-caroline-thompson-guionista-de-el-extrano-mundo-de-jack-y-el-joven-manos-de-tijera/",
+          "fecha": "2026-12-31T21:00:52.000Z"
+        }
+      ]
+    },
     {
       "id": "Q28501429",
       "nombre": "Mónica Olivia Rodríguez",
@@ -190,7 +220,7 @@
     {
       "id": "prensa:carlos robles",
       "nombre": "Carlos Robles",
-      "descripcion": "actor español de 46 años",
+      "descripcion": "actor y doble de riesgo de Águila Roja y Entrevías",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
