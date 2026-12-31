@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T17:47:01.952Z",
+  "actualizado": "2026-12-31T18:15:28.424Z",
   "personas": [
     {
       "id": "prensa:dora isdatne",
@@ -160,7 +160,7 @@
     {
       "id": "prensa:carlos robles",
       "nombre": "Carlos Robles",
-      "descripcion": "actor de \"El internado\"",
+      "descripcion": "actor español de 46 años",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
