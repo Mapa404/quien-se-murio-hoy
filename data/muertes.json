@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-31T13:01:46.920Z",
+  "actualizado": "2026-12-31T13:30:14.437Z",
   "personas": [
+    {
+      "id": "prensa:sidney kimmel",
+      "nombre": "Sidney Kimmel",
+      "descripcion": "productor de “Locamente millonarios”",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-31",
+      "edad": 98,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-31T13:30:14.437Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Sidney Kimmel, productor de “Locamente millonarios”, a los 98 años",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWnBYSWc0bzVFY1NMS3QxdDh2QkNjblltcEpOMWVhNEZ4dE5hN3lvbnZ6eWxQeTc4ZWFmXzdtcUwwd1MwT05xbWRKQi15U2NmOGlZWEdza25JX1pDWlV6dnM1eUoyNEdibUV3WFBHeXBfdDdZUFlUUkNpeGF6cmtqbFBMbVRNclBBRk9oNHlpUHpOUU85dS11WXVldHpTQjhhN2owdHZQS3h4NXpaZlM2aGpFbUlzSGxzdEY4eNIB1wFBVV95cUxQc2UtTEQzQkVZVFNybzRjTS1nM0hPTnZOekF1MzRVWHhnREtLbThfQUc2c2kyTmlvc1ZVUzFSZEhucHNlSWR6WWlaYTlSaU9KaXFMa0ZMU0JSN0N0dWhvc2dySUZrNmhHaWNTYUItVmY5VXh5Y1FBT0xFdU9jRXNvYlYtMHNmLXNKVVhJZi05RmFVcUg5Q3hhMkxUZE1EcUNUUTBsa0dKeUtUQVF4UzVZeDgtZ0o1dS1ZMEZtSG1hU0Z4ZXJYTUhXQ21IM0VhSUFBOGV3VVlfTQ?oc=5",
+          "fecha": "2026-12-31T13:16:00.000Z"
+        },
+        {
+          "titulo": "Murió Sidney Kimmel, productor de “Locamente millonarios”, a los 98 años",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/entretenimiento/2026/12/31/murio-sidney-kimmel-productor-de-locamente-millonarios-a-los-98-anos/",
+          "fecha": "2026-12-31T13:16:32.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:peter walker",
       "nombre": "Peter Walker",
@@ -58,6 +88,12 @@
           "medio": "Minutouno",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPd1BIXzIyXzFOdlBacndtNUJVREotZXVsSnE0Qm1tRTFUQ0VnTEdUUFdscWlFaUlsak9GNWVwWjdDS2t0SHFTSkxiM3lSSEF1Y0VEb2pkUi1vYzdpek9MZHFGNlVzVE8wWF92SkFXZlBicVZfSklhU29lODR6ZWtFNEJsclR2NU95dnJJbktNanVtVTRJQWRudnZHaDF4c3JmR2lqRWp4c3FqREJ1QTNBSzgwb2dVbVkxTkR6R0dB0gG-AUFVX3lxTE93UEhfMjJfMU52UFpyd201QlVESi1ldWxKcTRCbW1FMVRDRWdMR1RQV2xxaUVpSWxqT0Y1ZXBaN0NLa3RIcVNKTGIzeVJIQXVjRURvamRSLW9jN2l6T0xkcUY2VXNUTzBYX3ZKQVdmUGJxVl9KSWFTb2U4NHpla0U0QmxyVHY1T3l2ckluS01qdW1VNElBZG52dkdoMXhzcmZHaWpFanhzcWpEQnVBM0FLODBvZ1VtWTFORHpHR0E?oc=5",
           "fecha": "2026-12-31T12:15:00.000Z"
+        },
+        {
+          "titulo": "Murió a los 99 años Peter Walker, el Hombre Marlboro: la incógnita que rodea su fallecimiento",
+          "medio": "Vía País",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSDU2eUxIWU5QWFhYU1o4LTVrZGhrSnkxZHExX1lUY1M3QXlEZm9VcmpKRWd4R29qSWt2dS1SVHYtVDBOVUI0cFNOaDhuTTdpN2c0M1g4dW9WTnQ0LWl4QVRwanY4V3RrenI5TzJXMV96UVR5bE5ub3d5YW1jNy1SekViTTlCRWR4SjdWcFBUTzhQMjdTamJkRlAzTzVpY0w3SzdQeVI1SQ?oc=5",
+          "fecha": "2026-12-31T12:52:02.000Z"
         }
       ]
     },
