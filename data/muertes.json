@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T05:28:30.483Z",
+  "actualizado": "2026-12-31T05:56:52.170Z",
   "personas": [
     {
       "id": "prensa:ruben albizuri",
@@ -28,7 +28,7 @@
     {
       "id": "prensa:carlos robles",
       "nombre": "Carlos Robles",
-      "descripcion": "actor de \"El internado\"",
+      "descripcion": "actor y doble de riesgo",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
