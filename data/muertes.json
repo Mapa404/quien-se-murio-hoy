@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T11:36:21.733Z",
+  "actualizado": "2026-12-31T12:04:49.749Z",
   "personas": [
     {
       "id": "prensa:peter walker",
@@ -82,7 +82,7 @@
     {
       "id": "prensa:carlos robles",
       "nombre": "Carlos Robles",
-      "descripcion": "actor y doble de riesgo",
+      "descripcion": "actor de \"El internado\"",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
@@ -190,7 +190,7 @@
     {
       "id": "Q124528484",
       "nombre": "Diógenes Vinicius da Silva",
-      "descripcion": "futbolista brasileño (2001–2026)",
+      "descripcion": "futbolista brasileño",
       "descripcionEn": "Brazilian footballer (2001–2026)",
       "nacimiento": "2001-01-06",
       "argentino": false,
