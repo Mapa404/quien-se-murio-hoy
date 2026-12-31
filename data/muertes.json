@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-31T01:40:54.776Z",
+  "actualizado": "2026-12-31T02:09:19.597Z",
   "personas": [
+    {
+      "id": "prensa:ruben albizuri",
+      "nombre": "Rubén Albizuri",
+      "descripcion": "médico",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-30",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-31T02:09:19.597Z",
+      "fuentes": [
+        {
+          "titulo": "Falleció el reconocido médico Rubén Albizuri",
+          "medio": "El Fundador Online",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN2VZRm5xNXhoSXkzVTZoTUpOT3MwcHg0NHJyajFCS3NhZEhJNlVXQk1UMHhTQjhJanQ5MG1nLTk1eDNvX1ZsRzZlaW5vWndIYnRtX192Rm10aWp6a3NReWl1OGZMMVJ0MFY5M0JpRzQwN0FfRTc0aUFZOVh2d2NKc0xHMzRSWTFMZC1mYg?oc=5",
+          "fecha": "2026-12-31T02:02:00.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:carlos robles",
       "nombre": "Carlos Robles",
@@ -111,8 +135,8 @@
     },
     {
       "id": "Q124528484",
-      "nombre": "Diógenes Vinicius da Silva",
-      "descripcion": "futbolista brasileño",
+      "nombre": "Diógenes",
+      "descripcion": "futbolista brasileño (2001–2026)",
       "descripcionEn": "Brazilian footballer (2001–2026)",
       "nacimiento": "2001-01-06",
       "argentino": false,
@@ -312,7 +336,7 @@
     {
       "id": "prensa:barry cutler",
       "nombre": "Barry Cutler",
-      "descripcion": "actor de \"Days of Our Lives\" y \"Seinfeld\"",
+      "descripcion": "actor de ‘Days of Our Lives’ y ‘Seinfeld’",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
