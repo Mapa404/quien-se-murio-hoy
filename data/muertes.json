@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T09:15:56.843Z",
+  "actualizado": "2026-12-31T09:44:23.717Z",
   "personas": [
     {
       "id": "prensa:peter walker",
@@ -14,7 +14,7 @@
       "edad": 99,
       "confirmado": false,
       "fuenteDatos": "prensa",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2026-12-31T07:50:37.918Z",
       "fuentes": [
         {
@@ -22,6 +22,12 @@
           "medio": "El Tiempo",
           "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOZ2RkQ216dWlhT2ZXZlVIdDJMZlJpVXN1M0tHWXg0TC1ERlBnX09VUUh1RTN3Z3FOQ2R5eVBSc0ZWdUY4cEw4c0dYNjJMMzg0X2FRTzVESjQydkRBTjlrMEc2dm10SGV2SWVOLU9iRzd1bV9RNk9lSHAxbWZFQkF1X3NfWlpoYldiVXdXSFI1VHZLMnFBTW91aV9PSWtVT0FIc2ZLS1JDN1V1N0x5NzM5Z1pycTlGVXhpbTZGbXhCOUNOcUE3ZTJvUnh0bkhzSmYxM2stajJTZXRsX0thVFBTZDR6Z3piSjQxZE9BNXNSMzdmbXNVRGQ4RzRSSjJqQ3d0OXh1TC1ON29PMGNrblBjVEdlbk5wWTQ4ZXMwRGJURVViemdIMl9metIBrgJBVV95cUxNUmQ0U3B2RG1ZVzNZRFhaUGdmZ2hkWjUwVlFSZDNfZjlBN213Ty1JZ3J5OXEwQkQzOGJCMTZqSlUxR0NOc2huSERsSW5SclFiaTZqRjZUUUc1N29qR3JlZk9uc1NUbnM2NUVoWXV5TS1fck9ZaHo3X2RSWDVSQTFfLVJrenpyUlcyb0Q3NnRXcFM5LU5lN0RCblZtdWNoVEdDWXdyQTlHVzgxbnJvZ3pZM19nNkF2Rzg0WnFVNkw5NFlDdXpSeDlhV0VmcEJsOUNJeG9aSnlVbHFlb0NKUzFwcGNiaVpSS2VZVmtiMHY4ODRyMDRVZnRqMDZSWVZpd19yN3EwSFg2eXI2TncwSDJVaTJKRkt1clpMbDFUVjJldV85ajV5Q2ttZHQ3VEFiZw?oc=5",
           "fecha": "2026-12-31T07:40:01.000Z"
+        },
+        {
+          "titulo": "Murió a los 99 años Peter Walker, actor estadounidense de cine, televisión y Broadway y uno de los primeros rostros del icónico hombre de Marlboro",
+          "medio": "Tenemos Noticias",
+          "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNczRNdVduT0VBdnQzbTFGa05OSC15blpUV1hRNElBYW9JSEptbFZhTVIwdzV4SlNxTkV1aFlIbEdTekdHTnlpYmJ6M2o1ckF3aXRuQmF0UGR6SFBGN1lpTlVWYWpLSy1kQkVLVkV0WHpISkxaSHRINVBWeFZiTW83d0VUOS1mZXg1ZkhYOGd4MmxLVGVhNFRaZm92Mk82UGlZOHhackRxOEc0eXhsRVFCbE9TTjZrVW9LaFNIbXg5Z3lSTHRvdzJRRFdaS1pIYmJrb0Y0aEY1WmpBa2tTeVpNRGxDMm5DU3V3OHZCdTJhYjlBc0tGYThKeEFGUjJ4dXB5cUg2RVAyT1VMeF9nSS1HX21waHpiYUcxaVlGME5rX0pqMUpUTm5jaktrT3UtbEZyRnBGWGdOYjVJQQ?oc=5",
+          "fecha": "2026-12-31T08:12:41.000Z"
         }
       ]
     },
