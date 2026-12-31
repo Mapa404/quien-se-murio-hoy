@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-31T14:27:05.474Z",
+  "actualizado": "2026-12-31T14:55:43.099Z",
   "personas": [
+    {
+      "id": "prensa:dora isdatne",
+      "nombre": "Dora Isdatne",
+      "descripcion": "artista que unió la cerámica",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-31",
+      "edad": 77,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-31T14:55:43.099Z",
+      "fuentes": [
+        {
+          "titulo": "A los 77 años, murió Dora Isdatne, una artista que unió la cerámica, el color y la escultura",
+          "medio": "La Nación",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYjMwY29Cd3BVWDJGdjZBQ1I1ZkpNX0doR09HRy1DREloYWtOcWt2R1d4U1EtNEdyUU9oOGIzR2NYNUVsMlhQWDdZNVBBRWw4RS1QcXRqV1NjTXE0MG8tVDZrTGNvWUQyVUgxNUpVT2pxLUNrR2FQckgwOEhBWFp4MV9RN3hRZzY4LUMtcWRLNjdvYjV5RHpjaGJDYm1uOGx1YnduYUkzOENNQUNPRDdKX01Rd1BwcjdxNUdicVAxTWFINFNhQ0hvTDNHRU1KS2lUR2Y4Yw?oc=5",
+          "fecha": "2026-12-31T14:43:00.000Z"
+        },
+        {
+          "titulo": "A los 77 años, murió Dora Isdatne, una artista que unió la cerámica, el color y la escultura",
+          "medio": "La Nación",
+          "url": "https://www.lanacion.com.ar/cultura/a-los-77-anos-murio-dora-isdatne-una-artista-que-unio-la-ceramica-el-color-y-la-escultura-nid31122026/",
+          "fecha": "2026-12-31T14:43:59.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:sidney kimmel",
       "nombre": "Sidney Kimmel",
