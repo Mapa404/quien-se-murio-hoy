@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-31T21:07:06.064Z",
+  "actualizado": "2026-12-31T21:35:38.120Z",
   "personas": [
+    {
+      "id": "prensa:fabian rojas",
+      "nombre": "Fabián Rojas",
+      "descripcion": "histórico dirigente y expresidente del Club Aviación - Voces Criticas",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2026-12-31",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2026-12-31T21:35:38.120Z",
+      "fuentes": [
+        {
+          "titulo": "Orán despide el año con una triste noticia: murió Fabián Rojas, histórico dirigente y expresidente del Club Aviación - Voces Criticas",
+          "medio": "Voces Criticas - Salta",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOLXNrS2J4MzNzMDJmdUNsc3ozejdjeHFuZkxhOFVzaUZoWEJ0dGdBaklkT2NrTGsyd0xQdnlNb2sySHZfMWNJR3YxTlYwRFBqN0Ntb3pNNm9kUHRqY1diOGYwdUhoUTNObi14MU9QV0lTX01KT0Z4R0F5M3h2Y1htNTNTOGFJb0R6NWxMWDhTTFJOZ1BlVnozNVpzYW5weTZ6TDZaVnN6a1Jfdmx5TmRtcS1UUjRoRHV0Wmk5RElXbHFRS2lTbjJkVFZqbWsyWjRMRlY5bEJvdm5oTUxDSDNRM1ZrTlBkeTE4SGdlaTJXeTM3Ui1HYWNDRFVVNmlVYXMw0gGGAkFVX3lxTE40ZHdyTGJVY2ZOVmZLLTR2V1ZKeE5veGI3Tmk5MHNINnVSODF6UjVGUFZJYXdUUEJ0TmZSNTA1UzIxYVdDVW55SnNJVUhfTDRIX0dOUDFmQ2Rtb1EybFBnOS1jczdfWmZFcFUxeVIzbFpiNGRMWHdJWkhHRmtheE9nWVVlOWxaVm1xYlZEbWZJMzNfclp5OElEMWZPWmRJdDFzN2FRTUhYbGc1aWhhNWVFZUxLaTY3Wmp2Tk80UmdzNEJrUkc4WmlQTDEtVHJabGxESG9BSWhKSzhCUkFyU2pocFdkUHBhbWhxX3MyZWJqZzhMbjN1Y0xHUWduSWNyQzBOZWs3OFE?oc=5",
+          "fecha": "2026-12-31T21:05:43.000Z"
+        }
+      ]
+    },
     {
       "id": "Q273712",
       "nombre": "Caroline Thompson",
@@ -28,6 +52,12 @@
           "medio": "Infobae",
           "url": "https://www.infobae.com/entretenimiento/2026/12/31/murio-caroline-thompson-guionista-de-el-extrano-mundo-de-jack-y-el-joven-manos-de-tijera/",
           "fecha": "2026-12-31T21:00:52.000Z"
+        },
+        {
+          "titulo": "Murió Caroline Thompson, guionista de ‘El extraño mundo de Jack’ y ‘El joven manos de tijera’",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPLTR1Yjl2bjBmbktXUHZkZHljVlZscUhBTjlpNHJmcUp4clRyVGlfTTFtdDRLUzdoRmlwNzdSWU5LX1BLdmgwOFBqbkh2Q2pNUkt1N2Q5a19kdXBDSV81RnQ5eFkzX05vN1d5VVpOblJIY2RMTVlwQkVqYW5KX2JLamNNYkNSSjBQNkJQN2Nuelh2aWYzZUN2Z0tpRXZ2MGhibDlTMmtSVUdsa2poaWZHdVNzUEZxU3dKZXgycFVrejM4VVdoUFV3aXAyZFFybk1HcGtBWm9nONIB8gFBVV95cUxPOVdEOHVPX2VNLVBvZlZYQ1Rma2wxcFRia0FyTFMtd1dJSXdkMTV0b1UtajlXbXVnVUFITTRzUGJocXIxYVhIUGlfZVNUVVVZci1LVkFMNlVkcHBXaThFcVRSbGd1TXRQd2ZVQTBrQVRUY3ZvZE91bkRwWUxtTzVOSy1RVnJpSUx6ZWNfdmJQTU5hVU1KbGZ3MjVwZ21BWVZFa0t4SlVTdUF1NzFjeHpScHQwcnVvYnVjY29KT1FlWXUyWmdZM3h3WVpTMnZNTjFMRHJXQ1drMHREN1hEM0xSWkdtWnRzM0dNc0xyZ3IyQ092QQ?oc=5",
+          "fecha": "2026-12-31T21:00:00.000Z"
         }
       ]
     },
@@ -220,7 +250,7 @@
     {
       "id": "prensa:carlos robles",
       "nombre": "Carlos Robles",
-      "descripcion": "actor y doble de riesgo de Águila Roja y Entrevías",
+      "descripcion": "actor español de 46 años",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
