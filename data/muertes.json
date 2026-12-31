@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T08:47:22.706Z",
+  "actualizado": "2026-12-31T09:15:56.843Z",
   "personas": [
     {
       "id": "prensa:peter walker",
@@ -45,6 +45,12 @@
           "titulo": "Falleció el reconocido médico Rubén Albizuri",
           "medio": "El Fundador Online",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN2VZRm5xNXhoSXkzVTZoTUpOT3MwcHg0NHJyajFCS3NhZEhJNlVXQk1UMHhTQjhJanQ5MG1nLTk1eDNvX1ZsRzZlaW5vWndIYnRtX192Rm10aWp6a3NReWl1OGZMMVJ0MFY5M0JpRzQwN0FfRTc0aUFZOVh2d2NKc0xHMzRSWTFMZC1mYg?oc=5",
+          "fecha": "2026-12-31T02:02:00.000Z"
+        },
+        {
+          "titulo": "Falleció el reconocido médico Rubén Albizuri",
+          "medio": "El Fundador Online",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVEp2VXJYX1RUMGZrM0o5QzZIZGpTVE91TU5jMVJyWUdpVkFITDl1RHExTUdXN0lyRHdlMHJBb1d5VVdLVU4yLUlnUHZXbGN1ZUkxc1p6SV94MDJ6dTdBMV95NWM2aW0zRl9wVm5uc3RKNXVUd0FFSUI0TWstbkx5bE9aMlUyczJYTld3dkp5LXg0UQ?oc=5",
           "fecha": "2026-12-31T02:02:00.000Z"
         }
       ]
@@ -159,7 +165,7 @@
     },
     {
       "id": "Q124528484",
-      "nombre": "Diógenes",
+      "nombre": "Diógenes Vinicius da Silva",
       "descripcion": "futbolista brasileño (2001–2026)",
       "descripcionEn": "Brazilian footballer (2001–2026)",
       "nacimiento": "2001-01-06",
