@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T16:21:17.512Z",
+  "actualizado": "2026-12-31T16:49:52.681Z",
   "personas": [
     {
       "id": "prensa:dora isdatne",
@@ -64,14 +64,14 @@
     {
       "id": "prensa:peter walker",
       "nombre": "Peter Walker",
-      "descripcion": "actor estadounidense de cine",
+      "descripcion": "actor estadounidense conocido por ser el Hombre Marlboro",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
       "foto": null,
       "wikipedia": null,
       "muerte": "2026-12-31",
-      "edad": 99,
+      "edad": null,
       "confirmado": false,
       "fuenteDatos": "prensa",
       "publicable": true,
@@ -160,14 +160,14 @@
     {
       "id": "prensa:carlos robles",
       "nombre": "Carlos Robles",
-      "descripcion": "actor de \"El internado\"",
+      "descripcion": "actor español de 46 años",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
       "foto": null,
       "wikipedia": null,
       "muerte": "2026-12-30",
-      "edad": 46,
+      "edad": null,
       "confirmado": false,
       "fuenteDatos": "prensa",
       "publicable": true,
