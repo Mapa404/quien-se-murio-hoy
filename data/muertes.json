@@ -1,6 +1,48 @@
 {
-  "actualizado": "2027-01-01T11:24:23.422Z",
+  "actualizado": "2027-01-01T11:52:54.235Z",
   "personas": [
+    {
+      "id": "Q12065632",
+      "nombre": "Louie Pérez",
+      "descripcion": "compositor estadounidense",
+      "descripcionEn": "American songwriter, percussionist and guitarist",
+      "nacimiento": "1953-01-29",
+      "argentino": false,
+      "pais": {
+        "nombre": "Estados Unidos",
+        "nombreEn": "United States",
+        "codigo": "us"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Louie%20Perez%2005.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Louie_Perez_05.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Louie_P%C3%A9rez",
+      "muerte": "2026-12-31",
+      "edad": 73,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2027-01-01T11:52:54.235Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Louie Pérez, fundador de Los Lobos, la banda que hizo famosa la versión de \"La Bamba\"",
+          "medio": "Clarin.com",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVTlxMU81dmtRTlRTX2pweGs3MUR1YVFqeEZSWmg1d3VKaXk0eWItbV9GbWltM3RPZnVuSXB1ckVBWG5MN3R2Yk13b3FDcnZsa19NVGF2cW5Bd3JENTB3UXdIRkFOLVpEUWdlRXU1SE5sa0ZrQ01BSHVzT2lfNk8tNzJqVExpbDBndjY3aU5XSmo4Y0xqQ2JIYWkzeUNLTWVRbk15dGptNWFiZDZwV1I5dUdtTVYwV3kwb2fSAb8BQVVfeXFMUHJtZW5XbERHX21tRXdCMF9yN1FRUWhid2J0eEpqeGFHUWxXR0RGUl9IWTlmRWl1SFphNEhydXdDdTBxWnhrY19kQ1dBdTV5a3VBR3R5RjdXRk5pcFZHN3M5MkpiSTQzZXBfT1h3VGxwaUtWblcwa1dkM0JqQ2ZjNzJrYWR6UmwwU0ptdWo5MEw2ek5JaDNjQjdGT3g1VXU3b192TkdmaGJtZXpocnc1ZzFNdDh4OUtDZVRrOVpLX3c?oc=5",
+          "fecha": "2027-01-01T08:52:46.000Z"
+        },
+        {
+          "titulo": "Murió Louie Pérez, fundador de Los Lobos, la banda que hizo famosa la versión de \"La Bamba\"",
+          "medio": "Radio Hache 97.7",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeThNbU1wbjhwc3JLdkhJQ1FaRHVTcWlPaTBsTWVGS2xVLVZNZGtsMDBNNHJvOXNLTW15RkJzdUs3RXBKekNnNld4LWhLZGhnWHJ0QmJhSmM2MjNLREtDNUxNemJQZVdJWVZSZGFubHVjdEpNeVNRUWk0WWI2Wlg2OVQ3MzJNRl80VTJSYXBVcDFHdGE2QWJkbHBPb19mRV9WSnItVzNrSkJ1RUtmOVJuVHRfS2xWT21ya2N6Wkx0OGo?oc=5",
+          "fecha": "2027-01-01T11:19:28.000Z"
+        },
+        {
+          "titulo": "Murió Louie Pérez, fundador de Los Lobos, la banda que hizo famosa la popular versión de “La Bamba”",
+          "medio": "TN",
+          "url": "https://tn.com.ar/musica/2027/01/01/murio-louie-perez-fundador-de-los-lobos-la-banda-que-hizo-famosa-la-popular-version-de-la-bamba/",
+          "fecha": "2027-01-01T11:03:50.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:fabian rojas",
       "nombre": "Fabián Rojas",
