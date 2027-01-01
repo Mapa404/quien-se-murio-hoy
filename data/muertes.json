@@ -1,6 +1,36 @@
 {
-  "actualizado": "2027-01-01T19:00:24.692Z",
+  "actualizado": "2027-01-01T19:28:49.629Z",
   "personas": [
+    {
+      "id": "Q5992400",
+      "nombre": "Ignacio Peña",
+      "descripcion": "cantante puertorriqueño",
+      "descripcionEn": "Puerto Rican singer and musician",
+      "nacimiento": "1973-04-21",
+      "argentino": false,
+      "pais": {
+        "nombre": "Estados Unidos",
+        "nombreEn": "United States",
+        "codigo": "us"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Ignacio%20Pe%C3%B1a%20CBA%20Guaynabo%207-27-03.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Ignacio_Pe%C3%B1a_CBA_Guaynabo_7-27-03.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Ignacio_Pe%C3%B1a",
+      "muerte": "2027-01-01",
+      "edad": 53,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2027-01-01T19:28:49.629Z",
+      "fuentes": [
+        {
+          "titulo": "A sus 77 años, murió Ignacio Peña, tres veces campeón con Boca",
+          "medio": "Olé",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVTA3OGoyWnVkTWVNSENSWHpTVFVyemxLZ1VfZHBDLTMyVHlCYzZVRVVzUFVmR1lrSzlMUkFGYzlJUDktckxqYmMyVTBrWE1ZSXFaVTlrVjUxZHROUTRxRWRmVzg0SHhReExwLXlFTFNVTkJqLXA2LVA2TlhxQWxENWN4b2NSZWNXbDgyY2JjWW5POUI3MzFmTnQyaWpmc3fSAaQBQVVfeXFMUGs3Y25xMTYtTkNsdFZNWW53VXdCWE9MRzQ1V1ZoOFVlQ24wUnZxZUhkQTRKVDBGMnc1eExkV3FtUjBRRXZNLVl4d0QyRnJwZmpJR0ZxVHhiM0RRVWtjTDlkbnl6M0VtdjloZnFiQ0pRaTRKaEdKWlpZVUhudXpOZGJNQ2k5Tm4yVXpIS0cyblAwLWxMYjhJWXhid0xBRUdmVHhqZUo?oc=5",
+          "fecha": "2027-01-01T19:07:52.000Z"
+        }
+      ]
+    },
     {
       "id": "Q143547248",
       "nombre": "Nena Arrázola",
@@ -40,7 +70,7 @@
     {
       "id": "prensa:arthur sales",
       "nombre": "Arthur Sales",
-      "descripcion": "futbolista brasileño de Mamelodi Sundowns",
+      "descripcion": "futbolista de Mamelodi Sundowns",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
