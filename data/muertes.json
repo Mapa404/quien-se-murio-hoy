@@ -1,6 +1,36 @@
 {
-  "actualizado": "2027-01-01T19:28:49.629Z",
+  "actualizado": "2027-01-01T19:57:12.272Z",
   "personas": [
+    {
+      "id": "prensa:isidro belver",
+      "nombre": "Isidro Belver",
+      "descripcion": "historiador que dedicó su vida a preservar la memoria del Alto Neuquén",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2027-01-01",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2027-01-01T19:57:12.272Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Isidro Belver, apasionado historiador del Alto Neuquén",
+          "medio": "Lmneuquen.com",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRkxDaDVuOXAxcGNSSWU5Z3VmNk1uSTFIQVYzeWgyQ210ZWQ5Vlp1Nk5uWW55VmcyYll1UmdzQWUzREdTODFJZV8tZEpEMDBNclhfNmxiUWhwaXpwalo5bjI5cENJcGJhOUl0WTVvU2RGTnVXeDJ2NmwwWC01bWtFVmU4eDZUWUZnZG5mVlZtVmN0djRsZUZpM1JDSnBGM0lQbmlOT9IBqgFBVV95cUxQdHhvNUlobjQ1Nm1GUWYzd0JtMHkzMUNxZVV0c2ZsNWJhQUxOMC1xdFJQZjBNaUI5dmt5S0JXaWpvUWNFQ20xXzlQcERsTGJZNHBIblUyWThQWGxNRVFRUTdNV2IxbVVRTzJoZ3NBVDFYUWkwYzluVld2dlJYTTE4cGsyS1JMeXVIdVB1WGV6NVRzU21yVTZVUVd0aWRTeEV4QXRXYlEzLVkwQQ?oc=5",
+          "fecha": "2027-01-01T17:48:00.000Z"
+        },
+        {
+          "titulo": "Murió Isidro Belver, el historiador que dedicó su vida a preservar la memoria del Alto Neuquén",
+          "medio": "Diario Neuquino",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWWoteFBJeEZRWXk2X2NEQjVMR2sxSm4wRVd0UV9fbllScGx3ZmxhUVUxT3FjRWNEVTBQemJuaW9pcVV0WE8zczRJQTlyTnNpQzBISWpuclBLdFl4OVRWX3pDenlmOF9qX1ZNM2ZqRVUxd290SUhKU1ZkU3d1eWFxa1I5THVxYkk2SFVGRjNGVTY0NHFBbkNqR1FzVE14eE11aEU2elF4Z2VSSWJLc0Y2dl9lSlRjRlJVOUFVb1RnRlRPQQ?oc=5",
+          "fecha": "2027-01-01T19:25:07.000Z"
+        }
+      ]
+    },
     {
       "id": "Q5992400",
       "nombre": "Ignacio Peña",
