@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T12:49:49.235Z",
+  "actualizado": "2027-01-01T13:18:30.178Z",
   "personas": [
     {
       "id": "Q7110994",
@@ -88,6 +88,12 @@
           "medio": "El Club Del Rock",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbmdKTDNqQS04eEdKR0JWenZXd2FtQVFvSWxURUJIdklIVzRZdFhtZVBjQXhlY3FqZVo2c19tN2pOdXI5WE9fYTI4WDB1QlhPSldVeHF3UktlaWtqaXhSS2xsUHEyY2ZoLTRoVnVsZ0VLYXF3SFRkX3VFR2FJcjhQdDd2TDZIb0EzZ3cxMXd4dmZZeU8yaDNmX0VydDJYXzVBaWc?oc=5",
           "fecha": "2027-01-01T12:11:02.000Z"
+        },
+        {
+          "titulo": "Luto en la música: murió Louie Pérez, fundador de Los Lobos y famoso por su versión de \"La Bamba\"",
+          "medio": "MinutoUno",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOLUJpMzlFNFM0TjBRa18zbVBCRDl5MnBnRS1wTHRlNzNKVE9hM3JXSWw3aHYtWWFTLTlzLWZlNXFjbGtFVjBDRWk3N2I3V2NIOS1YX2xnTjVFV0ZQLUpVM1QwYTRmZ0pZZXY5MmRmNlQ0MGFGSjU3RklvU0VoSGxEdW4yRDVTR3pwclFnMnhyZ1U0T1h6OVB6cHBiMENJRldwdEhfU042WWJNcEtsckFiZlpuM0lfY1FXSnlMVlQ4cTNSSzlfQndN0gHHAUFVX3lxTE4tQmkzOUU0UzROMFFrXzNtUEJEOXkycGdFLXBMdGU3M0pUT2EzcldJbDdodi1ZYVMtOXMtZmU1cWNsa0VWMENFaTc3YjdXY0g5LVhfbGdONUVXRlAtSlUzVDBhNGZnSllldjkyZGY2VDQwYUZKNTdGSW9TRWhIbER1bjJENVNHenByUWcyeHJnVTRPWHo5UHpwcGIwQ0lGV3B0SF9TTjZZYk1wS2xyQWJmWm4zSV9jUVdKeUxWVDhxM1JLOV9Cd00?oc=5",
+          "fecha": "2027-01-01T12:40:00.000Z"
         }
       ]
     },
@@ -372,7 +378,7 @@
     {
       "id": "prensa:carlos robles",
       "nombre": "Carlos Robles",
-      "descripcion": "actor de \"El internado\"",
+      "descripcion": "actor español de 46 años",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
