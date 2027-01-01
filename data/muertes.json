@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T09:01:56.602Z",
+  "actualizado": "2027-01-01T09:30:29.461Z",
   "personas": [
     {
       "id": "prensa:fabian rojas",
@@ -282,7 +282,7 @@
     {
       "id": "prensa:carlos robles",
       "nombre": "Carlos Robles",
-      "descripcion": "actor español de 46 años",
+      "descripcion": "actor de \"El internado\"",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
