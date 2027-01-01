@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T14:16:08.173Z",
+  "actualizado": "2027-01-01T14:44:33.071Z",
   "personas": [
     {
       "id": "Q7110994",
@@ -388,72 +388,6 @@
       ]
     },
     {
-      "id": "prensa:carlos robles",
-      "nombre": "Carlos Robles",
-      "descripcion": "actor español de 46 años",
-      "nacimiento": null,
-      "argentino": false,
-      "pais": null,
-      "foto": null,
-      "wikipedia": null,
-      "muerte": "2026-12-30",
-      "edad": 46,
-      "confirmado": false,
-      "fuenteDatos": "prensa",
-      "publicable": true,
-      "detectado": "2026-12-30T18:32:14.923Z",
-      "fuentes": [
-        {
-          "titulo": "Murió Carlos Robles, actor de La Casa de Papel y The Walking Dead, tras caer de un techo durante un rodaje",
-          "medio": "La Opinión Austral",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOeWhvTjl6YVpwWFFYbWxxMDNVV21EZ1M1alA3Ym95NVU3dzFvbU8zdGNHZTRvSFByVFVPR09Bd1hEUFhKd1hQQm5aSlZpQm5hY1Q3dnVxNFg1WkhRUmhCbFhqakZoM0c4MU1OdF9PTTVOTUlGcDV3V2NCRTl5bzZtUU9SVHduZmgyTXU3NTlLNkt2REt4QWNFTUpGcHJlNVpnSXVzREV1VWR0b1RHQzdXNm5hM2NudVhRQjZLYXFBV0NGeVF4eEJmLVNjanh1TGRWbXFSMm1FNElLZGxXYmxUbmZRUW0wdzlqenpBXzJB?oc=5",
-          "fecha": "2026-12-30T18:00:32.000Z"
-        },
-        {
-          "titulo": "Murió el actor Carlos Robles tras haber caído de un techo durante el rodaje de una película",
-          "medio": "Contexto Tucumán",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcV9hOEU5RzdPTS1KS1BpZHZDRDZYNkJkb0pHTlRIZklCMDFkaHNRNTlBdTczaTNkUmswdEZHUkVFZnNkdTBXS05PYVhBOHVqdzl6VTQySUZzak1hSVpMUk8ySkRFMGxqVkdXOE1DY29rOUxjWGs5bTIwcG9YVV9kUEFBLV9VTF9vTkVPUEg2aG9yNEMzamhpbE1NbTZtU2ZZc21FbHRxcWhRZm96VGIzVGZmRnBWRXJ6am9LWTZPZVFFa3JIcGVMb3JHT01BSTVmWlJYcTM4QQ?oc=5",
-          "fecha": "2026-12-30T17:55:00.000Z"
-        },
-        {
-          "titulo": "¿De qué murió Carlos Robles? Actor de Águila Roja y El internado falleció a los 46 años",
-          "medio": "www.adn40.mx",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSkhITzVHSlMyM2dJRG9iQTZybjk3eEdaUm1pOE5VYml1LXd5ZFBvVktrNGxVRU14T1JTOE9nUkFvTEV2NkVKdDhlbnA5RUhXVE1BOGtYWjBPel9ER3ZxS1RQZzNqb1BGTVVkbjZWZEF5dXZwWnZMLXFTLVlMOUNjaFZqQU1kRzQ2ZEpjSkdVcDlTLVNkZUY2bXlZWFo5eGxfSEVJZ1dlejB4Y1VmX09GbVZkV2JTTElUa185YXBsUl9Fa1d3UEliSTlHZFc?oc=5",
-          "fecha": "2026-12-30T01:56:14.000Z"
-        },
-        {
-          "titulo": "Murió el actor español Carlos Robles tras haber caído de un techo durante el rodaje de una película",
-          "medio": "TN",
-          "url": "https://tn.com.ar/show/famosos/2026/12/30/murio-el-actor-espanol-carlos-robles-tras-haber-caido-de-un-techo-durante-el-rodaje-de-una-pelicula/",
-          "fecha": "2026-12-30T17:41:12.000Z"
-        },
-        {
-          "titulo": "Murió Carlos Robles, actor y doble de riesgo, tras caer de 10 metros durante un rodaje en España",
-          "medio": "Diario Río Negro",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbXZDeDRMN1dQNTBhdzZGSmx5SXpnd2tqZkUwczVUR3dzamxuelNEZUxET3Y5R290WVJQRmwwV1BMaWZVUzBVaHlXbU85TDVqejg4eUdkVy1xZm8zSG5pV0pUZkRnVGtyT0tBRzdHVjZfVnN6eWRNcGdKdmNuWjh2RFFCaXdpUDFSb0plam13ajAxdGt1NG1YN3BaQ3JfUkhMRFdwaUtVU3A4Vi1IdU5QNURLZw?oc=5",
-          "fecha": "2026-12-30T18:34:20.000Z"
-        },
-        {
-          "titulo": "Murió a los 46 años el actor español Carlos Robles",
-          "medio": "La Nación",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWndkb2s1RGZkeHNiZ25oT3ZDbmM2TVcxU05QbUt5dFRUczFIUmNvS1lhRWZmT01oekFqd0hUY1YwRU9UZHlkVzFaYXJmZTVNOFRmMGhDUUJrc3BxSE1sY0FCX1cxWm5zejBleW9GYjM4Mjl1QmdhdWpFeWliTkhSdHVDYXdlM2ZZcFdxdzdzeWNCMlk4SEtDN1ZjTWwxYjAycUt1MFJkMA?oc=5",
-          "fecha": "2026-12-30T18:54:00.000Z"
-        },
-        {
-          "titulo": "Murió a los 46 años el actor español Carlos Robles",
-          "medio": "La Nación",
-          "url": "https://www.lanacion.com.ar/espectaculos/murio-a-los-46-anos-el-actor-espanol-carlos-robles-nid30122026/",
-          "fecha": "2026-12-30T18:54:55.000Z"
-        },
-        {
-          "titulo": "Murió a los 46 años Carlos Robles, actor y doble de riesgo de Águila Roja y Entrevías",
-          "medio": "entremediosweb.com",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ0xXRGhhN3ZXdkZVNHFCYnVVQVFUYW5aNGZocjhacHlybmEtM3FybWRvUkF2bmtQb091RWpMRThXQVNfb1dRdVJTRHJxaVhSSktvRG5PQWlDTHFUa291VE9oazE0WUZ2N1pwSVQ1ZjNPUkF3NmgxRnRjZllvb0xaSGhMRHdIZjhuQW8tZ1ZkSjlqZTIwakJRa2d3dFVwM0lBalhWNENoVVh0djBtYjdlWm53?oc=5",
-          "fecha": "2026-12-30T19:14:20.000Z"
-        }
-      ]
-    },
-    {
       "id": "prensa:jozue elizalde",
       "nombre": "Jozué Elizalde",
       "descripcion": "cantante sinaloense de Banda La Ejecutiva que falleció",
@@ -588,6 +522,60 @@
           "medio": "Finestre sull'Arte",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPV0lYWnIwRUtjTmV3TmQtdWhhUENjdXpQY1FZQlJTbjdzUHRIcE12S212ZHB5d1hfZjRSaV9yRXhNeUY3VVZ0NTBtTmJpUm04Y3B1YzdfLWVuZGRBWGI3enlZRHpBRWczVm1pV24zNUN1ZkZpVjRBbTZ0NkxzWktNNXJaTU5CaTB2MFoyajY2TVhzRlpOamlDOG1EZGNXeWI0MzJYdWJpd3JlSGc5WlUtZHhSUnNKQQ?oc=5",
           "fecha": "2026-12-30T04:38:54.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Q5751572",
+      "nombre": "Carlos Robles",
+      "descripcion": "futbolista colombiano",
+      "descripcionEn": "Colombian soccer player",
+      "nacimiento": "1992-05-16",
+      "argentino": false,
+      "pais": {
+        "nombre": "Colombia",
+        "nombreEn": "Colombia",
+        "codigo": "co"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Carlos_Robles_Rocha",
+      "muerte": "2026-12-30",
+      "edad": 34,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2026-12-30T02:21:17.365Z",
+      "fuentes": [
+        {
+          "titulo": "¿De qué murió Carlos Robles? Actor de Águila Roja y El internado falleció a los 46 años",
+          "medio": "www.adn40.mx",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSkhITzVHSlMyM2dJRG9iQTZybjk3eEdaUm1pOE5VYml1LXd5ZFBvVktrNGxVRU14T1JTOE9nUkFvTEV2NkVKdDhlbnA5RUhXVE1BOGtYWjBPel9ER3ZxS1RQZzNqb1BGTVVkbjZWZEF5dXZwWnZMLXFTLVlMOUNjaFZqQU1kRzQ2ZEpjSkdVcDlTLVNkZUY2bXlZWFo5eGxfSEVJZ1dlejB4Y1VmX09GbVZkV2JTTElUa185YXBsUl9Fa1d3UEliSTlHZFc?oc=5",
+          "fecha": "2026-12-30T01:56:14.000Z"
+        },
+        {
+          "titulo": "Murió el actor español Carlos Robles tras haber caído de un techo durante el rodaje de una película",
+          "medio": "TN",
+          "url": "https://tn.com.ar/show/famosos/2026/12/30/murio-el-actor-espanol-carlos-robles-tras-haber-caido-de-un-techo-durante-el-rodaje-de-una-pelicula/",
+          "fecha": "2026-12-30T17:41:12.000Z"
+        },
+        {
+          "titulo": "Murió a los 46 años el actor español Carlos Robles",
+          "medio": "La Nación",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWndkb2s1RGZkeHNiZ25oT3ZDbmM2TVcxU05QbUt5dFRUczFIUmNvS1lhRWZmT01oekFqd0hUY1YwRU9UZHlkVzFaYXJmZTVNOFRmMGhDUUJrc3BxSE1sY0FCX1cxWm5zejBleW9GYjM4Mjl1QmdhdWpFeWliTkhSdHVDYXdlM2ZZcFdxdzdzeWNCMlk4SEtDN1ZjTWwxYjAycUt1MFJkMA?oc=5",
+          "fecha": "2026-12-30T18:54:00.000Z"
+        },
+        {
+          "titulo": "Murió a los 46 años el actor español Carlos Robles tras caer desde diez metros",
+          "medio": "Diario Popular",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWVsRFFJRUs5NWVIZy1LQTBTQVVFOEZFRlhDV1NtTE52S0J5Z01BOWphZURQSk1tT3hRWFp0Y1ZvdXRRbFdRNlZFMExHZEVQWmw0ZXpoaExHV3d0aTNSUm1qRFl3QVV5cXlDTVppVG5ZaGRyOEw3LVdBV3MxcnFRNW03T1RaX094NDZGYjlxU0R4NmFxbzhKdllWS2Z4M1JZODVtTVkwU3IyT045bkc4NmFhNmFlRUMzSHZj0gG7AUFVX3lxTE9hZWxEUUlFSzk1ZUhnLUtBMFNBVUU4RkVGWENXU21MTnZLQnlnTUE5amFlRFBKTW1PeFFYWnRjVm91dFFsV1E2VkUwTEdkRVBabDRlemhoTEdXd3RpM1JSbWpEWXdBVXlxeUNNWmlUblloZHI4TDctV0FXczFycVE1bTdPVFpfT3g0NkZiOXFTRHg2YXFvOEp2WVZLZngzUlk4NW1NWTBTcjJPTjluRzg2YWE2YWVFQzNIdmM?oc=5",
+          "fecha": "2026-12-30T20:34:00.000Z"
+        },
+        {
+          "titulo": "Murió el actor español Carlos Robles: cayó de un techo durante el rodaje de una película",
+          "medio": "eltrecetv",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOT3hwMjdLOWFrNWNVMlBDSi1PZXRKVnEtZDRLOGo5UWdiaV9KLWtjLVh3SmNmc3A0N0VLTWdmcW55bzAwcUlQYWsxVkRmZTdJUUV5TjlFVE5CcDZCRWVGYWZqX2xKM2JyUGJFV3hHdkVjZGsyV3VkVkRXSnJ3bEdYOWoxaWVxNnpLcFRpcDg0d1Jhd1RuY09TS0Y2dlNPOVpUWmpLTDJZak9rVUdCU2pDYVYzNXA2cDdhbjFGSEtxX3ptdzFIOGFjTDJQUDFLWjBFM2xJ0gHnAUFVX3lxTE1PYkJhcldqdVVRaTRIck9rbGgzVU5UY0pHZDJCRURqR2Y0OVRiMGp6SUxVc3pLZ0V3QXpvTEpPT1BDd0tQaS1vcE1Qb1pKLWJaMm5rTjJ3dy1ybFR1bWhHWHRWcllhMk14VHp1cTgyR3U5Ul9LODBpRWdKYjBma3pUTTl3dEN1MkRHOVhuU0xNV2R3dGluY0hrbFhRUWZRODc3ZDZxM1N5U3dxNGQ3cjVVVHJ1d21fMjBaWHdtcHQtT3hzZW1lQTJwOXVVMXZ6Vl9sXzUxS0tsQ0FDS3hyU3hSZ0kxNGJtdw?oc=5",
+          "fecha": "2026-12-30T19:42:45.000Z"
         }
       ]
     },
@@ -738,42 +726,6 @@
           "medio": "Infobae",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUHpkRGRoaHIzUVVrTXQ2SzNtcXZUTVlIMjJFQ1ViTUx4ZDg1a0VCRUhUeDZicjdSWU5nbjM3SG45S1paZVhibEZ6Yi1feVJscFZDR1VjMmxRNWMxN0NJMUVscXBXelhjOE8xNGk1X21uNWhEQXJDLWZLclc2bThzbDNZNzViVE1halF2TVBiYzN0MXBHdVU5VGxjc2xUdWlxSHZQTWVwaG1vc01oUjRKZlJldlZTVi0xbjRQYWloT3ZiUQ?oc=5",
           "fecha": "2026-12-30T11:17:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "Q5751572",
-      "nombre": "Carlos Robles",
-      "descripcion": "futbolista colombiano",
-      "descripcionEn": "Colombian soccer player",
-      "nacimiento": "1992-05-16",
-      "argentino": false,
-      "pais": {
-        "nombre": "Colombia",
-        "nombreEn": "Colombia",
-        "codigo": "co"
-      },
-      "foto": null,
-      "fotoCredito": null,
-      "wikipedia": "https://es.wikipedia.org/wiki/Carlos_Robles_Rocha",
-      "muerte": "2026-12-29",
-      "edad": 34,
-      "confirmado": false,
-      "fuenteDatos": "wikipedia",
-      "publicable": true,
-      "detectado": "2026-12-30T02:21:17.365Z",
-      "fuentes": [
-        {
-          "titulo": "¿De qué murió Carlos Robles? Actor de Águila Roja y El internado falleció a los 46 años",
-          "medio": "www.adn40.mx",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSkhITzVHSlMyM2dJRG9iQTZybjk3eEdaUm1pOE5VYml1LXd5ZFBvVktrNGxVRU14T1JTOE9nUkFvTEV2NkVKdDhlbnA5RUhXVE1BOGtYWjBPel9ER3ZxS1RQZzNqb1BGTVVkbjZWZEF5dXZwWnZMLXFTLVlMOUNjaFZqQU1kRzQ2ZEpjSkdVcDlTLVNkZUY2bXlZWFo5eGxfSEVJZ1dlejB4Y1VmX09GbVZkV2JTTElUa185YXBsUl9Fa1d3UEliSTlHZFc?oc=5",
-          "fecha": "2026-12-30T01:56:14.000Z"
-        },
-        {
-          "titulo": "Murió el actor español Carlos Robles tras haber caído de un techo durante el rodaje de una película",
-          "medio": "TN",
-          "url": "https://tn.com.ar/show/famosos/2026/12/30/murio-el-actor-espanol-carlos-robles-tras-haber-caido-de-un-techo-durante-el-rodaje-de-una-pelicula/",
-          "fecha": "2026-12-30T17:41:12.000Z"
         }
       ]
     },
