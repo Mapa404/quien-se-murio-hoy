@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T18:03:35.173Z",
+  "actualizado": "2027-01-01T18:32:03.734Z",
   "personas": [
     {
       "id": "Q143547248",
@@ -43,7 +43,7 @@
       "foto": null,
       "wikipedia": null,
       "muerte": "2027-01-01",
-      "edad": 24,
+      "edad": null,
       "confirmado": false,
       "fuenteDatos": "prensa",
       "publicable": true,
@@ -191,6 +191,12 @@
           "titulo": "Murió António Damásio, neurocientífico portugués y premio Príncipe de Asturias, a los 82 años: revolucionó la comprensión de las emociones y el cerebro",
           "medio": "Clarin.com",
           "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNRlh4NW5VeWNvRDd5ZjhqR05NcmV4MHNRM3BRbFpfdGhDZHRYeHBVb2xDVExtVlB1c0M4TWZQc3pkWTJJbHFGak5ybThaVExSVXZkbllYczVoR1RvNmRpUmlBaTc2VGo2R3JMZDBGaHdvR2d1WXdYYjlUR0E5enBadW5USW5tQ3FrWWJEblhIa2NUcFFqOHBfNmwzb18wMHFrZ1F4azVxZEdkOXA3SmcyR1VTdG40UmtvUTgwNmJMbkZvMnRaODM4UXp1aHRnU1dQaG1haExTSVVBSEpHcGVreFR4UFhqRTNWUmtfMW9rRHdQa1llVHlGTTVJWGNIQjV5LWk2XzB6T0k?oc=5",
+          "fecha": "2027-01-01T16:49:57.000Z"
+        },
+        {
+          "titulo": "Murió António Damásio, neurocientífico portugués y premio Príncipe de Asturias, a los 82 años: revolucionó la comprensión de las emociones y el cerebro",
+          "medio": "Clarín",
+          "url": "https://www.clarin.com/internacional/murio-antonio-damasio-neurocientifico-portugues-premio-principe-asturias-82-anos-revoluciono-comprension-emociones-cerebro_0_g3yJM7z321.html",
           "fecha": "2027-01-01T16:49:57.000Z"
         }
       ]
