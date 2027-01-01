@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T19:57:12.272Z",
+  "actualizado": "2027-01-01T20:25:37.417Z",
   "personas": [
     {
       "id": "prensa:isidro belver",
@@ -100,7 +100,7 @@
     {
       "id": "prensa:arthur sales",
       "nombre": "Arthur Sales",
-      "descripcion": "futbolista de Mamelodi Sundowns",
+      "descripcion": "jugador del Mamelodi Sundowns",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
@@ -262,6 +262,12 @@
           "medio": "Clarín",
           "url": "https://www.clarin.com/internacional/murio-antonio-damasio-neurocientifico-portugues-premio-principe-asturias-82-anos-revoluciono-comprension-emociones-cerebro_0_g3yJM7z321.html",
           "fecha": "2027-01-01T16:49:57.000Z"
+        },
+        {
+          "titulo": "Murió el portugués António Damásio, uno de los neurocientíficos más influyentes del mundo - Diario El Norte",
+          "medio": "Diario El Norte - San Nicolás",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdGMxVHU0dFBZRHJRaHptcHNEeG90dm5SQmc5TVpmdzA3ekNLcmUtQ2JvZVRVaTJVWkJaeG1tdXloc1Z5V0gyQnRtVnlEd21rcWx0SjNLSkFTcms0RTVrOUtMZzhFWU1mUHc3MW1NRnlKZEdLdW1keGthOVZJQUEtZ2RTUDVMTWlDZVB2TWE0MlhnX09qQklHWGREVXBRcjI5WU9wVE1mZTFtYkQ1M3JUUjQ4NkRLUWFrZEE?oc=5",
+          "fecha": "2027-01-01T20:20:58.000Z"
         }
       ]
     },
