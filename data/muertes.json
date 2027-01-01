@@ -1,10 +1,10 @@
 {
-  "actualizado": "2027-01-01T16:38:16.160Z",
+  "actualizado": "2027-01-01T17:06:46.174Z",
   "personas": [
     {
       "id": "prensa:arthur sales",
       "nombre": "Arthur Sales",
-      "descripcion": "jugador del Mamelodi subcampeón de la Copa Intercontinental que se golpeó la cabeza en una práctica",
+      "descripcion": "futbolista brasileño de Mamelodi Sundowns",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
@@ -28,6 +28,24 @@
           "medio": "MDZ Online",
           "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPeldqZUFMUmU5bXl0VHdsMU54UzJjbGtkWGdmX2xvdWlMVzB4Mzc3YUFnYUZNM1ZsXzJxMzl2VGVZZ3hNNlpmUFpqWGdLam45NENmUlQ3QVZ2dEYyRm5Cb2dmQjdwVlp4YkZJVGNoLXVfVUNnUGdSZFhfLTYtMERZajZEeF9oOW1HeGhVQlBNVVRFdWhYZGtYY1g1UE5TUW41YlpVWHFYbFFUTW1hVkUzalE5enhtNzZXTUpxNGxFUlZTOHJ1ME9CZzZUX1RWM0pUVHlQLW5IaWlpRGdHZk5jaEZyZTU4amRyM3NWOGFPQjk3cGdVcV9RY2ZFZw?oc=5",
           "fecha": "2027-01-01T16:06:45.000Z"
+        },
+        {
+          "titulo": "Luto en el fútbol mundial: murió Arthur Sales, futbolista brasileño de Mamelodi Sundowns",
+          "medio": "ESPN Argentina",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbGk0dk5WNG94SUFEbk91YVRBYWxfd3FfVmpLSV9pZjdrdkhkbVUtWTA0blA4eTZGanpwdl80M0ZNdm1ZLXY0UDBZc1VUR19hUnVPVHNMS1c2UVp6dndILXlOQkVVaXZkWVpPYTlOa09qU1laRURTTWtYRlZzT3QyMmVPR2YwQjAyWHJ4aGtSTG1IS0tONHQ1Tk1MVTI0eWZpTF9NejlmMzg?oc=5",
+          "fecha": "2027-01-01T16:36:11.000Z"
+        },
+        {
+          "titulo": "Dolor en el fútbol mundial: falleció Arthur Sales, quien había sufrido un fuerte golpe en la cabeza días después de jugar la final de la Intercontinental ante el PSG",
+          "medio": "Olé",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVWVMYTNrWTZPMi11bEF2TUpvdWZTUlIzcE85VHBQOGJ4eERqRWxCZVhNcWJ2MDUtMjBZMHNZWHV6SWd3LTZrelN0QzkydW9NbXZ6Vjl0WTd4X213V2hHbGt4QmIwMFE0RUJPQnFPS05ZNHpFMjRXd2RGLUhxV1hGMktweXJ6NDJBaW1ESVNKWl9zcEJJR0VZbklxRXBQM3VPcm12aDFES29TbEtvRVlaR0ljRDREQQ?oc=5",
+          "fecha": "2027-01-01T16:57:58.000Z"
+        },
+        {
+          "titulo": "Dolor en el mundo del fútbol: murió Arthur Sales",
+          "medio": "Bolavip",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcnRucUp1TXZFdy14WE5qRUdzeHc3WGlsalVHV2ZPU1lUdjI3NUNGVklndmg5UFB2aUVaY2RFTUp5WTBfOUs5YWhJb1NPeE50cTJmSTJPd3RRVkZUQjdoNzBhWlQ3eXZNeDVXU2RlQjNxYk5vUUY1TjkwWEJ6ZGthNGdUelNNMzJPMEkzYjIyX1Z0cjZjdUE?oc=5",
+          "fecha": "2027-01-01T16:16:41.000Z"
         }
       ]
     },
@@ -94,6 +112,36 @@
           "medio": "Infobae",
           "url": "https://www.infobae.com/estados-unidos/2027/01/01/murio-a-los-86-anos-john-connolly-el-exagente-del-fbi-que-protegio-al-capo-mafioso-whitey-bulger-y-recibio-una-condena-por-asesinato-en-miami/",
           "fecha": "2027-01-01T12:25:03.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Q380207",
+      "nombre": "António Damásio",
+      "descripcion": "neurólogo y profesor portugués",
+      "descripcionEn": "neuroscientist and professor at the University of Southern California (1944–2026)",
+      "nacimiento": "1944-02-25",
+      "argentino": false,
+      "pais": {
+        "nombre": "Portugal",
+        "nombreEn": "Portugal",
+        "codigo": "pt"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Ant%C3%B3nio%20Dam%C3%A1sio%20no%20Fronteiras%20do%20Pensamento%20Porto%20Alegre%202013%20cropped.png?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Ant%C3%B3nio_Dam%C3%A1sio_no_Fronteiras_do_Pensamento_Porto_Alegre_2013_cropped.png",
+      "wikipedia": "https://es.wikipedia.org/wiki/Ant%C3%B3nio_Dam%C3%A1sio",
+      "muerte": "2026-12-31",
+      "edad": 82,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2027-01-01T17:06:46.174Z",
+      "fuentes": [
+        {
+          "titulo": "Murió António Damásio, neurocientífico portugués y premio Príncipe de Asturias, a los 82 años: revolucionó la comprensión de las emociones y el cerebro",
+          "medio": "Clarin.com",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNRlh4NW5VeWNvRDd5ZjhqR05NcmV4MHNRM3BRbFpfdGhDZHRYeHBVb2xDVExtVlB1c0M4TWZQc3pkWTJJbHFGak5ybThaVExSVXZkbllYczVoR1RvNmRpUmlBaTc2VGo2R3JMZDBGaHdvR2d1WXdYYjlUR0E5enBadW5USW5tQ3FrWWJEblhIa2NUcFFqOHBfNmwzb18wMHFrZ1F4azVxZEdkOXA3SmcyR1VTdG40UmtvUTgwNmJMbkZvMnRaODM4UXp1aHRnU1dQaG1haExTSVVBSEpHcGVreFR4UFhqRTNWUmtfMW9rRHdQa1llVHlGTTVJWGNIQjV5LWk2XzB6T0k?oc=5",
+          "fecha": "2027-01-01T16:49:57.000Z"
         }
       ]
     },
