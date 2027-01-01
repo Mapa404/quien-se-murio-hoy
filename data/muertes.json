@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T09:58:54.493Z",
+  "actualizado": "2027-01-01T10:27:27.321Z",
   "personas": [
     {
       "id": "prensa:fabian rojas",
@@ -1086,7 +1086,7 @@
     {
       "id": "prensa:eve brenner",
       "nombre": "Eve Brenner",
-      "descripcion": "actriz de Star Trek",
+      "descripcion": "actriz de 'Star Trek' que falleció",
       "nacimiento": null,
       "argentino": false,
       "pais": null,
