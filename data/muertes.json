@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T17:06:46.174Z",
+  "actualizado": "2027-01-01T17:35:10.207Z",
   "personas": [
     {
       "id": "prensa:arthur sales",
@@ -11,7 +11,7 @@
       "foto": null,
       "wikipedia": null,
       "muerte": "2027-01-01",
-      "edad": null,
+      "edad": 24,
       "confirmado": false,
       "fuenteDatos": "prensa",
       "publicable": true,
@@ -46,6 +46,24 @@
           "medio": "Bolavip",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcnRucUp1TXZFdy14WE5qRUdzeHc3WGlsalVHV2ZPU1lUdjI3NUNGVklndmg5UFB2aUVaY2RFTUp5WTBfOUs5YWhJb1NPeE50cTJmSTJPd3RRVkZUQjdoNzBhWlQ3eXZNeDVXU2RlQjNxYk5vUUY1TjkwWEJ6ZGthNGdUelNNMzJPMEkzYjIyX1Z0cjZjdUE?oc=5",
           "fecha": "2027-01-01T16:16:41.000Z"
+        },
+        {
+          "titulo": "Otra tragedia en el fútbol: murió Arthur Sales, el jugador del Mamelodi subcampeón de la Copa Intercontinental que se golpeó la cabeza en una práctica",
+          "medio": "Clarin.com",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVlZ2RnIxS0tIYUYtM2IwUE5TeWRWbDhEdEt2dXBuYXlXRTRMSHZ1dGJCTUVCT0pua2cta2ZuWDhVNjhzY19TNmt1dExjUjIzenY1cEc2bjljVWFzUkJyMi11RTB1RU14Smp2QkM1dHBEaVAzcElTQ19qSkxKc1hlSF96blZob09sSTNKMkdzNWhaSlRKVkRQRUNHY0pVX2RoOFJWaXMtYm1XUEpwUWRzcXNUQldjSDc2dWxtN2lSNUNOdmtwY2I0cDdJd2d5bTRMdERsUVN1VTlzOE5JVEhaWnBvbkhRUWltUVhhX3V3?oc=5",
+          "fecha": "2027-01-01T16:33:00.000Z"
+        },
+        {
+          "titulo": "Dolor en el mundo del fútbol: murió Arthur Sales",
+          "medio": "Bolavip Argentina",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcnRucUp1TXZFdy14WE5qRUdzeHc3WGlsalVHV2ZPU1lUdjI3NUNGVklndmg5UFB2aUVaY2RFTUp5WTBfOUs5YWhJb1NPeE50cTJmSTJPd3RRVkZUQjdoNzBhWlQ3eXZNeDVXU2RlQjNxYk5vUUY1TjkwWEJ6ZGthNGdUelNNMzJPMEkzYjIyX1Z0cjZjdUHSAZsBQVVfeXFMTnFGcTJDWWpVQmZjbHIzMWFld0dCelNuZ0R1YUlCUUFWbzRXY3ozTEM1Yll6T1NYazBrZXQta0dzRFhjR2hkUlR1UFE5QlUzZlhOaUJtZ1NuNGVnQ2QyQkNqX2hpOWs1blE0RmNiTUZSOHE0S3cwN2pqaXdHQ0l4LXFIdHpRM3pidWdZWjRyN0QtSXY0eHBZQktqYTg?oc=5",
+          "fecha": "2027-01-01T16:16:41.000Z"
+        },
+        {
+          "titulo": "Murió Arthur Sales, delantero brasileño del Mamelodi Sundowns, a los 24 años tras una lesión en la cabeza sufrida en un entrenamiento",
+          "medio": "MisionesOnline",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNeEpTWVJWTWJWN19jT3FtTWphdUQzTUhLdW5wTzdzUFBkc0daRXFOTWdIWjI2bmRhejJnTmdGNzcwbVhvVnUzX1ItZjFEVjctRUt5Yk5xTlgxX0drTHZPcFdoeTJzUllzQW8xM3BLT3c3cXhybUh1emtLdE55bk9wVFRkcVdidld2WHJLS2ZidngzLVFFODl3Vk5ZX0lhbTc5eWdkWU1ETndVaDdHX05tSlRGVGlfcWJEam9ZdmFEOVdFbmEwcjY4Wjg3NmpvOUhXY2ZETGkzZ2x3UzJTbmVvOEEya19wU0tGUkRnb3NTOV9RcGdIZXEzZFBoWm03Z1E?oc=5",
+          "fecha": "2027-01-01T16:47:48.000Z"
         }
       ]
     },
