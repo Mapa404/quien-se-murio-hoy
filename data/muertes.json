@@ -1,6 +1,42 @@
 {
-  "actualizado": "2027-01-01T12:21:16.074Z",
+  "actualizado": "2027-01-01T12:49:49.235Z",
   "personas": [
+    {
+      "id": "Q7110994",
+      "nombre": "John Connolly",
+      "descripcion": "escritor irlandés de novelas policíacas",
+      "descripcionEn": "Irish author",
+      "nacimiento": "1968-05-31",
+      "argentino": false,
+      "pais": {
+        "nombre": "Irlanda",
+        "nombreEn": "Republic of Ireland",
+        "codigo": "ie"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Connolly%20(escritor).jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:John_Connolly_(escritor).jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/John_Connolly",
+      "muerte": "2027-01-01",
+      "edad": 58,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2027-01-01T12:49:49.235Z",
+      "fuentes": [
+        {
+          "titulo": "Murió a los 86 años John Connolly, el exagente del FBI que protegió al capo mafioso \"Whitey\" Bulger y recibió una condena por asesinato en Miami",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQdDFIQVprVUsybmx5QkVFS1ZKZjRLQ3d4ZkJhNG9PNGNZLWJ5U0lVRkxpU01fTFJBOUtlSkVyejgyWFlnTE1meWp0bjlWQzE0aU5qS3UyQV9PME9hcUZvbkhEaHBuWDdfTnhrUGRxd3FzbDhLeEVqRm9YZ2NsODlBdTJQNzJOQXFybWpydVMzZmlhT3B4YjFCT1dZZ0dZSFlVaEhQNVNRbUpDQ2JNR0VjcjRROC1CZG82bmdFLW9GajlZcHhPYlFVRzJpMG9DWEZrUVRhU2NTRXFILUhLbkxaR0d2azRBbjJWaGwzNHV4YWdXMkNlUEo1bWRzRkM2b3BfZUNkMkcwa2NLS01kcFJmRFVtcEF5SHhfdDlXStIBtwJBVV95cUxQZWN2ejR3Z3E2a1lVbDgyN0xwUXpjWEZvYXBQaEJNTGY3ZWx0ejNNbXJ5bS1zS1VUdVZ2S0N1WERNRTFURkRCazhacXJ6ejkxbVdpaExFRU1RTWk0bERUVUtUbjBRcGw4aTYxX3N1TmNGZ050N3JoZDdwOFF5QWg0aUNvblRVV2RfeWtHVGhHbU1YVjVIMTE5eEEwY2FPaTFJRmVUOXJNUjBYT0l5eWcyY3FnV3JQbGkyT0ViZDBIbmp2ZjQtU2owRjVRRmxFdFJuenI0MGRESTY1QkJSVUdvdEQ2QWNtWGVCWDBxLTNJMVJPNERuSTlDZ21mSndRenY5WGFoamo2dzBBUC1TYkxZbWVETmZfQTNTNnV4d3ZjNmJYOXYwR2VIdnQ1YWd6cnRBR3lQaXZYRQ?oc=5",
+          "fecha": "2027-01-01T12:25:00.000Z"
+        },
+        {
+          "titulo": "Murió a los 86 años John Connolly, el exagente del FBI que protegió al capo mafioso \"Whitey\" Bulger y recibió una condena por asesinato en Miami",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/estados-unidos/2027/01/01/murio-a-los-86-anos-john-connolly-el-exagente-del-fbi-que-protegio-al-capo-mafioso-whitey-bulger-y-recibio-una-condena-por-asesinato-en-miami/",
+          "fecha": "2027-01-01T12:25:03.000Z"
+        }
+      ]
+    },
     {
       "id": "Q12065632",
       "nombre": "Louie Pérez",
