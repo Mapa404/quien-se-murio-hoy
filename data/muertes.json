@@ -1,22 +1,26 @@
 {
-  "actualizado": "2027-01-01T18:32:03.734Z",
+  "actualizado": "2027-01-01T19:00:24.692Z",
   "personas": [
     {
       "id": "Q143547248",
       "nombre": "Nena Arrázola",
       "descripcion": "periodista y cronista colombiana",
       "descripcionEn": "",
-      "nacimiento": null,
+      "nacimiento": "1964",
       "argentino": false,
-      "pais": null,
+      "pais": {
+        "nombre": "Colombia",
+        "nombreEn": "Colombia",
+        "codigo": "co"
+      },
       "foto": null,
       "fotoCredito": null,
       "wikipedia": "https://es.wikipedia.org/wiki/Nena_Arr%C3%A1zola",
       "muerte": "2027-01-01",
       "edad": null,
-      "confirmado": false,
+      "confirmado": true,
       "fuenteDatos": "wikipedia",
-      "publicable": false,
+      "publicable": true,
       "detectado": "2027-01-01T18:03:35.173Z",
       "fuentes": [
         {
@@ -43,7 +47,7 @@
       "foto": null,
       "wikipedia": null,
       "muerte": "2027-01-01",
-      "edad": null,
+      "edad": 24,
       "confirmado": false,
       "fuenteDatos": "prensa",
       "publicable": true,
