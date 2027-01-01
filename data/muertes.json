@@ -1,6 +1,36 @@
 {
-  "actualizado": "2027-01-01T16:09:45.700Z",
+  "actualizado": "2027-01-01T16:38:16.160Z",
   "personas": [
+    {
+      "id": "prensa:arthur sales",
+      "nombre": "Arthur Sales",
+      "descripcion": "jugador del Mamelodi subcampeón de la Copa Intercontinental que se golpeó la cabeza en una práctica",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2027-01-01",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2027-01-01T16:38:16.160Z",
+      "fuentes": [
+        {
+          "titulo": "Otra tragedia en el fútbol: murió Arthur Sales, el jugador del Mamelodi subcampeón de la Copa Intercontinental que se golpeó la cabeza en una práctica",
+          "medio": "Clarin.com",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcW1kME12VklpQWkyUFd5T3VTR18zbDNnVXZob0FwSWVhUkJXWURJQWQ2U1h4VkQ0RDFham9sZERKU1hEZk5MZzJMZ1NwT1phVGhxMGxpUEpDeG1xT1ZReFVwZGJnaXktZFZURlhHaUVpNzlXbHZjWHlfS1lLaUdWY3c2Z1I2Z196dU5LcTJpaFBEZkVubjNwenBrSGxxX3NMTUdVbVJTWmJPV3VHMkJKUEVuUTBXckNQZ3pNOGt2OFhudWlFbHhXMm4wV242YmNtMWVvXzRlTTUybVdNdmg5VXFJV2tDaHpCS2dsSA?oc=5",
+          "fecha": "2027-01-01T16:33:32.000Z"
+        },
+        {
+          "titulo": "Conmoción en el fútbol: murió Arthur Sales tras sufrir un fuerte golpe en la cabeza en un entrenamiento",
+          "medio": "MDZ Online",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPeldqZUFMUmU5bXl0VHdsMU54UzJjbGtkWGdmX2xvdWlMVzB4Mzc3YUFnYUZNM1ZsXzJxMzl2VGVZZ3hNNlpmUFpqWGdLam45NENmUlQ3QVZ2dEYyRm5Cb2dmQjdwVlp4YkZJVGNoLXVfVUNnUGdSZFhfLTYtMERZajZEeF9oOW1HeGhVQlBNVVRFdWhYZGtYY1g1UE5TUW41YlpVWHFYbFFUTW1hVkUzalE5enhtNzZXTUpxNGxFUlZTOHJ1ME9CZzZUX1RWM0pUVHlQLW5IaWlpRGdHZk5jaEZyZTU4amRyM3NWOGFPQjk3cGdVcV9RY2ZFZw?oc=5",
+          "fecha": "2027-01-01T16:06:45.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:steve stacey",
       "nombre": "Steve Stacey",
