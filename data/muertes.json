@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T00:55:49.418Z",
+  "actualizado": "2027-01-01T01:24:27.748Z",
   "personas": [
     {
       "id": "prensa:fabian rojas",
@@ -708,8 +708,8 @@
     {
       "id": "Q645159",
       "nombre": "Felipe Arizmendi Esquivel",
-      "descripcion": "cardenal católico mexicano",
-      "descripcionEn": "Mexican Roman Catholic bishop",
+      "descripcion": "cardenal católico mexicano (1940–2026)",
+      "descripcionEn": "Mexican Roman Catholic bishop (1940–2026)",
       "nacimiento": "1940-05-01",
       "argentino": false,
       "pais": {
@@ -744,8 +744,8 @@
     {
       "id": "Q711525",
       "nombre": "Julián Herranz Casado",
-      "descripcion": "cardenal español",
-      "descripcionEn": "Spanish Roman Catholic priest, cardinal",
+      "descripcion": "cardenal sacerdote católico español (1930–2026)",
+      "descripcionEn": "Spanish Roman Catholic priest cardinal (1930–2026)",
       "nacimiento": "1930-03-31",
       "argentino": false,
       "pais": {
