@@ -1,6 +1,36 @@
 {
-  "actualizado": "2027-01-01T15:12:57.527Z",
+  "actualizado": "2027-01-01T15:41:20.300Z",
   "personas": [
+    {
+      "id": "prensa:steve stacey",
+      "nombre": "Steve Stacey",
+      "descripcion": "futbolista que rompió barreras y marcó un hito en la historia de la liga inglesa",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2027-01-01",
+      "edad": 82,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": true,
+      "detectado": "2027-01-01T15:41:20.300Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Steve Stacey, el futbolista que rompió barreras y marcó un hito en la historia de la liga inglesa",
+          "medio": "TyC Sports",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ3QxbkZ6c245Z01EeU1xemlTM00tMXh4V3Buam0yd2x6Q3NUM2hSWEtnckp0dVNhYmtlTWl1Tm55UndwX3hFajFuQU5wWG9FQ0VCbGxCNjFiOWhSU25IaEVUMnJGbm1KajIxdEFhR3hBM0JaaGZFdzMxUUJ2WWdWT0FzY0NhUmdGS1djV1djaGF4MTU5YzZV?oc=5",
+          "fecha": "2027-01-01T15:19:14.000Z"
+        },
+        {
+          "titulo": "Murió a los 82 años Steve Stacey, primer futbolista de ascendencia afroamericana que jugó en la liga inglesa",
+          "medio": "Revista Semana",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTFZtR1kwU3RwUjFmSF9mWW9hanZmSjVJcDNmWjM3Z0xzSi1oWXlpaFF0dXhkdFBCTDVROUdhd1Blb19aZHNCNDFvZ1h0cjVOX01TNFZ6ekdGNjl0TVJRM0ZPSklMS2NGd0NHYW5IVnpKNk04VjVEdjN4MkhhVkR1R21acndWRlVZbE4way1xejB6NXl2YU1BVGhVaFNCVTg3RnUxZHp6NmpOLXNmTlNnNjh1eVloV21BS1RBMVF1dFNDUWFtcnVKeUdXam5YSk9qZTQ5LVJMbk5JTURMMXhIY2k4ZHFleXNfbThjVNIB8gFBVV95cUxQVzQ0cjBXN3doZUpfa2pzSUxpeXAzeUdOYTFLZmY4MjhVaC1TQ1hwcGg4RFdfQ2drWnd6ZTVKd1I2NkZhUDlSck5XT25DMDZRYWRMLXY2RXVjN1RNTlhqdEEyTmZCbDVaaU4wRUs0REZmREI4dVhMNnhvZnluMEVLR1duWXE4eVBGZERSR1ZqaG9nRHVVUTJ1cjJ5RVg3Z01TcjNuSTNuTmtOV2dvNzNXeUVOcDBZM09jQk5uQll0ak9sd3A5RkFQNnl6NnFlR1FKTXBCdGczZ1g4X3JXUm52Z1dRQWNwNEpkeVdNTVpaNEtmQQ?oc=5",
+          "fecha": "2027-01-01T14:49:30.000Z"
+        }
+      ]
+    },
     {
       "id": "Q7110994",
       "nombre": "John Connolly",
