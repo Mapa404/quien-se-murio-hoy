@@ -1,6 +1,38 @@
 {
-  "actualizado": "2027-01-01T17:35:10.207Z",
+  "actualizado": "2027-01-01T18:03:35.173Z",
   "personas": [
+    {
+      "id": "Q143547248",
+      "nombre": "Nena Arrázola",
+      "descripcion": "periodista y cronista colombiana",
+      "descripcionEn": "",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Nena_Arr%C3%A1zola",
+      "muerte": "2027-01-01",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2027-01-01T18:03:35.173Z",
+      "fuentes": [
+        {
+          "titulo": "Murió ‘La Nena’ Arrázola: la periodista de ‘Los informantes’ permanecía en estado crítico desde hace varias semanas",
+          "medio": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcnRqdlFCbXZHNW5KWThSVkNhZ2hwUnpZYXYxQmo0TzNkUTdBRmg3WkZJMHdTRWFDUS05MDl5cFVJeE5JUHRmcm52bnpSOGh1TlZEaldvRjB5RjViQTZkRWNQVUZRZTdlNzh3eXlkbkYtUnN2c0FqeS01QVpINHJDLUNyUllxOUIwdEVIWHFqNnloNmlsdFBfZC1yZUR6U0dlUkprQ2p0NUhCRzZZQkJISmV6bnlqUmhGNFlkQ2x2dy1vcHBIakd2NDcyMTBfc1NEVjlTbmtNb3pFRFVhTWZZUlhLdHltWkh0UlZV0gGGAkFVX3lxTE9YbDN0OUIzMlhFRlpUQmxsVF9Jc2x3ZUdKS2NKNTAtRGhlc1hPSEpyb0ZBRGFUVU9HSm5iMlh1STBJY2pSRU9JY1hUbDhuRklYeklYSWE4Rk5Dc0hIX09ZblplQ2pEOV9CYkpWOUdvbW9jN0Y1MEdTN0pzZHJ0N2w0U0c0aW9FUDJYZ1RoNmNkQm5uQXk3NFVkUVhWNEdXdXNKWmRvdXVXTUg0NFZKdnRoZFBjbk1RNGJ0UC0zZUxZcVZiYjlnelZoeWY3djB5aGJqeDBaU2x4YXdHWGcwWFUzSmxhZ1NCSGhPV2RMQkhpY1ZmeFk5OElENWNtdGVreGJXQlRsWlE?oc=5",
+          "fecha": "2027-01-01T15:54:00.000Z"
+        },
+        {
+          "titulo": "Murió ‘La Nena’ Arrázola: la periodista de ‘Los informantes’ permanecía en estado crítico desde hace varias semanas",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/colombia/2027/01/01/murio-la-nena-arrazola-la-periodista-de-los-informantes-permanecia-en-estado-critico-desde-hace-varias-semanas/",
+          "fecha": "2027-01-01T17:08:02.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:arthur sales",
       "nombre": "Arthur Sales",
