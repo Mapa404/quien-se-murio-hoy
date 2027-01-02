@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-02T12:04:47.109Z",
+  "actualizado": "2027-01-02T12:33:10.360Z",
   "personas": [
     {
       "id": "Q6101121",
@@ -40,6 +40,12 @@
           "medio": "Infobae",
           "url": "https://www.infobae.com/espana/agencias/2027/01/02/page-lamenta-la-muerte-de-raul-cimas-uno-de-los-mayores-talentos-del-humor-en-espana/",
           "fecha": "2027-01-02T11:48:45.000Z"
+        },
+        {
+          "titulo": "Murió Raúl Cimas, uno de los humoristas más queridos de España",
+          "medio": "Carlos Paz Vivo",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWUxNMHQ4STdKN0xXUmxSaDV5WUczLVdVbzdkMmxodW5uQU9xY0YzZlU3Y2lZSEJ3SWVHbXdBYjN4aXNKb1ZhdnBERlFsVVdwYVJRQ2pBYXNsd2dxM3R6Y3VCUlpRekxIbUZoMUNST2p5YXZNdDNtUFU2TUhXemtTQ1RUTTNBZWxCWkNoelh3RUN3N1lEeWZB?oc=5",
+          "fecha": "2027-01-02T12:11:57.000Z"
         }
       ]
     },
@@ -208,6 +214,12 @@
           "medio": "El Esquiú",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZkFoTzFkbS1Fc05VbW9sdlhNMGQ2eTBFNjR0OHpTVVQ2VFZQVXFJWWNPcEF4bS13QVlqV0RlbUlqdzBzSDlETW5oM3U0LURSRnBKTm1BNkFYSnFzN3ZiRkEtWXFBU3IxN0RYMk9IUktnRGtEME9IQXpBVkFxRmdsVEZMU2xtMzZNX2JHSTVLRGg5NmY2bVUyYUhpdkkwUC1SVFlCcWNn?oc=5",
           "fecha": "2027-01-02T04:00:00.000Z"
+        },
+        {
+          "titulo": "Luto en Boca: falleció a los 77 años Ignacio Peña, tricampeón con el Xeneize",
+          "medio": "El Intransigente",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZ1pPSWh6S3diYlpnZ3pEU1BuUHNHSGJhNzBVSEVEYWFBTWFLU0lfZEJYLU9pVzhBSTBzMmNYeEU5QjNmcGZkVVg5czVMWkczcHVld0hoa1lRSWlBZGFzX3RHOEZ1dlZzNFQ4bEVTN21qS1JIUGpuelREN2NiTUlXWlZvZm8tSzJ6Q3RHYm1xT2U5MnVIUDNsbm9wXzdMNVk?oc=5",
+          "fecha": "2027-01-02T12:14:22.000Z"
         }
       ]
     },
@@ -3401,8 +3413,8 @@
         "nombreEn": "United States",
         "codigo": "us"
       },
-      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Clint%20Eastwood%20visits%20MCB%20Camp%20Pendleton%20(1)%20(cropped).jpg?width=480",
-      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Clint_Eastwood_visits_MCB_Camp_Pendleton_(1)_(cropped).jpg",
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Clint%20Eastwood%20at%202010%20New%20York%20Film%20Festival.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Clint_Eastwood_at_2010_New_York_Film_Festival.jpg",
       "wikipedia": "https://es.wikipedia.org/wiki/Clint_Eastwood",
       "muerte": "2026-12-22",
       "edad": 96,
