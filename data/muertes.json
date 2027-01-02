@@ -1,6 +1,42 @@
 {
-  "actualizado": "2027-01-02T13:01:31.074Z",
+  "actualizado": "2027-01-02T13:29:46.415Z",
   "personas": [
+    {
+      "id": "Q511494",
+      "nombre": "Circe Maia",
+      "descripcion": "escritora, poeta, profesora y traductora uruguaya",
+      "descripcionEn": "Uruguayan writer, poet, teacher, and translator",
+      "nacimiento": "1932-06-29",
+      "argentino": false,
+      "pais": {
+        "nombre": "Uruguay",
+        "nombreEn": "Uruguay",
+        "codigo": "uy"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Circe%20Maia.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Circe_Maia.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Circe_Maia",
+      "muerte": "2027-01-02",
+      "edad": 94,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2027-01-02T13:29:46.415Z",
+      "fuentes": [
+        {
+          "titulo": "Murió a los 94 años Circe Maia, una de las grandes referentes de la poesía uruguaya",
+          "medio": "Montevideo Portal",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOM09kZGhEeTV6Y1ltNUF3Z0Qydk9TUFVuRjA3Z3Bac3NzZnk3MnhVM1V6dkFJVndpWkVJWG8tTF9BdGlGdFRKWnJSdU0tZFdKVUNnTTVWT0lRTW9jcDRTUkhNbGROMTlmeWZUTE1YWFlsb0FNeGxKRlJyRkpxaHVGYmhrZFVINUQ0YXlhbU9sWnlYYmlGTHFDTVFGMVhDcEZGWXJ1cHhmbkpkUGtpdmV1UFhVa3htVVlxUXdrTGkwZUw5dEZZLVNmQjNB0gHuAUFVX3lxTE1nc0FtSDZEOGFrWXYxdm9vVk01WlhYVWtHMTAyWms0c1E5R2tIcHRDem0wZjlWTGF2LWxuaG9ZZ2VRWVMwMnhrbGkySHdLSWRXWnhkakxUd2ZoS0Flbjd0VnFDRU9TOG9BTTJDcG9OZ0x3REpxbXBnWElKdzVFcGE4TVl0eGNkUVoyM3pOekVMRVlrTUJIU2dIWHVSY0hjSzdVMFFoTkdNazljQzc2NFFuUno0U3JaNlBGQUZmY3ZqV3ZPMUZSVHhVN1RBb1J6a1otN2N2b2JodVprWjNuemg3MDhyVk1ETW9Ec3psZnc?oc=5",
+          "fecha": "2027-01-02T12:32:00.000Z"
+        },
+        {
+          "titulo": "Murió a los 94 años la poeta uruguaya Circe Maia",
+          "medio": "www.radiomontecarlo.com.uy",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMG9mV1RVNEZUZ00xdUdKNE8xV0F2SlFUb1B4b2xwQ3h5WUpwX3V0cFhFNVhzOFVOSHM0ck1zWTA2ZG5VV2lzOWgyZkc0RmdMbjY0WlpGY0JmaDBOUkRuZTYxWlZKb3BpY1JCZl9LTURmdnFJMmdma2xPazV0UnVuSEVERXZBWEJFajJGdU1ZYmhrSFBucFlYcGljQzFnQWh3cFEyMW03Z1JaZw?oc=5",
+          "fecha": "2027-01-02T13:27:43.000Z"
+        }
+      ]
+    },
     {
       "id": "Q6101121",
       "nombre": "Raúl Cimas",
@@ -46,6 +82,12 @@
           "medio": "Carlos Paz Vivo",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWUxNMHQ4STdKN0xXUmxSaDV5WUczLVdVbzdkMmxodW5uQU9xY0YzZlU3Y2lZSEJ3SWVHbXdBYjN4aXNKb1ZhdnBERlFsVVdwYVJRQ2pBYXNsd2dxM3R6Y3VCUlpRekxIbUZoMUNST2p5YXZNdDNtUFU2TUhXemtTQ1RUTTNBZWxCWkNoelh3RUN3N1lEeWZB?oc=5",
           "fecha": "2027-01-02T12:11:57.000Z"
+        },
+        {
+          "titulo": "Raúl Cimas falleció a los 50 años: de qué ha muerto el actor y guionista español",
+          "medio": "El Comercio Perú",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTjFsQkpUTkgwTGp2ODhXZWNSUDQ1bGJkWi12NXdwbEh6RUFhNjZHOW5xU2cyZ1lKb0Vxem15dWRzdEFSSW1FMHRIWmlaQkd2b1Z4Y3hTbV9WaWswUUxQRTVEY2xrUVB3djViMjhET0g4Sl9NUXB4S2FicXdXVnJEOGRkTklXUi1YekJLOGxRcG5fLW1IWEFjRDZQMXRKNTJMcFk5MW9WOTNmSXhONjc1NGZLQlFnYk94WWY3MWpaakxBc1NkQWFZVTZsMTJKQQ?oc=5",
+          "fecha": "2027-01-02T13:06:25.000Z"
         }
       ]
     },
