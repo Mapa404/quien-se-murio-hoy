@@ -1,6 +1,30 @@
 {
-  "actualizado": "2027-01-02T15:52:40.226Z",
+  "actualizado": "2027-01-02T16:21:12.727Z",
   "personas": [
+    {
+      "id": "prensa:lance henriksen",
+      "nombre": "Lance Henriksen",
+      "descripcion": "actor que brilló en papeles secundarios del cine de ciencia ficción",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2027-01-02",
+      "edad": 86,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2027-01-02T16:21:12.727Z",
+      "fuentes": [
+        {
+          "titulo": "Murió a los 86 años Lance Henriksen, el actor que brilló en papeles secundarios del cine de ciencia ficción",
+          "medio": "Radio Hache 97.7",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMkYyd2pINlRlX0t1eC16eFVfQXZEM2t1UW5rcG5NNVdENGZNZ0QwT2R0RG1FajV4WmJsUnc5c2NXV2JobXdsa1NnVjdvRkM5RnFyam55djhKdkR6Z1IwbFYtdVI0Rnlmek5MWXVQSDlUZy1lcWN6VnpzT2hHU05xZnlrR1JlZklGRV9TUHdwaTNuWjB5c0JVckNKREZHVVpLMjd4NGVNUFVoM2JEdGI2VUJlVDQ0eVcwTVFrTHBkT2JXOXU2by0zS2N5NWRZRW1ZcGF0ZkNBYmsxYXg3ZmNr?oc=5",
+          "fecha": "2027-01-02T03:47:42.000Z"
+        }
+      ]
+    },
     {
       "id": "Q18817024",
       "nombre": "María Elena Vázquez Nava",
@@ -88,6 +112,18 @@
           "medio": "La Nación",
           "url": "https://www.lanacion.com.ar/cultura/murio-la-poeta-uruguaya-circe-maia-nid02012027/",
           "fecha": "2027-01-02T14:30:31.000Z"
+        },
+        {
+          "titulo": "Luto en Uruguay: murió la poeta Circe Maia",
+          "medio": "Minutouno",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQT0xpbndTbzUwOWJ0THN4Uk9wQUMzTW01aUd6OTlBempfYk1keWpSVkpJM0xzbnNNUzcwdlVKbEVmREtMT3psVW5zaUhWanM3TGRoTzQ5SUMxT05MZ0ZlOXlPeXpLWUZ3SHRoNWZlRGRuQ0NWY0RiSk94M2RaQ2ctSGhua0dPa0lJOXfSAYoBQVVfeXFMUE9MaW53U281MDlidExzeFJPcEFDM01tNWlHejk5QXpqX2JNZHlqUlZKSTNMc25zTVM3MHZVSmxFZkRLTE96bFVuc2lIVmpzN0xkaE80OUlDMU9OTGdGZTl5T3l6S1lGd0h0aDVmZURkbkNDVmNEYkpPeDNkWkNnLUhobmtHT2tJSTl3?oc=5",
+          "fecha": "2027-01-02T15:55:00.000Z"
+        },
+        {
+          "titulo": "Murió Circe Maia, una de las grandes poetas uruguayas, a los 94 años",
+          "medio": "Clarin.com",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM2xlN0pYOUxSVm42dzZBNUV3MXhfb1FSZHg1VUZ1cFdNV2dvc0F6TE9UWVBBbTBXNmVZbTZsWHR6Zll1X28weWMxVFJaQk1BVHFyc0lTYmEtMW95a2s5WFpjd0M0R3R4bHpfSGdtUmZVSnJzVWlpM1hfS2tvZUV6ZkREaFJ3b3NjZGlxNHJ0VkQ3ZDRJVkxXcUlHMW9RQkE?oc=5",
+          "fecha": "2027-01-02T15:59:14.000Z"
         }
       ]
     },
@@ -232,6 +268,12 @@
           "medio": "El Intransigente",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZ1pPSWh6S3diYlpnZ3pEU1BuUHNHSGJhNzBVSEVEYWFBTWFLU0lfZEJYLU9pVzhBSTBzMmNYeEU5QjNmcGZkVVg5czVMWkczcHVld0hoa1lRSWlBZGFzX3RHOEZ1dlZzNFQ4bEVTN21qS1JIUGpuelREN2NiTUlXWlZvZm8tSzJ6Q3RHYm1xT2U5MnVIUDNsbm9wXzdMNVk?oc=5",
           "fecha": "2027-01-02T12:14:22.000Z"
+        },
+        {
+          "titulo": "Murió Ignacio Peña, reconocido delantero tricampeón con Boca",
+          "medio": "Radio Mitre",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQlZzR3lUam1GUlhqYWdCU2gyWmRmWnNLTXU0LVBDbFNIMkM3LVgtbDdXZ2s1dmhzd0NLTWFIRkh3ZnBoU2xQb1NmU202YmJLbVFmNmlWbjdZcHNPT2trSXJ4MFRyQ0ZQa00xNjdDVjJOcV9sckoyWXBIOHVmckg5U01PQm9xZ3ItNW1DQmx2UUEzZ2UyT29mS21vR0dxalRFUFJka1p3?oc=5",
+          "fecha": "2027-01-02T16:08:38.000Z"
         }
       ]
     },
