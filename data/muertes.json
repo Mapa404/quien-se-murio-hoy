@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-02T14:26:43.517Z",
+  "actualizado": "2027-01-02T14:55:18.819Z",
   "personas": [
     {
       "id": "Q511494",
@@ -46,6 +46,18 @@
           "medio": "Infobae",
           "url": "https://www.infobae.com/cultura/2027/01/02/murio-circe-maia-la-poeta-que-le-puso-palabras-cotidianas-a-la-muerte/",
           "fecha": "2027-01-02T14:01:57.000Z"
+        },
+        {
+          "titulo": "Murió la poeta uruguaya Circe Maia",
+          "medio": "La Nación",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdXQ3Vy0tUkVsZHAyMlZnT2szVXUtUHdXd1VrcTlyQVduRGdmVDMzTnhRS3dqeGFuazVpeWk2VnNQQ0dEVS0yMkJoQVVYcVhFdFFxZXlEYUJRdFhFR21JS3dGWWRSTG9leGdrZ3lrZUFHTVBOOUtlQThQeVowMVI4dnktaXBPbzkyaWFn?oc=5",
+          "fecha": "2027-01-02T14:30:00.000Z"
+        },
+        {
+          "titulo": "Murió la poeta uruguaya Circe Maia",
+          "medio": "La Nación",
+          "url": "https://www.lanacion.com.ar/cultura/murio-la-poeta-uruguaya-circe-maia-nid02012027/",
+          "fecha": "2027-01-02T14:30:31.000Z"
         }
       ]
     },
@@ -142,6 +154,54 @@
           "medio": "El Chorrillero",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNmR0YUpldWJSN3YwYmdHTGpVX0tiNlVfLUhBV3lQSW1HT1lKcHdvMDVjTVVYVDNaRG1uTk9WWDlLc3F2OXljcXNZTjhKR2RaUVZ5LTFpdEJxRXlZR2NTeGpRN09qU3RQOGNrVTFzbHZGeWZqdjB3OW5uNXpxTURpTzY4NHVGMzE2TzBiNGI0Z1ZIdndRMUtHUW8wUVVCcVluVVV1SFFxM2R0b0NkdDVzbkZTanRfVHfSAbcBQVVfeXFMTTZkdGFKZXViUjd2MGJnR0xqVV9LYjZVXy1IQVd5UEltR09ZSnB3bzA1Y01VWFQzWkRtbk5PVlg5S3Nxdjl5Y3FzWU44SkdkWlFWeS0xaXRCcUV5WUdjU3hqUTdPalN0UDhja1Uxc2x2RnlmanYwdzlubjV6cU1EaU82ODR1RjMxNk8wYjRiNGdWSHZ3UTFLR1FvMFFVQnFZblVVdUhRcTNkdG9DZHQ1c25GU2p0X1R3?oc=5",
           "fecha": "2027-01-02T03:03:56.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Q5992400",
+      "nombre": "Ignacio Peña",
+      "descripcion": "cantante puertorriqueño",
+      "descripcionEn": "Puerto Rican singer and musician",
+      "nacimiento": "1973-04-21",
+      "argentino": false,
+      "pais": {
+        "nombre": "Estados Unidos",
+        "nombreEn": "United States",
+        "codigo": "us"
+      },
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Ignacio%20Pe%C3%B1a%20CBA%20Guaynabo%207-27-03.jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Ignacio_Pe%C3%B1a_CBA_Guaynabo_7-27-03.jpg",
+      "wikipedia": "https://es.wikipedia.org/wiki/Ignacio_Pe%C3%B1a",
+      "muerte": "2027-01-02",
+      "edad": 53,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2027-01-01T19:28:49.629Z",
+      "fuentes": [
+        {
+          "titulo": "A sus 77 años, murió Ignacio Peña, tres veces campeón con Boca",
+          "medio": "Olé",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVTA3OGoyWnVkTWVNSENSWHpTVFVyemxLZ1VfZHBDLTMyVHlCYzZVRVVzUFVmR1lrSzlMUkFGYzlJUDktckxqYmMyVTBrWE1ZSXFaVTlrVjUxZHROUTRxRWRmVzg0SHhReExwLXlFTFNVTkJqLXA2LVA2TlhxQWxENWN4b2NSZWNXbDgyY2JjWW5POUI3MzFmTnQyaWpmc3fSAaQBQVVfeXFMUGs3Y25xMTYtTkNsdFZNWW53VXdCWE9MRzQ1V1ZoOFVlQ24wUnZxZUhkQTRKVDBGMnc1eExkV3FtUjBRRXZNLVl4d0QyRnJwZmpJR0ZxVHhiM0RRVWtjTDlkbnl6M0VtdjloZnFiQ0pRaTRKaEdKWlpZVUhudXpOZGJNQ2k5Tm4yVXpIS0cyblAwLWxMYjhJWXhid0xBRUdmVHhqZUo?oc=5",
+          "fecha": "2027-01-01T19:07:52.000Z"
+        },
+        {
+          "titulo": "Murió Ignacio Peña, delantero tricampeón con Boca",
+          "medio": "TyC Sports",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaGVlZ204dnZHZ0JreFFybXRTeGFIVy0yMVNibGRGRkV5NkFmMTZfMkd6SjVZZmFzM3p5SjgyWjVUMDdqSkVoSzd1SE4yRkszdk94dGh5QU44LWdXMmhJTGNOSE9xVkR0MjZsOS1STUEyS19lWUhvbkFwMFR0dDZ4MWNYWFFBT2NUdS0yUEotdkU5cjdMNUpuU0QtaHZBdw?oc=5",
+          "fecha": "2027-01-01T20:52:52.000Z"
+        },
+        {
+          "titulo": "Murió Ignacio Peña, delantero tricampeón con Boca",
+          "medio": "El Esquiú",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZkFoTzFkbS1Fc05VbW9sdlhNMGQ2eTBFNjR0OHpTVVQ2VFZQVXFJWWNPcEF4bS13QVlqV0RlbUlqdzBzSDlETW5oM3U0LURSRnBKTm1BNkFYSnFzN3ZiRkEtWXFBU3IxN0RYMk9IUktnRGtEME9IQXpBVkFxRmdsVEZMU2xtMzZNX2JHSTVLRGg5NmY2bVUyYUhpdkkwUC1SVFlCcWNn?oc=5",
+          "fecha": "2027-01-02T04:00:00.000Z"
+        },
+        {
+          "titulo": "Luto en Boca: falleció a los 77 años Ignacio Peña, tricampeón con el Xeneize",
+          "medio": "El Intransigente",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZ1pPSWh6S3diYlpnZ3pEU1BuUHNHSGJhNzBVSEVEYWFBTWFLU0lfZEJYLU9pVzhBSTBzMmNYeEU5QjNmcGZkVVg5czVMWkczcHVld0hoa1lRSWlBZGFzX3RHOEZ1dlZzNFQ4bEVTN21qS1JIUGpuelREN2NiTUlXWlZvZm8tSzJ6Q3RHYm1xT2U5MnVIUDNsbm9wXzdMNVk?oc=5",
+          "fecha": "2027-01-02T12:14:22.000Z"
         }
       ]
     },
@@ -312,54 +372,6 @@
           "medio": "Diario Neuquino",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWWoteFBJeEZRWXk2X2NEQjVMR2sxSm4wRVd0UV9fbllScGx3ZmxhUVUxT3FjRWNEVTBQemJuaW9pcVV0WE8zczRJQTlyTnNpQzBISWpuclBLdFl4OVRWX3pDenlmOF9qX1ZNM2ZqRVUxd290SUhKU1ZkU3d1eWFxa1I5THVxYkk2SFVGRjNGVTY0NHFBbkNqR1FzVE14eE11aEU2elF4Z2VSSWJLc0Y2dl9lSlRjRlJVOUFVb1RnRlRPQQ?oc=5",
           "fecha": "2027-01-01T19:25:07.000Z"
-        }
-      ]
-    },
-    {
-      "id": "Q5992400",
-      "nombre": "Ignacio Peña",
-      "descripcion": "cantante puertorriqueño",
-      "descripcionEn": "Puerto Rican singer and musician",
-      "nacimiento": "1973-04-21",
-      "argentino": false,
-      "pais": {
-        "nombre": "Estados Unidos",
-        "nombreEn": "United States",
-        "codigo": "us"
-      },
-      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Ignacio%20Pe%C3%B1a%20CBA%20Guaynabo%207-27-03.jpg?width=480",
-      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Ignacio_Pe%C3%B1a_CBA_Guaynabo_7-27-03.jpg",
-      "wikipedia": "https://es.wikipedia.org/wiki/Ignacio_Pe%C3%B1a",
-      "muerte": "2027-01-01",
-      "edad": 53,
-      "confirmado": false,
-      "fuenteDatos": "wikipedia",
-      "publicable": true,
-      "detectado": "2027-01-01T19:28:49.629Z",
-      "fuentes": [
-        {
-          "titulo": "A sus 77 años, murió Ignacio Peña, tres veces campeón con Boca",
-          "medio": "Olé",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVTA3OGoyWnVkTWVNSENSWHpTVFVyemxLZ1VfZHBDLTMyVHlCYzZVRVVzUFVmR1lrSzlMUkFGYzlJUDktckxqYmMyVTBrWE1ZSXFaVTlrVjUxZHROUTRxRWRmVzg0SHhReExwLXlFTFNVTkJqLXA2LVA2TlhxQWxENWN4b2NSZWNXbDgyY2JjWW5POUI3MzFmTnQyaWpmc3fSAaQBQVVfeXFMUGs3Y25xMTYtTkNsdFZNWW53VXdCWE9MRzQ1V1ZoOFVlQ24wUnZxZUhkQTRKVDBGMnc1eExkV3FtUjBRRXZNLVl4d0QyRnJwZmpJR0ZxVHhiM0RRVWtjTDlkbnl6M0VtdjloZnFiQ0pRaTRKaEdKWlpZVUhudXpOZGJNQ2k5Tm4yVXpIS0cyblAwLWxMYjhJWXhid0xBRUdmVHhqZUo?oc=5",
-          "fecha": "2027-01-01T19:07:52.000Z"
-        },
-        {
-          "titulo": "Murió Ignacio Peña, delantero tricampeón con Boca",
-          "medio": "TyC Sports",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaGVlZ204dnZHZ0JreFFybXRTeGFIVy0yMVNibGRGRkV5NkFmMTZfMkd6SjVZZmFzM3p5SjgyWjVUMDdqSkVoSzd1SE4yRkszdk94dGh5QU44LWdXMmhJTGNOSE9xVkR0MjZsOS1STUEyS19lWUhvbkFwMFR0dDZ4MWNYWFFBT2NUdS0yUEotdkU5cjdMNUpuU0QtaHZBdw?oc=5",
-          "fecha": "2027-01-01T20:52:52.000Z"
-        },
-        {
-          "titulo": "Murió Ignacio Peña, delantero tricampeón con Boca",
-          "medio": "El Esquiú",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZkFoTzFkbS1Fc05VbW9sdlhNMGQ2eTBFNjR0OHpTVVQ2VFZQVXFJWWNPcEF4bS13QVlqV0RlbUlqdzBzSDlETW5oM3U0LURSRnBKTm1BNkFYSnFzN3ZiRkEtWXFBU3IxN0RYMk9IUktnRGtEME9IQXpBVkFxRmdsVEZMU2xtMzZNX2JHSTVLRGg5NmY2bVUyYUhpdkkwUC1SVFlCcWNn?oc=5",
-          "fecha": "2027-01-02T04:00:00.000Z"
-        },
-        {
-          "titulo": "Luto en Boca: falleció a los 77 años Ignacio Peña, tricampeón con el Xeneize",
-          "medio": "El Intransigente",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZ1pPSWh6S3diYlpnZ3pEU1BuUHNHSGJhNzBVSEVEYWFBTWFLU0lfZEJYLU9pVzhBSTBzMmNYeEU5QjNmcGZkVVg5czVMWkczcHVld0hoa1lRSWlBZGFzX3RHOEZ1dlZzNFQ4bEVTN21qS1JIUGpuelREN2NiTUlXWlZvZm8tSzJ6Q3RHYm1xT2U5MnVIUDNsbm9wXzdMNVk?oc=5",
-          "fecha": "2027-01-02T12:14:22.000Z"
         }
       ]
     },
