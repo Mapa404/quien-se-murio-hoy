@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-02T11:36:20.677Z",
+  "actualizado": "2027-01-02T12:04:47.109Z",
   "personas": [
     {
       "id": "Q6101121",
@@ -13,8 +13,8 @@
         "nombreEn": "Spain",
         "codigo": "es"
       },
-      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Sant%20Jordi%202015%20(16699874563).jpg?width=480",
-      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Sant_Jordi_2015_(16699874563).jpg",
+      "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Sant%20Jordi%202015%20(16699874563)%20(cropped).jpg?width=480",
+      "fotoCredito": "https://commons.wikimedia.org/wiki/File:Sant_Jordi_2015_(16699874563)_(cropped).jpg",
       "wikipedia": "https://es.wikipedia.org/wiki/Ra%C3%BAl_Cimas",
       "muerte": "2027-01-02",
       "edad": 50,
@@ -34,6 +34,12 @@
           "medio": "La 100",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTHI4Q2F5ci1ueW5LSHY4ekdQcEtaazVYOExMYjF1QVhOc1pidTE3QXpPbmdrNDVNOVFoUXN2aFJFOTVpc01sMXNHQnJVVlpWZUJSanVfLVhWcXNSZ3VLeWFrdVllaXZweWZ5NVBDcEhSWVg3TDJ6XzNVblRSMnZCLW4wazJIMEljYTVTNkRFSFI?oc=5",
           "fecha": "2027-01-02T11:23:42.000Z"
+        },
+        {
+          "titulo": "Page lamenta la muerte de Raúl Cimas, \"uno de los mayores talentos del humor en España\"",
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/espana/agencias/2027/01/02/page-lamenta-la-muerte-de-raul-cimas-uno-de-los-mayores-talentos-del-humor-en-espana/",
+          "fecha": "2027-01-02T11:48:45.000Z"
         }
       ]
     },
