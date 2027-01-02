@@ -1,6 +1,30 @@
 {
-  "actualizado": "2027-01-02T16:21:12.727Z",
+  "actualizado": "2027-01-02T16:49:37.108Z",
   "personas": [
+    {
+      "id": "prensa:julio olivera chazarreta",
+      "nombre": "Julio Olivera Chazarreta",
+      "descripcion": "poeta y compositor ligado a la identidad cultural de La Rioja",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2027-01-02",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2027-01-02T16:49:37.108Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Julio Olivera Chazarreta, poeta y compositor ligado a la identidad cultural de La Rioja",
+          "medio": "Medios Provincia",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdjFvajdyWVdfRzVTdFVjdXE4MXdqd1hjM3hkV3ktZTBDTjgyaFUtQXpFNHdsZDRUUG9NdHRjMk40ZzNSeWxKUWdIdF9NM01hRXFuRTZBYnVpX3JBM0I1c293ckNYU1RIRnhVVXVKMW1pZUlVaUhGRlVmN3dYRm1TdUhPMy1JcTFsN0FsWW04MUxBdmJ5Mk1USFdMSUw0eGliTWM3YndCZDVRSDY4OVBkWlZXMUZOWTgzNmNhMW9zWXJiOXZfTVExS3RMVnc0cXF1NTRB?oc=5",
+          "fecha": "2027-01-02T16:42:54.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:lance henriksen",
       "nombre": "Lance Henriksen",
@@ -72,7 +96,7 @@
       "wikipedia": "https://es.wikipedia.org/wiki/Circe_Maia",
       "muerte": "2027-01-02",
       "edad": 94,
-      "confirmado": false,
+      "confirmado": true,
       "fuenteDatos": "wikipedia",
       "publicable": true,
       "detectado": "2027-01-02T13:29:46.415Z",
