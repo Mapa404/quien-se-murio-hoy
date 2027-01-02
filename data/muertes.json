@@ -1,6 +1,36 @@
 {
-  "actualizado": "2027-01-02T14:55:18.819Z",
+  "actualizado": "2027-01-02T15:23:53.864Z",
   "personas": [
+    {
+      "id": "Q18817024",
+      "nombre": "María Elena Vázquez Nava",
+      "descripcion": "economista mexicana",
+      "descripcionEn": "Mexican politician, economist",
+      "nacimiento": "1954-07-01",
+      "argentino": false,
+      "pais": {
+        "nombre": "México",
+        "nombreEn": "Mexico",
+        "codigo": "mx"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Mar%C3%ADa_Elena_V%C3%A1zquez_Nava",
+      "muerte": "2027-01-02",
+      "edad": 72,
+      "confirmado": false,
+      "fuenteDatos": "wikipedia",
+      "publicable": false,
+      "detectado": "2027-01-02T15:23:53.864Z",
+      "fuentes": [
+        {
+          "titulo": "Falleció María Elena Vázquez viuda de Argüello \"Chichí\"",
+          "medio": "FM 10 Bolívar",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb2Mwak5wOVJtS3Ytd2pUaXF3TTdDbTVjNjhYbWdQYTJNTmUtOGJ1NTRib1ZQdlljaWx5aF95MC1CYm5RNEE0UVFaUDdSaDNWQlNqQ3NxSkZRbEItdHltZmgyeWVqSkt1Y0tMN3BqTHBlSkZTMzFTcldqLVR0VWNlSmVBYXM3Y081TlltVTJBbVdIem9MQ1E?oc=5",
+          "fecha": "2027-01-02T14:58:55.000Z"
+        }
+      ]
+    },
     {
       "id": "Q511494",
       "nombre": "Circe Maia",
