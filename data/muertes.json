@@ -1,6 +1,30 @@
 {
-  "actualizado": "2027-01-02T03:04:23.615Z",
+  "actualizado": "2027-01-02T03:32:55.587Z",
   "personas": [
+    {
+      "id": "prensa:marcos cuello maldonado",
+      "nombre": "Marcos Cuello Maldonado",
+      "descripcion": "diputado",
+      "nacimiento": null,
+      "argentino": false,
+      "pais": null,
+      "foto": null,
+      "wikipedia": null,
+      "muerte": "2027-01-02",
+      "edad": null,
+      "confirmado": false,
+      "fuenteDatos": "prensa",
+      "publicable": false,
+      "detectado": "2027-01-02T03:32:55.587Z",
+      "fuentes": [
+        {
+          "titulo": "Murió el ex diputado Marcos Cuello Maldonado en Villa Mercedes",
+          "medio": "El Chorrillero",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNmR0YUpldWJSN3YwYmdHTGpVX0tiNlVfLUhBV3lQSW1HT1lKcHdvMDVjTVVYVDNaRG1uTk9WWDlLc3F2OXljcXNZTjhKR2RaUVZ5LTFpdEJxRXlZR2NTeGpRN09qU3RQOGNrVTFzbHZGeWZqdjB3OW5uNXpxTURpTzY4NHVGMzE2TzBiNGI0Z1ZIdndRMUtHUW8wUVVCcVluVVV1SFFxM2R0b0NkdDVzbkZTanRfVHfSAbcBQVVfeXFMTTZkdGFKZXViUjd2MGJnR0xqVV9LYjZVXy1IQVd5UEltR09ZSnB3bzA1Y01VWFQzWkRtbk5PVlg5S3Nxdjl5Y3FzWU44SkdkWlFWeS0xaXRCcUV5WUdjU3hqUTdPalN0UDhja1Uxc2x2RnlmanYwdzlubjV6cU1EaU82ODR1RjMxNk8wYjRiNGdWSHZ3UTFLR1FvMFFVQnFZblVVdUhRcTNkdG9DZHQ1c25GU2p0X1R3?oc=5",
+          "fecha": "2027-01-02T03:03:56.000Z"
+        }
+      ]
+    },
     {
       "id": "Q107445349",
       "nombre": "Arthur Sales",
