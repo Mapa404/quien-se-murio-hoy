@@ -1,6 +1,78 @@
 {
-  "actualizado": "2027-01-02T00:13:36.166Z",
+  "actualizado": "2027-01-02T00:42:08.831Z",
   "personas": [
+    {
+      "id": "Q107445349",
+      "nombre": "Arthur Sales",
+      "descripcion": "futbolista brasileño",
+      "descripcionEn": "Brazilian footballer (2002-2027)",
+      "nacimiento": "2002-07-03",
+      "argentino": false,
+      "pais": {
+        "nombre": "Brasil",
+        "nombreEn": "Brazil",
+        "codigo": "br"
+      },
+      "foto": null,
+      "fotoCredito": null,
+      "wikipedia": "https://es.wikipedia.org/wiki/Arthur_Sales",
+      "muerte": "2027-01-01",
+      "edad": 24,
+      "confirmado": true,
+      "fuenteDatos": "wikipedia",
+      "publicable": true,
+      "detectado": "2027-01-02T00:42:08.831Z",
+      "fuentes": [
+        {
+          "titulo": "Murió Arthur Sales, futbolista brasileño de Mamelodi Sundowns",
+          "medio": "La Nación",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb0VhYmRYNER5eE9ZOVEyaHcxanlsUUhFSF9uVkNaeFk3WWJnOHgxTWVRTzVzbW1zT2VVNUFnY2pVbFVrWUpoTGItY3RKblpybkdsa2hFS2dUN1NQUkEtaHY3dHp5Q1BWOGtpQ29GcllJTXdlOG9UTVdqY1JBRnZ5V2RLbnliaG93NDZXTzVMUUhaU2JSME9OSzl6dGJqSENRdWRlaFp0dFRhTjlBMms2dF91Z0U2bDVr?oc=5",
+          "fecha": "2027-01-01T18:16:00.000Z"
+        },
+        {
+          "titulo": "Otra tragedia en el fútbol: murió Arthur Sales, el jugador del Mamelodi subcampeón de la Copa Intercontinental que se golpeó la cabeza en una práctica",
+          "medio": "Clarin.com",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVlZ2RnIxS0tIYUYtM2IwUE5TeWRWbDhEdEt2dXBuYXlXRTRMSHZ1dGJCTUVCT0pua2cta2ZuWDhVNjhzY19TNmt1dExjUjIzenY1cEc2bjljVWFzUkJyMi11RTB1RU14Smp2QkM1dHBEaVAzcElTQ19qSkxKc1hlSF96blZob09sSTNKMkdzNWhaSlRKVkRQRUNHY0pVX2RoOFJWaXMtYm1XUEpwUWRzcXNUQldjSDc2dWxtN2lSNUNOdmtwY2I0cDdJd2d5bTRMdERsUVN1VTlzOE5JVEhaWnBvbkhRUWltUVhhX3V3?oc=5",
+          "fecha": "2027-01-01T16:33:00.000Z"
+        },
+        {
+          "titulo": "De qué murió Arthur Sales, el futbolista brasileño de 24 años que se había golpeado la cabeza en un entrenamiento",
+          "medio": "Ambito",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZlBGVXpKS2lFaG5wcUxaUlo3eF9ueVV6NHZCOHI5cFpUZ1NEVkc5b2hsNnZEVDBId2hCTzNjNlhBdC1xSG41Q1A0bzdlNUZxb0xvVzFhVG9Gb2NiQ0Q0dkFkSERPTk5kc2lpLXpsTTlSeWxMY2FaVWhKbW1fckpSNFhMWlFfT3NLODl3VWF2T0JfNFYyQ1ZHaXNxWGlYamF5dHgxa2VuWm42UHVLUmhlWGdGU2VvUFYyVF9iRmJYWkYtb0xJeFNLSXVyUXZ0UDBIa2VmUnhoNDByYUx4VjVnYdIB5gFBVV95cUxQVzh1R01mSEIzVV8xX0NOVlVXU3h4cUVQX3ZERGNEQkxPRUtkZDJYSUhXWWFmT3h6a2VWUGFNdE4yYTNnNnNuZkxNOWEtemRWRFJCWUoyVVBiZGxLMzZMSjJSYUhnRnRCOXVyRVlRdE1OTW8yZ29lN2lEMVFybUNiclhRSldDZ2NtSHAyLU43T2E4bW1SUUZldDNsRFoyLWZ6VmJJYlJLMFNtY0c5MGE0QzhBLURtR0RnUE5Hd2R2Qnh3bTBoZzJMT3NzcFJfRlFiV1JiVHBZdnRfQUF3T1AyYlg2M24ydw?oc=5",
+          "fecha": "2027-01-01T20:05:00.000Z"
+        },
+        {
+          "titulo": "Dolor en el fútbol mundial: falleció Arthur Sales, quien había sufrido un fuerte golpe en la cabeza días después de jugar la final de la Intercontinental ante el PSG",
+          "medio": "Olé",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVWVMYTNrWTZPMi11bEF2TUpvdWZTUlIzcE85VHBQOGJ4eERqRWxCZVhNcWJ2MDUtMjBZMHNZWHV6SWd3LTZrelN0QzkydW9NbXZ6Vjl0WTd4X213V2hHbGt4QmIwMFE0RUJPQnFPS05ZNHpFMjRXd2RGLUhxV1hGMktweXJ6NDJBaW1ESVNKWl9zcEJJR0VZbklxRXBQM3VPcm12aDFES29TbEtvRVlaR0ljRDREQQ?oc=5",
+          "fecha": "2027-01-01T16:57:58.000Z"
+        },
+        {
+          "titulo": "Falleció a los 24 años Arthur Sales, el jugador brasileño accidentado en un entrenamiento",
+          "medio": "Diario El Día de La Plata",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUWJOS0g5RHhDci1McXhjLXItN0JTY3pfWFRFR0tndk13UmVtUERfemt6VHF2TUJxYVc2aVRQM20tQVBQRjNSQUx1Vy1EMmFGc29ueF9VRmtUclZqWkVNQmhJYTJKTFdLdEpBamdzM1dJd0stTHo0dE8zNEh3OUNhZ1VRV1RhTXRydElLc3RwMHIyX0ZNaktfWmtmeHg1Y2ZFZmFyeUNfSHdkNGFuSzJsYXFkNjM4dWg0NTU4aWh0ang5Wm5HVmJsYV9vUmlBN08zLWdHV2d3?oc=5",
+          "fecha": "2027-01-01T18:57:50.000Z"
+        },
+        {
+          "titulo": "Murió Arthur Sales, el delantero que se golpeó la cabeza en un entrenamiento",
+          "medio": "El Argentino Diario",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSzh2VXA0WFRVbGtsS3pSclNtRVd4cDNUelFJZ1pRS3dySHQwdVFxUmxYMXNHdk9VZ0w4TlNnZFM0TG5IWHBjbnp4dWh4UUtubFJsYlU1ZGMwOWR0LWczdG5TYW00SWtSUGxhaDBkVkEyRW1CTC1odUc0cUQzSEJodGxkMmFrZHVwSlpPY0xHT25pUHczTjM0bHlyXzJsMHRYU19lY1pQbUxjV2Z3bWlYZllJVUJCM3J6TjZqdXViY18?oc=5",
+          "fecha": "2027-01-01T19:25:17.000Z"
+        },
+        {
+          "titulo": "Luto en el fútbol: murió Arthur Sales, el brasileño que jugó la final Intercontinental ante PSG",
+          "medio": "Cadena 3 Argentina",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWXJ4RGhUZlFTNExub0VlalRockNtWmpwNElOcmljVzJLWXpVeERjdnFPeHdMeE9XYkNBNmdKVTdpV2NqdU5IRUkzRzRnY3dGSFozQ0tIQzNQX2U5TjlhMjZpdXlEQ2QwY19NNFRnTV9FUXlKTzZlVnVBX3FEcmxISnFhOXVpNGNlV2xSVktHNm9BU3pLalpJdGhCRXA0M29iXzJRb3dLMFYwQVU5TDNYX2VPTEROOHhyVmpvM3gyaVVDNEhaYWh3amtaT2oyd0dsNDRrOFJB0gHbAUFVX3lxTFBXZlhBcFh3V3pEbHFHV2Z2M3B2aG9sWnFBak9WVEFBbVlxWUtMMzhQZkVHdl9hNllta2hHd0ZrcWlUMlNiZjlXX25ONHZzNllvWGJrc2RHU1F6RWUyakpod2xBMnJWckNOYU1Sd1dDU2FGRFhVWDg5VXNDRlhCZG5fRGp1NnVuSzl5T1FyMGtpRFpkbEk3TkZTems1ZHRxbmNuOXgtQ01HcnQ0SkRROFpZWWhYbHViNEF5T0dIMEpvX05NY1JoVExSR3dOODJ3UXdCRVlqTm5jUk5aZw?oc=5",
+          "fecha": "2027-01-01T18:24:07.000Z"
+        },
+        {
+          "titulo": "Luto mundial en el fútbol: murió Arthur Sales a los 24 años días después de jugar la final ante el PSG",
+          "medio": "Qué Pasa Salta",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSW95LXppNVdxN2poUUREeGROZk1fdGxDay1MR0VWVWVNWHZFT2tWN2pzZUN6NDRIeWY2bnBKdUxpZWRCMy1mTU1TcW1kV3NUNDdTRmticDBwcHlpQ0IxM0tPaTlzOVFLcENWNXQxUU8xbHpvbUY1Nl9zdE5LMmtVM3pNWkpLOF82ZGxiLWtKVzBGVm02YjRhRGZVOEJnYk1qSm1FN3d0Yzk0QXBNNmlJeUFUVkwzSXRSNl9rT0lzZUZHY0RKQzFIRTlR?oc=5",
+          "fecha": "2027-01-01T19:37:15.000Z"
+        }
+      ]
+    },
     {
       "id": "prensa:isidro belver",
       "nombre": "Isidro Belver",
@@ -100,72 +172,6 @@
           "medio": "Infobae",
           "url": "https://www.infobae.com/colombia/2027/01/01/murio-la-nena-arrazola-la-periodista-de-los-informantes-permanecia-en-estado-critico-desde-hace-varias-semanas/",
           "fecha": "2027-01-01T17:08:02.000Z"
-        }
-      ]
-    },
-    {
-      "id": "prensa:arthur sales",
-      "nombre": "Arthur Sales",
-      "descripcion": "jugador del Mamelodi Sundowns",
-      "nacimiento": null,
-      "argentino": false,
-      "pais": null,
-      "foto": null,
-      "wikipedia": null,
-      "muerte": "2027-01-01",
-      "edad": 24,
-      "confirmado": false,
-      "fuenteDatos": "prensa",
-      "publicable": true,
-      "detectado": "2027-01-01T16:38:16.160Z",
-      "fuentes": [
-        {
-          "titulo": "Otra tragedia en el fútbol: murió Arthur Sales, el jugador del Mamelodi subcampeón de la Copa Intercontinental que se golpeó la cabeza en una práctica",
-          "medio": "Clarin.com",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcW1kME12VklpQWkyUFd5T3VTR18zbDNnVXZob0FwSWVhUkJXWURJQWQ2U1h4VkQ0RDFham9sZERKU1hEZk5MZzJMZ1NwT1phVGhxMGxpUEpDeG1xT1ZReFVwZGJnaXktZFZURlhHaUVpNzlXbHZjWHlfS1lLaUdWY3c2Z1I2Z196dU5LcTJpaFBEZkVubjNwenBrSGxxX3NMTUdVbVJTWmJPV3VHMkJKUEVuUTBXckNQZ3pNOGt2OFhudWlFbHhXMm4wV242YmNtMWVvXzRlTTUybVdNdmg5VXFJV2tDaHpCS2dsSA?oc=5",
-          "fecha": "2027-01-01T16:33:32.000Z"
-        },
-        {
-          "titulo": "Conmoción en el fútbol: murió Arthur Sales tras sufrir un fuerte golpe en la cabeza en un entrenamiento",
-          "medio": "MDZ Online",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPeldqZUFMUmU5bXl0VHdsMU54UzJjbGtkWGdmX2xvdWlMVzB4Mzc3YUFnYUZNM1ZsXzJxMzl2VGVZZ3hNNlpmUFpqWGdLam45NENmUlQ3QVZ2dEYyRm5Cb2dmQjdwVlp4YkZJVGNoLXVfVUNnUGdSZFhfLTYtMERZajZEeF9oOW1HeGhVQlBNVVRFdWhYZGtYY1g1UE5TUW41YlpVWHFYbFFUTW1hVkUzalE5enhtNzZXTUpxNGxFUlZTOHJ1ME9CZzZUX1RWM0pUVHlQLW5IaWlpRGdHZk5jaEZyZTU4amRyM3NWOGFPQjk3cGdVcV9RY2ZFZw?oc=5",
-          "fecha": "2027-01-01T16:06:45.000Z"
-        },
-        {
-          "titulo": "Luto en el fútbol mundial: murió Arthur Sales, futbolista brasileño de Mamelodi Sundowns",
-          "medio": "ESPN Argentina",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbGk0dk5WNG94SUFEbk91YVRBYWxfd3FfVmpLSV9pZjdrdkhkbVUtWTA0blA4eTZGanpwdl80M0ZNdm1ZLXY0UDBZc1VUR19hUnVPVHNMS1c2UVp6dndILXlOQkVVaXZkWVpPYTlOa09qU1laRURTTWtYRlZzT3QyMmVPR2YwQjAyWHJ4aGtSTG1IS0tONHQ1Tk1MVTI0eWZpTF9NejlmMzg?oc=5",
-          "fecha": "2027-01-01T16:36:11.000Z"
-        },
-        {
-          "titulo": "Dolor en el fútbol mundial: falleció Arthur Sales, quien había sufrido un fuerte golpe en la cabeza días después de jugar la final de la Intercontinental ante el PSG",
-          "medio": "Olé",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVWVMYTNrWTZPMi11bEF2TUpvdWZTUlIzcE85VHBQOGJ4eERqRWxCZVhNcWJ2MDUtMjBZMHNZWHV6SWd3LTZrelN0QzkydW9NbXZ6Vjl0WTd4X213V2hHbGt4QmIwMFE0RUJPQnFPS05ZNHpFMjRXd2RGLUhxV1hGMktweXJ6NDJBaW1ESVNKWl9zcEJJR0VZbklxRXBQM3VPcm12aDFES29TbEtvRVlaR0ljRDREQQ?oc=5",
-          "fecha": "2027-01-01T16:57:58.000Z"
-        },
-        {
-          "titulo": "Dolor en el mundo del fútbol: murió Arthur Sales",
-          "medio": "Bolavip",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcnRucUp1TXZFdy14WE5qRUdzeHc3WGlsalVHV2ZPU1lUdjI3NUNGVklndmg5UFB2aUVaY2RFTUp5WTBfOUs5YWhJb1NPeE50cTJmSTJPd3RRVkZUQjdoNzBhWlQ3eXZNeDVXU2RlQjNxYk5vUUY1TjkwWEJ6ZGthNGdUelNNMzJPMEkzYjIyX1Z0cjZjdUE?oc=5",
-          "fecha": "2027-01-01T16:16:41.000Z"
-        },
-        {
-          "titulo": "Otra tragedia en el fútbol: murió Arthur Sales, el jugador del Mamelodi subcampeón de la Copa Intercontinental que se golpeó la cabeza en una práctica",
-          "medio": "Clarin.com",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVlZ2RnIxS0tIYUYtM2IwUE5TeWRWbDhEdEt2dXBuYXlXRTRMSHZ1dGJCTUVCT0pua2cta2ZuWDhVNjhzY19TNmt1dExjUjIzenY1cEc2bjljVWFzUkJyMi11RTB1RU14Smp2QkM1dHBEaVAzcElTQ19qSkxKc1hlSF96blZob09sSTNKMkdzNWhaSlRKVkRQRUNHY0pVX2RoOFJWaXMtYm1XUEpwUWRzcXNUQldjSDc2dWxtN2lSNUNOdmtwY2I0cDdJd2d5bTRMdERsUVN1VTlzOE5JVEhaWnBvbkhRUWltUVhhX3V3?oc=5",
-          "fecha": "2027-01-01T16:33:00.000Z"
-        },
-        {
-          "titulo": "Dolor en el mundo del fútbol: murió Arthur Sales",
-          "medio": "Bolavip Argentina",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcnRucUp1TXZFdy14WE5qRUdzeHc3WGlsalVHV2ZPU1lUdjI3NUNGVklndmg5UFB2aUVaY2RFTUp5WTBfOUs5YWhJb1NPeE50cTJmSTJPd3RRVkZUQjdoNzBhWlQ3eXZNeDVXU2RlQjNxYk5vUUY1TjkwWEJ6ZGthNGdUelNNMzJPMEkzYjIyX1Z0cjZjdUHSAZsBQVVfeXFMTnFGcTJDWWpVQmZjbHIzMWFld0dCelNuZ0R1YUlCUUFWbzRXY3ozTEM1Yll6T1NYazBrZXQta0dzRFhjR2hkUlR1UFE5QlUzZlhOaUJtZ1NuNGVnQ2QyQkNqX2hpOWs1blE0RmNiTUZSOHE0S3cwN2pqaXdHQ0l4LXFIdHpRM3pidWdZWjRyN0QtSXY0eHBZQktqYTg?oc=5",
-          "fecha": "2027-01-01T16:16:41.000Z"
-        },
-        {
-          "titulo": "Murió Arthur Sales, delantero brasileño del Mamelodi Sundowns, a los 24 años tras una lesión en la cabeza sufrida en un entrenamiento",
-          "medio": "MisionesOnline",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNeEpTWVJWTWJWN19jT3FtTWphdUQzTUhLdW5wTzdzUFBkc0daRXFOTWdIWjI2bmRhejJnTmdGNzcwbVhvVnUzX1ItZjFEVjctRUt5Yk5xTlgxX0drTHZPcFdoeTJzUllzQW8xM3BLT3c3cXhybUh1emtLdE55bk9wVFRkcVdidld2WHJLS2ZidngzLVFFODl3Vk5ZX0lhbTc5eWdkWU1ETndVaDdHX05tSlRGVGlfcWJEam9ZdmFEOVdFbmEwcjY4Wjg3NmpvOUhXY2ZETGkzZ2x3UzJTbmVvOEEya19wU0tGUkRnb3NTOV9RcGdIZXEzZFBoWm03Z1E?oc=5",
-          "fecha": "2027-01-01T16:47:48.000Z"
         }
       ]
     },
@@ -286,6 +292,12 @@
           "medio": "Infobae",
           "url": "https://www.infobae.com/america/ciencia-america/2027/01/01/murio-a-los-82-anos-antonio-damasio-el-neurocientifico-que-explico-por-que-las-emociones-son-clave-para-tomar-decisiones/",
           "fecha": "2027-01-01T23:41:12.000Z"
+        },
+        {
+          "titulo": "Murió a los 82 años António Damásio, el neurocientífico que explicó por qué las emociones son clave para tomar decisiones",
+          "medio": "qpasó",
+          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPQnExWGh1UGZCX3M2SnBFVndzWWdzY2VzSUQ1N1VISkYzRzYzT3ExamFNZk43MEZVUlh0S3JoUjkzYTBiSFlwUk5rUE92VWh4T3JqaTRrVjV2RmhndF9PSmx4ZU1scmtuSTZQUFpJWnZGZmctYXBuVC1hb3poVUhLNXlaZno5U3ozdm1kNTdfM09oLXhfMTdnUFNVeUNYdjZxdzRNZnYwN2lEeUptQkJtd0NzREdaR2EyQnZPWEZkU2h2WktkQVY4MGY1WDZpeG10WE9SVU52X0J2UzVDM09JUWl6cHJXQWpySmx4ekdpNGxMeHpDUklNTU83N3I0dWsxUkFlQkRDbHFMQ0ZhOXNBbFJ0bE11THV3?oc=5",
+          "fecha": "2027-01-02T00:09:00.000Z"
         }
       ]
     },
