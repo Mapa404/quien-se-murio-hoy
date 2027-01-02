@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-02T18:15:52.870Z",
+  "actualizado": "2027-01-02T18:44:20.970Z",
   "personas": [
     {
       "id": "prensa:julio olivera chazarreta",
@@ -576,7 +576,7 @@
     {
       "id": "Q380207",
       "nombre": "António Damásio",
-      "descripcion": "neurólogo y profesor portugués",
+      "descripcion": "neurólogo y neurocientífico portugués",
       "descripcionEn": "neuroscientist and professor at the University of Southern California (1944–2026)",
       "nacimiento": "1944-02-25",
       "argentino": false,
